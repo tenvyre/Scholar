@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' file:; style-src 'self' 'unsafe-inline' file:; font-src 'self' file: data:; img-src 'self' file: data:">
+<title>Math Exercise Book</title>
+<link rel="stylesheet" href="vendor/mathlive/mathlive-static.css">
+<link rel="stylesheet" href="editor.css">
+<script src="vendor/mathlive/mathlive.min.js"></script>
+<script src="library-data.js"></script>
+<script src="editor.js" defer></script>
+</head>
+<body>
+<main id="book" aria-label="Exercise book">
+  <div id="lines"></div>
+  <p id="hint">Type normally, or use the keys above. <b>Tab</b> jumps to the next slot of a template · <b>Enter</b> starts a new line · type <b>log</b>, <b>sin</b>, <b>sqrt</b>, <b>frac</b>… for suggestions.</p>
+</main>
+<div id="ac" role="listbox" hidden></div>
+</body>
+</html>

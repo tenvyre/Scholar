@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Math Exercise Book
+Comment=WYSIWYG maths editor with LaTeX output
+Exec=@BIN@/math-keyboard
+Icon=math-exercise-book
+Terminal=false
+Categories=Education;Science;Math;
+StartupWMClass=math-exercise-book
+Keywords=math;latex;equation;

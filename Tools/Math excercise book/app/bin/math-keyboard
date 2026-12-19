@@ -1,0 +1,5 @@
+#!/bin/sh
+# Launcher for Math Exercise Book (native GTK window; no browser, no server).
+APP="${MB_HOME:-$HOME/.local/share/math-exercise-book}"
+export WEBKIT_DISABLE_DMABUF_RENDERER=1 WEBKIT_DISABLE_COMPOSITING_MODE=1
+exec python3 "$APP/mathbook/main.py" "$@"
