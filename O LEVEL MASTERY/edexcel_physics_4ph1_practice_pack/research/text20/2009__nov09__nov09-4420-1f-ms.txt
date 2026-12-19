@@ -1,0 +1,584 @@
+ Mark Scheme (Results)
+ November 2009
+
+
+ IGCSE
+
+
+
+
+IGCSE Physics (4420) Paper 1F
+
+
+
+
+                                                                      i
+       Edexcel Limited. Registered in England and Wales No. 4496750
+       Registered Office: One90 High Holborn, London WC1V 7BH
+
+4420_1F Nov 2009
+Edexcel is one of the leading examining and awarding bodies in the UK and throughout the
+world. We provide a wide range of qualifications including academic, vocational, occupational
+and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support they need
+to help them deliver their education and training programmes to learners.
+For further information, please call our GCE line on 0844 576 0025, our GCSE team on 0844 576
+0027, or visit our website at www.edexcel.com.
+
+
+
+
+If you have any subject specific questions about the content of this Mark
+Scheme that require the help of a subject specialist, you may find our Ask
+The Expert email service helpful.
+
+Ask The Expert can be accessed online at the following link:
+
+http://www.edexcel.com/Aboutus/contact-us/
+
+
+
+Alternately, you can speak directly to a subject specialist at Edexcel on our
+dedicated Science telephone line: 0844 576 0037
+
+(If you are calling from outside the UK please dial + 44 1204 770 696 and
+state that you would like to speak to the Science subject specialist).
+
+
+
+
+November 2009
+Publications Code UG022384
+All the material in this publication is copyright
+
+© Edexcel Ltd 2009
+
+
+
+
+                                                    ii
+
+4420_1F Nov 2009
+The following abbreviations have been used:
+
+ecf     error carried forward
+
+dop     dependent on previous
+
+owtte or words to that effect
+
+ora     or reverse argument
+
+Question      Acceptable Answers               Extra Information                         Mark
+Number
+1 (a)         friction                         accept ‘air resistance’ or                1
+                                                      ‘friction with the air/table’ or
+                                               ‘drag’
+
+
+Question      Acceptable Answers               Extra Information                         Mark
+Number
+1 (b)(i)      gravitational (potential) (1)    do not credit just ‘potential’            2
+
+              kinetic                   (1)    correct order essential
+
+Question      Acceptable Answers               Extra Information                         Mark
+Number
+1 (b)(ii)     heat                       (1)   accept ‘thermal’                          2
+
+              sound                     (1)    either order
+
+Question      Acceptable Answers                                Extra Information        Mark
+Number
+1 (b)(iii)    chemical                                                                   1
+
+
+
+                                                                                   (Total 6 marks)
+
+
+
+
+4420_1F Nov 2009                               1
+Question     Acceptable Answers                              Extra Information     Mark
+Number
+2 (a)        45                                                                    1
+
+
+Question     Acceptable Answers               Extra Information                    Mark
+Number
+2 (b)(i)     Hooke’s                          accept minor misspellings            1
+
+
+Question     Acceptable Answers                              Extra Information     Mark
+Number
+2 (b)(ii)    extension is (directly) proportional to load                          1
+
+
+Question     Acceptable Answers                              Extra Information     Mark
+Number
+2 (b)(iii)   elastic      (1)                                                      3
+
+             removed      (1)                                accept ‘taken off’
+
+             longer       (1)
+
+
+                                                                              (Total 6 marks)
+
+
+
+
+4420_1F Nov 2009                                2
+Question     Acceptable Answers                                Extra Information        Mark
+Number
+3 (a)(i)     LDR                                               accept ldr or Ldr        1
+
+
+Question     Acceptable Answers                                Extra Information        Mark
+Number
+3 (a)(ii)    shine a light (on it)/increase the illumination                            1
+
+
+Question     Acceptable Answers              Extra Information                          Mark
+Number
+3 (a)(iii)   cover it/put it in the dark     credit (1) if the answers to (a)(ii) and (a 1
+                                             are ‘correct’ but reversed
+
+Question     Acceptable Answers                                Extra Information        Mark
+Number
+3 (b)        thermistor                                                                 1
+
+
+Question     Acceptable Answers              Extra Information                          Mark
+Number
+3 (c)(i)     variable resistor               allow ‘variable resistance’                1
+
+
+Question     Acceptable Answers              Extra Information                          Mark
+Number
+3 (c)(ii)    ....increased .... decreased    or .... decreased .... increased           1
+
+
+
+                                                                                   (Total 6 marks)
+
+
+
+
+4420_1F Nov 2009                                3
+Question    Acceptable Answers                             Extra Information            Mark
+Number
+4 (a)       either energy ... information ... matter       or information ... energy 1
+                                                           matter
+                                                           all correct in either case
+
+Question    Acceptable Answers                                  Extra Information       Mark
+Number
+4 (b)       any one of                                          do not credit just ‘seis 1
+            •      sound (waves)                                waves’ or ‘in an
+            •      ultrasound (waves)                           earthquake’
+            •      push and pull wave (on a
+                      spring/slinky/in an earthquake)
+            P/primary (seismic waves)
+
+Question    Acceptable Answers                                  Extra Information       Mark
+Number
+4 (c)(i)    transverse                                          or                      1
+                                                                electromagnetic/em
+                                                                (waves)
+
+Question    Acceptable Answers                         Extra Information                Mark
+Number
+4 (c)(ii)   no ecf                             do not credit ‘side to side              1
+            any one of                         wave on a spring/slinky’
+            •      water (waves)               do not credit just ‘seismic
+            •      S/secondary (seismic waves) waves’
+                                               or ‘in an earthquake’
+
+            •      light (waves)                       or gamma/X-
+                                                       ray/ultraviolet/infra-red
+                                                          /microwaves/radio
+
+
+
+                                                                                   (Total 4 marks)
+
+
+
+
+4420_1F Nov 2009                              4
+Question    Acceptable Answers                           Extra Information        Mark
+Number
+5 (a)       gamma rays → sterilising medical             if more than one link    4
+                            equipment              (1)   to or from a box
+            infra-red    → night vision equipment (1)    then
+            microwaves → satellite transmissions (1)     cancel all the links
+            ultra violet → fluorescent lamps      (1)    to or from the box
+
+
+Question    Acceptable Answers                           Extra Information        Mark
+Number
+5 (b)       speed                                        accept ‘velocity’        1
+
+
+
+                                                                             (Total 5 marks)
+
+
+
+
+4420_1F Nov 2009                            5
+Question    Acceptable Answers                              Extra Information                    Mark
+Number
+6 (a)       all six ticked (2)                              any four or five ticked (1)          2
+                                                            otherwise (0)
+
+
+Question    Acceptable Answers                              Extra Information                    Mark
+Number
+6 (b)(i)    .....magnet .....wire..... coil.....field       either all four correct (2)          2
+                                                            or any two correct       (1)
+
+Question    Acceptable Answers                                 Extra Information                 Mark
+Number
+6 (b)(ii)   any two (1) each                                                                     2
+
+            •     increase the strength of the
+            magnet/field /magnetic field                       do not credit just ‘use a
+            •     spin/rotate/move the magnet                  bigger magnet’
+                     /field/coil faster
+            •     more turns on coil                           accept ‘greater (relative)
+            •     larger area of coil                          movement’
+
+
+                                                                                            (Total 6 marks)
+
+
+
+
+4420_1F Nov 2009                                        6
+Question     Acceptable Answers                         Extra Information                Mark
+Number
+7 (a)(i)     ... neutrons ... protons                   both required but either order   1
+
+
+Question     Acceptable Answers                         Extra Information                Mark
+Number
+7 (a)(ii)    protons (1)                                correct order essential          2
+
+             neutrons (1)
+
+
+Question     Acceptable Answers                         Extra Information                Mark
+Number
+7 (a)(iii)   ... electrons ... protons                  both required but either order   1
+
+
+Question     Acceptable Answers                         Extra Information                Mark
+Number
+7 (b)        ... particles ... particles ... rays       all three correct   (2)          2
+                                                        any two correct     (1)
+                                                        otherwise           (0)
+
+
+                                                                                    (Total 6 marks)
+
+
+
+
+4420_1F Nov 2009                                    7
+Question     Acceptable Answers                               Extra Information      Mark
+Number
+8 (a)        arrow from centre (by eye) of X vertically                              1
+             (by eye) downwards
+
+Question     Acceptable Answers                               Extra Information      Mark
+Number
+8 (b)(i)     90 (seconds) (2)                                 or 1.5 x 60 for (1)    2
+
+
+Question     Acceptable Answers                           Extra Information          Mark
+Number
+8 (b)(ii)    (average) speed = distance (moved)           allow any correctly        1
+                                  time (taken)            transposed version
+
+Question     Acceptable Answers                    Extra Information                 Mark
+Number
+8 (b)(iii)   6 (m/s) (2)                           or 500      or 5.5.......   (1)   2
+                                                       90
+
+
+                                                                                (Total 6 marks)
+
+
+
+
+4420_1F Nov 2009                               8
+Question    Acceptable Answers                        Extra Information                   Mark
+Number
+9 (a)(i)    ... friction...                           do not credit just ‘rubbing’        1
+
+            ... wool/ cloth ... polythene/rod         correct order essential             1
+
+
+Question    Acceptable Answers                        Extra Information                   Mark
+Number
+9 (a)(ii)   (electrical) conductor                    do not credit reference to ‘heat    1
+                                                      conductor’
+
+Question    Acceptable Answers                                  Extra Information         Mark
+Number
+9 (b)       sparking/(a) spark                  (1)                                       2
+
+            (an) exploding                      (1)             allow ‘(a) fire’
+
+                                                                                     (Total 5 marks)
+
+
+
+
+4420_1F Nov 2009                                9
+Question     Acceptable Answers                       Extra Information     Mark
+Number
+10 (a)(i)    state                                                          1
+
+
+Question     Acceptable Answers                        Extra Information    Mark
+Number
+10 (a)(ii)   evaporating/evaporation                                        1
+
+
+Question     Acceptable Answers                       Extra Information     Mark
+Number
+10 (b)       liquid                                                         1
+
+
+Question     Acceptable Answers         Extra Information                   Mark
+Number
+10 (c)       (pressure) increases       accept any unambiguous indication   2
+             (1)
+                                        accept any unambiguous indication
+             (mass)    stays the same
+             (1)
+
+
+                                                                      (Total 5 marks)
+
+
+
+
+4420_1F Nov 2009                        10
+Question     Acceptable Answers                       Extra Information    Mark
+Number
+11 (a)       wire melts/blows                                              1
+             breaks circuit/no current                                     1
+
+Question     Acceptable Answers                       Extra Information    Mark
+Number
+11 (b)       Use of P = V I                                                3
+             1500 / 240
+             = 6.25 (A)
+
+Question     Acceptable Answers                       Extra Information    Mark
+Number
+11 (c)(i)    13A                                                           1
+
+
+Question     Acceptable Answers                       Extra Information    Mark
+Number
+11 (c)(ii)   all the others would blow dop                                 1
+
+
+Question     Acceptable Answers                       Extra Information    Mark
+Number
+11 (d)       toaster / oven / kettle /bread machine   not microwave        1
+             /soldering iron etc.
+
+
+                                                                      (Total 8 marks)
+
+
+
+
+4420_1F Nov 2009                              11
+Question      Acceptable Answers                               Extra Information    Mark
+Number
+12 (a)(i)     protons and neutrons/ Helium atom                                     2
+
+              2p + 2n /He nucleus/nuclei scores 2
+
+Question      Acceptable Answers                          Extra Information         Mark
+Number
+12 (a)(ii)    another source of background radiation      buildings                 1
+                                                          rock
+                                                          soil
+                                                          nuclear power
+                                                          medical uses
+                                                          radon etc
+Question      Acceptable Answers                                Extra Information   Mark
+Number
+12 (b)        less absorption/space less dense or vacuum                            1
+              owtte
+Question      Acceptable Answers                               Extra Information    Mark
+Number
+12 (c)(i)     time for activity to halve owtte                                      1
+
+Question      Acceptable Answers                               Extra Information    Mark
+Number
+12 (c)(ii)    1. method shown on graph                                              1
+              6 000 (years)                                                         1
+
+              2. count similar to background/no (carbon-                            1
+              14) activity
+
+
+Question      Acceptable Answers                      Extra Information             Mark
+Number
+12 (c)(iii)   smoke detector                                                        1
+              sterilising
+              tracers
+              checking welds
+              cancer treatment                        accept ‘medical’
+              etc
+
+
+                                                                               (Total 8 marks)
+
+
+
+
+4420_1F Nov 2009                                 12
+Question     Acceptable Answers                     Extra Information      Mark
+Number
+13 (a)       force                                  either order           1
+             distance                                                      1
+
+             direction                                                     1
+                                                    independent marks
+
+Question     Acceptable Answers                     Extra Information      Mark
+Number
+13 (b)       2000/ 5                                                       1
+             = 400 (W)                                                     1
+
+Question     Acceptable Answers         Extra Information                  Mark
+Number
+13 (c)(i)    efficiency                 = ( input energy – waste energy)   1
+             = useful output energy/    / input energy
+               input energy
+
+13 (c)(ii)   20 000/ 50 000             0.4 scores 3 (c) marks             1
+             = 0.4 or 40%                                                  1
+
+
+                                                                    (Total 8 marks)
+
+
+
+
+4420_1F Nov 2009                       13
+Question     Acceptable Answers                                Extra Information    Mark
+Number
+14 (a)(i)    (loft) insulation or named material                                    1
+
+Question     Acceptable Answers                                Extra Information    Mark
+Number
+14 (a)(ii)   curtains/shutters/double glazing/triple glazing                        1
+
+Question     Acceptable Answers                                Extra Information    Mark
+Number
+14 (b)       air heated/hot air                                                     1
+             expands / less dense                              not ’lighter’        1
+             rises                                                                  1
+
+             ora
+
+                                                                               (Total 5 marks)
+
+
+
+
+4420_1F Nov 2009                              14
+Question      Acceptable Answers                        Extra Information      Mark
+Number
+15 (a)        2nd                                                              2
+              5th
+
+Question      Acceptable Answers                        Extra Information      Mark
+Number
+15 (b)(i)     one line with arrow                       do not credit either   1
+              second line with arrow                    if they contradict     1
+
+
+Question      Acceptable Answers                        Extra Information      Mark
+Number
+15 (b)(ii)    attract / move towards                                           1
+
+
+Question      Acceptable Answers                        Extra Information      Mark
+Number
+15 (b)(iii)   opposite poles attract                                           1
+              independent mark       no ecf
+
+
+Question      Acceptable Answers                        Extra Information      Mark
+Number
+15 (c)(i)     flat circular coil                        allow solenoid         1
+
+
+Question      Acceptable Answers                        Extra Information      Mark
+Number
+15 (c)(ii)    (no)                                                             1
+              lines not evenly spaces and/or parallel
+
+
+
+                                                                         (Total 8 marks)
+
+
+
+
+4420_1F Nov 2009                               15
+Question    Acceptable Answers                      Extra Information   Mark
+Number
+16 (a)      A   diffraction                                             1
+            B    reflection                                             1
+            C   refraction                                              1
+
+            independent marks
+
+Question    Acceptable Answers                      Extra Information   Mark
+Number
+16 (b)      wavelength changes                                          2
+
+            wavelength reduced                      scores both marks
+
+
+Question    Acceptable Answers                      Extra Information   Mark
+Number
+16 (c)      wavefront(s) as concave curve(s) more                       2
+            curved than A
+
+            three equally spaced
+
+            independent marks
+
+
+
+                                                                   (Total 7 marks)
+                                                       PAPER TOTAL: 100 MARKS
+
+
+
+
+4420_1F Nov 2009                          16
+Further copies of this publication are available from
+International Regional Offices at www.edexcel.com/international
+
+For more information on Edexcel qualifications, please visit www.edexcel.com
+Alternatively, you can contact Customer Services at www.edexcel.com/ask or on + 44 1204 770 696
+
+Edexcel Limited. Registered in England and Wales no.4496750
+Registered Office: One90 High Holborn, London, WC1V 7BH
+

@@ -1,0 +1,535 @@
+Mark Scheme (Results)
+January 2023
+
+
+
+Pearson Edexcel International GCSE
+In Physics (4PH1)
+Paper 1PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2023
+Question Paper Log Number P71897A
+Publications Code 4PH1_1PR_MS_2301
+All the material in this publication is copyright
+© Pearson Education Ltd 2023
+General Marking Guidance
+
+
+
+               All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+               Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+               Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+               There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+               All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+               Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+               When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+               Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+  Question
+                                          Answer                                    Notes              Marks
+  number
+1  (a)             C;                                                                                    1
+
+                   A cannot be correct as the angle of reflection is not
+                   equal to the angle of reflection.
+                   B and D cannot be correct as the ray penetrates
+                   into the mirror rather than reflects.
+
+    (b)            protractor;                                                                           1
+
+
+    (c)      (i)   attempt at measuring the (time) difference                                            2
+                   between the two peaks;
+                   2.5 s;
+                                                                           award both marks if
+                                                                           correct answer on
+                                                                           answer line
+
+          (ii)     substitution and rearrangement into given eqn;          ECF from (c)(i)               2
+                   evaluation;
+
+                   correct answer: 750 000 (km)                            accept answer given in
+                                                                           standard form
+                   e.g. distance = speed × time
+                   distance = 300 000 × 2.5
+                   distance = 750 000 (km)
+
+          (iii)    division of candidate’s answer for (ii) by 2;                                         1
+                   correct answer: 375 000 (km)
+
+                                                                             Total for Question 1 = 7 marks
+ Question
+                                       Answer                                   Notes              Marks
+ number
+2 (a) (i)      any orbit around Earth;                                                               2
+               circular orbit centred on Earth;
+
+        (ii)   any elliptical orbit around Sun;                         accept incomplete or         2
+                                                                        full orbit;
+
+
+               with focus at Sun;                                       accept
+                                                                        parabolic/hyperbolic
+                                                                        path with Sun at focus
+                                                                        for 2 marks
+
+  (b)          evidence of correct conversion from days to seconds;                                  3
+               substitution into given formula;
+               correct evaluation;
+
+               Correct answer: 30 km/s
+               e.g.
+               365 × 24 × 60 × 60 = 31.5 × 106 s
+               Orbital speed = (2 π r ) ÷ T
+               Orbital speed = ( 2 x π ×150 000 000) / 31.5…. × 106 s
+               Orbital speed = 29.9 km/s
+
+  (c)          B – gravitational;                                                                    1
+
+               A, C and D cannot be correct as only the gravitational
+               force is responsible for keeping planets in orbit
+               around their star.
+
+  (d)          starts as nebula/cloud (of gas);                                                      4
+               reference to main sequence;
+               finishes as white dwarf;                                 ignore black dwarf
+
+               PLUS at least ONE, in the correct place, from
+               protostar/red (super) giant/planetary nebula;            reject supernova for
+                                                                        this mark
+
+
+
+
+               e.g.
+               nebula → protostar → main sequence → red giant →
+               white dwarf and planetary nebula
+
+                                                                        Total for Question 2 = 12 marks
+ Question
+                                      Answer                                   Notes                 Marks
+  number
+3 (a)    (i)     8.2 (m/s) ;                                                                           1
+
+
+         (ii)    any TWO from:                                     ignore reference to upthrust        3
+
+                  MP1. reference to weight and drag;               accept water friction or
+                                                                   water resistance for “drag”
+                                                                   accept ‘gravitational force’
+                                                                   for ‘weight’
+                  MP2. weight greater than drag;
+                  MP3. resultant force causes acceleration;        "F=ma" is insufficient by
+                                                                   itself
+                  MP4. drag increases with speed;
+
+                 PLUS
+
+                 weight = drag at terminal velocity/eq;
+
+   (b)   (i)     pressure difference = height × density × g ;      accept depth for height             1
+                                                                   accept accepted symbols
+                                                                   e.g. p, h, d (for height), d or
+                                                                   ρ (for density),
+                                                                   accept any correct
+                                                                   rearrangement
+
+                                                                   reject ‘gravity’ for ‘g’
+
+         (ii)    substitution;                                     accept use of 9.8(1) for            2
+                                                                   ‘g’ giving 245 000 (Pa)
+                 evaluation;
+
+                 correct answer: 250 000 (Pa)                      POT error gives −1 except if
+                                                                   no evidence of use of ‘g’
+                 e.g. pressure difference = height × density × g
+                 pressure difference = 25 × 1000 × 10
+                 pressure difference = 250 000 (Pa)
+
+         (iii)   addition of 1.0 × 105 to candidate’s answer to    accept answer not given in          1
+                 (ii);                                             standard form
+                 correct answer: 3.5 × 10 5 (Pa)
+
+         (iv)    substitution into given equation;                 subs and rearrange can be in        3
+                                                                   either order;
+                 rearrangement;
+                 correct evaluation;
+                 correct answer: 0.13(14) (m3)                     condone use of 2.5 × 105 Pa
+                                                                   giving V = 0.18… (m3) for 2
+                                                                   marks
+
+                 e.g. p1 × V1 = p2 × V2                            condone use of 2.45 × 105 Pa
+                 1.0 × 105 × 0.46 = 3.5 × 105 × V2                 giving V = 0.188… (m3) for 2
+                 V2 = (1.0 × 105 × 0.46) ÷ (3.5 × 105 )            marks
+                 V2 = 0.1314 (m3)
+
+                                                                         Total for Question 3 = 11 marks
+ Question
+                                         Answer                                   Notes            Marks
+ number
+4 (a)           correct symbols for all components;                                                  4
+                components connected in a series circuit;                ignore ammeter and
+                                                                         voltmeter
+                ammeter in series with lamp;
+                voltmeter in parallel with lamp;
+
+  (b)    (i)    all points plotted correctly;                            within half a small         1
+                                                                         square
+
+         (ii)   curve passes within half a small square of all points;   by eye                      1
+
+
+   (c)   (i)    idea of taking more data at different voltages;                                      1
+
+
+         (ii)   any TWO from:                                                                        2
+                  MP1. current (in filament) heats up the filament;      allow idea that
+                                                                         higher voltage will
+                                                                         increase the
+                                                                         temperature of the
+                                                                         filament
+                                                                         condone ‘lamp’ for
+                                                                         filament
+                  MP2. resistance changes with temperature;
+                  MP3. idea that change of resistance affects gradient
+                (of graph);
+                                                                         allow 'increasing
+                                                                         resistance decreases
+                                                                         current for the same
+                                                                         voltage' for MP2 and
+                                                                         MP3
+
+                                                                         Total for Question 4 = 9 marks
+ Question
+                                       Answer                                  Notes             Marks
+ number
+5 (a)           fission is the splitting of a nucleus;             allow “breaking down”,          2
+                                                                   “dividing” for splitting
+                fusion is the joining of (two) nuclei;             allow “fusing”,
+                                                                   “combining” for joining
+                                                                   reject “atom” for
+                                                                   “nucleus”"
+
+  (b)    (i)    mass number = 1;                                                                   2
+                atomic number = 0;
+
+         (ii)   any THREE from:                                    accept RA                       3
+                 MP1. idea that reactants are not (as) hazardous
+                       for fusion;
+                 MP2. idea that products of fusion are not         allow reference to no
+                       radioactive;                                gamma radiation from
+                                                                   fusion
+                 MP3. (so) no {mutations/damage to
+                      cells/tissue/cancer} ;
+                 MP4. (so) no long-term storage problems;
+                 MP5. idea that no shielding is required;
+                 MP6. idea of lower or no risk of meltdown for
+                      fusion;
+                 MP7. idea that there is no runaway chain
+                      reaction for fusion;
+
+   (c)          evidence of activity halved;                                                       3
+                evidence of activity halved four times only;       allow reference to 4 half
+                                                                   lives, including showing
+                                                                   that 48/12 = 4
+                correct evaluation;
+
+                correct answer: 7.5 (kBq)
+
+                 e.g. 120 ÷ 2 = 60
+                60 ÷ 2 = 30
+                30 ÷ 2 = 15
+                15 ÷ 2 = 7.5
+
+                                                                      Total for Question 5 = 10 marks
+Question number                                 Answer                                Notes            Marks
+6    (a)           any THREE from:                                                                       3
+                     MP1. correct reference to convection;
+                     MP2. fan aids convection;
+                     MP3. reference to conduction not being the main method;
+                     MP4. (since) {plastic/air} is a poor conductor/good
+                   insulator;
+                     MP5. white (materials) are poor at emitting /eq;            allow idea of
+                                                                                 heat reflecting
+                                                                                 back / not
+                                                                                 absorbing well
+                                                                                 from this
+                                                                                 interior white
+                                                                                 surface
+
+     (b)           any THREE from:                                                                       3
+                     MP1. correct reference to conduction;
+                     MP2. since {metals/aluminium} conducts well;
+                     MP3. reference to convection not being the main method;
+                     MP4. as hot air particles can’t circulate (from inside to
+                   outside);
+                     MP5. black (materials) are good at emitting/eq;             allow idea of
+                                                                                 heat being
+                                                                                 absorbed well
+                                                                                 from the
+                                                                                 interior black
+                                                                                 surface
+
+     (c)    (i)    power = voltage × current;                                    accept ‘P = IV’         1
+                                                                                 accept any
+                                                                                 correct
+                                                                                 rearrangement
+
+            (ii)   substitution;                                                                         3
+                   evaluation;
+                   watt or W as the unit;
+
+                   correct answer: 15 watts                                      accept
+                                                                                 14.8,14.79 W
+                   e.g. power = voltage × current
+                   power = 5.1 × 2.9
+                   power = 14.8 watts
+
+                                                                     Total for Question 6 = 10 marks
+ Question
+                                        Answer                                   Notes              Marks
+ number
+7 (a) (i)       C – 51°;                                                                              1
+
+                Angle should be measured and cannot be either A, B
+                or D.
+
+        (ii)    refractive index = sin (i)/sin (r);                     allow n, η for                1
+                                                                        refractive index
+
+        (iii)   substitution;                                           allow ECF from (i)            3
+                rearrangement;
+                correct evaluation;
+
+                correct answer: 31 degrees                              answers of 26.66…,
+                                                                        28.76…, 32.06… all
+                                                                        score 3 marks ECF
+                e.g
+                refractive index = sin (i)/sin (r)
+                1.52 = sin(51)/sin(r)
+                sin(r) = sin(51)/1.52
+                sin(r) = 0.511…
+                r = sin-1(0.511…) = 30.7… degrees
+
+  (b)   (i)     use of formula sin c = 1/n;                                                           3
+                substitution;
+                correct evaluation;
+
+                correct answer: 41 (degrees)
+
+                e.g.
+                sin c = 1/n
+                sin c = 1/1.52
+                c = sin−1(1/1.52) = 41.1 (degrees)
+
+        (ii)    total internal reflection (TIR) /                                                     1
+                angle of incidence is above the critical angle and so
+                reflects;
+
+                                                                          Total for Question 7 = 9 marks
+ Question
+                                     Answer                                Notes              Marks
+ number
+8 (a) (i)       balance;                                         condone scales                 1
+                                                                 reject scale
+
+         (ii)   take repeats and either                                                         1
+                find mean, identify or remove anomalies;
+
+   (b)          mass of air is 0.61 g;                                                          4
+                correct use of formula: density = mass/volume;
+                correct evaluation to 2 sf;                      −1 POT error
+                appropriate unit i.e. g/cm3;
+
+                correct answer = 0.0012 g/cm3                    accept use of standard
+                                                                 form i.e. 1.2(4) × 10-3
+                                                                 g/cm3
+                e.g.
+                mass of air = 15.61 − 15.00 = 0.61
+                density = mass ÷ volume
+                density = 0.61 ÷ 490
+                density = 0.00124 g/cm3
+                density = 0.0012 g/cm3 to 2 sf
+
+   (c)          any THREE from:                                                                 3
+                  MP1. any reference to displacement method;
+                  MP2. measure original volume of water;
+                  MP3. (fully) submerge balloon;
+                  MP4. re-measure volume of water;
+                  MP5. subtract one volume from the other;
+
+                                                                 allow reference to
+                                                                 displacement to a
+                                                                 different vessel and use
+                                                                 of measuring cylinder or
+                                                                 beaker for three marks
+
+                                                                    Total for Question 8 = 9 marks
+  Question
+                                           Answer                  Notes              Marks
+  number
+9   (a)   (i)     any ONE from:                                                         1
+                  wear gloves;
+                  use tongs;
+                  do not point source at anyone;
+                  keep source at arm’s length;            accept use of remote
+                                                          control i.e. a robot
+                  keep source in lead-lined box;
+                  keep exposure time short;               i.e. only have the
+                                                          source out for as long as
+                                                          is necessary
+                  wear goggles;
+                  lead apron;
+
+          (ii)    Geiger-Muller tube (and counter);       allow GM                      1
+                                                          tube/counter/detector
+
+                                                          condone ‘photographic
+                                                          film’
+
+    (b)           ;;;                                     each correct row scores       3
+                                                          1 mark
+
+
+
+
+    (c)   (i)     recall of KE = ½ m v2;                                                3
+                  substitution;
+                  correct evaluation;                     −1 POT error
+
+                  correct answer: 1.5 × 10−12 (J)
+
+                  e.g.
+                  KE = ½ m v2
+                  KE = ½ × (6.6 × 10−27) × (2.1 × 107)2
+                  KE = 1.4553 x 10−12 (J)
+
+          (ii)    candidate’s answer for (i)                                            1
+
+                  e.g. 1.5 × 10−12 (J)
+
+          (iii)   thermal;                                                              1
+
+
+                                                           Total for Question 9 = 10 marks
+  Question
+                                           Answer                                   Notes            Marks
+  number
+10 (a)    (i)     26(.4) (N) ;                                                                         1
+
+
+          (ii)    (resultant) force = mass × acceleration;                    allow acceptable         1
+                                                                              symbols e.g. F, f,
+                                                                              m, M, a, A
+                                                                              allow any correct
+                                                                              rearrangement;
+
+          (iii)   conversion of 160 g to 0.16 kg;                                                      3
+                  rearrangement or substitution;                              allow ECF for
+                                                                              incorrect resultant
+                                                                              force
+                  correct evaluation;
+
+                  correct answer: 165 (m/s2)                                  Condone rounding
+                                                                              to 160 or 170.
+
+                  e.g. acceleration = resultant force ÷ mass
+                  acceleration = 26.4 ÷ 0.16
+                  acceleration = 165 (m/s2)
+
+          (iv)    any THREE from:                                             ignore references        3
+                                                                              to running out of
+                                                                              fuel reducing
+                                                                              thrust/eq
+                  MP1.    weight decreases;                                   ignore references
+                                                                              to energy
+                  MP2.    air resistance increases;
+                  MP3.    consistent inference of changing resultant force;   DOP
+                  MP4.    (therefore) changing acceleration;                  consistent with
+                                                                              MP3
+
+    (b)           any FOUR from:                                              ignore references        4
+                                                                              to region in front
+                                                                              of rocket or an
+                                                                              approaching rocket
+                  MP1. (observed) frequency decreases;
+                  MP2. speed of waves constant;
+                  MP3. wavefronts behind firework spread out/eq;
+                  MP4. causing an increased wavelength (at the
+                       observer);
+                  MP5. reference to f = speed ÷ wavelength;                   allow any
+                                                                              rearrangement
+
+
+                                                                        Total for Question 10 = 12 marks
+  Question
+                                         Answer                               Notes              Marks
+  number
+11 (a) (i)       current provides a magnetic field/eq;                                             2
+                 magnets in a magnetic field experience a
+                 force/magnets line up along a field line/eq;
+
+         (ii)    (circular) field line through all of the compass    allow any circle              2
+                 needles;                                           concentric with the
+                                                                    wire
+                 arrow clockwise;
+
+         (iii)   changes direction / eq;                                                           1
+
+
+   (b)           vertical;                                                                         2
+                 upwards;
+
+   (c)   (i)     up / down;                                         allow any inference of         2
+                                                                    up/down
+                 idea of cutting field lines;
+
+         (ii)    cutting field lines induces a voltage across the   allow emf or potential         2
+                 wire;                                              difference or p.d. for
+                                                                    voltage
+                 complete circuit so voltage gives a current;       allow idea of a force on
+                                                                    electron(s) causing
+                                                                    them to move
+
+                                                                    Total for Question 11 = 11 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

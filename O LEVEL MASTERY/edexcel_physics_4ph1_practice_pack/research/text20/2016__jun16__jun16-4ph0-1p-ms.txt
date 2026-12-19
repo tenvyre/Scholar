@@ -1,0 +1,837 @@
+Mark Scheme
+
+Summer 2016
+
+
+Pearson Edexcel International GCSE
+Physics (4PH0) Paper 1P
+Science Double Award (4SC0) Paper 1P
+
+Pearson Edexcel Level 1/Level 2 Certificate
+Physics (KPH0) Paper 1P
+Science (Double Award) (KSC0) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning
+company. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers. For further
+information, please visit our website at www.edexcel.com.
+
+Our website subject pages hold useful resources, support material and live feeds
+from our subject advisors giving you access to a portal of information. If you
+have any subject specific questions about this specification that require the help
+of a subject specialist, you may find our Ask The Expert email service helpful.
+www.edexcel.com/contactus
+
+
+
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We believe
+in every kind of learning, for all kinds of people, wherever they are in the world.
+We’ve been involved in education for over 150 years, and by working across 70
+countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+Summer 2016
+Publications Code 4PH0_1P_1606_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2016
+    General Marking Guidance
+
+
+
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than penalised
+    for omissions.
+   Examiners should mark according to the mark scheme not according
+    to their perception of where the grade boundaries may lie.
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme.           Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may be
+    limited.
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+  Question
+                              Answer                  Notes        Marks
+  number
+1   (a)      B – the horizontal part of the line;                        1
+
+
+
+   (b)       A – the area under the line;                                1
+
+
+
+   (c)        B – the distance moved divided by the                      1
+             time taken;
+
+
+
+                                                         Total 3 marks
+ Question
+                              Answer                          Notes           Marks
+ number
+2 (a)       All lines correct = 2 marks                                             2
+            Any correct added line = 1 mark
+
+
+
+
+   (b)      kinetic energy;                                                         1
+
+
+   (c)      slows neutrons/reduces KE of neutrons;    makes the neutrons            2
+                                                      thermal/eq
+                                                      ignore
+                                                      moderator absorbs
+                                                      neutrons
+            and any one from
+
+            (which)allows fission to continue;
+            (which) causes (induced) fission;
+            (so) neutrons can be absorbed by          ignore
+            uranium;                                   neutrons collide
+                                                         with uranium
+                                                       successful
+                                                         collisions
+
+   (d)      any three of -                                                          3
+             MP1 each fission (of a nucleus) caused   e.g. a nucleus splits
+                  by a single neutron;                when neutron has
+                                                      been absorbed
+            MP2 each fission releases more than one
+                neutron;
+            MP3 excess neutrons can speed up the
+                reaction;
+            MP4 (more) fissions release excess
+                energy;
+            MP5 control rods absorb neutrons;         ignore
+                                                      ‘block’/ eq
+            MP6 control rods regulate the rate of     allow
+                fission/reaction;                     control rods speed
+                                                      up/slow down rate of
+                                                      fission
+
+
+                                                                    Total 8 marks
+  Question
+                                 Answer                            Notes            Marks
+  number
+3   (a)  (i)    C – speed in free space;                                               1
+
+
+         (ii)   All lines correct = 2 marks                                            2
+                Any correct line = 1 mark
+
+
+
+
+         (iii) (direction of vibration) perpendicular to   allow                       1
+               (direction in which the wave travels);      at right angles to
+                                                           or 90° to
+
+
+   (b)   (i)    D – 45 000 Hz;                                                          1
+
+
+         (ii)   Any two of -                                ignore                      2
+                                                           phrase about
+                                                           reflection received as
+                                                           in stem
+                wave travels there and back;
+                depth is half total distance travelled;
+                time (to target) is half total (travel)
+                time;
+
+
+         (iii) wavelength is longer in patient or          allow                        2
+               wavelength shorter in air;                  wavelength is longer
+                                                           in more dense
+                                                           medium
+                and one of:-
+
+                (because) v = f × λ;                       ignore
+                                                            speed related to
+                      OR                                      medium
+                                                            as speed increases
+                                                              wavelength
+                                                              increases
+
+                (because) frequency does not change;
+                                                                    Total 9 marks
+  Question
+                                   Answer                     Notes              Marks
+  number
+4   (a)           Substitution into given equation;   NB Equation is given on       3
+                                                      page 2 of QP
+                  Rearrangement;                      Substitution and
+                                                      rearrangement in either
+                                                      order
+                                                      Accept working in Pa or
+                                                      kPa, litres and/or m3.
+                  Calculation;                        POT error = -1 mark
+                   e.g. 101 × 1700 = p2 × 12
+                  p2 = 101 × 1700 ÷ 12
+                  = 14 000 (kPa)                      14300 (kPa)
+                                                      14 MPa
+                                                      correct answer without
+                                                      working scores 3 marks
+
+    (b)   (i)     In words or p = h × ρ × g;          For g                         1
+                                                      Accept “acceleration due
+                                                      to gravity”
+                                                      Reject “gravity”
+                                                      For h
+                                                      Accept depth or height
+                                                      For p accept pressure or
+                                                      pressure difference or
+                                                      as ∆p
+
+          (ii)    Substitution;                                                     2
+                  Calculation;
+                  e.g. p=11 × 1028 × 10               Allow g=9.8m/s2
+
+                  = 110 (kPa)                         113 (kPa)
+                                                      113080 Pa
+
+                                                      Allow 111 kPa or
+                                                      110818 Pa(from
+                                                      g=9.8m/s2)
+
+          (iii)   Answer to (b)(ii) + 101 (kPa);      Allow                          1
+                                                      210 (kPa)
+                                                      211
+                                                      214
+                                                      Reject
+                                                      answer if new PoT error
+Question
+                          Answer                            Notes               Marks
+number
+  (c)      EITHER                                                                   2
+
+           MP1 pressure decreases (with
+               decreasing depth)/ p = h × ρ × g;
+
+           MP2 pV is constant (for fixed mass of    v is inversely
+               gas)/ p1 × V1 = p2 × V2;            proportional to p
+
+
+                OR
+
+           MP3 Sea may be warmer near the
+               surface;
+           MP4 (causing the pressure inside the    MP4 is DOP on MP3
+               bubble to increase)which causes
+               the volume to increase
+
+
+                                                                Total 9 marks
+  Question
+                                  Answer                             Notes          Marks
+  number
+5    (a)   (i)     Voltmeter connected in parallel with a   not in parallel with         2
+                   component;                               wire
+                   component is LDR;
+
+
+            (ii)   measure current / take current           accept                       2
+                   reading;
+                   divide voltage (reading) by current        number of amps
+                   (reading);                                  for current
+                                                             p.d. or number of
+                                                               volts for voltage
+                                                             R = V/I
+                                                            Ignore triangle
+                                                            mnemonics
+
+     (b)    (i)    B – the diameter of the hole;                                         1
+
+
+            (ii)   C – the distance from the card to the                                 1
+                   LDR;
+
+
+           (iii)   Any one of -                                                          1
+                   Move ruler to cover half the             idea of measuring
+                   hole/halfway down the hole;              across/over the
+                                                            diameter
+                   Draw guide lines;                        at right angles to
+                                                            ruler
+                   Use set square;                          Placed against ruler
+                                                            Ignore:
+                                                            move ruler nearer the
+                                                            hole/start from 0 on
+                                                            the ruler
+
+
+                                                                             Continued
+  Question
+                                              Answer                              Notes            Marks
+  number
+5    (c)   (i)    suitable scales;                                          Must use > half           4
+                                                                            width and half
+                                                                            height of grid
+                  axes labelled;                                            units on axis labels
+                                                                            ignore orientation
+                                                                            of graph
+                  Plotting of points;;                                      to nearest ½
+                                                                            square, up to two
+                                                                            marks available for
+                                                                            this, -1 each error
+           (ii)   line of best fit;                                         reject dot to dot         1
+                                                                            allow a reasonably
+                                                                            smooth curve,
+                                                                            points should be
+                                                                            evenly distributed
+                                                                            about the line
+
+
+
+                                 1200
+
+                                 1000
+
+                        resistance 800
+                        of LDR / Ω 600
+
+                                  400
+
+                                  200
+
+                                      0
+                                          0        10        20        30
+                                               diameter of hole / mm
+
+
+
+
+          (iii)   MP1    Idea of an inverse relationship;                   ignore ‘negative           2
+                                                                            correlation’
+                         OR
+
+                         Pattern sentence linking resistance and            e.g.
+                         diameter;                                          “the bigger the
+                                                                            diameter, the
+                                                                            lower the
+                                                                            resistance”
+
+                  MP2    Idea of a non-linear relationship;                 allow exponential
+                                                                            decrease
+
+                                                                                  Total 14 marks
+Question number                    Answer                            Notes              Marks
+6    (a)    (i)     Comet orbit behind Sun completed         Dashed or solid                1
+                    correctly;                               curved line
+
+           (ii)     X marked anywhere in grey area;           No need to label X as         1
+                                                             “Sun”
+                                                             X should be left of the
+                                                             imaginary 5-7 line,
+                                                             reject X placed
+                                                             outside the orbit
+
+                    e.g.                                      the curve should be
+                                                             ‘pointy’ not a part of a
+                                                             circle, such that
+                                                             distance week6-week
+                                                             5 > distance week 5-
+                                                             week4
+
+
+
+
+             (iii) Any one of the following ideas-                                          1
+                   MP1. comet was behind/near the Sun;       Allow labelled sketch
+                   MP2. comet was obscured/eclipsed by
+                         Sun;
+                   MP3. light from comet could not reach
+                         astronomer;
+                   MP4. Sun too bright to allow
+                         observation;
+                   MP5. we should not look directly at the
+                         Sun;
+
+             (iv)   C – week 9;                                                             1
+
+             (v)    Any two of -                                                            2
+                    MP1. Same time between observations;      Allow
+                                                             specific reference to ‘a
+                                                             week’ as the same
+                                                             time between
+                                                             observations
+                    MP2. Different distances between
+                         observations;
+                    MP3. Speed = distance ÷ time;
+      (vi) Any one of -                                                       1
+           Energy argument – transfer of GPE to KE
+           (ORA);
+
+           Force argument, e.g. pulled by the Sun’s   Ignore
+           gravitational force;                        unqualified ‘pulled
+                                                         by gravity’
+                                                       gravitation from
+                                                         other bodies
+
+
+(b)        Substitution into given formula;                                   3
+
+           Conversion from days to hours;             24 seen
+           Calculation;
+           e.g. v = 2 × π × 150 000 000 ÷ (365 x
+           24)
+           = 110 000 (km/hour)                        107 589/108 000
+                                                      (km/hour)
+                                                      Allow due π (ONLY) a
+                                                      number that rounds
+                                                      to 110 000
+
+                                                      2 582 130 = 2 (no 24
+                                                      hr)
+                                                      43 036 =2 (used 60
+                                                      instead of 24)
+
+
+
+                                                           Total 10 marks
+  Question
+                              Answer                              Notes            Marks
+  number
+7   (a)      3 or more correct lines = 2 marks                                        2
+             Any two correct lines = 1 mark
+
+
+
+                 Notes about the total         Right or
+               internal reflection of light    wrong
+              the angle of incidence
+              equals the angle of
+                                                     
+              reflection
+
+              light changes speed when it
+              is internally reflected                
+
+              every ray entering the
+              semicircular glass block is
+              reflected by total internal            
+              reflection
+
+              if i = 0 then the ray does
+              not deviate                            
+
+              the refractive index of glass
+              is bigger than the refractive
+                                                     
+              index of air
+
+
+
+    (b)      MP1 only two internal reflections                                        3
+             attempted;
+             MP2 horizontal line from first TIR to        horizontal line by eye
+             second TIR;
+             MP3 ray does not deviate on exit;            ignore arrows
+  Question
+                                      Answer                        Notes             Marks
+  number
+7    (c)   (i)     Statement of sin c = 1/n;                                              3
+                   Substitution;
+                   Calculation;                             Value of c (or n) to at
+                                                            least 3 s.f.
+                   e.g. sin c = 1/n …………………..worth 1
+                   sin c = 1/1.5………………………..worth 2
+                   (= 0.667) so c = 41.8º ……….worth 3
+                                                            Allow reverse
+                                                            argument for max 2.
+                                                            Sin 42º = 0.669,
+                                                            giving n = 1.49
+                                                            (“about 1.5”)
+                                                            Sin 42 x 1.5 =1.0036
+                                                            1
+                                                            (sin 42 =1/1.5)
+                                                            Beware spurious
+                                                            maths that gives
+                                                            about 42 degrees
+
+            (ii)   Any two of the following ideas:-         allow                         2
+
+                    RI= sin i /sin r                       n= speed 1/speed2
+                                                            n= 1/sin c
+
+                    RI(n) is (only) a number /ratio;       proportion for ratio
+
+                    a sine is a number /ratio;             units cancel out
+
+
+
+     (d)    (i)    Plot at 1.5, 42;                         no tolerance                  1
+
+            (ii)   Any one of -                                                           1
+                   Fits the trend/pattern;
+                   (point is on) an extrapolation of line   May be shown on
+                   to;                                      graph OR e.g. “where
+                                                            the line would go”
+
+           (iii)   Any two of -                                                           2
+                   MP1. Idea that a reduced scale gives     allow
+                         full(er) use of grid;              reduced scale fits the
+                                                            data ranges (of RI or
+                                                            c)
+                   MP2. RI is always more than 1 (for       ignore RI >0
+                        incidence in air)
+                   MP3. angle c greater than ~20°;          allow angle c never
+                                                            zero
+
+
+                                                                        Total 14 marks
+ Question
+                             Answer                            Notes             Marks
+ number
+8 (a)       (metre) ruler;                             allow                         1
+                                                       set square, tape
+                                                       measure, digital
+                                                       callipers
+                                                       ignore metre stick
+
+
+   (b)      Up to five marks, no more than 3 from                                    5
+            each section:-
+
+            Recording data
+            Any three of -
+            MP1. measure original length;
+            MP2. add a (known)
+                  weight/force/load/mass;
+            MP3. measure the new length /
+                  extension;
+            MP4. Repeat for range of values of load;
+                                                       e.g.
+            MP5. Experimental detail;                   distance
+                                                           measurements from
+                                                           the same point each
+                                                           time
+                                                        use of
+                                                           pointer/indicator
+                                                        reduce parallax
+                                                        repeats and
+                                                           average (for each
+                                                           load)
+
+            Handling data / conclusions
+            Any three of -
+            MP6. Calculate extension;
+            MP7. Plot graph of extension/length        Allow length, but not
+                  against force/weight/load;           mass
+                                                       calculate k from data
+            MP8. Graph should be a straight line;      k is constant
+
+            MP9. Extension graph should pass           Not for length graph
+                 through origin;
+
+            MP10. Force proportional to extension;     allow load for force
+
+
+                                                                    Total 6 marks
+  Question
+                                  Answer                           Notes             Marks
+  number
+9   (a)    (i)     Current that passes in one direction    ignore current varies         1
+                   only;
+
+
+           (ii)    Any three of -                                                        3
+                   MP1 provides a connection / current
+                         to the coil/commutator;
+                   MP2 idea of reverses the current in     allow swops the
+                         the coil;                         contacts/
+                                                           ensures that current
+                                                           always flows clockwise
+                                                           through the coil/eq
+                   MP3   Every half turn;
+                   MP4   Reverses (coil) field /polarity
+                         (every half turn);
+                   MP5   So that the force is always in    so the moment is
+                         the same direction;               always in the same
+                                                           direction
+                   MP6   So that the motor keeps turning
+                         (the same way);
+
+           (iii)   Any one of -                                                          1
+                   Still spins clockwise;
+                   No (overall) effect/direction remains
+                   the same;
+                   The two changes cancel out/nothing       Ignore “nothing
+                   changes;                                happens” unless clear
+                                                           that rotation continues
+
+     (b)   (i)     power = voltage × current;              Accept symbols               1
+                                                           P=I×V
+                                                           Condone a mix of
+                                                           correct symbols and
+                                                           words
+
+           (ii)    Substitution and calculation;                                        2
+                   Conversion to megawatts;                 division by 106 or
+                                                           1 000 000 seen
+                   e.g. P=I×V
+                    P= 4000 × 600 = 2 400 000 (W)
+                    = 2 400 000 ÷ 1 000 000                 correct answer
+                   = 2.4 (MW)                              without working scores
+                                                           two marks
+
+
+
+                                                                            Continued
+  Question
+                                 Answer                         Notes               Marks
+   number
+9 (c)    (i)    work done = force × distance (moved)   Accept symbols W=F×d             1
+                                                       W =Fd
+
+
+         (ii)   Substitution;                                                           2
+                Calculation;
+                e.g. Work = 400 000 × 190
+                76 000 000 (J)                         Accept
+                                                       76 MJ with correct unit
+                                                       7.6 x 107 (J)
+                                                       76 x 106 (J)
+
+  (d)    (i)    Substitution into given equation;      No mark for the                  3
+                P = W/t                                equation as it is given in
+                                                       QP
+                Rearrangement;                         Substitution and
+                                                       rearrangement in either
+                                                       order
+                Calculation;
+                e.g.
+                1.9 = 67 ÷ t……………worth 1
+                t = 67 ÷ 1.9 ……………worth 2              Or (in joules and watts)
+                                                       67 000 000 ÷ 1 900 000
+                = 35 (s)………………….worth 3                 (35.26)
+                                                       correct answer without
+                                                       working =3
+
+         (ii)   Any one of :-                                                           1
+                Takes longer /eq;                      Ignore: unqualified
+                                                       comments about the
+                                                       amount of work done
+                More time needed to raise coal;
+                Load moves more slowly;
+
+
+                                                                   Total 15 marks
+     Question
+                                     Answer                             Notes                Marks
+     number
+10    (a)   (i)     5.4 ± 0.1 (cm);;                          In the range 5.3 to 5.5          2
+                                                              = 2 marks
+                    if out of range allow 1 mark for 5.4 ±    5.2 OR 5.6 = 1 mark
+                    0.2 (cm)
+                    if answer quoted to 3 or more SF, then
+                    deduct 1 mark
+
+            (ii)    5.12 (cm)                                 Accept 5.1                       1
+
+            (iii)   Substitution;                                                              2
+                    Calculation;
+                     e.g. circumference = 1.510 × 3.142
+                     = 4.744 cm                               Accept 4.7, 4.74
+                                                              condone 5 with working
+                                                              credit alternative values
+                                                              of π
+                                                              e.g.
+                                                              1.510 x 3.14 = 4.741
+                                                              2 marks for correct
+                                                              answer without working
+                                                               POT error max 1 mark
+
+      (b)           Any four of :-                            Allow a reverse argument         4
+                                                              where appropriate
+                    General -
+                    MP1. Different precision / use of         ignore ‘accurate’
+                         significant figures;
+                    MP2. Calculation error / value for π /    Can’t do a true circle
+                         unit error;                          (only a helix)
+
+                    MP3. Unskilled use of equipment;          e.g. may not draw dots in a
+                                                              straight enough line, may
+                                                              not get the calliper at 90
+                                                              degrees to the pipe, may
+                                                              crush the pipe with calliper
+                    MP4. width of pen mark;                   Ignore
+                                                              unqualified ‘human error’
+
+                    String -
+                    MP5. Stretches / bends / has
+                          inconsistent tension;
+                    MP6. Thickness of string makes the
+                          circumference larger;
+                    MP7. Parallax error (when using ruler);
+
+                    Calliper -
+                    MP8. Zero error / calibration error;
+                    MP9. Pipe damaged / pipe not quite
+                           circular / equation assumes pipe
+                           is circular;
+                                                              Total 9 Marks
+   Question
+                                  Answer                              Notes                Marks
+   number
+11   (a)   (i)     kinetic energy = ½ × mass × velocity2    Accept symbols                   1
+                                                             KE = ½ × m × v2
+
+           (ii)    Conversion of units;                     at any stage                     3
+                   Substitution and rearrangement into
+                   correct formula;
+                   Calculation;
+                   e.g. 18 MJ = 18 000 000 J
+                    v2 = 18 000 000 × 2 ÷ 250 000 (=
+                   144)
+                    v = 12 (m/s)                             POT error max 2 marks
+                                                            e.g.
+                                                            3.8 x 10n or 1.2 x 10n
+
+
+           (iii)   Energy is transferred to surroundings;    Allow to heat, sound,           1
+                                                            other forms / energy
+                                                            decreases
+
+     (b)   (i)     Any two of -                              allow ‘lift’ for                2
+                                                            ‘passengers’
+                   MP1. GPE = m.g.h;                        ‘gravity force’ (still) acts
+                                                            below ground level,
+                                                            reject ‘gravity’
+                   MP2. passengers have moved to a
+                        higher point/upwards;
+                   MP3. work is done to move the            moved in opposite
+                        passengers;                         direction to force of
+                                                            gravity
+                   MP4. passengers are further from the
+                        centre of the earth;
+
+           (ii)    max of 3 from each list to total of 4                                     4
+                   When entering station-                   Allow
+                   MP1. KE  GPE;
+                   MP2. Less work done by the brakes (to    energy for work
+                        stop the train);
+                   MP3. Less (braking) force needed (to
+                        stop) ;
+                   MP4. train stops more quickly OR         an effect on the brakes,
+                        brakes are needed for less time     e.g.
+                        (to stop);                          don’t get so hot / are
+                                                            quieter / last longer /
+                                                            are less worn
+
+                   When leaving station-                    Allow
+                   MP5. GPE  KE;
+                   MP6. Less work done by the motor (to
+                        accelerate);
+                   MP7. Less force needed (to accelerate    less power/ current
+     the train);                         needed
+MP8. train accelerates more quickly OR    motor lasts longer / is
+     force needed for a shorter time     less worn
+     (to reach a given speed);
+
+
+
+                                                     Total 11 marks
+  Question
+                                 Answer                              Notes           Marks
+   number
+12   (a)         two correct comparative statements         allow reverse                2
+                 about temperature:-                        arguments
+                 MP1 Bear(‘s fur) and snow about the
+                       same temperature;
+                 MP2 Bear’s head/nose/eyes warmer
+                       (than fur);
+                 MP3 Bear’s eyes are warmer than            bear’s nose is cooler
+                       eyes/nose                            than its eyes
+                       OR
+                       bear’s eyes are the warmest;
+                 MP4 Sky/air is cooler than bear/snow        bear/snow warmer
+                       OR                                   than air
+                       sky/air is the coldest;
+
+
+
+    (b)   (i)    Any two of -                                                            2
+                 MP1. (hollow) hair / fibres contains an    hair is an insulator
+                       insulator;
+                 MP2. air is an insulator/poor conductor
+                       (of thermal energy);
+                 MP3. air is kept / trapped near the body
+                       (by fur);
+                 MP4. convection currents cannot form       only small convection
+                       between hairs;                       currents can form
+                 MP5. white fur is a poor emitter of
+                       thermal energy / I R;
+
+          (ii)   Any three of -                                                          3
+                 MP1. Black (skin) is a good                 Allow white fur is a
+                       emitter/radiator of thermal          poor emitter.
+                       energy;
+                 MP2. White (fur) is a good reflector of
+                       thermal energy;
+                 MP3. Black (skin) is a good absorber of
+                       thermal energy;
+                 MP4. the reflected thermal energy is
+                       absorbed by the black (skin);
+
+    (c)   (i)    Any two of-                                 ignore other verbs          2
+                                                            such as emits radiates
+                 MP1. Snow reflects UV OR does not
+                      absorb UV;
+                 MP2. Sky absorbs UV OR does not
+                      reflect UV;
+                 MP3. Bear(’s fur) absorbs UV OR does
+                      not reflect UV;
+                 MP4. Bear’s eyes reflect UV OR do not
+                      absorb UV;
+(ii)    Any one of-                                  allow air or                 1
+                                                     atmosphere for sky
+        Sky absorbs UV;                              ignore
+                                                     ‘blocks out’
+                                                     Accept
+                                                     sky doesn’t reflect or
+                                                     only reflects UV
+                                                     diffusely
+        Sky not emitting UV;
+        Sun not included in image;
+
+(iii)   Any two of -                                                              2
+        MP1. UV/light travels in air, not in glass   light/UV always travels
+              or hair (material);                    in the less dense
+                                                     medium
+                                                     ORA for optical fibre
+        MP2. UV is absorbed by hair;
+        MP3. TIR does not happen;
+
+        MP4. explanation of why TIR can’t            Allow
+             happen ;                                reflection in hair is
+                                                     external, not internal
+                                                     there is no critical
+                                                     angle
+
+
+                                                                 Total 12 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London WC2R 0RL
+

@@ -1,0 +1,731 @@
+Mark Scheme (Results)
+
+Summer 2015
+
+
+
+
+Pearson Edexcel International GCSE
+Physics (4PH0) Paper 1PR
+
+Pearson Edexcel International GCSE
+Science Double Award (4SC0) Paper
+1PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s
+largest awarding body. We provide a wide range of qualifications
+including academic, vocational, occupational and specific programmes for
+employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch
+with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been
+involved in education for over 150 years, and by working across 70 countries,
+in 100 languages, we have built an international reputation for our commitment
+to high standards and raising achievement through innovation in education.
+Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+Summer 2015
+Publications Code UG042405
+All the material in this publication is copyright
+© Pearson Education Ltd 2015
+  General Marking Guidance
+
+ All candidates must receive the same treatment. Examiners must
+  mark the first candidate in exactly the same way as they mark the
+  last.
+ Mark schemes should be applied positively. Candidates must be
+  rewarded for what they have shown they can do rather than
+  penalised for omissions.
+ Examiners should mark according to the mark scheme not according
+  to their perception of where the grade boundaries may lie.
+ There is no ceiling on achievement. All marks on the mark scheme
+  should be used appropriately.
+ All the marks on the mark scheme are designed to be awarded.
+  Examiners should always award full marks if deserved, i.e. if the
+  answer matches the mark scheme. Examiners should also be
+  prepared to award zero marks if the candidate’s response is not
+  worthy of credit according to the mark scheme.
+ Where some judgement is required, mark schemes will provide the
+  principles by which marks will be awarded and exemplification may
+  be limited.
+ When examiners are in doubt regarding the application of the mark
+  scheme to a candidate’s response, the team leader must be
+  consulted.
+ Crossed out work should be marked UNLESS the candidate has
+  replaced it with an alternative response.
+Question
+                              Answer                            Notes                Marks
+ number
+1 (a)      any 3 of:                                                                    3
+                                                   accept
+           MP1. neutron absorbed by (U) nucleus;   collides with/hits/bombards/eq
+                                                   n for neutron
+
+
+           MP2. (U nucleus) splits;                condone breaks up
+
+           MP3. (producing 2) daughter nuclei;     must be plural
+                                                   reject ‘daughter cells’ for MP3
+
+
+           MP4. extra neutrons released;           must be plural
+
+
+  (b)      kinetic (energy)                        accept phonetic spellings e.g.       1
+                                                   ‘kenetic’
+
+
+                                                                                Total 4 marks
+ Question
+                                         Answer                                  Notes              Marks
+ number
+2 (a)           any 2 of:                                                                             2
+
+                MP1. so that lamps work independently;                 so that can light some
+                                                                       rooms without all being
+                                                                       on or off/each lamp has
+                                                                       its own switch/if 1 lamp
+                                                                       blows the others will
+                                                                       still work
+
+                MP2. so that they all get mains/same voltage/230V;     allow
+                                                                       no reduction in light
+                                                                       output for main voltage
+
+                MP3. so that different areas/rooms can have            allow
+                     different brightness/power/light intensities of   different currents
+                     lamps;
+
+  (b)           D 1.38 A;                                                                             1
+
+  (c)           any 3 of:                                                                             3
+                                                                       allow
+                MP1. current increases over max value of fuse;         current gets too high
+
+                MP2. fuse wire melts;                                  blows/breaks
+
+                MP3. cuts off current;                                 breaks circuit
+                                                                       ignore ‘stops electricity’
+                MP4. prevents wire(s) in circuit from overheating;     ignore electric shocks
+
+  (d)   (i)     power = voltage x current                              allow in standard              1
+                                                                       symbols or in words
+
+        (ii)    substitution into correct equation;                    allow 240 V for mains          2
+                evaluation;                                            but not incorrect current
+                                                                       (62.4 W)
+                e.g.
+                0.26 X 230
+                60 (W)                                                 allow 59.8 (W)
+
+                                                                       condone 317(.4) (W) for
+                                                                       1 mark
+
+        (iii)                                                          accept correct use of          3
+                answer from (d)(ii) x 180 ;                            E=VxIxt
+                evaluation;
+                unit;
+                e.g.                                                   allow ecf from (d)(ii)
+                                                                       mark independently
+                60 X 180
+                11000                                                  allow 10800, 10764
+                joules/J
+2 (e)   (i)                                                                                 2
+                                                               allow 1 mark when
+                                                     lamp is   middle two rows blank,
+                         S1 position   S2 position
+                                                       lit     but otherwise correct
+                             W            X          (yes)
+                                                               allow 1 mark when top
+                             W            Y          (no)     and bottom rows blank
+                                                               but otherwise correct
+                              Z           X          (no) 
+                              Z           Y          (yes)
+
+               any three correct;
+               all 4 correct;;
+
+
+        (ii)   any sensible suggestion of 2 way switching;     allow clear description      1
+               e.g.                                            of 2 switches controlling
+               on a corridor                                   the same light
+               on stairs
+               basement/cellar
+               bedroom/kitchen light
+               room with 2 doorways
+
+
+
+                                                                                   Total 15 marks
+ Question
+                                   Answer                                Notes            Marks
+ number
+3 (a) (i)      D   refraction;                                                              1
+
+        (ii)   any 2 of:                                         allow ‘light’ for          2
+                                                                 waves
+               MP1.   waves slow down;
+
+               MP2.   waves change direction/bend/angle;         do not allow ‘curved’
+
+               MP3.   wavelength decreases;                      allow wavefronts
+                                                                 closer together
+
+
+  (b)   (i)    line at 90 to the surface at point of contact;   judge by eye               1
+                                                                 label not required
+
+        (ii)   angle between normal and incident ray clearly     allow ecf from normal      1
+               indicated;                                        line drawn in (b)(i)
+
+                                                                 allow measured value
+                                                                 in degrees
+
+
+
+                                                                                         Total 5 marks
+ Question
+                                      Answer                                   Notes              Marks
+ number
+4 (a) (i)      C (ultra violet);                                                                    1
+
+        (ii)   A ( longitudinal);                                                                   1
+
+        (iii) C (internal structure of objects);                                                    1
+
+  (b)   (i)    any sensible use                                       ignore                        2
+               further detail                                         CT scan, CAT scan, MRI
+               e.g.                                                   scan
+
+               sterilising medical equipment;
+               gamma kills bacteria;
+
+               OR
+
+               treating cancer/mutates cancer cells;                  allow kills cancer/cells
+               radiotherapy/focused gamma rays;
+
+               OR
+
+               detecting cancer;                                      allow scintillation
+               PET scanner/(radioactive) tracers/gamma camera;        counter
+
+        (ii)   any 2 of:                                                                            2
+
+               MP1. any one sensible comment about risk for either;
+                    e.g.
+                    increased risk of cancer/mutation of cells
+                    damage to neighbouring/good/healthy cells
+
+               MP2. a further detail of the risk;
+                    e.g.
+                    radiation is ionising
+                    gamma has high/highest energy
+
+               MP3. statement about the relative risk/exposure of
+                    doctor or patient;
+                    e.g.
+                    patient is only exposed for a short period of
+                    time
+                    doctor has continual (low level) exposure
+
+        (iii) any one sensible method;                                ignore protective             1
+              e.g.                                                    clothing, lead
+                                                                      shielding, lead apron
+                                                                      etc.
+               (use for a) limited time
+               idea of working at a distance/in another room
+
+
+                                                                                            Total 8 marks
+ Question
+                                      Answer                          Notes         Marks
+ number
+5 (a) (i)      weight (of toy car);                            allow mass             1
+
+
+        (ii)   speed (of toy car);                             allow:                 1
+                                                               velocity
+                                                               time (to go down
+                                                               the slope)
+
+
+  (b)          any 2 of:                                       ignore                 2
+                                                               weather conditions
+               MP1. angle/gradient/incline/steepness/height
+                      of slope;
+
+               MP2. same car/eq;
+
+               MP3. surface of slope;
+
+               MP4. force at launch;
+
+               MP5. initial speed;
+
+               MP6. starting height/position/point (of car);
+
+               MP7. distance travelled/length of slope;
+
+
+  (c)                                                                                 2
+                     battery                                   allow clear
+                                                               alternative
+                                                               indications e.g.
+                     joulemeter
+                                                               - crosses
+                                                               - shading
+                     micrometer
+
+                     newtonmeter                  
+
+                     ruler                       ()
+
+                     stopwatch                    
+
+                     thermometer
+
+
+               one correct tick;                               if more than 2
+               two correct ticks;;                             ticks, -1 for each
+                                                               incorrect tick
+(d)   any 5 of:                                    Allow                       5
+
+      MP1. measure weight/mass;                    ‘find out’ for measure
+
+      MP2. measure distance (down slope)/start
+            from same point;
+
+      MP3. measure time/speed (with light gate);
+
+      MP4. equation seen or described in words:
+            speed = distance / time;
+
+      MP5. idea that different weights used;
+
+      MP6. repeat experiment AND average/remove
+            anomalies;
+
+      MP7. method to improve accuracy, e.g.
+            use of light gates, reaction time
+            considered;
+
+
+                                                                            Total 11 marks
+ Question
+                                    Answer                                   Notes                   Marks
+  number
+6 (a)           mark each of these independently:               circuit symbols used must be           4
+                                                                correct (no square
+                MP1. a resistor in series with the lamp only;   voltmeter/ammeter etc.)
+
+                MP2. a second lamp in parallel with the first
+                      lamp;
+
+                MP3. a voltmeter that measures the voltage
+                      across the resistor;
+
+                MP4. an ammeter that measures the total
+                      current in the circuit;
+
+
+   (b)   (i)    labels on axes including units;                 axes can be either way round           4
+
+                scales on axes;                                 must occupy >50% in each
+                                                                direction
+                plotting;;                                      -1 for each error
+
+
+         (ii)   I = 0.4, V = 4.5 clearly indicated;                                                    1
+
+
+         (iii) Suitable line of best fit;                                                              1
+
+
+
+
+         (iv)   voltage = current x resistance;                 in words or standard symbols           1
+
+
+         (v)    substitution into correct equation using any    allow (0.1,1), (0.6,6) etc             2
+                suitable pair of values taken from the graph
+                line or table;
+                evaluation of R = 10 ();
+
+                                                                                             Total 13 marks
+ Question
+                                     Answer                         Notes           Marks
+ number
+7 (a) (i)      force = mass x acceleration;                 in words or in            1
+                                                            accepted symbols
+                                                            e.g. F=ma
+
+
+        (ii)   substitution;                                                          2
+               evaluation;
+
+               e.g.
+               38 x 1.5
+               57 (N)                                       57000 (N) scores 1
+                                                            mark
+
+
+        (iii) any suitable suggestion;                      allow                     1
+              e.g.
+              friction between snow/ground and sledge       air resistance/drag
+              ground is not level
+              towing rope/direction at an angle to the
+              ground/direction of movement
+
+
+  (b)   (i)    acceleration = change in velocity;           in words or in            1
+                                 time (taken)               accepted symbols
+                                                            e.g.
+                                                            a=Δv
+                                                                t
+                                                            a=v-u
+                                                                t
+                                                            not ‘s’ for ‘v’
+
+
+        (ii)   working must be shown                        Calculation of            2
+               rearrangement of equation OR substitution;   velocity or
+               evaluation to at least 2SF;                  acceleration scores 1
+                                                            mark max.
+               e.g.
+               t= 2.8
+                  1.5
+                = 1.9 (s)                                   allow 1.87
+                                                            no unit required
+(c)   (i)    MP1. statement of total distance = area under        may be assumed by             3
+                  graph;                                          an attempt at sum of
+                                                                  the areas
+
+             MP2. any 1 correct distance for a segment of
+                  journey;
+                  e.g.
+                  calculation of distance during acceleration
+                  (½ x 3.25x 2.5 = 4.1 m)
+                  calculation of distance during constant speed
+                  (3.25x 8 = 26 m)
+                  calculation of distance during deceleration
+                  (½ x 3.25x 4 = 6.5 m)
+                                                                  allow
+             MP3. correct total distance 36.6 (m);                range of 36-37 (m)
+
+      (ii)   (average) speed = distance (moved)                   in words or in                1
+                                 time (taken)        ;            accepted symbols
+                                                                  e.g.
+                                                                  v=s/t
+                                                                  condone s=d/t
+
+
+      (iii) substitution;                                         allow                         2
+            evaluation;                                           ecf from (c)(i) for
+                                                                  distance
+             e.g.
+             36.6/14.5                                            ignore s.f.
+             2.52 (m/s)                                           allow answers that
+                                                                  round to 2.5 or 2.6
+                                                                  (m/s)
+
+
+                                                                                        Total 13 marks
+ Question
+                                     Answer                                Notes              Marks
+ number
+8 (a) (i)      -273 (oC)                                                                        1
+
+
+        (ii)   any 3 of:                                                                        3
+               MP1. idea of (continuous) random motion;
+
+               MP2. collide/impacts/eq;                          bombard, hit, impact
+                                                                 upon
+               MP3. with walls (of container);
+
+               MP4. idea that force is produced (by bombarding   allow Newton’s 2nd Law
+                    molecules);                                  momentum argument
+
+               MP5. idea of pressure as force on an area;        p=F/A
+
+
+  (b)   (i)    pressure = density x g x height;                  in words or accepted           1
+                                                                 symbols e.g.
+                                                                 p = gh
+
+                                                                 not ‘gravity’ for g
+
+
+        (ii)   use of correct pressure;                          sub and rearrange in           4
+               substitution;                                     either order
+               rearrangement;
+               evaluation;                                       deduct 1 mark for each of
+                                                                 the following:
+               e.g.                                                conversion error from
+               104-100 = 4 kPa                                       kPa to Pa
+               4000 =1000 x 10 x h                                 use of wrong
+               h = 4000/(1000x10)                                    pressure
+               0.4 (m)
+                                                                 e.g. use of 104 or 100 kPa
+                                                                 and not changing to Pa
+                                                                 gets 2 marks max
+
+
+                                                                                          Total 9 marks
+ Question
+                                      Answer                        Notes           Marks
+ number
+9 (a) (i)       MP1. minimum of 3 straight lines evenly     ignore field outside      2
+                       spaced (by eye);                     the rectangle defined
+                                                            by the magnets
+                MP2. at least one arrow showing direction
+                       from N to S;
+
+
+  (b)   (i)     any sensible suggestion;                                              1
+
+                e.g.
+                otherwise large heat loss/overheating
+                thin wire would melt
+                to reduce the resistance
+                so it does not sag/bend/eq
+
+
+        (ii)    any 3 of:                                                             3
+
+                MP1. magnetic field of wire/current;        For MP1 and MP3
+                                                            must refer to what is
+                MP2. interacts with;                        causing the magnetic
+                                                            field
+                MP3. magnetic field of (2) magnets;
+
+                MP4. Fleming’s left hand rule;
+
+
+        (iii)                                               ACCEPT                    2
+                MP1. reduce current;                        Use thinner wire,
+                                                            switch off, reduce
+                                                            voltage
+
+                MP2. use less powerful magnets/greater      not ‘smaller’ magnets
+                      separation of magnets;
+
+                                                            allow
+                                                            rotate the wire so
+                                                            that the angle with
+                                                            the magnetic field is
+                                                            smaller
+
+
+                                                                                     Total 8 marks
+  Question
+                                         Answer                         Notes              Marks
+  number
+10 (a)          Venus;                                                                       1
+
+
+   (b)          because it has the largest mass;                ignore references to         1
+                                                                diameter/size
+
+
+   (c)   (i)    density = mass                                  in words or accepted         1
+                        volume            ;                     symbols e.g.
+                                                                 = m/V
+
+                                                                condone D for density
+
+
+         (ii)   changing diameter to radius;                    if diameter used             3
+                substitution;                                   instead of radius
+                evaluation;                                     (gives 1.9x1011) max 2
+
+                e.g.                                            -1 for POT error
+                =           100 x1024
+
+                       [4/3 x 3.14 x 250003]
+
+                1.5 x1012 (kg/km3)                              allow answers
+                                                                rounding down to
+                                                                1.5x1012 (kg/km3)
+
+
+   (d)          change of time into seconds (seen anywhere);    no mark for eqn as           3
+                use of orbital radius as 150x106 km;            this is given
+                evaluation;
+                e.g.
+
+                v = 2 x 3.14 x (150x106)
+                    365 x 24 x 60 x 60
+
+                29.9 (km/s)                                     allow 30 (km/s)
+
+
+   (e)          an evaluation to include 3 of:                  can refer to either          3
+                                                                mass or diameter of
+                MP1. identifying period as time of orbit;       planet for ‘size’
+
+                MP2. correct detail of why statement is
+                     right/wrong;                               must name planets
+
+                MP3. correct use of data comparing 2 planets;
+                                                                must name planets
+                MP4. period depends on distance from the
+                     Sun;
+
+
+                                                                                         Total 12 marks
+ Question
+                                  Answer                                Notes               Marks
+  number
+11          any six points from the following 2 groups:                                       6
+
+            Relating to energy and position
+            MP1 statement re KE values e.g. KE is zero at top
+                 and bottom OR KE is greatest/4J in the
+                 middle;
+
+            MP2 statement re GPE values e.g. GPE is             allow GPE decreases as
+                greatest/25J at the top OR GPE is least/5J at   the ball moves down
+                the bottom;
+
+            MP3 statement re EPE values e.g. EPE is             allow EPE increases as
+                greatest/21J at the bottom OR EPE is least/1J   the ball moves down
+                at the top;
+
+            MP4 the change in GPE/EPE is 20J OR the change in   allow ball moves
+                KE is 4J;                                       through height of
+                                                                2 metres
+            MP5 change in GPE/EPE > change in KE;
+
+            MP6 total energy is constant (in all three
+                charts)/eq;
+
+            Relating to speed and position
+            MP7 in the middle speed is greatest;
+
+            MP8 in the middle v = 2.8 (m/s);
+
+            MP9 ball is stationary at the top/bottom;
+
+
+
+                                                                                         Total 6 marks
+  Question
+                                       Answer                               Notes              Marks
+  number
+12 (a) (i)                                                                                       2
+                                                            not
+                   safety precaution          needed
+                                                          needed
+
+                 not touch the source
+                                                   ( )
+                 with bare hands
+                 use tongs                          
+
+                 wear gloves                               ( )
+
+                 wear goggles                               
+
+                 students sit at least              
+                 two metres away
+                 wear a lead apron                          
+
+                 store source in a                  
+                 lead box
+                                                                   Ignore incorrect ticks in
+                3 ticks correct in first column;                   first column (award 1
+                                                                   mark as long as the three
+                2 ticks correct in second column;                  correct boxes are ticked)
+
+
+   (b)   (i)    (because distance is a) controlled variable;       allow idea of fair            1
+                                                                   test/affecting results
+
+                                                                   ignore comments
+                                                                   relating to accuracy,
+                                                                   reliability
+
+
+         (ii)   MP1.    idea of background radiation;              allow ‘sources of             2
+                                                                   radiation all around
+                                                                   us’
+                MP2.    any ONE sensible source;                   allow nuclear weapons
+                        e.g.                                       testing/disasters
+                        cosmic rays
+                        rocks/Earth/buildings
+                        some foodstuffs (coffee)
+                        radon
+(iii)   MP1. lead;                                                                       3
+
+        MP2. idea of best absorber giving lowest count   dependent on MP1
+             rate;
+
+        MP3. for Ba-133/can’t evaluate using Sr-90       dependent on MP1
+             data;
+
+
+(iv)    any 3 of:                                        no mark for ‘I agree            3
+                                                         with this conclusion
+                                                         /OWTTE’
+        MP1. stone absorbs better than {plastic /        allow stone best
+               wood / paper} for Sr-90/beta;             absorber for Sr-90
+
+        MP2. stone worst absorber for Ba-133/gamma;
+
+        MP3. use of data to justify MP1 or MP2;          e.g. the count rate for
+                                                         plastic is about half
+                                                         that of stone for
+                                                         Ba-133
+        MP4. may not be worse absorber than paper
+               as paper much thinner/not tested for
+               Ba-133;
+
+
+(v)     MP1.   beta;                                     allow ‘beta and                 3
+                                                         gamma’
+
+        MP2.   it’s not alpha because {alpha would not   allow ‘it goes through
+               reach the detector at this distance/      paper’
+               alpha would not go through paper};
+
+        MP3.   it’s not gamma because gamma is not       allow ‘it doesn’t go
+               stopped by metals ;                       through metals’
+
+                                                         MP2 and MP3
+                                                         dependent on MP1
+
+
+(vi)    reading would be too high/eq;                                                    1
+
+
+(vii)   idea that count rate needs to be constant        allow                           1
+        during the investigation/ORA;                    either
+                                                         idea that would not
+                                                         need to replace the
+                                                         source often/ORA;
+                                                         or
+                                                         idea that shorter half-
+                                                         life has higher activity
+                                                         and therefore is more
+                                                         hazardous;
+
+                                                                                    Total 16 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

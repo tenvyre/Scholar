@@ -1,0 +1,454 @@
+Mark Scheme (Results)
+
+January 2015
+
+
+International GCSE Physics (4PH0 2P)
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body.
+We provide a wide range of qualifications including academic, vocational, occupational and
+specific programmes for employers. For further information visit our qualifications websites
+at www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using
+the details on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all kinds
+of people, wherever they are in the world. We’ve been involved in education for over 150
+years, and by working across 70 countries, in 100 languages, we have built an
+international reputation for our commitment to high standards and raising achievement
+through innovation in education. Find out more about how we can help you and your
+students at: www.pearson.com/uk
+
+
+
+
+January 2015
+Publications Code UG040637
+All the material in this publication is copyright
+© Pearson Education Ltd 2015
+General Marking Guidance
+
+
+ • All candidates must receive the same treatment. Examiners must
+   mark the first candidate in exactly the same way as they mark the
+   last.
+ • Mark schemes should be applied positively. Candidates must be
+   rewarded for what they have shown they can do rather than
+   penalised for omissions.
+ • Examiners should mark according to the mark scheme not according
+   to their perception of where the grade boundaries may lie.
+ • There is no ceiling on achievement. All marks on the mark scheme
+   should be used appropriately.
+ • All the marks on the mark scheme are designed to be awarded.
+   Examiners should always award full marks if deserved, i.e. if the
+   answer matches the mark scheme. Examiners should also be
+   prepared to award zero marks if the candidate’s response is not
+   worthy of credit according to the mark scheme.
+  • Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may
+    be limited.
+  • When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be
+    consulted.
+  • Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+Question
+                               Answer                        Notes          Marks
+ number
+1 (a)         C (132 000 V);                                                     1
+
+
+  (b)          B (efficiency of transmission);                                   1
+
+
+  (c)         C (transformer);                                                   1
+
+
+
+                                                                 Total 3 marks
+
+
+
+
+Question
+                               Answer                        Notes          Marks
+ number
+2 (a)         Gravitational (force)                    Allow (force of)          1
+                                                      gravity
+                                                       Gravitational pull
+                                                      Centripetal (force)
+
+  (b)   (i)   All three labels correct;                                          1
+                                                      C Comet
+                                                      P Planet
+                                                      S Sun
+                                 P
+
+                                          S
+
+
+
+
+                    C
+
+
+
+        (ii) Any two of -                             Allow                      2
+             MP1 Idea that orbits cross/meet/         at the same place
+             intersect;                               orbits overlap
+
+
+              MP2 Idea that comet and planet can be
+              (at the same place) at the same time;
+
+
+              MP3 Idea that orbit time periods are    idea of orbiting at
+              different;                              different speeds
+
+
+
+
+                                                                 Total 4 marks
+Question
+                                Answer                            Notes           Marks
+ number
+3 (a)         MP1 Due to friction;                          Allow idea of             2
+                                                            materials rubbing
+
+              MP2 Idea of electron transfer;                 Ignore “charge”
+                                                            “static”
+                                                             Reject (for MP2
+                                                            mark) idea of
+                                                            protons moving
+
+  (b)   (i)   Idea of spark / ignition / fire / explosion   Ignore reference to       1
+                                                            shock and petrol
+                                                            fumes
+
+
+        (ii) Idea of current (in the wire);                 ignore references         2
+             OR                                             to positive charges
+             Idea of charge moving (in the wire);
+
+              Idea that this discharges tanker;             Allow:
+              OR                                            No charge is left
+              No voltage/ p.d. remains;                     No overall charge
+                                                            Charge is removed
+                                                            Tanker becomes
+                                                            neutral
+
+                                                            Ignore:
+                                                            “Electricity”
+                                                            further discussion
+                                                            of danger
+
+
+                                                                      Total 5 marks
+Question
+                               Answer                      Notes           Marks
+ number
+4 (a) (i)   18.7 ± 0.5 (cm);                        accept any value           1
+                                                    between 18.2 and
+                                                    19.2
+
+        (ii) Any two of -                            Ignore human              2
+                                                    error
+            MP1 Mention of parallax error;
+            MP2 Idea of zero error;
+            MP3 End of ruler is worn;               Ignore inaccurate
+                                                    scale
+            MP4 Hook is curved;
+            MP5 Hook stretches bands to different
+            lengths;
+            MP6 Bands are not close to ruler;
+            MP7Bands are not parallel to ruler;
+            MP8 Bands are twisted;
+                                                    Ignore
+                                                    anomaly, no
+                                                    average,
+                                                    references to
+                                                    Hooke’s law
+
+
+  (b)       Idea of a controlled variable;          Allow properties of        1
+            e.g. force kept constant                bands, e.g. type,
+             temperature kept constant              brand, material,
+                                                    thickness,
+                                                    elasticity, original
+                                                    length
+
+                                                    Ignore idea of
+                                                    consistent
+                                                    technique, e.g.
+                                                    using same
+                                                    equipment
+ Question
+                                                       Answer                        Notes             Marks
+ number
+4 (c) (i)    Discrete/discontinuous;                                          Allow non-                   1
+             OR                                                               continuous, categoric
+             Independent;
+
+      (ii)   Axes labelled - quantities and distance                                                       4
+             unit;
+             Suitable scale chosen - longest bar                              Ignore orientation
+             occupies at least half the grid;
+             All 5 bars for given data correctly                              Ignore the 4 band
+             plotted;;                                                        value
+                                                                              Bar length plotted to
+                                                                              nearest small square.
+                                                                              Deduct one mark for
+                                                                              each plotting error
+                                                                              (max -2)
+                                                                              Data plotted
+                                                                              correctly, but only
+                                                                              as floating “x’s” gets
+                                                                              maximum of one
+                                                                              mark for plotting
+                                                                              Reject both plotting
+                                                                              marks if a line graph
+                                                                              is drawn (only scale
+                                                                              and axes marks are
+                                                                              available in this
+                                                                              case)
+
+                                        50                                     Number
+                                                                                      Stretched
+                                                                                  of
+               Stretched length in cm
+
+
+
+
+                                                                                       length
+                                        40                                     rubber
+                                                                                        in cm
+                                                                                bands
+                                        30
+                                                                                  1      43.2
+                                        20                                        2      28.0
+                                                                                  3      21.5
+                                        10                                        4   (Ignore)
+                                         0                                        5      17.6
+                                             1     2    3     4    5      6       6      17.0
+                                                 Number of rubber bands
+
+      (iii) MP1 Idea of inverse relationship;                                 Allow:                       2
+                                                                              pattern statements
+                                                                              negative correlation
+
+             MP2 Idea of non linearity;                                        Accept ecf “curved
+                                                                              line”
+
+
+                                                                                      Total 11 marks
+Question
+                              Answer                            Notes            Marks
+ number
+5 (a)         - 268.8 (°C);                               Minus sign is               1
+                                                         essential
+                                                          Allow
+                                                         - 269(°C)
+                                                         - 268.95 (°C)
+
+  (b)   (i)   Any two of -                               Must be comparative          2
+                                                         statements relating
+                                                         to boiling
+              MP1 idea that molecules move faster;       Allow
+                                                         increased KE
+                                                         increased vibration
+              MP2 idea that molecules become further
+              apart;
+
+              MP3 idea that molecules move more          Allow (for “freely”)
+              freely;                                    idea that forces
+                                                         between molecules
+                                                         have been overcome
+                                                         Ignore ideas of
+                                                         bonding
+
+        (ii) Straight line with positive slope;          Allow line passing           2
+              Aimed at origin;                           through origin,
+                                                         stopping short or
+                                                         dropping to θ axis at
+                                                         “4.2 K”
+
+  (c)         Any four of -                              Points may be shown          4
+                                                         as labelled additions
+                                                         to the diagram
+              MP1 Appropriate instrument to measure
+              temperature;
+
+              MP2 Appropriate instrument to measure      e.g. ruler
+              volume or length or tube diameter;
+
+              MP3 Means of varying temperature;          e.g. water bath /
+                                                         heater
+              MP4 consideration of diameter and
+              volume;
+
+              MP5 Idea of obtaining a range of values;
+
+              MP6 Idea of repetition or averaging of      Allow treatment of
+              readings;                                  anomalies
+              MP7 Draw a graph to display results;
+
+              MP8 Mention of kelvin temperature;
+                                                                      Total 9 marks
+ Question
+                                 Answer                            Notes          Marks
+ number
+6 (a) (i)       Work done = force x distance moved;          Allow W = F x d          1
+                                                             and
+                                                             rearrangements
+
+        (ii)    Substitution into correct equation;          Correct answer           2
+                                                             without working
+                                                             scores 2 marks
+                Calculation;
+                e.g. 13 x 110
+                1430 (J)
+
+        (iii)   Same response as for 3(a)(ii)                1430 (J) or ecf          1
+
+
+  (b)           Any two of -                                                          2
+                MP1 Idea that GPE depends on height
+                OR
+                Statement that GPE = mgh;
+
+                MP2 Idea that h is reduced;
+
+                MP3 Idea that centre of gravity (is now)     Allow centre of
+                lower;                                       mass for centre of
+                                                             gravity
+
+
+  (c)   (i)     Moment = force x (perpendicular)             Allow moment = F         1
+                distance (from the pivot);                   x d and
+                                                             rearrangements
+
+        (ii)    Calculate given moment;                      If no other mark         3
+                Equate moments;                              gained, allow a
+                Calculation;                                 statement that
+                                                             “clockwise moment
+                e.g.                                         =
+                (150 x 0.32) = 48                      for   anticlockwise
+                one mark                                     moment” for one
+                150 x 0.32 = F x 0.87                 for    mark
+                two marks
+                F (= 150 x 0.32 / 0.87) = 55 (N)      for
+                three marks                                  55.172 (N)
+
+
+                                                                     Total 10 marks
+ Question
+                                 Answer                               Notes             Marks
+ number
+7 (a) (i)      90                                                                          1
+
+        (ii)   time;                                                                       2
+                                                              Allow for amount -
+               either
+               for amount of (radioactive) isotope to         (number of un-
+               halve;                                         decayed)
+                                                              nuclei/atoms/molecules
+
+                                                              (un-decayed) mass of
+                                                              isotope
+               or
+               for (radio)activity to halve;
+
+
+        (iii) Any two of –                                                                 2
+
+               MP1 Idea that (beta) radiation causes a        e.g. causes cancer,
+               stated hazard;                                 kills cells, mutates
+                                                              DNA, ionises tissue
+
+               MP2 Idea that strontium-90 has a long          Accept lasts a long
+               half-life;                                     time
+
+               MP3 Idea that all beta emission will be        Accept answers in
+               absorbed by the body;                          terms of range
+
+  (b)   (i)    90 and 0;                                      Must have both               2
+               -1;                                            Minus is essential
+
+
+                                                         β-
+
+
+        (ii)   Any two ideas from –                                                        2
+
+               MP1 They are isotopes of different
+               elements;
+
+               MP2 Strontium-90 (nucleus/atom) has the        Allow use of proton
+               same number of protons as other                number data (38)
+               strontium (nuclei/atoms);
+
+               MP3 Yttrium-90 (nucleus/atom) has the           Allow use of proton
+               same number of protons as other yttrium        number data (39)
+               (nuclei/atoms);
+
+                                                                        Total 9 marks
+ Question
+                               Answer                           Notes              Marks
+ number
+8 (a) (i)      Any one of-                                                             1
+               MP1 Speed / velocity (in a vacuum);
+               MP2 Transverse (wave);
+               MP3 Electromagnetic (wave);
+               MP4 A general wave property;             e.g. reflection,
+                                                        refraction, diffraction,
+                                                        transfer energy
+
+
+        (ii)   Any two of-                              Any wavelength or              2
+                                                        frequency relationship
+                                                        if stated must be
+                                                        correct
+               Frequency;
+               Wavelength;
+               Energy;
+
+
+  (b)   (i)    There are more than two values;          Accept                        2
+                                                        peaks not all same
+                                                        height
+                                                        not just 1 and 0
+
+               Reference to shape/slope/ramp(s);        Accept RA
+                                                        Ignore “analogue”
+
+
+        (ii)   MP1 More than one gap measured /                                       2
+               averaging seen;
+
+               MP2 Value of 1.15 or 1.35 (s);
+                                                        Allow 2 marks for
+                                                        bald answers of:
+                                                        1.15 or 1.35 (s)
+                                                        Allow 1 mark (MP1)
+                                                        for bald answers of:
+                                                        1.2, 1.25, 1.4, 1.55
+                                                        (s)
+
+        (iii) Calculation of frequency (from f= 1/T);   Allow e.c.f from time         2
+                                                        value given in (b)(ii)
+               Unit to match value;
+               e.g. f = 1/1.15 = 0.87                   1/1.35 = 0.74
+               Hz
+
+
+                                                                   Total 9 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London WC2R 0RL
+

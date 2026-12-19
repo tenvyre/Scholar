@@ -1,0 +1,463 @@
+Mark Scheme (Results)
+
+Summer 2025
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page
+at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress in
+their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across 70
+countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2025
+Question Paper Log Number P78955A
+Publications Code 4PH1_2P_2506_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2025
+General Marking Guidance
+
+
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as they
+                mark the last.
+            •   Mark schemes should be applied positively. Candidates must
+                be rewarded for what they have shown they can do rather than
+                penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade boundaries
+                may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be awarded.
+                Examiners should always award full marks if deserved, i.e. if
+                the answer matches the mark scheme. Examiners should also
+                be prepared to award zero marks if the candidate’s response
+                is not worthy of credit according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of the
+                mark scheme to a candidate’s response, the team leader must
+                be consulted.
+            •   Crossed out work should be marked UNLESS the candidate has
+                replaced it with an alternative response.
+ Question
+                                     Answer                                Notes              Marks
+ number
+1 (a)          use of a balance;                                  ignore scale                  2
+                                                                  allow weighing scale
+                                                                  condone scales
+               PLUS any ONE from
+                   •   idea that balance should be zeroed;
+                   •   idea that there should be no draughts;
+
+                   •   idea that balance should be level;         allow ‘tare’ for ‘zero’
+                                                                  allow idea that balance
+                                                                  is placed on a flat/level
+                                                                  surface
+                                                                  ignore idea of ‘repeat
+                                                                  and average’
+                                                                  ignore references to sig
+                                                                  figs or decimal places
+  (b)   (i)    either reading correctly measured;                 allow 30 or 37 seen in        2
+                                                                  working
+               both readings correctly measured and subtracted;   final answer of 7 (cm3)
+                                                                  scores both marks
+
+        (ii)   substitution;                                      allow ecf from (i)            3
+               evaluation;                                        allow any value which
+                                                                  would round to 1.3 ×10n
+
+               any dimensionally correct unit that matches
+               candidate’s evaluation;
+                                                                  e.g. the following would
+                                                                  score full marks:
+                                                                  1300 kg/m3
+                                                                  1.3 g/cm 3
+                                                                  1300 g / litre
+                                                                  1.3 ×10-3 kg/cm3
+               e.g.
+               density = 9.2 ÷ 7
+               (density =) 1.3                                    allow 1.31…
+               g/cm3
+
+
+
+
+                                                                     Total for Question 1 = 7 marks
+ Question
+                                      Answer                                    Notes             Marks
+  number
+2 (a)           C (20 Hz to 20 000 Hz);                                                              1
+
+                A is incorrect because the lower range is too low
+                B is incorrect because both the lower and upper
+                ranges are incorrect
+                D is incorrect because the upper range is too high
+
+
+   (b)          1 mark for each correctly ticked row;;                 if more than two ticks        2
+                                                                       then -1 for each
+                                                         Correct (✓)   incorrect tick
+                              Statement
+
+                  sound waves are longitudinal               ✓
+
+                  sound waves can travel through
+                  a vacuum
+
+                  sound waves are part of the
+                  electromagnetic spectrum
+
+                  sound waves can be reflected
+                  and refracted                              ✓
+
+
+   (c)   (i)    time;                                                  ignore any unit given         1
+                                                                       reject time base
+                                                                       reject time period
+                                                                       accept lower case ‘t’
+                                                                       reject upper case ‘T’
+
+         (ii)   trace has lower amplitude throughout;                                                2
+                trace has larger time period throughout;
+
+                e.g.
+
+
+
+
+                                                                         Total for Question 2 = 6 marks
+ Question
+                                   Answer                                      Notes               Marks
+ number
+3 (a)       any three from:                                                                             3
+            MP1. idea of reduction of nuclear store of Sun;
+            MP2. (transferred) by radiation (to the solar panel);   allow by light/by IR/by
+                                                                    infrared
+            MP3. energy absorbed by solar panel;
+            MP4. energy transferred (from panel to battery)         NOT by electricity
+                 electrically;
+            MP5. idea of increase of chemical store of battery;
+
+                                                                    alternate description
+                                                                    MP1 nuclear energy of sun
+                                                                    transferred to light energy
+                                                                    MP2 light energy from sun
+                                                                    transferred to electrical
+                                                                    energy of panel
+                                                                    MP3 electrical energy of
+                                                                    panel transferred to
+                                                                    chemical energy of battery
+
+                                                                    NOTE: marks can be scored
+                                                                    from either the answer
+                                                                    column scheme or the
+                                                                    alternate description but
+                                                                    not from both
+   (b)      any one from:                                                                               1
+              • solar power is renewable;                           allow it won’t run out etc.
+              • solar panel does not produce CO2;                   ignore ‘greenhouse gas(es)’
+              • idea of using less petrol;
+              • idea that it can be used if petrol runs out;
+
+   (c)      black is a good absorber;                                                                   2
+            of radiation;                                           allow light
+                                                                    allow infra-red / IR
+                                                                    condone heat
+
+                                                                    ignore reference to emission
+                                                                    ignore reference to
+                                                                    conduction or insulation
+   (d)      substitution;                                                                               3
+            rearrangement;
+            evaluation;                                             -1 POT error
+
+            e.g.
+            360 000 = 15 × time
+            time = 360 000 ÷ 15
+            (time =) 24 000 (s)
+
+                                                                       Total for Question 3 = 9 marks
+  Question
+                                       Answer                                   Notes               Marks
+  number
+4 (a)    (i)     use of moment = force × distance;                   may be implied by                  3
+                                                                     substitution
+                 substitution;                                       ignore units
+                 evaluation to 2 s.f. or more;                       i.e. answer of 1.14(4) (N m)
+                                                                     or 114(.4) N cm is
+                                                                     acceptable
+
+                 e.g.
+                 moment = force × distance
+                 moment = 5.2 × (0.)22
+                 moment = 1.14(4) (N m)                              RA scores one mark max
+                                                                     i.e. attempt to find force
+                                                                     or distance from a moment
+                                                                     of 1 N m
+
+         (ii)    idea that (sum of) clockwise moment(s) = (sum of)                                      1
+                 anti-clockwise moment(s);
+
+         (iii)   substitution into principle of moments;             allow ECF from (i)                 3
+                                                                     ignore units
+                 rearrangement;
+                 evaluation;
+
+                 e.g.
+                 F × (0.)70 = 1.14
+                 F = 1.14 ÷ (0.)70
+                 (F =) 1.63 (N)                                      allow any answer that
+                                                                     rounds to 1.4 (N) by using 1
+                                                                     N m as the moment or
+                                                                     rounds to 1.6 by using
+                                                                     1.14(4) N m as the moment
+
+
+
+   (b)           any two from:                                       ignore changes to force            2
+                                                                     applied
+                  MP1. longer handle/eq;
+                  MP2. weaker spring/eq;                             accept ‘lower spring
+                                                                     constant’
+
+                  MP3. spring closer to pivot point/eq;              allow bolt for spring
+
+                  MP4. lubricate pivot or lubricate spring /eq;
+                                                                     ignore unqualified ‘longer
+                                                                     coil’, ‘more coils’,’longer
+                                                                     spring’, ‘less coils’ etc
+
+
+                                                                       Total for Question 4 = 9 marks
+ Question
+                                          Answer                                 Notes               Marks
+  number
+5 (a)           metal;                                                  allow any named                   1
+                                                                        conductor e.g.,
+                                                                        aluminium, graphite,
+                                                                        copper, iron
+
+   (b)          idea of transfer of electrons or transfer of negative   reject whole response             2
+                charge;                                                 motion of protons or
+                                                                        motion of positive
+                                                                        charge
+
+                electrons are lost from the ball / eq;                  scores both marks
+
+   (c)   (i)    ball moves towards rod;                                 allow rod and ball                2
+                                                                        attract
+                must be opposite(ly) charged;
+                                                                        ‘opposite charges
+                                                                        attract’ scores 2 marks
+
+         (ii)   any value greater than 5.0 and less than 7.2 (cm);      i.e.                              1
+                                                                        reject 5.0 (cm)
+                                                                        reject 7.2 (cm)
+
+   (d)          any two from:                                                                             2
+                MP1. distance between rod and ball;
+                MP2. (initial) charge on ball;                          accept ‘rub rod with
+                                                                        same force’ or ‘rub rod
+                                                                        for the same amount of
+                                                                        time’
+                MP3. dimensions of rod;                                 e.g. same length,
+                                                                        thickness, size etc.
+                                                                        condone ‘shape of rod’
+   (e)   (i)    idea that material is a categoric variable;             allow not continuous,             1
+                                                                        discontinuous
+                                                                        condone discrete
+         (ii)   any three from:                                                                           3
+                MP1. wood has no charge;
+
+                MP2. ebonite and/or polythene are negatively charged;
+
+                MP3. glass and/or nylon are positively charged;
+
+                MP4. ebonite has the most charge;
+
+                MP5. (of those that have charge) nylon is the least
+                     charged;
+                                                                        nylon has the least
+                MP6. glass has the biggest positive charge;             positive charge
+
+                MP7. ebonite has the biggest negative charge;           polythene has the least
+                                                                        negative charge
+
+
+                                                                        Total for Question 5 = 12 marks
+    Question
+                                            Answer                                  Notes              Marks
+    number
+6    (a)              D (gamma radiation is less ionising than                                           1
+                      alpha radiation);
+
+                      A is incorrect because gamma radiation has a high
+                      penetrating ability
+                      B is incorrect because gamma radiation is emitted
+                      by nuclei
+                      C is incorrect because gamma radiation has no
+                      charge
+
+
+     (b)       (i)    any one from:                                                                      1
+                          • to calculate a mean;                           allow ‘average’ for
+                                                                           ‘mean’
+                         •    anomalies can be identified or can be
+                              removed or can be checked;
+                         •    to minimise the effect of random errors or
+                              of anomalies;
+
+               (ii)   calculation of one constant from a point on the      roughly, the constant         3
+                      curve;                                               for any count-distance
+                                                                           pair is in range 460 000-
+                                                                           540 000
+
+                      calculation of a second constant from a second       reject this mark if there
+                      point on the curve;                                  are any miscalculated
+                                                                           constants
+
+                      comparison of the constants AND conclusion that is   i.e. are the constants
+                      valid from the candidate’s values for the            ‘the same’ or not
+                      ‘constant’;
+                                                                           NB: ignore consistent
+                                                                           PoT errors
+                      Sample data:
+                           Count           Distance         Constant
+                          13 600               6             489 600
+                             3300             12             475 200
+                             1600             18             518 400
+                             800              24             460 800
+                             600              30             540 000
+
+
+
+
+                                                                            Total for Question 6 = 5 marks
+ Question
+                                      Answer                                     Notes               Marks
+  number
+7 (a)   (i)      input (primary) voltage / output (secondary)        allow recognisable symbols            1
+                 voltage = primary turns / secondary turns;          and rearrangements
+                                                                     e.g. V2 = (N2/N1) × V1
+                                                                     condone coils for turns
+                                                                     condone T for turns
+                                                                     allow 1 and 2 for input and
+                                                                     output
+         (ii)    substitution;                                                                             3
+                 rearrangement;                                      accept in either order
+                                                                     substitution into an
+                                                                     incorrectly arranged formula
+                                                                     scores zero
+                 evaluation;
+                 e.g.
+                 230 ÷ V2 = 1000 ÷ 300
+                 V2 = 300 × 230 ÷ 1000
+                 (V2 =) 69 (V)
+
+         (iii)   use of power = current × voltage;                   e.g. a correct substitution           5
+                 evaluation of input power;
+                 evaluation of output power;                         allow ECF from (ii)
+                 substitution into given formula;                    allow ECF from incorrect
+                                                                     power values if clear from
+                                                                     working
+                 evaluation of efficiency;
+
+                 e.g.
+                 power = current × voltage
+                 input power = (1.3 × 230 =) 299 (W)
+                 output power = (4.0 × 69 =) 276 (W)
+                 efficiency = 276 ÷ 299 (×100%)
+                 (efficiency =) 92 (%)                               allow 92.3… (%)
+
+   (b)           any five from:                                      allow ideas seen/expressed in         5
+                                                                     a diagram
+                 MP1. step-up transformer used before
+                      transmission;
+                 MP2. voltage is increased before transmission;
+                 MP3. current is reduced before transmission;
+                 MP4. less heating in transmission wires / cables;
+                 MP5. less energy wasted;
+                 MP6. step-down transformer used after
+                      transmission;
+                 MP7. voltage is decreased after transmission for    allow larger current required
+                      safety;                                        for some household devices
+
+
+                                                                         Total for Question 7 = 14 marks
+ Question
+                                        Answer                                Notes          Marks
+  number
+8 (a)       cosmic microwave background radiation;                 allow CMBR                   2
+                                                                   condone one missing
+                                                                   word or one missing
+                                                                   letter from the
+                                                                   acronym
+            red-shift of galaxies;                                 accept cosmological
+                                                                   red-shift
+                                                                   accept quasars for
+                                                                   galaxies
+
+   (b)      substitution into
+                                𝜆𝜆−𝜆𝜆0   𝑣𝑣
+                                       = 𝑐𝑐 ;                                                   4
+                                  𝜆𝜆0
+            rearrangement;                                         take evaluation of the
+                                                                   change in wavelength
+                                                                   as evidence of MP1 and
+                                                                   MP2 regardless of PoT
+                                                                   NB correct change in
+                                                                   wavelength is
+                                                                   2.0834... x 10-10 (m)
+
+            evaluation of λ;                                       accept any value that
+                                                                   would round to
+                                                                   4.3426 × 10−7 (m)
+
+            evaluation of λ to 5s.f.;                              mark independently
+
+            e.g.
+                     𝜆𝜆 − 4.3405 × 10−7 1.44 × 105
+                                       =
+                        4.3405 × 10−7    3.00 × 108
+
+            𝜆𝜆 = (0.0048 × 4.3405 × 10−7 ) + 4.3405 × 10−7
+            λ = 4.34258344 × 10−7 (m)
+            λ = 4.3426 × 10−7 (m)
+
+
+   (c)                                                             allow idea of “further       2
+                                                                   galaxies” for
+                                                                   “Centaurus A”
+
+            Centaurus A will have a greater red-shift;             allow RA
+
+            (so) wavelength from Centaurus A will be longer /eq;   allow RA
+
+
+
+
+                                                                     Total for Question 8 = 8 mark
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

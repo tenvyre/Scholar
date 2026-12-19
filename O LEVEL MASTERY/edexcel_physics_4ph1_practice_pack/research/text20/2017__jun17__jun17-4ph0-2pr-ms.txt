@@ -1,0 +1,383 @@
+Mark Scheme (Results)
+
+Summer 2017
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH0) Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit
+our qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively,
+you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been involved
+in education for over 150 years, and by working across 70 countries, in 100
+languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more
+about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2017
+Publications Code 4PH0_2PR_1706_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2017
+    General Marking Guidance
+
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than
+    penalised for omissions.
+   Examiners should mark according to the mark scheme not
+    according to their perception of where the grade boundaries may
+    lie.
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may
+    be limited.
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be
+    consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+Question
+                            Answer                  Notes          Marks
+number
+   1                                                                 4
+
+
+
+
+           1 mark for each correct row ;;;;
+                                              More than 1 tick
+                                              () in a row
+                                              negates that row
+
+
+
+                                                    Total for question = 4 marks
+Question
+                               Answer                         Notes           Marks
+ number
+2 (a)         gravitational (potential energy);         allow GPE               1
+                                                        ignore gravity
+                                                        ignore
+                                                        thermal/heat
+                                                        potential energy
+
+  (b)   (i)   friction;                                 must be in this         3
+                                                        order
+              electrons;
+              positive;
+
+        (ii) all the hairs have the same (negative)     condone positive        2
+             charge;                                    charge
+             (same charges) repel;                      allow ‘like’ for
+                                                        ‘same’
+
+  (c)         any 3 of:                                 allow electrons for     3
+                                                        charge
+              MP1. metal /post conducts/eq;             allow metal
+                                                        provides low
+                                                        resistance path
+              MP2. charge is earthed/charge flows to
+                   ground;
+              MP3. discharging hair/ eq;                allow
+                                                        (all) charge leaves
+                                                        hair /girl
+
+                                                        hair/ girl becomes
+                                                        neutral
+              MP4. hair falls down due to its weight;   condone ‘pulled
+                                                        down by (effect of)
+                                                        gravity’
+
+
+                                                              Total for question = 9 marks
+  Question
+                                Answer                                Notes             Marks
+  number
+3   (a)        MP1. same number of protons                   ignore references to         2
+                 OR                                          electrons / elements /
+                 same atomic number;                         nuclei / atoms
+
+               MP2. different number of neutrons
+                   OR
+                   different mass number;
+
+   (b)         Any 2 of                                                                   2
+
+               MP1. Remove source / protactinium;            allow ‘measure over a
+               MP2. Measure background radiation and         long period of time’
+                 repeat;                                     determine the
+               MP3. Subtract background count/radiation      difference in counts
+                 from readings;
+
+   (c)   (i)   suitable scale chosen (>50% of grid used);                                 5
+                                                                              -1
+               axes labelled with quantities and unit;       Allow counts/s, s , Bq
+               plotting correct to nearest half square       i.e. two plotting errors
+               (minus one for each plotting error);;         = no marks for plotting
+               line (curve) of best fit acceptable;          i.e. smooth curve within
+                                                             1 small square of each
+                                                             point
+                                                                         count rate
+                                                               time in
+                                                                          in counts
+                                                              seconds
+                                                                         per second
+                                                                 0            52
+                                                                20            43
+                                                                40            35
+                                                                60            29
+                                                                80            24
+                                                                100           19
+                                                                120           16
+                                                                140           13
+
+
+         (ii) evidence of correct graph use;                 e.g. construction lines      3
+                                                             at count rate of 26
+               evidence of taking more than one              e.g. additional
+               measurement;                                  construction lines at
+                                                             count rate of 13 or
+                                                             other pair of count
+                                                             rates such as 40:20
+               correct value in the range 66-73 (seconds);
+
+
+                                                               Total for question = 12 marks
+Question
+                                  Answer                               Notes            Marks
+number
+4   (a)   (i)    boiling;                                    allow evaporation             1
+
+          (ii)                                               ignore references to          3
+                                                             vibration
+                                                             allow molecules for
+                                                             particles
+                 MP1. idea that particles move apart;        allow spread out / take
+                                                             up more space
+                                                             may be shown on labelled
+                                                             diagram
+                 MP2. idea that particles gain (kinetic)     allow idea of moving
+                      energy;                                faster
+                                                             ignore ‘move more’
+                 MP3. idea that particles move (more)        allow ‘bonds break’ /
+                      freely;                                ‘break away’ / ‘escape
+                                                             surface’ / ’overcome
+                                                             attraction’
+                                                             ignore unqualified ‘move
+                                                             more’ / ‘move randomly’
+
+    (b)   (i)                                                no mark for formula as        3
+                                                             seen on QP page 2
+                                                             rearrangement and
+                                                             substitution in either
+                                                             order
+                 substitution;
+                 rearrangement;                              p1 x T2 = p2 x T1
+                                                             p1 = p2 x T1
+                                                                      T2
+                 evaluation;
+
+
+
+                 e.g.
+                 100 = p2
+                 350    450
+                 (p2 =) 100 x 450                            allow 129, 128.6 etc
+                         350                                 correct answers without
+                 (p2=) 130 (kPa)                             working gain 3 marks
+                                                             truncated answers e.g.
+                                                             128 gains 2 marks only
+                                                             230 gains 1 mark
+
+          (ii)   straight line with same positive gradient   mark independently            2
+                 throughout;                                 judge by eye
+                 line passes through the origin (if
+                 extended);
+
+
+                                                                    Total for question = 9 marks
+Question
+                               Answer                           Notes         Marks
+ number
+5 (a)         A (20 Hz – 20,000 Hz);                                             1
+
+              The only correct answer is A
+
+              B is not correct because 25,00 Hz is too
+              high for humans to hear
+
+              C is not correct because humans can hear
+              below 200Hz
+
+              D is not correct because 25,00 Hz is too
+              high for humans to hear and humans can
+              hear below 200Hz
+
+
+  (b)   (i)   calculation of time period;                                        3
+
+              use of f=1/T;                              allow ecf for
+              evaluation;                                incorrect T
+
+              e.g.
+              (time period / T) = 0.010 (s)              allow 0.01 seen
+                                                         anywhere
+              (f =) 1/0.010
+
+              (f =) 100 (Hz)                             200 (Hz), 33(.3)
+                                                         (Hz) for 2 marks
+
+        (ii) line drawn has similar amplitude to                                 2
+             existing line;
+             line drawn has a smaller frequency;
+
+
+
+
+                                                               Total for question = 6 marks
+ Question
+                              Answer                               Notes             Marks
+ number
+6 (a) (i)      any sensible suggestion;                                                1
+               e.g. newtonmeter / balance / scale(s)     accept (electronic) scale
+                                                         condone newtonmetre
+                                                         ignore
+                                                         weighing machine
+
+        (ii)   weight = mass x gravitational field       allow in standard symbols     1
+               strength;                                 or in words e.g.
+                                                         W=mxg
+                                                         allow a ‘mixture’ e.g.
+                                                         weight = mass x g
+                                                         reject ‘gravity’ for g
+
+        (iii) substitution OR rearrangement;                                           2
+              evaluation;
+
+               e.g.
+               50 = m x 10                               allow use of g = 9.81
+                                                         N/kg
+               (m =) 5 (kg)                              5.1(kg) from g= 9.81
+                                                         accept correct answer
+                                                         with no working for both
+                                                         marks
+  (b)           MP1. use of density = mass/volume;                                     3
+
+                MP2. measure volume (of cannonball);     allow ‘find out’ for
+                                                         measure
+
+                MP3. further volume measurement
+                detail;
+                e.g.
+                volume of cannonball= volume of
+                water displaced
+                OR                                       allow
+                measure diameter AND calculate           radius for diameter
+                volume of sphere                         v=4/3 π r3 for volume
+  (c)          any 3 of:                                 ignore references to          3
+                                                         Newton’s laws
+               MP1. Momentum = mass x velocity;          p=mxv
+
+               MP2. momentum before (firing) is zero;
+
+               MP3. momentum is conserved;               momentum before =
+                                                         momentum after
+
+               MP4. idea that after firing cannon must   0 = m1 x v1 - m2 x v2
+                    have equal and opposite              (v taken in the direction
+                    momentum to cannonball;              of the arrows on the
+                                                         diagram)
+
+                                                                Total for question = 10 marks
+Question
+                            Answer                           Notes             Marks
+ number
+7 (a)                                                 allow in diagrams or
+                                                      words
+                                                      ignore references to
+                                                      quality,
+                                                      regeneration, range,
+                                                      information density
+           digital: only set values allowed;          allow idea of binary,      2
+                                                      on-off, OR 1-0 for
+                                                      digital signal
+           analogue: any value allowed /
+           continuously variable;
+
+  (b)      MP1. use of correct distance OR doubling                              4
+                time(at end of calculation);
+           MP2. conversion from mm to m;
+           MP3. substitution OR rearrangement;
+           MP4. evaluation;
+
+           e.g.
+           (distance =) 4.2 (mm)                      seen anywhere
+           (distance =) 0.0042 (m)                    4.2 x 10-3 (m)
+           2.8 x 108 = 0.0042                         time = 4.2 x 10-3
+                        time                                 2.8 x 108
+           (time =) 1.5 x 10-11 (seconds)             1.5 x 10-11 (s) gets 4
+                                                      marks
+                                                      7.5 x 10-12 gets 3
+
+                                                      allow POT error as
+                                                      unit conversion error
+                                                      for -1
+                                                      e.g.
+                                                      1.5 x 10-9 (s) gets 3
+                                                      marks
+                                                      7.5 x 10-11 gets 2
+(c)   any 4 of:                                     ignore references       4
+                                                    to RH rule or LH
+                                                    rule
+      MP1. current (in coil /wire) is alternating   allow mention of
+           / changing direction / varying;          a.c.
+
+      MP2. the coil / wire has a (changing)         ignore ‘coil/ wire is
+           magnetic field;                          electromagnet’
+
+      MP3. magnetic field of (permanent)            condone ‘fields
+           magnet and of coil interact;             overlapping’
+                                                    ignore
+                                                    ‘cutting field’
+
+      MP4. producing a force (which changes         allow ‘coil is
+           direction) on the coil;                  attracted/repelled
+                                                    by permanent
+                                                    magnet’
+
+      MP5. causing loudspeaker cone to              allow paper tube
+           vibrate;                                 for loudspeaker
+                                                    cone
+
+      MP6. vibrations transferred to air;
+
+
+
+                                                         Total for question = 10 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

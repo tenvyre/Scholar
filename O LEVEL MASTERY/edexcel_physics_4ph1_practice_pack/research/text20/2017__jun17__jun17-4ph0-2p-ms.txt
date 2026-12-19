@@ -1,0 +1,402 @@
+Mark Scheme (Results)
+
+
+Summer 2017
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH0) Paper 2P
+
+Pearson Edexcel Level 1/Level 2 Certificate
+in Physics (KPH0) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit
+our qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively,
+you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been involved
+in education for over 150 years, and by working across 70 countries, in 100
+languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more
+about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2017
+Publications Code 4PH0_2P_1706_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2017
+    General Marking Guidance
+
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than
+    penalised for omissions.
+   Examiners should mark according to the mark scheme not
+    according to their perception of where the grade boundaries may
+    lie.
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may
+    be limited.
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be
+    consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+Question
+                               Answer                       Notes             Marks
+ number
+1 (a)      B – mass;                                                             1
+
+           The only correct answer is B
+
+           A is not correct because it’s a vector
+
+           C is not correct because it’s a vector
+
+           D is not correct because it’s a vector
+
+
+  (b)      A – acceleration;                                                     1
+
+           The only correct answer is A
+
+           B is not correct because it’s a scalar
+
+           C is not correct because it’s a scalar
+
+           D is not correct because it’s a scalar
+
+
+  (c)      B;                                                                    1
+
+           The only correct answer is B
+
+           A is not correct because the ball would be
+           accelerating as it falls
+
+           C is not correct because the ball would be
+           accelerating as it falls
+
+           D is not correct because the ball would be
+           falling at a constant velocity
+
+
+
+
+                                                        Total for question 1 = 3 marks
+ Question
+                                 Answer                            Notes           Marks
+  number
+2 (a)   (i)    MP1. single circle centred on the wire and   allow gap where          3
+                    parallel to the plane of the card;      circle crosses wire
+
+                                                            circles do not have
+                                                            to stay within the
+                                                            card
+               MP2. at least two concentric circles;        DOP
+                                                            ignore spacing
+               MP3. anti-clockwise direction arrow marked   reject if
+                    on at least one line;                   contradicting arrows
+
+               e.g.
+
+
+
+
+        (ii)                                                ignore references to     2
+                                                            magnets, other
+                                                            current-carrying
+               EITHER:                                      wires being used
+               MP1. iron filings used;                      allow iron powder,
+                                                            steel dust etc.
+               MP2. tap card / eq.;
+
+               OR
+
+               MP1. (plotting) compass used;                allow use of a
+                                                            magnetometer
+               MP2. multiple compasses used / compass
+                    moved to new position;
+
+               OR
+
+               MP1. use of a magnet / another current-
+                    carrying conductor;
+
+               MP2. to produce a force / movement;
+(b)   (i)                                                                          3
+
+
+
+                                                    1
+
+                                                   ( )
+
+                                                    3
+
+                                                    5
+
+                                                    2
+
+                                                    4
+
+             all five numbers in correct positions = 3 marks;;;
+             three-four numbers in correct positions = 2 marks only;;
+             one-two numbers in correct positions = 1 mark only;
+
+
+      (ii)   idea that electromagnet loses its            condone idea that        2
+             magnetism;                                   electromagnet is not
+                                                          magnetic
+             AND 1 of;
+                armature no longer attracted / idea      allow iron for
+                  that armature moves away from the       armature
+                  magnet
+                opens the contacts / breaks the          ignore references to
+                  lamp circuit                            current not flowing
+
+
+
+                                                         Total for question 2 = 10 marks
+Question
+                          Answer                                  Notes                  Marks
+ number
+3 (a)      any 2 of:
+           MP1. particles gain kinetic energy /       allow particles move faster /        2
+                 KE;                                  vibrate more
+           MP2. particles move further apart;
+           MP3. some particles escape /               allow particles break bonds
+                 evaporate from the surface /
+                 become a gas/vapour;
+
+
+  (b)                                                 ignore comments referring to         2
+                                                      motion of particles
+           comment about separation;
+           e.g.
+           particles in steam further apart
+
+           comment about location of particles;
+           e.g.
+           steam particles fill container but water   allow steam takes volume of
+           particles have a surface                   container but water doesn’t
+           e.g.
+                                                      allow marks if seen on a
+                                                      labelled diagram or writing
+
+
+
+
+           = 2 marks
+
+  (c)      any 3 of:                                  allow molecules for particles        3
+                                                      throughout
+           MP1. (average) speed / KE of               allow ‘particles join water’ /
+                particles decreases (when             steam condenses (into water)
+                cooled);
+           MP2. particles collide less often with     allow particles collide with the
+                the can;                              can with less force
+           MP3. (when cooled) pressure inside         allow pressure proportional to
+                the can decreases;                    temperature
+                                                      ignore references to vacuum
+           MP4. pressure outside greater than         allow RA
+                pressure inside the can;
+
+
+
+                                                               Total for question 3 = 7 marks
+Question
+                               Answer                                  Notes               Marks
+ number
+4 (a)         one mark for each correct tick;;                                               2
+              if three ticks, 1 mark maximum
+              if four ticks, zero marks
+
+
+
+                                                                              
+
+
+
+
+                                                                              
+
+
+  (b)   (i)   any 1 of:                                    ignore references to shock        1
+              (possibility of a) spark;
+              (possibility of an) explosion / fire / eq;   allow ‘ignite the petrol’
+
+        (ii) earthing / grounding the {tank / pipe};       allow hose for pipe               1
+                                                           allow can for tank
+                                                           allow description of earthing
+                                                           e.g. ‘connecting tank/pipe to
+                                                           ground (with a wire)’
+
+
+  (c)         (granules) repel;                            ignore references to              2
+                                                           attraction to container
+              (because) charge on the granules is all
+              the same / eq;
+
+
+
+                                                                   Total for question 4 = 6 marks
+ Question
+                               Answer                               Notes                Marks
+ number
+5 (a)           20 (Hz) to 20 000 (Hz);;                one mark for each end of the       2
+                                                        range correct
+                                                        allow 20 kHz for
+                                                        20 000 Hz
+
+
+  (b)   (i)     microphone;                                                                1
+
+        (ii)    any 3 of:                               ignore references to               3
+                                                        wavelength, amplitude,
+                                                        finding number of waves
+                                                        passing a point
+                MP1. adjust the oscilloscope to get a
+                     steady trace / eq;
+                MP2. adjust time base / oscilloscope
+                     to give a minimum of 1
+                     complete cycle (on the screen);
+                MP3. measure number of squares for      allow ‘measure/find the time
+                     a number of complete cycles /      period / time for one wave’ if
+                     waves;                             neither MP3 or MP4 scored
+                MP4. multiply number of squares by
+                     the time base / eq. (to find T);
+                MP5. use f = 1/T;
+
+        (iii)                                           ignore vertical position of        2
+                                                        waveform
+                amplitude smaller throughout;
+
+                double the original frequency
+                throughout;
+
+
+
+
+                                                                Total for question 5 = 8 marks
+ Question
+                                 Answer                               Notes              Marks
+ number
+6 (a)  (i)      suitable linear scale chosen (>50% of        orientation needs to be       4
+                grid used);                                  correct
+                axes labelled with quantities and units;
+                plotting correct to nearest half square;;    -1 for each mistake to a
+                                                             maximum of -2
+                                                                                           1
+        (ii)    line (curve) of best fit acceptable;         allow ECF from plotting
+                                                             i.e. smooth curve with
+                                                             points evenly distributed
+                                                             about it
+
+
+
+
+        (iii)   appropriate working shown on graph or                                      2
+                numerically;
+                90 years;                                    allow ECF from graph
+                                                             answer within range of
+                                                             85-95 (years) gets 2
+                                                             marks
+
+  (b)   (i)     (0.56 X 2.7 =) 1.5 (W);                      allow 1.51, 1.512             1
+
+        (ii)    idea that alpha has short range / low        ignore ‘alpha is weak’        2
+                penetrating power;                           ignore ‘alpha can’t
+                                                             penetrate paper’
+                and 1 of;
+                    alpha absorbed by the case              allow ‘cannot penetrate
+                                                             the case’
+                      alpha does not reach the skin         allow ‘cannot penetrate
+                                                             the skin’
+
+  (c)           longer half-life means plutonium decays      accept RA                     2
+                more slowly;
+                idea that it generates electricity / power   allow idea that energy
+                for longer;                                  does not ‘run out’
+
+
+                                                                Total for question 6 = 12 marks
+ Question
+                           Answer                                  Notes                 Marks
+ number
+7 (a) (i)      momentum = mass x velocity;        in words or accepted symbols             1
+                                                  e.g. p = m x v
+
+        (ii)   substitution;                                                               3
+               evaluation;                        -1 for power of ten (POT) error
+               unit;                              kg m/s or Ns
+
+               e.g.
+               (p =) 0.000 035 x 8.8
+               (p =) 0.00031                      3.08 x 10-4, 0.000308
+               kg m/s                             Ns
+                                                  allow 0.308 g m/s for 3 marks
+
+  (b)   (i)    gravitational (potential) energy   allow in standard symbols or in          1
+               = mass x g x height;               words e.g.
+                                                  GPE = m x g x h
+                                                  reject ‘gravity’ for g
+
+        (ii)   substitution;                      allow use of g=9.8 / 9.81                2
+               evaluation;                        420 (J) gets 1 mark max.
+
+               e.g.
+               (GPE =) 0.000 035 x 10 x 1200
+               (GPE =) 0.42 (J)                   allow 0.4116, 0.41202
+
+        (iii) same answer as (b)(ii);             allow 0.42 (J)                           1
+
+  (c)   (i)    KE = ½ x m x v2;                   allow in accepted symbols or words       1
+
+        (ii)   substitution;                      ECF from (b)(iii)                        3
+               rearrangement;
+               evaluation;                        answer must be seen to at least 3
+                                                  s.f.
+                                                  award 2 marks max. for reverse
+               e.g.                               calculation of KE = 0.394 (J)
+               0.42 = 0.000 035 x v2
+                            2
+               v2 = 24000
+               (v =) 155 (m/s)                    154.919…
+
+        (iii) any 2 of:                                                                    2
+              MP1. (raindrop reaches)
+                    terminal velocity;
+              MP2. drag / air resistance /
+                    friction acts;
+              MP3. energy lost to                 ignore unqualified ”it loses energy”
+                    surroundings / eq.;
+              MP4. (resultant) downwards          allow ‘acceleration is less’
+                    force is less;
+
+                                                                Total for question 7 = 14 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

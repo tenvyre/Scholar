@@ -1,0 +1,540 @@
+Mark Scheme (Results)
+
+
+January 2023
+
+
+Pearson Edexcel International GCSE in
+Physics (4PH1)
+Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page
+at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across
+70 countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2023
+Question Paper Log Number P71896A
+Publications Code 4PH1_1P_MS_2301
+All the material in this publication is copyright
+© Pearson Education Ltd 2023
+General Marking Guidance
+
+
+
+               All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as they
+                mark the last.
+               Mark schemes should be applied positively. Candidates must
+                be rewarded for what they have shown they can do rather than
+                penalised for omissions.
+               Examiners should mark according to the mark scheme not
+                according to their perception of where the grade boundaries
+                may lie.
+               There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+               All the marks on the mark scheme are designed to be awarded.
+                Examiners should always award full marks if deserved, i.e. if
+                the answer matches the mark scheme. Examiners should also
+                be prepared to award zero marks if the candidate’s response
+                is not worthy of credit according to the mark scheme.
+               Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+               When examiners are in doubt regarding the application of the
+                mark scheme to a candidate’s response, the team leader must
+                be consulted.
+               Crossed out work should be marked UNLESS the candidate has
+                replaced it with an alternative response.
+ Question
+                                   Answer                                   Notes              Marks
+ number
+1 (a)       idea that material returns to its original shape /                                   2
+            length;
+            when the load / force is removed;                      condone mass / weight
+                                                                   for load
+
+
+   (b)      axes labelled “extension” and “load”/”force”;          ignore units                  3
+                                                                   ignore orientation of
+                                                                   axes
+            straight line of positive gradient drawn throughout;   judge by eye
+                                                                   condone curve at end of
+                                                                   line if clear indication
+                                                                   that Hooke’s law does
+                                                                   not apply for that part
+                                                                   of the line e.g. limit of
+                                                                   proportionality marked
+                                                                   at end of straight
+                                                                   section
+            line passes through origin;
+                                                                   allow full marks for
+                                                                   axes labelled “length”
+                                                                   and “load”/”force” if
+                                                                   line intersects length
+                                                                   axis above zero
+
+
+
+
+                                                                     Total for question 1 = 5 marks
+  Question
+                                          Answer                            Notes               Marks
+  number
+2   (a)            N on left pole and S on right pole;            allow north for N and south        1
+                                                                  for S
+                                                                  ignore attempt at labelling
+                                                                  poles on far sides of
+                                                                  magnets
+
+
+    (b)            idea that steel is a hard magnetic material;   allow steel keeps its              1
+                                                                  magnetism/magnetic field
+                                                                  allow steel is hard to
+                                                                  demagnetise
+
+
+    (c)            any two from:                                  allow equivalent                   2
+                                                                  statements
+                    MP1.   (field) lines are straight;
+                    MP2.   (field) lines are evenly spaced;
+                    MP3.   (field) lines are parallel;
+
+
+    (d)      (i)   idea that wire cuts magnetic field lines;      allow wire passes through          1
+                                                                  field lines
+                                                                  ignore wire interacting
+                                                                  with field lines
+
+          (ii)     any two from:                                                                     2
+                   MP1. move wire faster;
+                   MP2. move magnets closer together;
+                   MP3. use stronger magnets;                     ignore “bigger” magnets
+                   MP4. turn wire into a coil;                    ignore more turns on the
+                                                                  coil
+
+
+
+                                                                    Total for Question 2 = 7 marks
+ Question
+                                       Answer                                          Notes             Marks
+  number
+3 (a)    (i)    work (done) = force × distance (moved in direction of   allow standard symbols and         1
+                force);                                                 rearrangements
+                                                                        e.g. W = F × s
+                                                                        allow d for distance
+
+         (ii)   substitution;                                           ignore units                       3
+                rearrangement;
+                evaluation;                                             -1 for POT error
+
+                e.g.
+                41000 = force × 15
+                force = 41000 / 15
+                (force =) 2700 (N)                                      allow correct answers to
+                                                                        more significant figures e.g.
+                                                                        2733.3…(N)
+
+
+   (b)   (i)    diagram showing one input and two outputs;              arrows can be in any               3
+                                                                        orientation e.g. both useful
+                                                                        and wasted arrows drawn
+                                                                        horizontally
+                input and outputs appropriately labelled;               allow
+                                                                        input, total, chemical for
+                                                                        initial arrow
+                                                                        useful (output), mechanically
+                                                                        for narrower output
+                                                                        wasted (output), thermal for
+                                                                        wider output
+                approximately correct scale;                            wasted output must be
+                                                                        consistently at least twice as
+                                                                        wide as useful output arrow
+                                                                        and they should sum to
+                                                                        approximately the width of
+                                                                        the input
+(ii)   one mark for each correct row;;;;   reject mark for that row if         4
+                                           more than one tick drawn
+
+
+
+
+                                             Total for Question 3 = 11 marks
+ Question
+                                        Answer                                            Notes               Marks
+  number
+4 (a)    (i)     (the) Sun / cosmic rays / rocks / radon (in the air) /   reject CMBR                           1
+                 weapons testing / food / (named) nuclear disasters       allow soil
+                 / medical equipment;
+
+         (ii)    use of GM tube (and counter, timer);                     allow radiation detector, Geiger      4
+                                                                          counter for GM tube
+                 idea of removing source (from room);                     e.g. measuring count with source
+                                                                          and without source
+                 idea of measuring background count several times
+                 and calculating mean;
+                 subtract background count from readings;
+
+
+   (b)   (i)     correctly calculated mean;                                                                     2
+                 correctly rounded to 0 decimal places;                   answer of 147
+                                                                          gains 1 mark
+
+                 e.g.
+                 (mean =) 147.666…
+                 (mean =) 148
+
+         (ii)    suitable linear scale chosen (>50% of grid used);        ignore orientation                    3
+                 axes labelled with quantities and unit;
+                 plotting correct to nearest half square;                 allow ecf from (i)
+                                                                          reject if non-linear scale used
+
+         (iii)   acceptable curve of best fit drawn;                      i.e. smooth curve with points         1
+                                                                          distributed equally either side
+
+                                                                          allow ecf from (ii)
+
+                                                                          ignore curve outside given data
+                                                                          range
+
+
+
+
+         (iv)    calculated value of 75% of initial count rate;                                                 2
+                 correct read-off from candidate’s graph;                 allow 1 mark max. for correctly
+                                                                          reading from 25% of initial count
+                                                                          rate
+
+                 e.g.
+                 (count rate =) 363 (Bq)
+                 (lead thickness =) 1.8 (mm)                              allow 1.7 – 1.9 (mm)
+(c)   gamma;                                                                                 2
+      idea that all beta/alpha would be absorbed by lead
+      / only gamma can penetrate through (thin) lead;
+
+
+
+
+                                                           Total for Question 4 = 15 marks
+  Question
+                                        Answer                                     Notes             Marks
+  number
+5  (a)          B (condition of the road);                                                             1
+
+                A is incorrect because consumption of alcohol increases reaction time
+                C is incorrect because thinking distance is determined by speed
+                D is incorrect because tiredness increases reaction time
+
+
+   (b)          B (ice on the road);                                                                   1
+
+                A is incorrect because reaction time does not affect braking distance
+                C is incorrect because more powerful brakes would decrease the braking distance
+                D is incorrect because tyres with more grip would decrease the braking distance
+
+
+   (c)          idea that stopping distance = thinking distance +        stated or implied             3
+                braking distance;
+                correct reading of either distance;                      allow 26.0-27.0 (m) for
+                                                                         braking distance
+                                                                         allow 10.0-10.5 (m) for
+                                                                         thinking distance
+                correct evaluation;                                      allow 36.0-37.5 (m)
+
+                e.g.
+                stopping distance = thinking distance + braking
+                distance
+                thinking distance = 10.0 m / braking distance = 26.5 m
+                stopping distance = (10.0 + 26.5) = 36.5 (m)
+
+
+   (d)   (i)    (average) speed = distance (moved) / time (taken);       allow standard symbols        1
+                                                                         and rearrangements e.g.
+                                                                         t=s/v
+                                                                         allow s or d for distance
+                                                                         allow v or s for speed
+
+         (ii)   suitable pair of readings taken from graph;              i.e. (30,15), (20,10),        3
+                                                                         (10,5) etc.
+                rearrangement of formula;
+                evaluation;                                              allow any answer in
+                                                                         range 0.40-0.60 (s)
+
+                e.g.
+                thinking distance = 15 m when speed = 30 m/s
+                time = distance / speed
+                (time = 15 / 30 =) 0.50 (s)
+(e)   correct braking distance reading from graph;   allow 53 seen anywhere            4
+                                                     in working
+      substitution into v2 = u2 + 2×a×s;
+      rearrangement;
+      evaluation;
+                                                     final answer of 6.6 (m/s2)
+                                                     (using stopping distance
+                                                     instead of braking
+                                                     distance) scores 3 marks
+
+                                                     final answer of 30 (m/s2)
+                                                     (using thinking distance
+                                                     instead of braking
+                                                     distance) scores 3 marks
+      e.g.
+      braking distance = 53 m                        allow 52-53 m
+      02 = 302 + [2 × a × 53]
+      a = (-)900 / 106
+      (a =) (-)8.5 (m/s2)                            allow 8.49-8.65
+
+
+
+
+                                                     Total for question 5 = 13 marks
+ Question
+                                      Answer                                    Notes               Marks
+  number
+6 (a)           D (waves transfer energy and information without transferring matter);                1
+
+                A is incorrect because waves do not transfer matter
+                B is incorrect because waves do transfer energy and information
+                C is incorrect because waves do transfer information
+
+
+   (b)   (i)    ray drawn such that it shows correct change of         arrow on ray is not            1
+                direction into the core i.e. bending towards normal;   required
+                e.g.
+
+
+
+
+         (ii)   refraction;                                            allow recognisable             1
+                                                                       spelling
+                                                                       reject if spelling implies
+                                                                       reflection
+
+
+   (c)          (total internal) reflection;                                                          3
+                (because) core has higher refractive index than air;   allow core is more
+                                                                       (optically) dense than
+                                                                       air / light travels from a
+                                                                       dense to a less dense
+                                                                       medium
+                (because) angle (of incidence) is greater than
+                critical angle;
+
+
+
+                                                                       Total for Question 6 = 6 marks
+  Question
+                                          Answer                                  Notes            Marks
+  number
+7  (a)     (i)     variable resistor;                                  allow rheostat                1
+
+           (ii)    idea that it allows the current / voltage (across   ignore references to          1
+                   lamp) to be varied;                                 changing resistance
+
+
+    (b)    (i)     charge = current × time;                            allow standard symbols        1
+                                                                       and rearrangements e.g.
+                                                                       Q=I×t
+                                                                       reject C, c for current
+                                                                       and charge
+
+           (ii)    0.48 (A);                                                                         1
+
+           (iii)   substitution;                                       allow ecf from (ii)           3
+                   evaluation;
+                   unit;                                               mark independently
+
+                   e.g.
+                   charge = 0.48 × 30
+                   (charge =) 14                                       allow 14.4
+                   coulombs / C                                        ignore As
+
+           (iv)    substitution into E = V × I × t;                    allow ecf from (ii)           3
+                   rearrangement;
+                   evaluation;
+                                                                       allow alternative method
+                                                                       involving calculating
+                                                                       charge transferred, then
+                                                                       using Q=It
+                   e.g.
+                   250 = 10 × 0.48 × time
+                   time = 250 / 4.8
+                   (time =) 52 (s)                                     allow 52.08…(s)
+
+           (v)     curve drawn of similar shape to existing but                                      2
+                   through 180° rotation into negative quadrant of
+                   graph;
+                   curve starts at (0,0) and finishes at (-12,-0.5);   DOP
+
+
+    (c)            any two from:                                       allow description of          2
+                                                                       electron movement for
+                                                                       current
+                   MP1. idea that current changes direction;
+                   MP2. LED only allows current in one direction;
+                   MP3. LED will not light up when current in          allow RA
+                        reverse direction;
+
+
+
+                                                                        Total for Question 7 = 14 marks
+  Question
+                                  Answer                                 Notes              Marks
+  number
+8  (a)       Rigel;                                                                           2
+             (because) idea that colour depends on surface     ignore links between mass
+             temperature;                                      and temperature
+
+
+   (b)       any six from:                                                                    6
+             for both stars:
+               MP1. both stars began in a nebula;              allow gas/dust cloud for
+                                                               nebula
+               MP2. both stars were protostars;
+               MP3. both stars were/are main sequence stars;
+             for Rigel:
+               MP4. Rigel is a high mass star;
+               MP5. Rigel is/will become a red supergiant;     accept blue supergiant
+               MP6. Rigel will become a supernova;
+               MP7. Rigel will become a neutron star;          condone black hole
+             for Sirius:
+               MP8. Sirius is a low mass star;                 allow Sirius has mass
+                                                               similar to the Sun
+              MP9. Sirius will become a red giant;
+              MP10. Sirius will (eventually) become a white
+                    dwarf;
+
+
+
+
+                                                                 Total for Question 8 = 8 marks
+  Question
+                                         Answer                                  Notes             Marks
+  number
+9   (a)    (i)    amplitude in the range of 0.8 – 0.9 (cm);                                          1
+
+           (ii)   wavelength in the range 3.9 – 4.0 (cm);                                            1
+
+
+     (b)   (i)    radio (waves);                                       allow radio frequency         1
+                                                                       reject radioactive
+                                                                       (waves), radiation
+                                                                       (waves)
+
+           (ii)   substitution;                                        allow wavelength              3
+                                                                       substitution in cm or m
+                  rearrangement;
+                  evaluation;                                          -1 if POT error
+
+                  e.g.
+                  3.0  108 = frequency  0.027
+                  (frequency =) 3.0  108 / 0.027
+                  (frequency =) 1.1  1010 (Hz)                        allow 1.11… 1010 (Hz)
+
+
+     (c)   (i)    68;                                                                                1
+
+           (ii)   relationship is not inversely proportional;          allow conclusion is           4
+                                                                       incorrect
+                  correct calculation of constant for one pair of
+                  readings
+                  correct calculation of constant for second pair of
+                  readings;
+                  statement to show meter reading × distance is not
+                  constant;
+
+
+
+
+                                                                       Total for Question 9 = 11 marks
+  Question
+                                   Answer                                  Notes              Marks
+  number
+10 (a)       line decreases from 70;                                                            4
+             other line increases from 5;
+             both are correctly curved;
+             lines become asymptotic at an intermediate           DOP
+             temperature;                                         reject if intermediate
+                                                                  temperature closer to
+                                                                  70 than 5
+
+
+    (b)      any 4 from:                                                                        4
+              MP1. hot water loses energy / cold water gains
+                    energy;
+              MP2. (thermal) energy is transferred from hot to    allow cold water gains
+                    cold water;                                   heat from hot water
+              MP3. by conduction (through the metal);
+              MP4. idea that energy transfer stops when thermal   allow equivalent
+                    equilibrium is reached;                       statements for thermal
+                                                                  equilibrium e.g. same
+                                                                  temperature
+             MP5. some (thermal) energy lost (to surroundings)
+                  by convection/evaporation/radiation;
+             MP6. little/no (thermal) energy is transferred out
+                  through the insulated plastic cup;
+
+
+    (c)      (energy transfer by) convection/radiation            allow reference to            3
+             decreases;                                           evaporation
+             idea that equilibrium temperature will be higher;    condone no change to
+                                                                  intermediate
+                                                                  temperatures
+             idea that time taken to cool (to room temperature)
+             will be longer;
+
+
+
+                                                                  Total for Question 10 = 11 marks
+  Question
+                                          Answer                                   Notes               Marks
+  number
+11 (a)     (i)    idea that atoms collide with (all) walls of the                                          3
+                  container;
+                  force is exerted on walls (during each collision);
+                  pressure is force on an area;                         allow p=F/A
+
+           (ii)   any two from:                                                                            2
+                   MP1. particles move slower;                          allow KE decreases / eq
+                   MP2. particles collide with walls less frequently;   allow less often, less times
+                                                                        per second etc.
+                   MP3. force on container decreases;                   allow particles collide less
+                                                                        hard with walls
+
+
+     (b)          substitution into KE = ½ × m × v2;                                                       4
+                  evaluation of KE;
+                  rearrangement of given formula;
+                  evaluation of kelvin temperature;                     allow ecf from incorrect
+                                                                        KE
+
+                  e.g.
+                  KE = 0.5 × 5.0 × 10-27 × 732
+                  KE = 1.3 × 10-23 (J)                                  allow 1.33225 × 10-23 (J)
+                  T = KE / 2.1 × 10-23
+                  (T =) 0.63 (K)                                        allow answers in the range
+                                                                        of 0.61-0.64 (K)
+
+
+
+                                                                         Total for Question 11 = 9 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

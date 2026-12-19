@@ -1,0 +1,355 @@
+Mark Scheme (Results)
+
+June 2011
+
+
+
+International GCSE
+
+Physics (4PH0) Paper 2P
+Edexcel is one of the leading examining and awarding bodies in the UK and
+throughout the world. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support
+they need to help them deliver their education and training programmes to learners.
+For further information, please call our GCE line on 0844 576 0025, our GCSE team
+on 0844 576 0027, or visit our website at www.edexcel.com.
+
+If you have any subject specific questions about the content of this Mark Scheme
+that require the help of a subject specialist, you may find our Ask The Expert email
+service helpful.
+
+Ask The Expert can be accessed online at the following link:
+http://www.edexcel.com/Aboutus/contact-us/
+
+Alternatively, you can contact our Science Advisor directly by sending an email to
+Science Specialist on SciencesubjectAdvisor@EdexcelExperts.co.uk.
+You can also telephone 0844 576 0037 to speak to a member of our subject advisor
+team.
+
+(If you are calling from outside the UK please dial + 44 1204 770 696 and state that
+you would like to speak to the Science subject specialist).
+
+
+
+
+June 2011
+Publications Code UG028535
+All the material in this publication is copyright
+© Edexcel Ltd 2011
+General Marking Guidance
+
+
+•    All candidates must receive the same treatment. Examiners must
+     mark the first candidate in exactly the same way as they mark the
+     last.
+
+•    Mark schemes should be applied positively. Candidates must be
+     rewarded for what they have shown they can do rather than
+     penalised for omissions.
+
+•    Examiners should mark according to the mark scheme not
+     according to their perception of where the grade boundaries may
+     lie.
+
+•    There is no ceiling on achievement. All marks on the mark scheme
+     should be used appropriately.
+
+•    All the marks on the mark scheme are designed to be awarded.
+     Examiners should always award full marks if deserved, i.e. if the
+     answer matches the mark scheme. Examiners should also be
+     prepared to award zero marks if the candidate’s response is not
+     worthy of credit according to the mark scheme.
+
+•    Where some judgement is required, mark schemes will provide the
+     principles by which marks will be awarded and exemplification may
+     be limited.
+
+•    When examiners are in doubt regarding the application of the mark
+     scheme to a candidate’s response, the team leader must be
+     consulted.
+
+•    Crossed out work should be marked UNLESS the candidate has
+     replaced it with an alternative response.
+INTERNATIONAL GCSE PHYSICS 4PH0/2P – SUMMER 2011
+
+ Question
+                                    Answer         Notes     Marks
+ number
+1 (a) (i)       B - Moon                                        1
+
+         (ii)   C - Planet                                      1
+
+         (iii) B - Gravity                                      1
+
+  (b)    (i)    Milky Way                                       1
+
+         (ii)   Universe                                        1
+
+   (c)          A – surface of the Moon                         1
+
+  (d)           C – N/kg                                        1
+
+
+                                                           Total 7 marks
+Question
+                                    Answer                                           Notes                          Marks
+ number
+2 (a)      Place compass in field and observe the needle ;       e.g. “Place the compass next to the magnet           3
+                                                                 and look where the needle points.”
+
+           Make marks to record (field) ;                        e.g. “Place the compass next to the magnet
+           ALLOW use of >1 compass / pencil                      and look where the needle points. The line is
+                                                                 marked using a pencil and paper method (i.e.
+                                                                 dots or arrows)”
+           Repeat process / join marks to make >1 line ;
+                                                                 e.g. “Place the compass next to the magnet
+                                                                 and look where the needle points. The line is
+                                                                 marked using a pencil and paper method
+                                                                 (dots or arrows). This is repeated for another
+                                                                 line / in a different place”
+
+                                                                 ALLOW use of iron filings for 1 mark
+
+  (b)      A correct field line ;                                ALLOW incomplete line                                3
+                                                                 IGNORE field lines inside the magnet
+
+           Correct direction of field shown i.e. an arrow from   REJECT inconsistent / incorrect arrows
+           N to S ;
+
+           At least two correct complete lines, but not
+           touching / crossing;
+
+
+
+                                                                                                                  Total 6 marks
+Question
+                                  Answer                                           Notes                          Marks
+ number
+3 (a)      Idea of electron transfer ;                         REJECT proton movement                               2
+
+           Due to friction / lightning ;                       ALLOW rubbing / description of friction / flying
+                                                               through charged clouds
+
+  (b)      Idea of spark / ignition / fire / explosion ;       IGNORE refs to electric shock                        1
+                                                               IGNORE refs to charge jumping / escaping
+
+  (c)      (Connect to) earth / ground ;                       ALLOW earthing / grounding                           1
+
+  (d)      Idea of charge / current flowing in wire ;                                                               2
+
+           Discharges aircraft / no charge is left / no p.d.   ALLOW no overall charge / (aircraft) neutral
+           remains ;
+                                                               IGNORE further discussion of danger
+
+                                                               ACCEPT “all charge goes to earth” for 2 marks
+
+                                                                                                              Total 6 marks
+Question
+                                 Answer                                             Notes                        Marks
+ number
+4 (a)      Digital: only set values allowed ;                   ACCEPT Idea of on-off OR 1-0 for digital           2
+                                                                signal
+           Analogue: any value allowed / ‘continuously
+           variable’ ;                                          REJECT ‘varies’ alone / ‘continuous’ alone /
+                                                                ‘varies within a range’
+                                                                REJECT refs to frequency
+
+                                                                ACCEPT information in diagrams e.g. labelled
+                                                                correct waveforms
+
+  (b)      easier to remove noise / can regenerate /            ALLOW can be cleaned                               1
+                                                                IGNORE ‘less noise’ alone
+           may carry more information / more stations /         REJECT carries information faster
+           easier to store /copy / use with computers ;         REJECT easier to amplify
+
+                                                                IGNORE refs to quality / clarity of sound
+
+  (c)      Any three from:                                                                                         3
+
+           Waves spread out (as they leave the speaker) ;       ACCEPT this idea on a diagram
+
+           (Different frequencies / notes have) different
+           wavelengths ;
+                                                                ACCEPT this idea on another diagram
+           Diffract most if speaker size matches wavelength ;
+                                                                e.g. “high and low frequencies have same
+           Giving a more even sound (if all frequencies         loudness” OWTTE
+           diffract equally) ;
+
+
+
+                                                                                                               Total 6 marks
+ Question
+                                       Answer                                            Notes                      Marks
+  number
+5 (a)          15 (N)                                                                                                 1
+
+  (b) (i)      Scale on axes is linear - 1 mark                                                                       5
+               Axes labelled with scales and units - 1 mark           ALLOW ‘mass’ / ‘scale reading’ for y-axis
+               Plotting to nearest half-square (minus one for each
+               plotting / scale error, up to max 2 marks) - 2 marks
+               Line (straight) of best fit acceptable - 1 mark
+                                                                      Bar charts: can only score S, A and P marks
+                                                                      (4 max)
+
+        (ii)   (4, 3.7) identified / circled ;                                                                        1
+
+  (c)          Any four from:                                                                                         4
+
+               Data
+                 • There is an obvious error / anomaly /
+                    inconsistency in the readings ;
+                 • The data on the tin may be wrong ;
+                 • The extension of spring might not be linear /
+                    broken scales / scales not obeying Hookes
+                    Law ;
+                 • There is a zero error ;
+                 • There could be reading error / parallax error ;
+
+               Methods
+                 • The conclusion was based on just one pair of
+                    readings ;
+                 • The experiment was not repeated ;
+                 • The weight of tins / bag was not taken into
+                    account ;
+                 • (0 – 5kg is an) inadequate range to measure
+                    schoolbag ;
+
+                                                                                                              Total 11 marks
+ Question
+                                       Answer                                             Notes                       Marks
+  number
+6 (a) (i)       373 (K);                                               IGNORE any decimal places / degree sign          1
+                                                                       REJECT negative values
+
+        (ii)    More (kinetic) energy / more quickly / faster /        ACCEPT reverse argument for water                1
+                further apart (in steam) ;                             REJECT vibration
+                ACCEPT more freely                                     NB Must be a comparison
+
+        (iii)   Any three from:                                                                                         3
+
+                (Molecules) in motion / moving ;
+                Bounce off / hit / collide with / strike inside of     IGNORE molecules hitting each other
+                kettle ;
+                Momentum changes ;                                     IGNORE push
+                There is a force (on the inside) ;
+                pressure = force ÷ area OWTTE ;
+
+  (b)           Substitution             130 х 820 = 101 х V2          Correct answer with no working gets both         2
+                OR                        OR                           marks
+                Rearrangement            V2 = (130 х 820) ÷ 101 ;
+                                                                       ACCEPT 1055 (cm3) / or with further dp after
+                Answer                                 3
+                                          = 1060 (cm ) ;               1055 (cm3)
+
+  (c)           Pressure decreases;                                    NB “pressure increases / stays the same”         2
+                                                                       scores zero for question
+                Any one from:
+
+                Molecules move more slowly / have less kinetic
+                energy ;
+                Molecules hit sides with less frequently / often ;
+                Less momentum change / force produced (per
+                collision or overall) ;
+                Pressure is proportional to temperature / P α T (for
+                constant volume) ;
+
+
+                                                                                                                  Total 9 marks
+ Question
+                                    Answer                                            Notes                       Marks
+ number
+7 (a)         momentum = mass х velocity OR 72 х 8 ;              Or equivalent rearrangement                       2
+                                                                  ACCEPT use of standard abbreviations i.e. p =
+                                                                  mv
+              Calculation      580 (kg m/s);                      ALLOW 576 (kg m/s)
+
+  (b)         Substitution      920 ÷ 0.17 ;                      REJECT Alternative incorrect unit for 1 mark      2
+              Calculation       5400 (N) ;                        ACCEPT 5410 / 5412 / 5411.7…… 5411.8
+                                                                  REJECT 5411
+
+  (c)   (i)   Any two from:                                                                                         2
+
+              Road
+              Weather-related e.g. wet / dry / rainy / icy ;      ALLOW slippery if qualified
+              Surface-related e.g. gravel / mud / freshly
+              tarmaced / oily ;
+              Gradient e.g. uphill / downhill ;
+              Car
+              Mechanical e.g. quality of tyres / brakes ;
+              Momentum-related e.g. speed / number of
+              passengers / mass ;
+              Driver
+              State of alertness e.g. tired / alcohol / drugs /
+              mobile phone / other distractions ;
+              Reaction time ;
+7   (c)   (ii)   Any three from:                                                                                    3
+
+                  • Car (and driver) take longer to slow down /       ALLOW reverse arguments e.g. “If no crumple
+                      time for crash increases ;                      zone…”
+                  • Momentum changes / decreases ;
+                  • Rate of change of momentum (and thus force)       NB “change of momentum, divided by time is
+                      reduced ;                                       less”
+                  • Smaller force leads to less severe injuries ;     scores two marks
+                 OR
+                  • Driver travels further in crash / for a longer
+                      time ;
+                  • Acceleration / deceleration (and thus force) is
+                      lower ;
+                  • Rate of change of momentum (and thus force)
+                      reduced ;
+                  • Smaller force leads to less severe injuries ;
+
+                                                                                                               Total 9 marks
+Question
+                                Answer                                           Notes                       Marks
+ number
+8          Any six from:                                                                                        6
+
+           Single fission described
+           Neutrons captured / absorbed / metastable /        REJECT (for 1 mark) Confusion of electrons
+           unstable state ;                                   and neutrons
+           Causes break-up of nucleus / daughter nuclei ;     REJECT (for 1 mark) Fission of atoms /
+           Releasing energy ;                                 molecules / cells
+           Releasing neutrons ;
+
+           Further fissions described
+           (Spare) neutrons can cause further fissions ;
+           In a chain reaction ;
+
+           Control described
+           Moderator to slow down neutrons / increases rate
+           ;
+           Control rod ‘mops up’ / absorbs neutrons /
+           reduces rate ;
+           Control rods can be inserted / removed ;
+
+           Energy harvesting described
+           (Energy released) used to heat water ;             ACCEPT points shown in a clear and labelled
+           A heat transfer mechanism mentioned ;              diagram
+
+
+
+
+                                                                                                            Total 6 marks
+
+                                                                                              PAPER TOTAL: 60 MARKS
+Further copies of this publication are available from
+International Regional Offices at www.edexcel.com/international
+
+
+
+For more information on Edexcel qualifications, please visit
+www.edexcel.com
+
+
+Alternatively, you can contact Customer Services at
+www.edexcel.com/ask or on + 44 1204 770 696
+
+
+
+
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

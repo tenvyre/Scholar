@@ -1,0 +1,405 @@
+Mark Scheme (Results)
+
+
+January 2023
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH1)
+Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2023
+Question Paper Log Number P71899A
+Publications Code 4PH1_2PR_MS_2301
+All the material in this publication is copyright
+© Pearson Education Ltd 2023
+General Marking Guidance
+
+
+
+               All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+               Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+               Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+               There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+               All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+               Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+               When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+               Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+ Question
+                                         Answer                                      Notes                Marks
+ number
+1 (a)              A (absolute magnitude);                                                                  1
+
+                   B is incorrect because apparent magnitude is how bright the star appears on
+                   Earth, regardless of distance
+                   C is incorrect because the H-R diagram requires a specific scalar magnitude
+                   D is incorrect because the H-R diagram requires a specific magnitude
+
+
+  (b)              P: white dwarfs;                                      reject if more than one            3
+                                                                         given
+                   Q: main sequence;                                     reject if more than one
+                                                                         given
+                   R: red giants;                                        reject if more than one
+                                                                         given
+
+
+   (c)             idea of the left-hand side;                           allow ‘blue’                       2
+                                                                         allow use of letter P to
+                                                                         indicate left side
+                                                                         ignore ‘white’
+                   idea that blue/white stars are hottest / hotter       allow white dwarfs are
+                   than red/orange stars;                                hottest
+
+
+
+                                                                                Total for Question 1 = 6 marks
+
+ Question
+                                       Answer                                      Notes                  Marks
+  number
+2 (a)               violet;                                          reject purple, ultraviolet, UV         1
+
+
+   (b)              idea that UV causes mutations/damage (in         allow kills cells/tissue, sunburn,     2
+                    cells);                                          burns skin
+                    (leading to) (skin) cancer/blindness;
+
+
+    (c)     (i)     speed = frequency × wavelength;                  allow standard symbols and             1
+                                                                     rearrangements e.g. f = v/λ
+                                                                     allow c, v for speed
+
+            (ii)    substitution OR rearrangement;                                                          2
+                    evaluation;                                      -1 for POT error
+
+                    e.g.
+                    300 000 000 = f × 15 OR f = v/λ
+                    (f =) 20 000 000 (Hz)                            accept 20 MHz, 20 million (Hz),
+                                                                     20 × 106 (Hz), 2(.0) × 107 (Hz)
+
+
+
+                                                                                Total for Question 2 = 6 marks
+ Question
+                                      Answer                              Notes               Marks
+ number
+3 (a) (i)       newtonmeter;                                    allow spring balance,           1
+                                                                spring scale,
+                                                                dynamometer
+                                                                ignore forcemeter
+
+        (ii)    independent: material (of the squares);         allow cloth                     2
+                                                                ignore ‘squares’ on its
+                                                                own
+                dependent: force;
+
+        (iii)   any one from:                                                                   1
+                   speed (of rotation);
+                   direction of rotation;
+                   temperature (of tumble dryer);
+                   number of squares;
+                   size / thickness / shape of square;
+                   time (of rotation);
+
+
+  (b)           any three from:                                                                 3
+                  MP1. idea of friction (between pieces of      allow rubbing for friction
+                        material);
+                  MP2. electrons/charge transferred between     ignore references to
+                        squares/material;                       protons
+                  MP3. squares become oppositely charged;       allow negative and
+                                                                positive squares/eq
+                 MP4. square is negative if electrons gained;   allow RA
+                 MP5. idea that opposite charges attract;
+
+
+  (c)           bar chart;                                      allow bar graph                 2
+                                                                ignore histogram
+                idea that material/data is categoric;           allow discrete, not
+                                                                continuous, discontinuous
+
+
+  (d)   (i)     charge = current × time (taken);                allow standard symbols          1
+                                                                and rearrangements e.g.
+                                                                Q=I×t
+                                                                ignore c, C for charge and
+                                                                current
+
+        (ii)    substitution;                                                                   2
+                evaluation;                                     -1 for POT error
+                                                                allow use of prefixes e.g.
+                                                                9.9 nC
+                e.g.
+                Q = 4.3 × 10−6 × 2.3 × 10−3
+                (Q =) 9.9 × 10−9 (C)                            allow 9.89 × 10−9 (C)
+
+
+
+
+                                                                    Total for Question 3 = 12 marks
+ Question
+                                     Answer                              Notes                Marks
+  number
+4 (a)    (i)     voltage = current × resistance;              allow standard symbols and         1
+                                                              rearrangements
+                                                              e.g. V = I × R
+                                                              ignore c, C for current
+
+         (ii)    conversion of mA to A;                                                          3
+                 substitution;
+                 evaluation;
+                                                              1400, 1410, 1411 (V) scores
+                                                              2 marks
+                 e.g.
+                 83 ÷ 1000 = 0.083
+                 V = 0.083 × 17
+                 (V =) 1.4 (V)                                allow 1.41, 1.411 (V)
+
+         (iii)   1.4 (V)                                      allow ecf from (ii)                1
+                                                              allow 1.41, 1.414 1.4136 (V)
+                                                              do not penalise not
+                                                              converting mA to A if
+                                                              already penalised in (ii)
+
+         (iv)    evidence of addition of the two currents;                                       2
+                 311 mA;                                      accept 0.311 A
+
+
+   (b)           any three from:                                                                 3
+                  MP1. current decreases;
+                  MP2. (total) resistance increases;
+                  MP3. idea that total voltage is the same;   allow idea that each resistor
+                                                              gets a lower voltage (from
+                                                              cell)
+                  MP4. reference to V=IR;
+
+
+
+
+                                                                    Total for Question 4 = 10 marks
+ Question
+                                    Answer                                   Notes                Marks
+  number
+5 (a)           output voltage is less than input voltage;       allow voltage decreases             2
+
+                output current is greater than input current;    allow current increases
+
+
+   (b)          any attempt to calculate a power;                allow either product of             3
+                                                                 voltage and current
+                correct calculation of either input or output
+                power;
+                indication that the input and output power are   allow idea of calculating an
+                (approximately) equal;                           efficiency (percentage) and
+                                                                 showing it is (approximately)
+                                                                 100%
+
+                e.g.
+                input power = 230 × 0.067                        output power = 5.0 × 3.1
+                input power = 15(.41)                            output power = 15(.5)
+                15(.41) ≈ 15(.5)                                 15(.5)/15(.41) = 1.0… or
+                                                                 100%
+
+
+   (c)   (i)    Np/Ns = Vp/Vs;                                   allow any correct                   1
+                                                                 rearrangement
+                                                                 allow “i(nput) and o(utput)”
+                                                                 or “1 and 2” for “p(rimary)
+                                                                 and s(econdary)”
+                                                                 allow correct word equation
+
+                                                                 ignore ‘P’ for ‘N’
+                                                                 condone ‘T’, ’t’ or ‘n’ for
+                                                                 ‘N’
+                                                                 condone ‘coils’ for ‘turns’
+
+         (ii)   substitution;                                                                        3
+                rearrangement;
+                evaluation to 2 s.f. or more;
+                                                                 32 scores 2 marks only
+                e.g.
+                1500/Ns = 230/5.0
+                (Ns =) 1500 / (230 / 5.0)
+                (Ns =) 33                                        allow 32.6, 32.608…
+
+
+
+
+                                                                         Total for Question 5 = 9 marks
+ Question
+                                          Answer                                Notes            Marks
+ number
+6 (a)          any five from:                                                                      5
+               MP1. measure temperature increase;                        accept measure
+                                                                         initial and final
+                                                                         temperature
+               MP2. measure time taken;                                  allow a stated
+                                                                         time period
+               MP3. allow temperature to rise to maximum after
+                    heater switched off;
+               MP4. calculate total energy / use of E = P×t;
+               MP5. measure mass of water;
+               MP6. (by) finding difference between empty beaker and
+                    ‘beaker + water’
+               MP7. use of E = m × c × Δθ;
+               MP8. plot a temperature-time graph;
+               MP9. use gradient (so c = P/(m × gradient);
+
+
+  (b)   (i)    temperature difference calculated;                        allow 49, 65-16           3
+                                                                         seen
+               substitution;                                             allow ecf from
+                                                                         clear incorrect
+                                                                         temperature
+                                                                         difference
+               evaluation;                                               allow 15 MJ
+
+               e.g.
+               (∆T = 65 – 16 =) 49 (°C)
+               ∆Q = 75 × 4200 × 49
+               (∆Q =) 15 000 000 (J)                                     allow correct
+                                                                         answers to other
+                                                                         significant figure
+                                                                         values i.e.
+                                                                         15 435 000 (J)
+
+        (ii)   any three from:                                                                     3
+                MP1. idea that energy/heat lost by water is              allow (∆)Q is the
+                      approximately equal to energy gained by air;       same for both
+                MP2. (some) thermal energy lost to the surroundings;     allow other named
+                                                                         object e.g.
+                                                                         radiator, walls etc.
+                MP3. air and water have a different specific heat
+                     capacity;
+                MP4. air has a smaller heat capacity than water;         also scores MP3
+                MP5. valid attempt to show algebraically;
+                MP6. correct algebraic attempt;
+
+
+
+
+                                                                       Total for Question 6 = 11 marks
+ Question
+                                  Answer                                Notes              Marks
+ number
+7 (a)       substitution into F = (mv − mu) / t;                                             3
+            rearrangement;
+            evaluation;                                        0.08 scores 2 marks if
+                                                               supported by valid
+                                                               working
+                                                               allow alternative
+                                                               method using F=ma and
+                                                               a=(v-u)/t
+            e.g.
+            2.5 = [0.074 × 3.0 (−0.074 × 0.0)] / time
+            time = (0.074 × 3.0) / 2.5
+            (time =) 0.089 (s)                                 allow 0.09, 0.0888 (s)
+                                                               condone 0.088 (s)
+
+
+  (b)       magnitude = 4.9 (N);                                                             2
+            direction = right/opposite to car;                 ignore East
+
+
+   (c)      any two from:                                                                    2
+            MP1. (crumple zone) increases the time (taken to
+                  stop);
+            MP2. same momentum change (as car 2);              allow same velocity
+                                                               change (as car 2)
+            MP3. smaller acceleration;                         allow deceleration
+            MP4. reference to formula force = change in
+                 momentum/time;
+
+
+
+                                                                  Total for Question 7 = 7 marks
+ Question
+                                         Answer                                   Notes             Marks
+  number
+8 (a)            increase in wavelength (of wave);                        allow decrease in           2
+                                                                          frequency                  exp
+                                                                          allow stretching
+                                                                          wavelength
+                 due to source/galaxy moving away (from                   allow observer moving
+                 observer)/eq;                                            away from
+                                                                          source/galaxy
+
+
+   (b)   (i)     point at (0.5,0.03) identified;                          reject if more than         1
+                                                                          one point circled
+
+         (ii)    straight line drawn within 1 small square of each data   allow ecf from (i)          1
+                 point;
+
+
+
+
+         (iii)   change in wavelength = 0.03 (nm);                        allow ecf from (ii)         3
+                                                                          correct within ½ small
+                                                                          square
+                 substitution OR rearrangement;                           allow ecf from
+                                                                          incorrect reading of
+                                                                          ∆λ if clear from
+                                                                          working
+                 evaluation;                                              -1 for POT error
+
+                 e.g.
+                 change in wavelength = 0.03 (nm)                         award if seen
+                                                                          anywhere in working
+                 0.03/660 = v/300 000 OR v = ∆λ/λ × c
+                 (v =) 14 (km/s)                                          allow 13.6… (km/s)
+
+         (iv)    any two from:                                                                        2
+                  MP1. change in wavelength increases with distance       allow red-shift for
+                        (from Earth or Milky Way);                        change in wavelength
+                  MP2. idea that (recession) velocity increases with
+                        distance (from Earth or Milky Way);
+                  MP3. galaxies are all moving away from each other;
+
+
+
+
+                                                                          Total for Question 8 = 9 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

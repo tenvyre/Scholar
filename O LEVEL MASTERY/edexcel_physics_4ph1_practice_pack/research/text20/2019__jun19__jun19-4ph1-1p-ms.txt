@@ -1,0 +1,657 @@
+Mark Scheme (Results)
+
+Summer 2019
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH1)
+Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest
+awarding body. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers. For further
+information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our
+contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all
+kinds of people, wherever they are in the world. We’ve been involved in education for
+over 150 years, and by working across 70 countries, in 100 languages, we have built an
+international reputation for our commitment to high standards and raising achievement
+through innovation in education. Find out more about how we can help you and your
+students at: www.pearson.com/uk
+
+
+
+
+Summer 2019
+Publications Code 4PH1_1P_msc_20190822
+All the material in this publication is copyright
+© Pearson Education Ltd 2019
+General Marking Guidance
+
+           All   candidates      must     receive     the     same
+            treatment. Examiners must mark the first candidate in
+            exactly the same way as they mark the last.
+
+           Mark schemes should be applied positively. Candidates
+            must be rewarded for what they have shown they can do
+            rather than penalised for omissions.
+
+           Examiners should mark according to the mark scheme
+            not according to their perception of where the grade
+            boundaries may lie.
+
+           There is no ceiling on achievement. All marks on the
+            mark scheme should be used appropriately.
+
+           All the marks on the mark scheme are designed to be
+            awarded. Examiners should always award full marks if
+            deserved, i.e. if the answer matches the mark
+            scheme. Examiners should also be prepared to award
+            zero marks if the candidate’s response is not worthy of
+            credit according to the mark scheme.
+
+           Where some judgement is required, mark schemes will
+            provide the principles by which marks will be awarded
+            and exemplification may be limited.
+
+           When examiners are in doubt regarding the application
+            of the mark scheme to a candidate’s response, the team
+            leader must be consulted.
+
+           Crossed out work should be marked UNLESS the
+            candidate has replaced it with an alternative response.
+ Question
+                                      Answer                                   Notes          Marks
+ number
+1 (a)   (i)     C (sound waves);                                                                1
+
+                A is incorrect because it is a transverse wave
+                B is incorrect because it is a transverse wave
+                D is incorrect because it is a transverse wave
+
+         (ii)   one mark for each correct line;;                                                2
+                                                                    two lines from any left
+                                                                    hand box is a
+                                                                    contradiction and
+                                                                    scores zero for that
+                                                                    box
+
+
+
+
+   (b)   (i)    A (checking for broken bones);                                                  1
+
+                B is incorrect because microwaves and infrared have this use
+                C is incorrect because ultraviolet has this use
+                D is incorrect because alpha radiation has this use
+
+         (ii)   B (cooking food);                                                               1
+
+                A is incorrect because x-rays has this use
+                C is incorrect because ultraviolet has this use
+                D is incorrect because gamma has this use
+
+
+
+
+                                                                    Total for Question 1 = 5 marks
+ Question
+                                  Answer                                     Notes            Marks
+ number
+2 (a)                                                               all marks may be given      3
+                                                                    from diagram
+            MP1. method to show shape;
+                  e.g.
+                  use compass(es)
+                  use of iron filings / powder
+
+            MP2. use of plotting compass to show direction;         allow if compass seen
+                                                                    in diagram pointing in
+                                                                    a suitable direction
+
+            MP3. a further method detail;
+                   e.g.
+                   move compass / multiple compasses in
+                   different positions
+                   idea of another line or lines added
+                   sprinkle iron filings (on to card)
+                   tap card (to distribute iron filings)            allow equivalent
+                                                                    materials to card e.g.
+                                                                    paper, plastic etc.
+
+
+
+  (b)       correctly drawn field line patterns for both bar                                    3
+            magnets;
+
+            correctly drawn field line pattern for region           should show no lines
+            between the magnets;                                    linking south poles
+
+            at least three field line directions given from north   not every line needs to
+            to south;                                               have an arrow
+                                                                    reject mark if
+                                                                    directions contradict
+
+                                                                    2 marks max. if any
+                                                                    lines overlap
+
+                                                                    condone lines touching
+
+
+
+
+                                                                    Total for Question 2 = 6 marks
+ Question
+                                  Answer                                   Notes             Marks
+ number
+3 (a)                                                              ignore refences to          2
+                                                                   ionising ability
+            gamma is more penetrating (than alpha);                allow RA
+                                                                   allow alpha has shorter
+                                                                   range (in air)
+            (therefore) idea that gamma can pass through the       allow RA
+            box / fruit;                                           allow alpha won’t reach
+                                                                   the box
+
+
+
+   (b)      any two from:                                                                      2
+            MP1. fruit has no bacteria / (all) bacteria on fruit
+                  have been killed;
+            MP2. fruit has not been contaminated;                  allow fruit does not
+                                                                   contain any radioactive
+                                                                   isotopes
+            MP3. fruit has not been made radioactive;              allow fruit does not
+                                                                   emit radiation
+            MP4. radioactive source has not been in contact
+                 with the fruit;
+
+
+
+
+                                                                   Total for Question 3 = 4 marks
+ Question
+                                    Answer                                     Notes                   Marks
+ number
+4 (a)   (i)      0.9 (s);                                                                                1
+
+         (ii)                                                    allow ECF from incorrect time           4
+                                                                 found in (a)(i)
+                 distance = area (under line);                   can be implied from calculation,
+                                                                 explicit statement or working on
+                                                                 graph itself
+                 thinking distance (rectangle) = 13.5 (m) OR
+                 braking distance (triangle) = 23.25 (m)
+                 correctly determined;
+
+                 attempt at calculating area of a trapezium /
+                 adding values for areas of rectangle and
+                 triangle;
+
+                 (stopping distance =) 37 (m);                   allow 36.75, 36.7, 36.8
+
+         (iii)   acceleration formula seen in working;           can be implied from substitution        3
+                                                                 of data
+                 correct substitution into acceleration          allow ECF from incorrect time
+                 formula;                                        found in (a)(i)
+                 evaluation of acceleration;                     reject if given as a positive value
+
+                 e.g.
+                 (acceleration =) change in velocity ÷ time      allow (a =) v-u ÷ t
+                                                                 allow acceleration is gradient
+                                                                 condone change in speed ÷ time
+                 (acceleration =) (−)15 / 3.1
+                 (acceleration =) −4.8 (m/s2)                    allow any answer that rounds to
+                                                                 −4.8
+                                                                 allow deceleration = 4.8 (m/s2)
+   (b)           max. two factors linked to thinking distance:   allow ‘reaction time’ if no other       4
+                                                                 thinking distance mark achieved
+                                                                 ignore factors affecting visibility
+                 MP1. tiredness (of driver);
+                 MP2. age (of driver);
+                 MP3. alcohol or drug consumption;               e.g. caffeine, medicine etc.
+                 MP4. distraction (of driver);                   e.g. using a mobile phone etc.
+
+                 max. two factors linked to braking distance:    ignore bald “the weather”
+                 MP5. mass / weight of car;                      allow however expressed e.g.
+                                                                 more people, less luggage etc.
+                 MP6. condition of brakes;
+                 MP7. condition of road;                         e.g. icy road, wet road
+                 MP8. condition of tyres;                        e.g. how much grip left / eq
+                 MP9. slope of road;                             e.g. whether the car is going up
+                                                                 or downhill
+
+                                                                       Total for Question 4 = 12 marks
+ Question
+                                         Answer                                        Notes            Marks
+ number
+5 (a)   (i)     cross drawn on line in region shown;                           cross cannot be drawn       1
+                                                                               at the extreme upper
+                                                                               end of the curved line
+
+
+
+
+         (ii)   any line drawn above and starting at the end of the                                        2
+                original that shows a reduction in extension as the force is
+                decreased;
+                line drawn is straight and returns to the extension axis       DOP
+                above the origin;                                              judge straightness by
+                                                                               eye
+
+
+
+
+   (b)   (i)    elastic (potential);                                                                       1
+
+
+
+         (ii)   C (mechanically);                                                                          1
+
+                A is incorrect because there is no electrical circuit
+                B is incorrect because there is no temperature difference
+                D is incorrect because transfers by radiation do not involve forces
+
+
+
+
+                                                                          Total for Question 5 = 5 marks
+ Question
+                                        Answer                                    Notes          Marks
+ number
+6 (a)   (i)      circuit with symbols for ammeter, voltmeter, lamp,    variable power              4
+                 any power supply all correct;                         supplies or variable
+                                                                       number of cells can be
+                                                                       shown using labelled
+                                                                       standard symbols
+                 voltmeter in parallel with lamp;
+                 ammeter in series with lamp;                          if no lamp in circuit,
+                                                                       allow ammeter drawn
+                                                                       in series with power
+                                                                       supply
+                 correct means of varying voltage of lamp i.e.         allow variable resistor
+                 variable power supply/rheostat/potentiometer;         in series with lamp
+
+                 e.g.
+
+
+
+
+         (ii)    any four from:                                                                    4
+                  MP1. record ammeter and voltmeter reading;           allow ‘measure voltage
+                                                                       and current’
+                  MP2. repeat readings (for each voltage) and find     allow repeating
+                       average;                                        experiment to find
+                                                                       average
+                  MP3. idea of changing the voltage / current;         allow described
+                                                                       method that would
+                                                                       change voltage or
+                                                                       current e.g. adding
+                                                                       more cells, changing
+                                                                       circuit resistance etc.
+                  MP4. plot a graph of voltage and current;
+                  MP5. switch off current/circuit between readings;    ignore “let lamp cool
+                                                                       between readings”
+
+   (b)   (i)     ampere / amp / A / mA;                                reject I                    1
+
+         (ii)    correctly evaluated energy;                                                       2
+                 given to 2 significant figures;                       DOP
+
+                 e.g.
+                 162 (J) gets 1 mark
+                 160 (J) gets 2 marks
+
+         (iii)   red or orange;                                                                    1
+
+
+
+                                                                      Total for Question 6 = 12 marks
+ Question
+                                    Answer                                Notes                   Marks
+ number
+7 (a)            waves change {speed / wavelength /        allow waves bending                      1
+                 direction} when they change medium;       allow any reasonable alternative
+                                                           to ‘change medium’ i.e. changing
+                                                           (optical) density, pass from one
+                                                           material to another etc.
+
+
+
+   (b)   (i)     straight ray bent towards normal at the   judge straightness of ray by eye         2
+                 air-water boundary;
+                 correct angle of refraction by eye;
+
+         (ii)    refractive index = sini / sinr;           allow rearrangements and                 1
+                                                           standard symbols
+                                                           e.g. n = sini / sinr
+
+         (iii)   substitution;                             reject 45/33                             2
+                 evaluation to at least 3s.f.;             reject 1.36
+                                                           reverse argument scores 1 mark
+                 e.g.                                      only e.g. calculating i or r using n
+                 (n =) sin45 / sin33
+                 (n =) 1.30                                allow 1.298…
+                                                           condone 1.29
+Question
+                                      Answer                                    Notes                 Marks
+number
+  (c)      (i)                                                   allow ideas if clear from diagram      2
+                   the angle of incidence (in the slower
+                   medium);
+                   above which gives total internal reflection   allow TIR for total internal
+                   OR gives an angle of refraction of 90°;       reflection
+
+
+
+
+           (ii)    sin c = 1 / n;                                allow rearrangements and               1
+                                                                 mixture of symbols and words
+
+           (iii)   substitution;                                                                        3
+                   rearrangement;
+                   evaluation;
+
+                   e.g.
+                   sin c = 1/1.3
+                   c = sin-1(1/1.3)
+                   (c =) 50 (°)                                  allow 50.3, 50.28…
+
+           (iv)    single straight ray reflected downwards       any ray above water surface            2
+                   from water surface;                           scores zero
+                   angle correct by eye;
+
+
+
+
+                                                                    Total for Question 7 = 14 marks
+ Question
+                                     Answer                                     Notes               Marks
+ number
+8 (a)   (i)                                                          ignore starting position of     3
+                                                                     arrows and any horizontal
+                                                                     arrows
+                downward force arrow labelled “weight”;              allow “gravitational force”,
+                                                                     “gravitational pull”, “force
+                                                                     of gravity”
+                                                                     reject “gravity”
+                upward force arrow labelled “drag” /                 allow “friction”
+                “air resistance”;                                    ignore “upthrust”
+                upward force larger than downward force by eye;
+
+         (ii)   any four from:                                       allow “drag” for air            4
+                                                                     resistance throughout
+                                                                     condone “gravity” for
+                                                                     weight throughout
+
+                 MP1. air resistance increases (greatly) when        allow “upwards force” for
+                      parachute is opened;                           air resistance
+
+                 MP2. idea that air resistance is greater than       allow upward force is
+                      weight;                                        bigger than downward
+                                                                     force
+
+                 MP3. (therefore) resultant force is upwards;        allow deceleration /
+                                                                     upwards acceleration
+                                                                     ignore “it slows down”
+
+                 MP4. idea that as speed decreases, air resistance
+                      decreases;
+
+                 MP5. resultant force (eventually) becomes zero;     allow forces are
+                                                                     balanced/equal
+                                                                     air resistance = weight
+
+                 MP6. constant speed achieved;                       allow idea that there is no
+                                                                     acceleration
+(b)                                                   accept answers in terms of       4
+                                                      GPE lost = KE gained,
+                                                      whatever candidate
+                                                      chooses for mass
+      attempted use of v2 = u2 + (2  a  s);         can be implied from
+                                                      calculation
+                                                      reject if contradicted by
+                                                      another irrelevant formula
+                                                      and no further working
+                                                      seen
+      correct substitution;
+      rearrangement of formula / evaluation of v2;    allow if 13.8 seen
+      evaluation of v;
+
+      e.g.
+      v2 = u2 + (2  a  s);
+      v2 = 0.452 + (2  3.4  2.0);
+      v = √(0.452 + (2  3.4  2.0)) OR v2 = 13.8
+      (v =) 3.7 (m/s)                                 allow 3.72, 3.715…
+
+
+
+(c)   any one from:                                   allow RA                         1
+       MP1. Mars has a smaller mass;                  allow Mars is less massive
+       MP2. Mars has a lower density;
+       MP3. Mars has a smaller (iron rich) core;
+
+
+
+
+                                                     Total for Question 8 = 12 marks
+ Question
+                                          Answer                                        Notes             Marks
+ number
+9 (a)            1 mark for each correct answer in the table;;;;;                                            5
+
+                     Part                       Function                         Suitable material
+
+                                 absorbs neutrons / regulates number
+                 control rod                                                  boron
+                                 of neutrons / controls rate of reaction
+
+                 moderator       slows neutrons / absorbs KE of neutrons graphite
+
+                                                                              concrete / lead / steel /
+                 shielding       prevents irradiation of workers
+                                                                              water
+                                                                              uranium(-235/238) /
+                 fuel Rod        idea that it provides material for fission
+                                                                              plutonium / U / Pu
+
+
+
+   (b)   (i)     same number of protons;                                      allow same atomic              2
+                                                                              number, same element
+                 different number of neutrons;                                allow different nucleon
+                                                                              number, different
+                                                                              mass number,
+                                                                              different atomic mass
+
+         (ii)    fission is the splitting of a nucleus;                       allow “breaking down”          2
+                                                                              for splitting
+                 fusion is the joining of two nuclei;                         allow “fusing”,
+                                                                              “combining” for joining
+
+         (iii)   star / fusion reactor / hydrogen bomb / red giant /          allow any named star           1
+                 supernova;                                                   or fusion reactor, i.e.
+                                                                              Sun, JET, ITER
+                                                                              reject protostar, white
+                                                                              dwarf
+
+         (iv)    any two from:                                                allow RA in terms of           2
+                                                                              high temperature and
+                                                                              high pressure
+                  MP1. nuclei move (too) slowly at low temperature;           allow nuclei not having
+                                                                              enough KE
+                                                                              allow atoms/particles
+                                                                              for nuclei
+                  MP2. nuclei interact/collide less often at low              allow atoms/particles
+                       pressure;                                              for nuclei
+                  MP3. nuclei repel each other;
+                  MP4. nuclei cannot get close enough / don’t have
+                       chance to undergo fusion;
+
+
+
+
+                                                                           Total for Question 9 = 12 marks
+  Question
+                                        Answer                                    Notes              Marks
+  number
+10 (a)            use of voltage = current  resistance;                 allow rearrangements          4
+                                                                         and standard symbols
+                  calculation of voltage across 240 ohm resistor         calculate total
+                  (2.88 V);                                              resistance of circuit
+                                                                         (767 Ω)
+                  idea that voltages of two resistors in series adds     evaluation of
+                  up to supply voltage;                                  resistance of R (527 Ω)
+                  evaluation of voltage across R;                        evaluation of voltage
+                                                                         across R (using V = IR)
+
+                  e.g.
+                  V=IR
+                  V240 = (0.012  240 =) 2.88 (V)                        allow 2.9 (V)
+                  VR + V240 = 9.2                                        allow 9.2 – 2.88 or
+                                                                         V + 2.88 = 9.2
+                  (VR =) 6.3 (V)                                         allow 6.32 (V)
+
+                                                                         if mA not converted to
+                                                                         A and 2880 seen then
+                                                                         award 2 marks max.
+    (b)   (i)     any three from:                                                                      3
+                  MP1. coil produces a magnetic field;                   allow coil becomes an
+                                                                         electromagnet
+                  MP2. (which) interacts with the magnetic field of
+                       the (permanent) magnet;
+                  MP3. producing a force acting on the coil;
+                  MP4. opposite forces on either side of coil;           allow one side is
+                                                                         pushed up and the
+                                                                         other is pushed down
+                  MP5. coil rotates / turns;                             allow coil spins, pointer
+                                                                         moves (to the left)
+
+          (ii)    vertical arrow UP (on wire CD);                                                      1
+
+          (iii)   any three from:                                                                      3
+                  MP1. more turns on the coil;                           allow “more coils”
+                  MP2. stronger (permanent) magnet;                      allow method to
+                                                                         increase field strength
+                                                                         e.g. moving magnets
+                                                                         closer together
+                  MP3. add an iron core;
+                  MP4. producing a larger force (for the same            allow producing the
+                       current);                                         same force for a
+                                                                         smaller current
+                  MP5. use of a longer pointer;
+                  MP6. use of a weaker return spring;
+                  MP7. producing a greater movement at the end           allow same movement
+                       of the pointer (for the same current);            for a smaller current
+                                                                       Total for Question 10 = 11 marks
+  Question
+                                      Answer                                   Notes             Marks
+  number
+11 (a)           conversion of cm to m;                               seen anywhere in             3
+                                                                      working
+                 substitution into given formula;
+                 evaluation;                                          -1 for POT error
+                                                                      494 000 gains 2 marks
+                 e.g.
+                 3.8cm = 0.038
+                 pressure difference = 0.038  1.3  104  10
+                 (pressure difference =) 4900 (Pa)                    allow 4940 (Pa)
+                                                                      allow
+                                                                      4800, 4840, 4846,
+                                                                      4841 (Pa) for use of
+                                                                      g=9.8/9.81
+
+
+
+    (b)   (i)    any three from:                                                                   3
+                 MP1. particles have more energy in their kinetic     allow particles have
+                       store / particles speed up;                    more KE
+                 MP2. {more frequent collisions / more collisions     allow particles collide
+                       per second} with the walls of the tube;        more often with walls
+                                                                      ignore collisions with
+                                                                      each other
+                 MP3. each collision with the wall is harder;         allow ‘greater
+                                                                      momentum change’
+                 MP4. increasing the force (on the walls of the
+                      container);
+
+          (ii)   conversion of temperatures to kelvin;                not converting to kelvin     4
+                                                                      giving 199 000 (Pa)
+                                                                      gains 2 marks max.
+                 substitution;
+                 rearrangement;
+                 evaluation;
+
+                 e.g.
+                 T1 = 289K, T2 = 305K
+                 9.95  104 / 289 = p2 = 305
+                 p2 = 9.95  104  305 / 289
+                 (p2 =) 1.1  105 (Pa)                                allow 1.05  105 (Pa),
+                                                                      105008.65… (Pa)
+
+
+
+
+                                                                    Total for Question 11 = 10 marks
+ Question
+                             Answer                                      Notes                  Marks
+  number
+12 (a)      substitution into GPE = mass  g  height;      allow substitution with no unit       3
+                                                            conversions
+                                                            allow g = 9.8, 9.81
+            at least one quantity correctly converted to
+            SI units;
+            correct evaluation;
+
+            e.g.
+            GPE = 0.580  10  0.92
+            mass = 0.580 (kg) OR height = 0.92 (m)
+            (GPE =) 5.3 (J)                                 allow 5.2, 5.34, 5.336, 5.23…
+
+
+
+   (b)      any four from:                                                                        4
+             MP1. mention of energy being transferred
+                  mechanically at any stage in the
+                  response;
+
+            MP2. (before it is dropped) dough initially     condone the ball initially having
+                 has energy in its gravitational store      GPE
+                 (and no energy in its kinetic store);
+
+            MP3. (just before it hits the floor) energy     condone energy transferred to
+                 is in the dough’s kinetic store (and       KE
+                 less energy in its gravitational store);
+
+            MP4. (as the dough falls / after the dough      condone energy transferred to
+                 has hit the floor) the thermal store       heat energy of the surroundings
+                 of the air / floor / surroundings          ignore references to sound
+                 has increased;                             energy
+
+            MP5. (after the dough has hit the floor)        condone energy transferred to
+                 the thermal/elastic store of the           elastic/heat energy of the dough
+                 dough has increased (and the
+                 kinetic store of the dough is zero);
+
+            MP6. energy has been transferred to the
+                 surroundings (mechanically and) by
+                 radiation;
+
+
+
+
+                                                                  Total for Question 12 = 7 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

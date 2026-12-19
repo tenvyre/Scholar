@@ -1,0 +1,401 @@
+Mark Scheme (Results)
+
+June 2014
+
+
+
+Pearson Edexcel International GCSE
+Physics (4PH0) Paper 2P
+
+Pearson Edexcel Level 1/Level 2
+Certificate
+Physics (KPH0) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning
+company. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers. For further
+information, please visit our website at www.edexcel.com.
+
+Our website subject pages hold useful resources, support material and live feeds
+from our subject advisors giving you access to a portal of information. If you
+have any subject specific questions about this specification that require the help
+of a subject specialist, you may find our Ask The Expert email service helpful.
+
+www.edexcel.com/contactus
+
+
+
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We believe
+in every kind of learning, for all kinds of people, wherever they are in the world.
+We’ve been involved in education for over 150 years, and by working across 70
+countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+January 2014
+Publications Code UG039706
+
+All the material in this publication is copyright
+© Pearson Education Ltd 2014
+General Marking Guidance
+
+
+
+• All candidates must receive the same treatment. Examiners must
+        mark the first candidate in exactly the same way as they mark
+        the last.
+• Mark schemes should be applied positively. Candidates must be
+      rewarded for what they have shown they can do rather than
+      penalised for omissions.
+• Examiners should mark according to the mark scheme not according
+      to their perception of where the grade boundaries may lie.
+• There is no ceiling on achievement. All marks on the mark scheme
+       should be used appropriately.
+• All the marks on the mark scheme are designed to be awarded.
+        Examiners should always award full marks if deserved, i.e. if
+        the answer matches the mark scheme. Examiners should also
+        be prepared to award zero marks if the candidate’s response is
+        not worthy of credit according to the mark scheme.
+• Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification
+    may be limited.
+• When examiners are in doubt regarding the application of the
+    mark scheme to a candidate’s response, the team leader must
+    be consulted.
+• Crossed out work should be marked UNLESS the candidate has
+     replaced it with an alternative response.
+ Question
+                                 Answer                                        Notes                    Marks
+ number
+1 (a)       Ice –                                         Ignore                                            4
+            Regular arrangement;                          • variation in particle size
+                                                          Allow ice sample that does not fill the box
+
+            Water –
+            Irregular arrangement;
+            No gaps big enough to add another particle;   Gaps to be smaller than printed particle
+                                                          (bottom left)
+                                                          Allow water with “surface” shown and space
+                                                          above
+
+            Steam –
+            Random and spaced (compared to water);        Ignore arrows / lines indicating movement
+(b)                                            Ignore ideas of                                      3
+                                               • collisions
+                                               • filling container
+                                               • bonds
+                                               • freedom
+                                               • flowing
+      Ice –                                    Accept
+      Vibrate (about fixed positions);         • oscillate
+                                               • shake
+                                               • jiggle
+
+      Water –                                  Accept for change of position
+      Change position/ move over each other;   • move slowly
+                                               • move around
+                                               Allow slide past each other
+
+      Steam –
+      EITHER
+      Random movement;                         Accept
+      OR                                       quickly for range of speeds
+      Range of speeds;
+
+
+
+                                                                       (Total for Question 1 = 7 marks)
+ Question
+                                  Answer                                            Notes                        Marks
+ number
+2 (a)       Any ONE simple effect, e.g.                        Ignore theoretical approaches e.g. use a             1
+            attract scraps of paper / deflect water stream /   charged “object”
+            deflect (gold leaf) electroscope/use a coulomb-    Allow any practical suggestion e.g. attracts
+            meter                                              hair/balloon
+
+  (b)       (charges) are transferred / lost;                  Allow move or jump                                   2
+
+            electrons;                                         Allow
+                                                               • “negative electrons”
+                                                               • e-
+                                                               reject for 1 mark “positive electrons”
+
+  (c)                                                          Points may be shown on a labelled diagram            3
+                                                               Methods that would not distinguish charge (e.g.
+                                                               picking up paper scraps, bending a water
+                                                               stream) can score ONLY MP1
+
+            MP1. Charge rods (of different plastics);          Allow rubbing with the cloth as charging by
+                                                               friction
+                                                               Accept alternative method e.g. induction
+            MP2. Method to allow to swing freely (suspend /
+            watch glasses);
+            MP3. Observation of attraction and repulsion;
+                                                               Allow method describing deflections of a
+                                                               charged gold leaf electroscope (GLE) for up to
+                                                               3 marks
+                                                               MP1 (GLE) Charge rods;
+                                                               MP2 (GLE) Use of (charged) GLE;
+                                                               MP3 (GLE) Looking for rise and fall of leaves;
+
+                                                                                       (Total for Question 2 = 6 marks)
+ Question
+                                     Answer                              Notes                       Marks
+  number
+3 (a)          Vector quantities –                   Four correct ticks = 2 marks                       2
+               Force, velocity                       minus 1 each mistake /omission
+                                                     two ticks in a row is a mistake
+               Scalar quantities –
+               Distance, speed                             Quantity     Vector    Scalar
+                                                          distance                     
+                                                          force            
+                                                          momentum        ()
+                                                          speed                        
+                                                          velocity         
+
+
+  (b)   (i)    Momentum = mass x velocity;           Allow equivalent rearrangement or symbols          1
+                                                     p= m x v
+
+        (ii)   Substitution into correct equation;                                                      2
+               Calculation;
+               e.g.
+               1500 x 20
+               30 000 (kg m/s)                       Allow 3 x 104
+                                                     Full marks for correct answer without working
+                                                     (bald answer)
+ Question
+                                    Answer                                         Notes                        Marks
+ number
+3 (c)   (i)                                                   No mark for the equation as it is given on page      2
+               Substitution into correct equation;            2
+               Calculation;
+               e.g. 22500
+                      0.14
+               160 000 (N)                                    Accept 2 or more sf, e.g. 161 000, 160 714
+                                                              Full marks for bald correct answer
+
+
+
+        (ii)                                                  Do not credit the equation as it is given on         3
+               Any three of -                                 page 2
+               MP1. Longer time (of impact);                  Allow slows down more gradually
+               MP2. Same momentum change (with or without
+               a seatbelt);
+               MP3. Reduces force;
+               MP4. Passenger stays on seat / is not thrown
+               from vehicle/eq;
+
+
+
+                                                                                    (Total for Question 3 = 10 marks)
+ Question
+                                     Answer                                              Notes                        Marks
+ number
+4 (a)         (All) the alpha particles would go (straight)        Reject idea that not all alpha particles will go       1
+              through (the foil);                                  through so do not accept e.g. some, most,
+                                                                   nearly all
+
+  (b)   (i)   Idea that result(s) does not fit/match/concur with   Ignore                                                 1
+              the pattern/trend;                                   • ‘unexpected’ or ‘different’ unless correctly
+                                                                       qualified
+                                                                   • references to alpha particle scattering
+                                                                   Allow idea related to a graph, e.g. results far
+                                                                   away from the line of best fit
+                                                                   Accept outlier
+
+        (ii) Either                                                Accept                                                 1
+             (check and) repeat the measurement/experiment ;       idea of discarding/excluding from average or
+             OR                                                    graph
+             Work out why the anomalous result(s) occurred;
+                                                                   formulate a new theory
+
+  (c)         (there is a large) repulsion;                        Ignore deflection as it is the stem on page 8          2
+              OR
+              like charges repel;
+
+              Idea that charge is concentrated (at the centre of   Allow idea of a region of high charge density
+              the atom);
+(d)   Any TWO reasonable ideas e.g.                 Allow to give (practical) demonstrations;               2
+
+      to make (new) discoveries;
+      to check/validate (existing) theories;
+      to disprove (existing) hypotheses/theories;
+      to confirm (other scientists’) findings;
+      to test (new) hypotheses;                         accept similar appropriate ideas
+      to develop (better) understanding;
+      to improve (students) skills;
+      to gather (new) evidence;
+                                                    Allow prove for validate
+
+
+                                                                               (Total for Question 4 = 7 marks)
+ Question
+                                  Answer                                             Notes       Marks
+ number
+5 (a) (i)     A - amplitude;                                                                        1
+
+        (ii) B - frequency;                                                                         1
+
+  (b)   (i)   Any of -                                         Allow                                1
+              e.g.                                             • slinky if described correctly
+              Light, (any named) electromagnetic wave, water   • wave on a string
+              waves, S(econdary) seismic waves;
+                                                               Ignore ‘heat waves’
+(ii) Longitudinal -                                         Ignore left to right, up and down, to and fro,         2
+     Idea that vibration is parallel to energy transfer;    side to side
+     e.g.                                                   Accept
+     vibration is in the same direction that the wave       • oscillation for vibration
+     travels                                                • information transfer for energy transfer
+     they (vibrations) are in the same direction that the   • clear labelled diagrams, e.g.
+     wave moves
+
+
+
+
+                                                            Condone for longitudinal
+                                                            ‘particles oscillate in the same direction that
+                                                            the wave goes’
+    Transverse –
+    Idea that vibration is perpendicular to energy
+    transfer;
+    e.g.
+    vibration is at 90º to the direction that the wave
+    travels
+    they (vibration) are at right angles to the direction
+    the wave moves
+
+
+                                                                                      (Total for Question 5 = 5 marks)
+ Question
+                                     Answer                                             Notes                           Marks
+ number
+6 a    (i)     0.28                                               (both for 1 mark)                                        1
+               0.37
+
+       (ii)    suitable scales;                                   Must use > half width and half height of grid         Max 5
+               axes labelled;                                     no units on axis labels
+                                                                  ignore orientation of graph
+               plotting of second and fifth points ;;             to nearest ½ square, up to two marks available
+                                                                  for this
+               line of best fit;                                  line – allow ecf from candidate’s third and
+                                                                  fourth points
+
+
+
+
+                                                                  If incorrect graph plotted (i◦ against r◦) the only
+                                                                  scales and line mark can be awarded
+                                                                  (NB in this case can only get first MP in (a)(iii))
+
+       (iii)   Attempt at gradient of line, seen on graph or in   e.g. triangle or equivalent drawn on graph,               2
+               working;                                           rise/run
+
+               Value in range 1.48 to 1.54;                       bald correct answer is 1 mark only
+b   Any two of -                                                                                           2
+    MP1. Idea that value relates to all the data
+    collected;
+    MP2. Idea that method allows for anomalies;       Method checks reliability, anomalies can be
+                                                      seen
+    MP3. Idea that effects of uncertainty/error can   graph is an averaging technique
+    be reduced or accounted for;
+                                                      Ignore comments about accuracy
+
+
+                                                                             (Total for Question 6 = 10 marks)
+Question
+Number                               Answer                                         Notes                         Marks
+
+7   (a)   (i)   input power = output power;                     A dimensionally correct power equation is             1
+                                                                required.
+                OR                                              Accept -
+                                                                Power in = Power out
+                IpVp = IsVs;                                    I 1 V1 = I 2 V2
+
+                OR
+
+                IinVin = IoutVout;
+
+          (ii) Substitution in correctly rearranged equation;
+               Calculation;
+               e.g.
+               Is = (2 x 230)                                   Full marks for bald correct answer                    2
+                      110
+               4 (A)                                            Accept more s.f. e.g. 4.2, 4.18, 4.1818
+
+    (b)   (i)   (VP/VS) = (NP/NS);                              Allow                                                 1
+                                                                • equation in words with turns ratio shown as
+                                                                    a fraction
+                                                                • standard abbreviations :- s, p, in, out, 1,
+                                                                    2
+                                                                • N, n or T for number of turns
+                                                                • “number of coils” for number of turns
+
+                                                                Rearrangements also to include turns ratio as a
+                                                                fraction
+                                                                (VS/VP) = (NS/NP)   [equation inverted]
+                                                                VS= (VP) (NS/NP)     [VS as subject]
+                                                                VP= (VS) (NP/NS)     [VP as subject]
+          (ii) Substitution into correctly rearranged equation;                                                         2
+               Calculation;
+               e.g. NS = (110 x 1200)
+                             230
+               570                                                Accept
+                                                                  • 2 or more s.f. e.g. 574, 573.9
+                                                                  • Answers which round to 570
+7   (c)       Any 5 from                                          allow flux for magnetic field                         5
+
+              MP1. it steps up or steps down the voltage;         Allow increases or decreases voltage
+
+              MP2. current in (primary) coil produces magnetic
+                field;
+
+              MP3. the current is changing /has frequency of 50
+                Hz;
+
+              MP4. causing a (changing) magnetic field in the     Allow concentrates for strengthens
+                core;
+                                                                  Allow flux changes in secondary coil
+              MP5. the core strengthens the magnetic field;
+                                                                  Allow induces a current/eq
+              MP6. field lines interact with (secondary) coil;
+
+              MP7. which induces a voltage in the secondary
+                coils;
+
+              MP8. transformer won’t work with (steady) d.c.
+
+
+                                                                                         (Total for Question 7 = 11 marks)
+ Question
+                                    Answer                                              Notes                        Marks
+  number
+8           Any FOUR suitable points where ever seen                Allow arguments for or against                        4
+
+            Location, e.g.
+            MP1. Latitude / Sun angle;                              e.g. build solar on the equator
+            MP2. suitability of site – e.g. enough area for solar   e.g. no shadow from hills/trees
+            array;
+            MP3. geological factor – e.g. accessible source of      e.g. volcanic activity
+            heat / hot water;
+            MP4. proximity of population/cities;
+
+            Climate, e.g.
+            MP5. Effect of seasons;                                 e.g. rainy season
+            MP6. hours of sunlight;                                 e.g. short winter days, sunny all year
+                                                                    round
+            MP7. intensity of sunlight;                             e.g. strong sun, cloudy
+            MP8. geothermal power station unaffected by
+            climate;
+
+
+
+                                                                                             (Total for Question 8 = 4 marks)
+

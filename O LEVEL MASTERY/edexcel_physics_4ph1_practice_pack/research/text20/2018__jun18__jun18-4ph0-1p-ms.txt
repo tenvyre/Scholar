@@ -1,0 +1,683 @@
+Mark Scheme (Results)
+
+
+Summer 2018
+
+
+Pearson Edexcel International GCSE
+In Physics (4PH0) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest
+awarding body. We provide a wide range of qualifications including
+academic, vocational, occupational and specific programmes for employers.
+For further information visit our qualifications websites at www.edexcel.com
+or www.btec.co.uk. Alternatively, you can get in touch with us using the
+details on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been
+involved in education for over 150 years, and by working across 70 countries, in
+100 languages, we have built an international reputation for our commitment to
+high standards and raising achievement through innovation in education. Find out
+more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2018
+Publications Code 4PH0_1P_1806_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2018
+General Marking Guidance
+
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than
+    penalised for omissions.
+   Examiners should mark according to the mark scheme not according
+    to their perception of where the grade boundaries may lie.
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may
+    be limited.
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be
+    consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+Question
+                                Answer                       Notes        Marks
+ number
+1 (a)      one mark for each correct label;;;                                3
+                                                        allow
+                                                        ‘Sun’ for star
+                                                        named planet /
+                                                        ‘Earth’ for
+                                                        planet
+
+
+
+
+  (b)      arrow direction from moon towards Earth;     judge by eye         1
+                                                        ignore starting
+                                                        position of
+                                                        arrow
+
+
+  (c)      galaxy / universe;                           accept known         1
+                                                        galaxies e.g.
+                                                        milky way,
+                                                        andromeda
+
+
+
+                                                Total for question 1 = 5 marks
+Question
+                          Answer                            Notes              Marks
+ number
+2 a         1 mark for each word                 this order only                 4
+
+            gravitational;
+            kinetic;
+            kinetic;
+            elastic/thermal;
+
+  b   (i)   any three from:                                                      3
+             MP1. measure an initial length;     e.g.
+                                                  original length of spring
+                                                  distance from bottom of
+                                                   spring to bench
+             MP2. measure an extended length;
+
+             MP3. extension is the difference
+                  between extended length and
+                  initial length;
+
+             MP4. use of a ruler;                allow use of a caliper
+
+             MP5. detail to improve quality of   e.g.
+                  measurements taken;             take measurements from
+                                                   the same points on the
+                                                   spring each time
+                                                  described use of a
+                                                   fiducial marker
+                                                  placing ruler with 0 at
+                                                   bottom of spring
+
+
+  b   (ii) straight line of positive gradient    reject curve at end of line     2
+           throughout;                           unless straight section
+                                                 clearly identified as
+                                                 Hooke’s Law region
+            line passes through origin;
+
+
+                                                  Total for question 2 = 9 marks
+ Question
+                              Answer                            Notes           Marks
+ number
+3 (a) (i)    power = current  voltage;                   allow standard          1
+                                                          symbols and
+                                                          rearrangements
+                                                          e.g. P = I x V
+                                                          reject C / A for
+                                                          current, W for
+                                                          power
+
+      (ii)   substitution OR rearrangement;               must be seen            2
+             evaluation to at least 2 s.f.;               bald answer with
+                                                          no supporting
+                                                          working only gets 1
+                                                          mark
+
+             e.g.
+             1800 = I  230 OR (I =) 1800 / 230
+             (I =) 7.826… (A)
+
+      (iii) D – 13 A; this is the only value above the                            1
+            quoted current
+
+             A….. this is a common fuse value but
+             lower than the current of 8A hence it will
+             not work
+             B….. this is a common fuse value but
+             lower than the current of 8A hence it will
+             not work
+             C…. this is not a common fuse value and
+             is lower than the current of 8A hence it
+             will not work
+Question
+                              Answer                          Notes             Marks
+number
+ (b) (i)                                              allow marks if shown        2
+                                                      in labelled diagrams
+                                                      e.g.
+
+
+
+
+            idea that alternating current is             allow ‘current
+            (continuously) changing direction;            travels backwards
+                                                          and forwards’ /
+                                                          ‘current is
+                                                          positive and
+                                                          negative’
+                                                         condone different
+                                                          directions
+            idea that direct current only in one
+            direction / does not change direction;
+
+     (ii)   battery / cell;                           allow dynamo /              1
+                                                      suitable named cell
+                                                      e.g. solar panel,
+                                                      power bank
+
+
+
+                                                     Total for question 3 = 7 marks
+Question
+                            Answer                         Notes             Marks
+ number
+4          any four from:                          allow marks if clear        5
+                                                   from labelled diagram
+           MP1. measure / find mass;
+           MP2. using a balance;                   allow weighing scale
+           MP3. measure / find volume;
+           MP4. using a displacement method        allow any correct
+              (to find volume);                    formula for volume
+           MP5. a suitable experimental            e.g.
+              precaution;                           object tied to thread
+                                                    awareness of
+                                                      meniscus
+                                                    measure at eye
+                                                      level
+                                                    repeat readings
+                                                    take average
+                                                    zero balance
+                                                    balance on
+                                                      horizontal surface
+                                                    avoid splashing
+                                                      water
+                                                    measure mass
+                                                      before volume
+           AND
+
+           MP6. (formula to use density =) mass    must be this
+               / volume;                           rearrangement
+                                                   allow symbols
+
+
+
+                                                  Total for question 4 = 5 marks
+ Question
+                           Answer                            Notes              Marks
+ number
+5 (a) (i)    use the half cm scale / mm scale;     ignore ‘more decimal           1
+                                                   places’ etc.
+                                                   ignore all responses about
+                                                   quality
+
+      (ii)   any three from:                       ignore repeating               3
+                                                   /averaging
+             MP1. named method of reducing         e.g.
+                  parallax error;                    move ruler closer to
+                                                      wire
+                                                     place wire on ruler
+                                                     use of set squares
+             MP2. straighten wire;
+             MP3. start measurement from integer   accept zero
+                  on the ruler;
+             MP4. make sure ruler is parallel to
+                  wire;
+Question
+                              Answer                              Notes              Marks
+number
+  (b)   (i)     reference to temperature of the wire   e.g. wire getting hot /           2
+                changing;                              melting
+                                                       ignore references to
+                                                       control variables
+                (preventing) a change in resistance;   reject incorrect physics
+
+        (ii)    any two from:                          if no other MP seen, then         2
+                MP1. extend the range of lengths;      award 1 mark for
+                MP2. fill in gap in results;           unqualified ‘more lengths’
+                MP3. take repeats and average;         allow repeat to check for
+                                                       anomalies
+                MP4. take results at smaller
+                     intervals;
+
+        (iii)   scale on both axes;                    linear scale using at least       4
+                                                       50% of the squares
+                label on both axes with units;         ignore orientation
+                plotting;;                             tolerance is +/- 0.5 square
+                                                       -1 for each error
+
+
+
+
+        (iv)    suitable straight line of best fit     line does not need to             1
+                passing no more than 1 square from     extend beyond plotted
+                any point;                             points
+
+        (v)     simple pattern statement;                                                2
+                e.g. as length increases resistance    ignore positive correlation
+                increases
+                additional detail;
+                e.g. linear relationship               (directly) proportional
+                                                       scores both marks
+
+                                                       Total for question 5 = 15 marks
+Question
+                            Answer                             Notes        Marks
+ number
+6 a        C – radio; this has the longest wavelength                         1
+
+           A—this has the shortest wavelength
+           B—this has a shorter wavelength than radio
+           D—this has a shorter wavelength than radio
+
+  b        any two from:                                                      2
+           MP1. (same) speed;                           allow 3 ×10 8 m/s
+           MP2. (all) transverse (waves);
+           MP3. (can all) travel through vacuum;
+           MP4. (all) transfer energy;
+                             Answer                                   Notes             Marks
+c   for three named parts of the spectrum                                                 6
+    1 use and 1 harmful effect max.
+    gamma use;
+         radiotherapy                                        allow treating cancer
+         sterilising medical equipment / food
+         (radioactive) tracers
+    gamma harmful effect;
+         causes cancer / cell mutation                       damage is not
+                                                              sufficient
+                                                              kills cells
+
+    x-ray use;
+        observing internal structure of the body/eq
+    x-ray harmful effect;
+        causes cancer / cell mutation                        damage is not
+                                                              sufficient
+
+    ultraviolet use;
+        fluorescent lamps                                    allow tanning,
+                                                              security
+         treating skin disorders
+         killing bacteria
+    ultraviolet harmful effect;
+        damage to skin (cells)                               allow sunburn, skin
+                                                              cancer
+          blindness                                          allow cataracts
+
+    visible use;
+        optical fibres
+        photography
+    visible harmful effect;
+        eye damage (at high intensity)
+
+    infrared use;
+        short range communication e.g. remote controls
+        heaters
+        night vision equipment
+    infrared harmful effect;
+        burns skin/tissue                                    ignore sunburn
+                                                              ignore ‘damage’
+
+    microwave use;
+       cooking
+       satellite communications
+    microwave harmful effect;
+       internal heating of body tissue                       allow internal burns
+
+    radio use;
+        communications;
+
+                                                       Total for question 6 = 9 marks
+Question
+                                Answer                             Notes           Marks
+ number
+7 a   (i)      acceleration = change in velocity / time     allow standard           1
+               (taken);                                     symbols and
+                                                            rearrangements
+                                                            e.g. a = (v-u)/t
+
+       (ii)    substitution;                                                         3
+               evaluation;
+               unit;
+
+               e.g.
+               (acceleration =) 6.1 (-0) / 0.62
+               (acceleration =) 9.8                         allow 10, 9.8387…
+               m/s2
+
+       (iii)   gradient;                                    allow slope              1
+
+       (iv) height = area under the line;                   seen explicitly or       3
+                                                            implied by working
+               use of ½ x base x height;
+               evaluation;                                  allow alternative
+                                                            methods leading to
+                                                            correct answer for
+                                                            3 marks
+
+               e.g.
+               height = area under the line;
+               (height =) 0.5 x 6.1 x 0.62
+               (height =) 1.9 (m)                           allow range of
+                                                            1.88-1.92
+
+   b           any five from:                                                        5
+               MP1. weight / downward force (acts on        allow ‘gravity pulls
+                  the ball);                                it down’
+               MP2. so it accelerates;                      the velocity/speed
+                                                            increases
+               MP3. there is drag (acting upwards);         air resistance / air
+                                                            friction
+               MP4. drag increases with velocity/speed;
+               MP5. idea that eventually drag = weight;     allow ‘forces are
+                                                            equal/balanced’
+               MP6. (hence) resultant force is zero;
+               MP7. ball falls at a constant
+                    velocity/speed                          allow ‘reaches
+                  OR ball has zero acceleration;            terminal velocity’
+
+
+                                                       Total for question 7 = 13 marks
+Question
+                              Answer                             Notes             Marks
+ number
+8 a (i)      correctly drawn thermistor symbol;                                        1
+             e.g.
+                                                          line through the
+                                                          symbol must be
+                                                          diagonal and ‘ice
+                                                          hockey stick’ shaped
+                                                          but can be in any
+                                                          orientation
+
+       (ii) correct symbol for a voltmeter connected                                   2
+            in parallel with any component;
+            component is the lamp;                        DOP
+
+
+  b    (i)   voltage = current  resistance;              allow rearrangements         1
+                                                          and standard symbols
+                                                          e.g. V = I  R
+
+       (ii) dimensionally correct substitution;                                        3
+            rearrangement;
+            evaluation;                                   -1 for POT error (not
+                                                          converting mA to A)
+             e.g.
+             5.6 = 0.79  R
+             (R =) 5.6/0.79
+             (R =) 7.1 (Ω)                                allow 7 (Ω), 7.09 (Ω),
+                                                          7.089 (Ω),
+                                                          7.0886…(Ω)
+
+                                                          7.08 (Ω) gets 2
+                                                          marks only
+
+   c         brightness increases;                                                     3
+             and any two from:
+                  (because) thermistor resistance
+                   decreases;
+                  (therefore) current increases;         ignore references to
+                                                          power
+                   (therefore) voltage of lamp
+                    increases;
+
+
+  d          (current) decreases / eq;                    condone idea of              1
+                                                          current halving
+
+
+
+                                                     Total for question 8 = 11 marks
+Question
+                             Answer                             Notes            Marks
+ number
+9 a         D; this is the only correct pattern, arrows                            1
+            in correct direction with repulsion shown
+            A—this is the pattern for N to S
+            B—this is the pattern for S to N
+            C—this is the pattern for S to S
+
+  b   (i)   straight AND parallel lines drawn;            ignore lines drawn       3
+                                                          outside region
+                                                          enclosed by
+                                                          magnets and
+                                                          existing field lines
+            lines are evenly spaced;                      allow if
+                                                          communicated in
+                                                          writing if not clear
+                                                          from drawing
+            arrows are pointing downward;                 arrows do not need
+                                                          to be on all lines
+                                                          but conflicting
+                                                          arrows negates the
+                                                          mark
+
+      (ii) lines should be closer together / OWTTE;       ignore any               1
+                                                          described changes
+                                                          to the apparatus
+                                                          e.g. moving
+                                                          magnets closer
+                                                          together
+
+                                                          ignore unqualified
+                                                          ‘draw more lines’
+
+
+
+                                                      Total for question 9 = 5 marks
+ Question
+                                 Answer                               Notes               Marks
+  number
+10 (a) (i)      A – 95; this is the number of protons                                       1
+                B—this is the number of neutrons
+                C—this is the atomic mass
+                D—this is the sum of atomic mass and the
+                no of neutrons
+
+         (ii)   B – 146; this is the number of neutrons                                     1
+                A—this is the number of protons
+                C—this is the atomic mass
+                D—this is the sum of atomic mass and the
+                no of neutrons
+
+         (iii) A – 95; there are as many electrons as                                       1
+               protons
+               B—this is the number of neutrons
+               C—this is the atomic mass
+               D—this is the sum of atomic mass and the
+               no of neutrons
+
+   (b)          1 mark for each correct;;;                                                  3
+
+
+
+
+   (c)          number of neutrons does not change / eq;                                    2
+                number of protons does not change / eq;
+                                                           award both marks for
+                                                           ‘nothing changes’ / ‘it
+                                                           stays the same’
+
+   (d)          MP1. smoke absorbs alpha (particles);      allow alpha cannot              2
+                                                           penetrate smoke
+                MP2. {less/no} alpha particles reach the   allow not as many alpha
+                    detector;                              particles are detected
+                                                           ignore ‘count rate falls’ as
+                                                           this is in the stem
+Question
+                                Answer                                  Notes             Marks
+number
+  (e) (i)    time (taken);                                   allow                          2
+                                                             how long it takes
+                                                             reject ‘half the time’
+             and EITHER of:
+              for (radio)activity to halve;                 allow count rate for
+                                                             activity
+                for half the (radioactive) nuclei / atoms   ignore
+                 / isotope to decay;                          element
+                                                              substance
+                                                             reject:
+                                                               particles
+                                                               molecules
+                                                               ‘break down’
+                                                               ‘reactivity’
+                                                               a nucleus / an atom
+                                                               halve in mass
+                                                               to completely/fully
+                                                                decay
+
+
+      (ii)   any three from:                                                                3
+              MP1. beta would penetrate casing;              allow idea that beta could
+                                                             be hazardous to health
+             MP2. beta would not be absorbed by              allow
+                 smoke;                                      beta can penetrate smoke
+             MP3. {source/smoke alarm} would need            allow
+                 replacing frequently;                       the source would not last
+                                                             long
+             MP4. idea that alarm would trigger due to
+                 naturally decreasing count rate;
+
+
+                                                       Total for question 10 = 15 marks
+  Question
+                               Answer                                Notes                  Marks
+   number
+11               PLEASE NOTE THE DIAGRAM IS THE
+                 SECOND MP
+   (a)   (i)     total internal reflection;            allow TIR                              1
+
+         (ii)    line drawn perpendicular to surface   judge by eye                           1
+                 where ray meets it;                   line can be either solid or dashed
+                                                       this diagram shows out of
+                                                       tolerance
+
+
+
+
+         (iii)   70 (°);                               allow range of 67-73 (°)               1
+
+         (iv)    same angle as given in (a)(iii);                                             1
+
+
+   (b)   (i)     line drawn passing through the        arrow not required,                    2
+                 surface;                              normal not required
+                 line bends away from the normal
+                 above the surface;
+
+         (ii)    refraction;                                                                  1
+Question
+                        Answer                      Notes                                Marks
+ number
+(c)  (i) sin(c) = 1 / n                             allow rearrangements                    1
+
+     (ii)   substitution into correct equation;                                             3
+            rearrangement and evaluation;
+            final correct answer given to 3 s.f.;   mark independently
+
+            e.g.
+            (sin(c) =)   1                          allow 0.75187… if correct equation
+                      1.33                          seen anywhere
+            c = 48.753…
+            c = 48.8 (°)
+
+    (iii)   MP1. relationship between angle of                                              2
+              incidence and critical angle
+              stated consistently with answer
+              to (c)(ii);
+                  e.g. i > c
+            MP2. conclusion consistent with
+                 value of c found in (c)(ii);
+                  e.g. (if (c)(ii) < 52° then)      (if (c)(ii) > 52° then) refraction
+                  reflection
+
+
+
+                                                         Total for question 11 = 13 marks
+ Question
+                                Answer                           Notes          Marks
+ number
+12 a          oil / (natural) gas / petrol / diesel /      allow methane for      1
+              uranium / plutonium;                         natural gas
+                                                           ignore as
+                                                           insufficiently
+                                                           specific:
+                                                           fossil fuel(s)
+                                                           nuclear
+
+    b         any three from:                                                     3
+              MP1. increase in {(average) speed /          allow alternatives
+                   kinetic energy} of particles (due to    for particles e.g.
+                   higher temp);                           molecules
+              MP2. particles collide with wall more
+                   often;
+              MP3. particles collide with wall with more   allow ‘hit harder’
+                   force;                                  allow greater
+                                                           change of
+                                                           momentum
+              MP4. pressure is force on an area;           award only if MP2
+                                                           or MP3 seen
+                                                           allow symbol
+                                                           equation
+                                                           p=F/A
+
+    c   (i)   pressure = force / area;                     allow standard         1
+                                                           symbols and
+                                                           rearrangements
+                                                           e.g. p = F / A
+        (ii) substitution;                                                        3
+             rearrangement;
+             evaluation;                                   -1 for POT error
+                                                           (e.g. incorrect
+                                                           conversion of MPa
+                                                           to Pa)
+              e.g.
+              1.45 x 106 = force / 0.0243
+              (force =) 1.45  106  0.0243
+              (force =) 3.52  104 (N)                     allow 35 235 (N)
+                                                           0.035235 scores 2
+                                                           marks
+Question
+                           Answer                              Notes               Marks
+number
+  d   (i) thermal / sound;                           condone heat                      1
+
+      (ii)   efficiency equation seen or implied;    allow if seen anywhere            4
+             measurement of useful energy output;    allow if seen on diagram
+             measurement of total energy input;      allow if seen on diagram
+             evaluation;
+
+             e.g.
+             efficiency = useful energy output
+                           total energy input
+             useful energy = 9 (mm) or 0.9 (cm)      allow 8-10 (mm)
+             input energy = 62 (mm) or 6.2 (cm)      allow 61-63 (mm)
+             efficiency = 0.15                       allow 0.14 – 0.15
+                                                     allow if given as %
+                                                     e.g. 14% - 15%
+
+
+                                                    Total for question 12 = 13 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

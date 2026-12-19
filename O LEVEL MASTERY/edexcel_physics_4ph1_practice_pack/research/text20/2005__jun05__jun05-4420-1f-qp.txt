@@ -1,0 +1,915 @@
+                                                              Surname                                       Initial(s)
+Centre
+No.
+
+                                                              Signature
+Candidate No.
+
+                                        Paper Reference(s)
+
+
+                                        4420/1F                                                                          Examiner’s use only
+
+
+
+                                        London Examinations IGCSE                                                    Team Leader’s use only
+
+
+                                        Physics
+                                        Paper 1F                                                                              Question
+                                                                                                                              Number
+                                                                                                                                         Leave
+                                                                                                                                         Blank
+
+                                        Foundation Tier                                                                          1
+
+                                        Wednesday 4 May 2005 – Morning                                                           2
+                                                                                                                                 3
+                                        Time: 1 hour 30 minutes
+                                                                                                                                 4
+                                        Materials required for examination   Items included with question papers                 5
+                                        Nil                                  Nil
+                                                                                                                                 6
+                                                                                                                                 7
+                                                                                                                                 8
+
+
+                                                                                                                                 9
+Instructions to Candidates
+In the boxes above, write your centre number, candidate number, your surname, initial(s) and                                    10
+signature.
+The paper reference is shown at the top of this page. Check that you have the correct question paper.                           11
+Answer ALL the questions in the spaces provided in this question paper.
+Show all the steps in any calculations and state the units.                                                                     12
+Calculators may be used.
+                                                                                                                                13
+Information for Candidates                                                                                                      14
+The total mark for this paper is 100. The marks for parts of questions are shown in round brackets:
+e.g. (2).                                                                                                                       15
+Useful formulae are given on page 2.
+This paper has 16 questions. There are no blank pages.                                                                          16
+
+Advice to Candidates
+Write your answers neatly and in good English.
+
+
+
+
+                                                                                                                               Total
+This publication may be reproduced only in accordance with
+Edexcel Limited copyright policy.
+©2005 Edexcel Limited.                                                                                                       Turn over
+  Printer’s Log. No.
+
+  N21160A
+W850/U4420/57570 5/4/4/3/3/700
+                                                             *N21160A0120*
+                                         FORMULAE
+
+    You may find the following formulae useful.
+
+                   work done                                                    W
+         power =                                                         P=
+                   time taken                                                   t
+
+                   energy transferred                                           W
+         power =                                                         P=
+                       time taken                                               t
+
+                            1                                                   1
+         frequency =                                                      f =
+                       time period                                              T
+
+
+
+         Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+
+
+
+                                *N21160A0220*
+2
+                                                                                                                                                       Leave
+                                                                                                                                                       blank
+1.   (a) Circle the names of two materials which are attracted to magnets.
+
+          aluminium                   brass              copper                iron             steel            tungsten
+                                                                                                                                           (2)
+
+     (b) The diagram shows a pattern of lines around a magnet.
+
+
+
+
+         Name:
+
+         (i) this shape of magnet ..............................................................................................
+                                                                                                                           (1)
+
+         (ii) the points marked • ..............................................................................................
+                                                                                                                           (1)
+
+         (iii) the lines ..................................................................................................................
+                                                                                                                                      (1)
+
+     (c) Two magnets, like the magnet shown above, were used to get the pattern of lines
+         shown below.
+
+
+
+
+         Describe what you would do with the two magnets so that you got this pattern.
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                           (2)        Q1
+
+                                                                                                                     (Total 7 marks)
+
+
+
+
+                                      *N21160A0320*
+                                                                                                                                                       3
+
+                                                                                                                                                   Turn over
+                                                                                                                                                        Leave
+                                                                                                                                                        blank
+    2.   A girl rubbed two strips of polythene with a dry cloth. When she held the tops of the strips
+         together, the bottom ends moved apart.
+
+
+
+
+         (a) Why did the bottom ends of the strips move apart?
+
+              .......................................................................................................................................
+
+              .......................................................................................................................................
+
+              .......................................................................................................................................
+                                                                                                                                                (2)
+
+         (b) Complete the sentences.
+
+             Each strip is given a negative charge. The cloth is left with a ..............................
+
+             charge. This is because particles called .............................. have been transferred
+
+             from the .............................. to the ...............................
+                                                                                                                                                (3)
+
+         (c) The girl tried the experiment using two strips of aluminium. The bottom ends of the
+             strips did not move.
+
+             Complete the sentences.
+
+             (i) Materials such as aluminium, which electricity will pass through easily, are
+
+                    called .........................................................................
+                                                                                                                                                (1)
+
+             (ii) Materials such as polythene, which electricity will not pass through easily, are
+
+                    called .........................................................................
+                                                                                                                                                (1)     Q2
+
+                                                                                                                          (Total 7 marks)
+
+
+
+
+                                           *N21160A0420*
+4
+                                                                                                                                                       Leave
+                                                                                                                                                       blank
+3.   (a) Complete the sentence.
+
+         Waves can transfer energy and allow the transfer of ................................................
+
+         without transferring .................................................
+                                                                                                                                           (2)
+     (b) The diagram shows five distances, A, B, C, D and E, on a wave.
+
+
+     A
+              B                                         C                                       D                       E
+
+
+         Complete the sentence.
+
+         Distance A shows the ........................................ of the wave and distance ........
+         shows the wavelength.
+                                                                                                                                           (2)
+     (c) What is meant by the frequency of a wave?
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                           (1)
+     (d) What is special about sounds in the frequency range 20 Hz to 20 000 Hz?
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                           (1)
+     (e) The diagram shows a long spring which is fixed at one end. The spring is moved
+         backwards and forwards at the other end. A wave goes through the spring.
+
+
+
+
+                                                                                                                                     fixed
+                                                                                                                                     end
+         (i) What type of wave is this?
+
+                ................................................................................................................................
+                                                                                                                                           (1)
+         (ii) Give another example of a wave of this type.
+
+                ................................................................................................................................
+                                                                                                                                           (1)        Q3
+
+                                                                                                                     (Total 8 marks)
+
+
+                                      *N21160A0520*
+                                                                                                                                                       5
+
+                                                                                                                                                   Turn over
+                                                                                                                                                       Leave
+                                                                                                                                                       blank
+    4.   A worker cuts through a steel girder. His cutting torch heats some of the girder until it
+         melts.
+
+
+
+
+         (a) The table describes the movement and position of the particles in a solid and in a
+             liquid.
+
+             Choose words from the box to complete the table. You may use the same words more
+             than once.
+
+                close to             far from              random               regular              rotate            vibrate
+
+
+
+                                              Particles in a solid                            Particles in a liquid
+
+                                                                                         Their motion is
+               Movement                 They ..................................
+                                        about a fixed position.                          ...........................................
+
+
+               Position                 They are ............................            They are ............................
+                                        each other.                                      each other.
+
+                                                                                                                                               (4)
+
+         (b) Complete the sentence.
+
+             A substance can change state from a liquid to a gas by boiling or by
+
+             .................................................
+                                                                                                                                               (1)
+
+         (c) Name the process which is the opposite of melting.
+
+             .......................................................................................................................................
+                                                                                                                                               (1)     Q4
+
+                                                                                                                         (Total 6 marks)
+
+
+
+
+                                           *N21160A0620*
+6
+                                                                                                                                                        Leave
+                                                                                                                                                        blank
+5.   A girl walked a short distance to the market. The distance–time graph represents her walk.
+
+          Distance
+                                                                                                             D
+
+
+                                       B                                       C
+
+
+                      A
+                                                                                                       Time
+
+     (a) Choose phrases from the box to complete the sentences.
+
+              standing still                                              walking at a constant speed
+              walking with decreasing speed                               walking with increasing speed
+
+
+         (i) Between A and B she was .....................................................................................
+                                                                                                                     (1)
+
+         (ii) Between B and C she was .....................................................................................
+                                                                                                                      (1)
+
+     (b) Complete the sentence.
+
+         You can tell that the girl’s speed between A and B was .............................. than her
+
+         speed between C and D because ..................................................................................
+                                                                                                                    (2)
+
+     (c) State the equation which relates average speed, distance, and time.
+
+          .......................................................................................................................................
+                                                                                                                                            (1)        Q5
+
+                                                                                                                      (Total 5 marks)
+
+
+
+
+                                       *N21160A0720*
+                                                                                                                                                        7
+
+                                                                                                                                                    Turn over
+                                                                                                                                                        Leave
+                                                                                                                                                        blank
+    6.   There are different types of energy. The useful output energy of a tractor is kinetic energy.
+
+
+
+
+         (a) Complete the sentence.
+
+             Something has kinetic energy when it is ......................................................................
+                                                                                                                      (1)
+
+         (b) The tractor has a diesel engine. What type of energy does diesel fuel have?
+
+              .......................................................................................................................................
+                                                                                                                                                (1)
+
+         (c) Apart from kinetic energy, give two other types of energy output from a tractor.
+
+             ............................................................... and ...............................................................
+                                                                                                                                            (2)
+
+         (d) The diagram shows someone using a spanner to tighten a nut on a tractor.
+
+
+
+
+                                                                             force
+
+
+
+             Give two ways in which the person can increase the turning effect.
+
+             1 ....................................................................................................................................
+
+              .......................................................................................................................................
+
+             2 ....................................................................................................................................
+
+              .......................................................................................................................................
+                                                                                                                                                (2)
+
+
+
+
+                                           *N21160A0820*
+8
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+(e) The tractor is fitted with wide tyres. The wide tyres help to prevent the tractor from
+    sinking into soft ground.
+
+    Use the words area, force and pressure to explain this.
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+                                                                                                                                       (3)        Q6
+
+                                                                                                                 (Total 9 marks)
+
+
+
+
+                                  *N21160A0920*
+                                                                                                                                                   9
+
+                                                                                                                                               Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+ 7.   Radioactive materials can be dangerous.
+
+      (a) Complete the sentence.
+
+          Radioactive materials can emit alpha particles, ......................................... particles
+
+          or ......................................... radiation.
+                                                                                                                                           (1)
+
+      (b) The diagram shows a method for finding a gas pipeline. Some radioactive gas is
+          added to the pipeline. A worker has a Geiger-Muller tube and a counter. He can hear
+          the clicks from the counter.
+
+
+
+
+                                                         soil and rocks
+
+
+
+
+                                        pipeline containing radioactive gas
+
+
+          (i) What happens to the frequency of the clicks when he gets above the pipeline?
+
+                ................................................................................................................................
+                                                                                                                                           (1)
+
+          (ii) There are three types of radioactive emission but only one of them is suitable for
+               use in the pipeline.
+
+                Which one is suitable?
+
+                ................................................................................................................................
+                                                                                                                                           (1)
+
+                Why is this type of emission the only suitable one?
+
+                ................................................................................................................................
+
+                ................................................................................................................................
+                                                                                                                                           (1)
+
+
+
+                                   *N21160A01020*
+10
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+(c) Which part of the atom of a radioactive isotope emits radiation?
+
+    .......................................................................................................................................
+                                                                                                                                      (1)
+
+(d) State a danger to health of radioactive emissions.
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+                                                                                                                                      (1)
+
+(e) State a way in which people can protect themselves against radioactive emissions.
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+                                                                                                                                      (1)        Q7
+
+                                                                                                                (Total 7 marks)
+
+
+
+
+                              *N21160A01120*
+                                                                                                                                                  11
+
+                                                                                                                                              Turn over
+                                                                                                                                                     Leave
+                                                                                                                                                     blank
+ 8.   A lorry is travelling on a straight and level road. There is no wind. The forces on the lorry
+      are balanced.
+
+      (a) Circle the word which describes the speed of the lorry.
+
+                   constant                decreasing                  increasing                  high             low
+
+                                                                                                                                             (1)
+
+      (b) Name the force which opposes the motion of the lorry.
+
+           .......................................................................................................................................
+                                                                                                                                             (1)
+
+      (c) The lorry driver suddenly sees that the road is blocked by a fallen tree. He brakes.
+
+          What word is used to describe the time between the driver seeing the fallen tree and
+          applying the brakes?
+
+           .......................................................................................................................................
+                                                                                                                                             (1)
+
+      (d) After the brakes have been applied, the lorry travels a distance before it stops.
+
+          (i) Complete the sentence.
+
+                 For a lorry of greater mass this braking distance is likely to
+
+                 be ................................................................ .
+                                                                                                                                             (1)
+
+          (ii) State two other factors which will affect this braking distance.
+
+                 1 .............................................................................................................................
+
+                 2 .............................................................................................................................
+                                                                                                                                           (2)       Q8
+
+                                                                                                                       (Total 6 marks)
+
+
+
+
+                                     *N21160A01220*
+12
+                                                                                                                                                        Leave
+                                                                                                                                                        blank
+9.   (a) A student wants to use metal wire as part of a model bridge that she is building. To
+         test if a wire is suitable she hangs a mass of 0.5 kg from it and measures its extension.
+         Calculate the weight in newtons of the 0.5 kg mass.
+
+          .......................................................................................................................................
+
+          ........................................................................               Weight = ............................N
+                                                                                                                                    (2)
+
+     (b) She continues to add masses to the end of the wire. The graph shows the results of
+         her experiment.
+
+                               6
+         Extension of
+         wire in mm
+                               4
+
+
+
+                               2
+
+
+
+                               0
+                                   0                          10                                             20
+                                                    Weight added to wire in N
+
+         (i) Indicate on the graph the region associated with Hooke’s law.
+                                                                                                                                            (1)
+
+         (ii) Explain your answer.
+
+                 ................................................................................................................................
+
+                 ................................................................................................................................
+                                                                                                                                            (1)
+
+     (c) The student thinks the wire is too weak and decides to replace it with a thicker wire
+         of the same material and length. She tests it in the same way as before by hanging
+         masses from its end.
+         Show her possible results on the axes above.
+                                                                                           (2)                                                         Q9
+
+                                                                                                                      (Total 6 marks)
+
+
+
+
+                                       *N21160A01320*
+                                                                                                                                                        13
+
+                                                                                                                                                    Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+ 10. The circuit below contains a 1.5 V dry cell, an ammeter and a thermistor at room
+     temperature.
+
+                                                          1.5 V
+
+
+
+
+                                                                                      A
+
+     (a) At room temperature, the resistance of the thermistor is 1000 Ω.
+         Calculate the current, in amps.
+
+         .......................................................................................................................................
+
+          ........................................................................               Current = ..........................A
+                                                                                                                                    (3)
+
+     (b) What happens to the resistance of the thermistor as its temperature increases?
+
+         .......................................................................................................................................
+                                                                                                                                           (1)
+
+     (c) What happens to the current as the temperature of the thermistor increases?
+
+         .......................................................................................................................................
+                                                                                                                                           (1)     Q10
+
+                                                                                                                     (Total 5 marks)
+
+
+
+
+                                    *N21160A01420*
+14
+                                                                                                                                                       Leave
+                                                                                                                                                       blank
+11. The diagram represents the electromagnetic spectrum.
+
+
+    Gamma-rays           X-rays          Ultraviolet           Visible         Infra-red          Microwaves Radio waves
+
+
+    (a) Which of X-rays and radio waves has the longer wavelength?
+
+         .......................................................................................................................................
+                                                                                                                                           (1)
+
+    (b) Which of X-rays and radio waves has the higher frequency?
+
+         .......................................................................................................................................
+                                                                                                                                           (1)
+
+    (c) State one use of X-rays.
+
+         .......................................................................................................................................
+                                                                                                                                           (1)
+
+    (d) State one property that all electromagnetic waves have in common.
+
+         .......................................................................................................................................
+                                                                                                                                           (1)
+
+    (e) State the law of reflection.
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                           (1)
+
+    (f) A teacher wants to demonstrate the law of reflection to his class.
+        Suggest two reasons why he should use visible light rather than X-rays.
+
+        1 ....................................................................................................................................
+
+        2 ....................................................................................................................................
+                                                                                                                                         (2)          Q11
+
+                                                                                                                     (Total 7 marks)
+
+
+
+
+                                   *N21160A01520*
+                                                                                                                                                       15
+
+                                                                                                                                                   Turn over
+                                                                                                                                                     Leave
+                                                                                                                                                     blank
+ 12.                                 metal                                               glass bulb
+                                     filament
+
+
+
+
+       (a) A metal filament lamp is switched on.
+           Complete the boxes to show the energy transfer that occurs.
+
+
+             .......................... energy                          .......................... and .......................... energy
+
+                                                                                                                                             (3)
+
+       (b) The lamp is rated at 100 W and is left on for 30 seconds.
+           How much energy, in joules, is transferred to the lamp?
+
+           .......................................................................................................................................
+
+           .......................................................................................................................................
+
+                                                                                  Energy transferred ..............................J
+                                                                                                                                (2)
+
+       (c) The lamp is only 5% efficient. What does this mean?
+
+           .......................................................................................................................................
+
+           .......................................................................................................................................
+
+           .......................................................................................................................................
+                                                                                                                                             (2)     Q12
+
+                                                                                                                       (Total 7 marks)
+
+
+
+
+                                     *N21160A01620*
+16
+                                                                                                                                                        Leave
+                                                                                                                                                        blank
+13.                       ceiling
+
+                                        B                                                                      A
+
+      solid wall
+
+
+
+
+                                                                                                                              convector
+                                                                                                                              heater
+                                        C
+
+
+                           solid floor
+
+
+      (a) The room shown is heated by a convector heater. The arrows show the direction of
+          movement of the air within the room.
+          Is the highest temperature at A or B or C?
+
+                                                                                                               .................................
+                                                                                                                                           (1)
+
+      (b) The room has a floor area of 20 m2. The height of the room is 3 m and it contains air
+          of mass 72 kg.
+          Calculate the density, in kilograms per cubic metre, of the air in the room.
+
+          .......................................................................................................................................
+
+          .......................................................................................................................................
+
+          ........................................................................            Density = ........................kg/m3
+                                                                                                                                   (3)
+
+      (c) The density of air changes with temperature.
+          Is the density of air lowest at A or B or C?
+
+                                                                                                                .................................
+                                                                                                                                            (1)
+
+      (d) Some heat energy within the room is transferred through the solid floor.
+          Name the energy transfer process taking place.
+
+          .......................................................................................................................................
+                                                                                                                                            (1)        Q13
+
+                                                                                                                      (Total 6 marks)
+
+
+
+
+                                    *N21160A01720*
+                                                                                                                                                        17
+
+                                                                                                                                                    Turn over
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+ 14. A technician measures the activity of a radioactive source.
+     The activity is 400 Bq. After 20 minutes the activity decreases to 100 Bq.
+
+     (a) Calculate the half-life, in minutes, of the radioactive source.
+
+          .......................................................................................................................................
+
+          .......................................................................................................................................
+
+          .......................................................................................................................................
+
+                                                                                   Half-life = ............................. minutes
+                                                                                                                                 (2)
+
+     (b) Why is this source unsuitable for dating archaeological specimens?
+
+          .......................................................................................................................................
+                                                                                                                                            (1)
+
+     (c) The technician continues measuring the activity from the source. The measured
+         activity does not drop below a certain value due to background radiation.
+         Name two sources of background radiation.
+
+         1 ....................................................................................................................................
+
+         2 ....................................................................................................................................
+                                                                                                                                          (2)       Q14
+
+                                                                                                                      (Total 5 marks)
+
+
+
+
+                                    *N21160A01820*
+18
+                                                                                                                              Leave
+                                                                                                                              blank
+15. The diagram shows an example of an analogue signal and an example of a digital signal.
+
+     Voltage
+
+
+
+
+                                                                                                     Time
+
+
+
+
+     Voltage
+
+
+
+
+                                                                                                     Time
+
+    Complete the sentences.
+
+    (a) The analogue signal varies ............................................ between a maximum and
+        minimum value.
+                                                                                                                    (1)
+
+    (b) The digital signal only has two values. These are 1 which corresponds to
+
+         ......................... and ......................... which corresponds to ......................... .
+                                                                                                                    (3)      Q15
+
+                                                                                                      (Total 4 marks)
+
+
+
+
+                                   TURN OVER FOR QUESTION 16
+
+
+
+
+                                *N21160A01920*
+                                                                                                                              19
+
+                                                                                                                          Turn over
+                                                                                                                                                      Leave
+                                                                                                                                                      blank
+ 16. A physics teacher uses the apparatus shown in a demonstration to her class.
+
+                                                                                                 metal rod
+                                                             magnet
+
+
+
+
+                                                                                                                                      magnet
+
+
+
+
+     wire
+                                                                   V
+
+
+     She moves the metal rod upwards and the voltmeter briefly shows a small reading.
+
+     (a) Why does the voltmeter show a reading?
+
+            .......................................................................................................................................
+
+            .......................................................................................................................................
+
+            .......................................................................................................................................
+                                                                                                                                              (3)
+
+     (b) A boy standing at the back of the class complains that he cannot read the voltmeter.
+         Suggest two ways in which the teacher could use the same apparatus to produce a
+         bigger reading on the voltmeter.
+
+         1 ....................................................................................................................................
+
+         2 ....................................................................................................................................
+                                                                                                                                          (2)         Q16
+
+                                                                                                                        (Total 5 marks)
+                                                                                     TOTAL FOR PAPER: 100 MARKS
+
+                                                                   END
+
+
+
+
+                                      *N21160A02020*
+20
+

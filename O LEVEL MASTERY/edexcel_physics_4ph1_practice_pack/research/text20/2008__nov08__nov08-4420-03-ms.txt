@@ -1,0 +1,317 @@
+IGCSE Physics 4420/03 4437/09
+Mark Scheme (Results)
+November 2008
+
+
+IGCSE
+
+
+
+
+IGCSE Physics (4420/03 4437/09)
+
+
+
+
+ Edexcel Limited. Registered in England and Wales No. 4496750
+ Registered Office: One90 High Holborn, London WC1V 7BH
+The following acronyms are used
+
+          owtte     or words to that effect
+
+          ecf       error carried forward
+
+          dop       dependent on previous
+
+          nwn       no working necessary
+
+
+
+
+                                              4420_03 4437_09
+                                                         0811
+Question     Correct Answer                                Extra Information        Mark
+Number
+1 (a)        funnel                                        accept ‘filter funnel’
+                                                           do not credit ‘thistle
+                                                           funnel’, ‘dropping
+                                                           funnel’ etc.               (1)
+
+Question     Correct Answer                                Extra Information        Mark
+Number
+1 (b) (i)    use a bored cork/bored rubber bung/piece of    accept use a
+             rubber tubing or plastic tubing               cork/rubber bung
+                                                           with a hole (through)      (1)
+
+Question     Correct Answer                                Extra Information        Mark
+Number
+1 (b) (ii)   danger of (it breaking and) cutting you
+                                                                                      (1)
+
+Question     Correct Answer                                Extra Information        Mark
+Number
+1 (c)(i)     (50 cm3) measuring cylinder                   accept : graduated
+                                                           cylinder                   (1)
+
+Question     Correct Answer                                Extra Information        Mark
+Number
+1 (c)(ii)    13 (cm3)
+                                                                                      (1)
+
+Question     Correct Answer                                Extra Information        Mark
+Number
+1 (d)        stop watch/stop clock
+                                                                                      (1)
+
+Question     Correct Answer                                Extra Information        Mark
+Number
+1 (e) (i)    appropriate headings                                                          1
+             all in order                                                                  1
+             unit for volume cm3 or ml                     seen anywhere at                1
+                                                           least once and with
+                                                           no contradiction
+                                                           example
+                                                           volume in cm3
+                                                           time taken in s
+                                                                    5        8
+                                                                   10        16
+                                                                   15        24
+                                                                   20        28
+                                                                   25        41
+                                                                   30        49       (3)
+
+
+
+
+                                                                            4420_03 4437_09
+                                                                                       0811
+Question     Correct Answer                                   Extra Information       Mark
+Number
+1 (e) (ii)   both axes labelled including units                                              1
+
+             volume on the x- axis and time (taken) on the                                   1
+             y- axis
+                                                              each out by 1mm in             3
+             all points plotted correctly                     any direction (-1)
+                                                              down to (0) for
+                                                              points
+
+             20,28 identified as anomalous/unexpected                                        1
+
+
+
+             straight line of best fit for the other points   do not give                    1
+                                                              consequential credit
+                                                              for plotting mistakes      (7)
+
+Question     Correct Answer                                   Extra Information       Mark
+Number
+1 (f)        any two points (1) each
+
+             to make it a fair test
+
+             to have only one (independent) variable
+
+             to be able to compare (the engine oil and the
+             cooking oil)
+
+             because oil is more/less runny/viscous at        do not credit ‘less
+             different temperatures                           runny at higher
+                                                              temperatures’              (2)
+
+                                                                             (Total 18 marks)
+
+
+
+
+                                                                               4420_03 4437_09
+                                                                                          0811
+Question      Correct Answer                                   Extra Information      Mark
+Number
+2 (a)         do not touch the lamp (it will get hot)          credit any
+                                                               appropriate response
+
+                                                               examples ‘do not
+                                                               switch on with
+                                                               wet hands (because
+                                                               of danger of
+                                                               electric shock)’
+                                                               ‘connect earth wire
+                                                               to lamp’                 (1)
+
+Question      Correct Answer                                   Extra Information      Mark
+Number
+2 (b)         other light cannot get in from the side/                                       1
+              the (black plastic) tube stops the other light
+
+              only a small entrance to the tube so (nearly     filament is directly          1
+              all the light must enter directly                in line with LDR
+                                                                                        (2)
+
+Question      Correct Answer                                   Extra Information      Mark
+Number
+2 (c) (i)     metre rule/tape measure                          accept ‘ruler/rule’
+                                                                                        (1)
+
+Question      Correct Answer                                   Extra Information      Mark
+Number
+2 (c) (ii)    indicates that the problem is that the end       accept ‘ensuring
+              of the metre rule/tape measure cannot be         that no parallax
+              brought to the filament/(front of the) LDR       error (in making
+                                                               the measurement)’
+                                                                                        (1)
+
+Question      Correct Answer                                   Extra Information      Mark
+Number
+2 (c) (iii)   mark the outside of the lamp or of the           do not credit
+              LDR (and measure to the marks)                   ‘remove the glass
+                                                               from around the
+                                                               filament’                (1)
+
+Question      Correct Answer                                   Extra Information      Mark
+Number
+2 (d) (i)     5.8 (V)                                          No tolerance
+                                                                                        (1)
+
+Question      Correct Answer                                   Extra Information      Mark
+Number
+2 (d) (ii)    7.2 (mA)                                         No tolerance
+                                                                                        (1)
+
+
+
+
+                                                                              4420_03 4437_09
+                                                                                         0811
+Question      Correct Answer                                         Extra Information     Mark
+Number
+2 (d) (iii)   810 or correct to two significant figure from          Allow correct
+              candidates answers to (i) and (ii)                     working but not to
+                                                                     two significant
+                                                                     figure for (1) e.g.
+                                                                     805.5                    (2)
+
+Question      Correct Answer                                         Extra Information     Mark
+Number
+2 (d) (iv)    that (to 2 sig fig) is the accuracy of the data used   if only one item of
+              to calculate resistance                                data specified (1)
+                                                                                              (2)
+
+Question      Correct Answer                                         Extra Information     Mark
+Number
+2 (e) (i)     units (either of distance or resistance)               accept
+                                                                     centimetres /cm or
+                                                                     ohms                     (1)
+
+Question      Correct Answer                                         Extra Information     Mark
+Number
+2 (e) (ii)    the greater the distance from the lamp the                                          1
+              greater the resistance (of the LDR)
+
+              because less light falls on it                                                    1
+                                                                                              (2)
+
+                                                                                  (Total 15 marks)
+
+
+
+
+                                                                                    4420_03 4437_09
+                                                                                               0811
+Question   Correct Answer                                Extra Information       Mark
+Number
+3 (a)      any two (1) + (1) each                        credit any appropriat
+                                                         suggestion
+           examples
+                                                         credit any appropriat
+           difficult to ensure different samples         explanation
+           of sand are equally damp (1)                  /amplification
+           (whereas) sand can easily be made dry (1)
+
+           to make a fair comparison (1)
+           damp and dry sand have different
+           (crater forming) characteristics (1)
+
+           there is no water on the Moon (1)
+           (so) the sand/surface there is dry (1)
+
+           wet sand (might)stick to ball bearing (1)
+           alters its mass (1)
+                                                                                   (4)
+
+Question   Correct Answer                                Extra Information       Mark
+Number
+3 (b)      any two (1) each
+
+           (otherwise) you would not know (exactly)
+           what had caused the crater
+
+           same starting condition(s)
+
+           to be able to compare different experiments
+                                                                                   (2)
+
+Question   Correct Answer                                Extra Information       Mark
+Number
+3 (c)      any two (1) each
+
+           to check his results
+
+           to identify/remove anomalous results
+
+           to get average results
+
+           to arrive at reliable results                 do not accept ‘to
+                                                         get accurate
+                                                         results’                  (2)
+
+Question   Correct Answer                                Extra Information       Mark
+Number
+3 (d)      14 (mm)
+                                                                                   (1)
+
+
+
+
+                                                                       4420_03 4437_09
+                                                                                  0811
+Question   Correct Answer                                Extra Information         Mark
+Number
+3 (e)      the greater the height                        or the greater the (kin
+           (the ball dropped from)                       energy of the ball the
+           the greater the radius                        the crater (1) ora
+           (of the crater) (1)
+
+           not proportional (1)                          do not credit ‘comes
+                                                         to a maximum/levels
+                                                         off’                        (2)
+
+Question   Correct Answer                                Extra Information         Mark
+Number
+3 (f)      each axis labelled x- axis ‘mass’              ‘height’ scores (0/3)           1
+                              y- axis ‘diameter’         accept ‘radius’
+
+           curve/line starts at the origin                                                1
+
+           convex curve                                  the shape should be           1
+                                                         similar to part (e)         (3)
+
+Question   Correct Answer                                Extra Information         Mark
+Number
+3 (g)      would not be a fair test                (1)   owtte
+
+           (there should) only be one (independent)          •   Statement (1)
+           variable                              (1)         •   Reason (1)
+                                                             •   Consequence
+           (otherwise you) would not know which had              (1)
+           caused the effect                    (1)
+                                                                                     (3)
+
+                                                                        (Total 17 marks)
+
+
+
+
+                                                                          4420_03 4437_09
+                                                                                     0811
+

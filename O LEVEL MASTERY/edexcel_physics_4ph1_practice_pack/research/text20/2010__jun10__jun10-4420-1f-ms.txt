@@ -1,0 +1,667 @@
+Mark Scheme (Results)
+Summer 2010
+
+
+IGCSE
+
+
+
+
+IGCSE Physics (4420) Paper 1F
+
+
+
+
+ Edexcel Limited. Registered in England and Wales No. 4496750
+ Registered Office: One90 High Holborn, London WC1V 7BH
+Edexcel is one of the leading examining and awarding bodies in the UK and throughout the
+world. We provide a wide range of qualifications including academic, vocational, occupational
+and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support they need
+to help them deliver their education and training programmes to learners.
+For further information, please call our GCE line on 0844 576 0025, our GCSE team on 0844 576
+0027, or visit our website at www.edexcel.com.
+
+
+
+
+If you have any subject specific questions about the content of this Mark
+Scheme that require the help of a subject specialist, you may find our Ask
+The Expert email service helpful.
+
+Ask The Expert can be accessed online at the following link:
+
+http://www.edexcel.com/Aboutus/contact-us/
+
+
+
+Alternately, you can speak directly to a subject specialist at Edexcel on our
+dedicated Science telephone line: 0844 576 0037
+
+
+(If you are calling from outside the UK please dial + 44 1204 770 696 and
+state that you would like to speak to the Science subject specialist).
+
+
+
+
+Summer 2010
+Publications Code UG024299
+All the material in this publication is copyright
+
+© Edexcel Ltd 2010
+IGCSE PHYSICS 4420/1F – SUMMER 2010
+
+
+
+aps         accept phonetic spelling
+
+ecf         error carried forward
+
+dna         do not allow
+
+nwn         no working necessary
+
+owtte       or words to that effect
+
+Question    Acceptable Answers         Extra Information      Mark
+Number
+1(a)(i)     faster
+            quicker
+            further
+                                                              (1)
+
+
+Question    Acceptable Answers         Extra Information      Mark
+Number
+1(a)(ii)1   speed
+                                                              (1)
+
+
+Question    Acceptable Answers         Extra Information      Mark
+Number
+1(a)(ii)2   straight
+                                                              (1)
+
+
+Question    Acceptable Answers         Extra Information      Mark
+Number
+1(b)        9–6
+            = 3 (m)                    nwn
+                                       no ecf
+                                                              (2)
+
+
+Question    Acceptable Answers         Extra Information      Mark
+Number
+1(c)(i)     ave speed = dist/time      Use of symbols s,d,t   1
+                                       in any form
+                                                              (1)
+1(c)(ii)    (6÷4 )= 1.5                accept 1½ or 3/2       1
+            m/s or mps                 no ecf from (i)        1
+                                                              (2)
+Question   Acceptable Answers                      Extra Information         Mark
+Number
+2(a)       each terminal connected to a wire end   either way round
+                                                   dna short circuiting of
+                                                   wire
+                                                   ignore other circuit
+                                                   components such as
+                                                   switches and ammeters
+                                                                             (1)
+
+
+Question   Acceptable Answers                      Extra Information         Mark
+Number
+2(b)       series
+                                                                             (1)
+
+
+Question   Acceptable Answers                                                Mark
+Number                                             Extra Information
+2(c)       less wire (on front)                    Ignore references to
+           more wire on back                       current
+
+                                                                             (1)
+2(d)       (thin) wire(s) over shoulder
+           no padding over shoulders
+           no ties between back and front
+           no switch
+           battery is outside warmer
+                                                                             (1)
+
+
+Question   Acceptable Answers                      Extra Information         Mark
+Number
+2(e)       resistance
+                                                                             (1)
+
+Question   Acceptable Answers                      Extra Information         Mark
+Number
+2(f)       ANY TWO from:
+           toaster
+           iron
+           hairdryer
+           oven
+           fire
+           microwave
+           cooker
+           (immersion) heater or shower
+           washing machine
+           kettle
+           lamp
+           radiator
+                                                                             (2)
+Question    Acceptable Answers                                     Extra         Mark
+Number                                                             Information
+3(a)(i)
+
+             radio microwave IR visible UV X gamma
+                                             ray
+
+
+            1 correct (1), 2correct (2), 4 correct (3)
+                                                                                 (3)
+
+Question    Acceptable Answers                           Extra Information       Mark
+Number
+3(a)(ii)1   frequency
+                                                                                 (1)
+
+Question    Acceptable Answers                           Extra Information       Mark
+Number
+3(a)(ii)2   wavelength                                   aps
+                                                                                 (1)
+
+Question    Acceptable Answers                           Extra Information       Mark
+Number
+3(a)(ii)3   speed
+                                                                                 (1)
+
+Question    Acceptable Answers                           Extra Information       Mark
+Number
+3(b)(i)     cooking
+            heaters
+            night vision equipment
+            TV remote control
+            burglar alarm
+                                                                                 (1)
+3(b)(ii)    skin burns
+                                                                                 (1)
+Question   Acceptable Answers                     Extra Information         Mark
+Number
+4(a)                                              either order
+           reflection/reflect/reflected           dna ‘refraction’
+
+           Incidence/incident
+                                                                            (1)
+
+Question   Acceptable Answers                     Extra Information         Mark
+Number
+4(b)(i)    continuation of ray to reflector                                 1
+
+           reflected to B by 1 or 2 reflections                             1
+                                                                            (2)
+4(b)(ii)   waves converge/focus                   accept :’largest
+                                                  amplitude’
+                                                                            (1)
+
+Question   Acceptable Answers                     Extra Information         Mark
+Number
+4(c)       longitudinal                           aps
+                                                                            (1)
+
+Question   Acceptable Answers                     Extra Information         Mark
+Number
+4(d)       Increase in temperature                gets hot/heats up/quiet
+           quieter
+                                                                            (1)
+Question    Acceptable Answers       Extra Information         Mark
+Number
+5(a)        = useful energy output   = useful energy output
+               total energy output      total energy input
+                                                               (1)
+
+Question    Acceptable Answers       Extra Information         Mark
+Number
+5(b)(i)1    conserved
+                                                               (1)
+
+Question    Acceptable Answers       Extra Information         Mark
+Number
+5(b)(ii)2   inefficient
+                                                               (1)
+
+Question    Acceptable Answers       Extra Information         Mark
+Number
+5(b)(ii)    50 ÷ 10                                            1
+            = 5 (J/s)                                          1
+                                                               (2)
+
+Question    Acceptable Answers       Extra Information         Mark
+Number
+5(b)(iii)   Watt                     aps                       1
+            watt                     accept W, w, watts,
+                                     watte
+                                     or N m s-1 or kg m2 s-3
+                                                               (1)
+Question    Acceptable Answers                           Extra Information             Mark
+Number
+6(a)        ANY TWO from :                                                             1
+            cosmic rays or Sun                                                         1
+            radon (gas)
+            nuclear power
+            medical
+            food or drink
+            ground (or rock or soil) or buildings
+            weapon testing
+                                                                                       (2)
+
+Question    Acceptable Answers              Extra Information                          Mark
+Number
+6(b)(i)                                     must start with Be
+            Becquerel                       must end with l, le, ll or lle or plural
+                                            must have three syllables in total
+                                            allow Beckerel / bequerel
+                                            dna becquel
+                                                                                       (1)
+
+Question    Acceptable Answers                           Extra Information             Mark
+Number
+6(b)(ii)    time (taken)/how long it takes               independent marks             1
+            for activity to halve owtte                  e.g. half the atoms are       1
+                                                         left
+                                                                                       (2)
+6(b)(iii)   Idea of two half-lives                                                     1
+            6 hours                                      scores both marks             1
+                                                                                       (2)
+6(b)(iv)    small (compared to source activity)          (much) less than 10 Bq
+            or                                           negligible
+            none as all figures are quoted for the
+            source
+                                                                                       (1)
+
+Question    Acceptable Answers                           Extra Information             Mark
+Number
+6(c)        ANY TWO from:                                                              1
+            tracer                                                                     1
+            smoke detectors or fire alarm
+            thickness control or gauging
+            sterilising
+            dating
+            checking welds
+            cancer treatment
+            fluid flow
+
+                                                                                       (2)
+Question   Acceptable Answers                         Extra Information          Mark
+Number
+7(a)       middle
+           mid-point
+           centre (of gravity)
+           central
+           half-way
+                                                                                 (1)
+
+Question   Acceptable Answers                         Extra Information          Mark
+Number
+7(b)       Increase(s)                                Both required in correct
+           Decrease(s)                                order
+                                                                                 (1)
+
+Question   Acceptable Answers                           Extra Information        Mark
+Number
+7(c)       ANY THREE of the following
+
+              •   mass is 52 kg (weight = 520 N)        allow weight is 52 kg
+                  or double
+                  or more than 26 kg
+
+              •   each balance reading could not be
+                  26 kg e.g. 13 kg each
+
+              •   beam has a mass or weight
+
+              •   mass of beam has to be
+                  subtracted/removed
+
+              •   weight is in N / mass is 26 kg
+
+
+
+              •   mass is less than 52 kg because
+                  beam mass not considered              This response is
+                                                        worth 3 marks
+
+
+                                                        Ignore problems with,
+                                                        or weight of,
+                                                        electronic balances
+                                                                                 (3)
+Question   Acceptable Answers                        Extra Information        Mark
+Number
+8(a)       Labels (clockwise from the top)           4 labels correct (3)
+                                                     each error –1
+           input coil; output coil; core;
+           power supply
+
+                                                                              (3)
+
+Question   Acceptable Answers                        Extra Information        Mark
+Number
+8(b)(i)    more turns/coils/wire/winds on output     less on input
+           (than input)
+                                                     allow
+                                                     more voltage in output
+                                                     more current in input
+
+                                                     dna input is smaller
+
+                                                                              (1)
+
+Question   Acceptable Answers                        Extra Information        Mark
+Number
+8(b)(ii)   outside power station/ after generation   before pylon/
+                                                     transmission
+                                                                              (1)
+Question    Acceptable Answers               Extra Information                  Mark
+Number
+9(a)        (semiconductor) diode            accept light emitting diode/LED
+                                                    (half-wave) rectifier
+                                                                                (1)
+9(b)        can change the resistance of a   or the converse
+            variable (resistor)
+
+            variable (resistor) can change   or the converse
+            current/voltage
+                                             must refer to I, V or R
+
+                                             ignore reference to symbol
+                                                                                (1)
+
+
+
+Question    Acceptable Answers                      Extra Information           Mark
+Number
+9(c)(i)     (6 volt) battery (of cells)             dna     power supply
+                                                                                (1)
+9(c)(ii)    6 (V)
+                                                                                (1)
+9(c)(iii)   2.2 (V)                                 ecf candidate’s cii – 3.8
+                                                                                (1)
+
+
+
+
+Question    Acceptable Answers                      Extra Information           Mark
+Number
+9(d)        40 (mA)…….40 (mA).                      both required
+                                                                                (1)
+Question     Acceptable Answers                         Extra Information         Mark
+Number
+10(a)(i)     1.6 (s)
+                                                                                  (1)
+
+
+Question     Acceptable Answers                         Extra Information         Mark
+Number
+10(a)(ii)    4.4 (s)
+                                                                                  (1)
+
+
+Question     Acceptable Answers                         Extra Information         Mark
+Number
+10(b)(i)     increase(d)/longer /more                   dna    slower/slowed it
+                                                               down
+                                                                                  (1)
+
+
+Question     Acceptable Answers                         Extra Information         Mark
+Number
+10(b)(ii)    no effect/no change/stays the same/
+             no difference/none/nothing
+                                                                                  (1)
+
+
+
+Question     Acceptable Answers                 Extra Information                 Mark
+Number
+10(c)        wet/slippery/icy/greasy/ loose     dna poor condition of the tyres
+             surface/muddy /snow/rain           or brakes
+             /smooth /gravel /oil
+                                                                                  (1)
+
+
+
+Question     Acceptable Answers                         Extra Information         Mark
+Number
+10(d)(i)     Single straight arrow pointing             judge by eye
+             downwards and on a vertical line           ignore labels
+             through C
+                                                                                  (1)
+10(d) (ii)   friction (between lorry and air)/air       dna wind resistance
+             resistance/drag
+                                                                                  (1)
+Question    Acceptable Answers                     Extra Information          Mark
+Number
+11(a)(i)    Twice amplitude/double amplitude/2×    dna just ‘amplitude’
+            amplitude/ amplitude x 2
+                                                                              (1)
+
+
+
+Question    Acceptable Answers                     Extra Information          Mark
+Number
+11a)(ii)    wavelength                             aps
+                                                   dna just ‘λ’
+                                                                              (1)
+
+
+
+Question    Acceptable Answers                     Extra Information          Mark
+Number
+11(b)       (f =) 30 ÷ 60 or (T =) 60 ÷ 30                                    1
+            or T = 2 (s)
+
+            = 0.5 (Hz)                             allow ½ (Hz)               1
+                                                                              (2)
+
+
+
+Question    Acceptable Answers                     Extra Information          Mark
+Number
+11(c)(i)    transverse (waves)                     aps
+                                                                              (1)
+
+
+
+Question    Acceptable Answers                 Extra Information              Mark
+Number
+11(c)(ii)   Any one from                       allow (simple) harmonic
+               • oscillates                          motion/s.h.m.
+               • vibrates
+               • up and down                   ignore any horizontal motion
+               • vertical
+               • perpendicular to wave
+                  direction or water surface
+                                                                              (1)
+Question     Acceptable Answers          Extra Information          Mark
+Number
+12(a)(i)     chemical                    aps
+             chemical energy
+             chemical potential
+             chemical potential energy
+                                                                    (1)
+
+
+
+Question     Acceptable Answers          Extra Information          Mark
+Number
+12(a)(ii)    kinetic                     dna ‘movement’
+             KE                          (energy)
+                                         ignore ‘heat’ ‘sound’
+                                                                    (1)
+
+
+
+Question     Acceptable Answers          Extra Information          Mark
+Number
+12(a)(iii)   electrical                  Allow ‘electricity’
+             electric
+                                                                    (1)
+
+
+
+
+Question     Acceptable Answers          Extra Information          Mark
+Number
+12(b)        gravitational potential                                1
+             gravitational
+             potential
+             GPE
+
+             Kinetic                     accept ‘movement’          1
+             KE
+
+             Heat                        accept if a correct pair   1
+             thermal                     are given e.g. heat and
+             sound                       sound
+             acoustic                    dna    noise
+                                                                    (3)
+Question    Acceptable Answers   Extra Information                     Mark
+Number
+13(a)       14                   number at the top left-hand side of
+                                 the symbol
+                                                                       (1)
+
+
+
+Question    Acceptable Answers   Extra Information                     Mark
+Number
+13(b)       …protons ….nucleus   both required in the correct order
+                                 accept phonetic spelling
+
+                                 dna ‘neutron’
+                                                                       (1)
+
+
+
+Question    Acceptable Answers              Extra Information          Mark
+Number
+13(c)       isotopes                        Ignore ‘radioactive’
+                                                                       (1)
+
+
+
+Question    Acceptable Answers              Extra Information          Mark
+Number
+13(d)(i)    alpha/α                         either order
+            beta/β
+                                                                       (1)
+
+
+
+Question    Acceptable Answers              Extra Information          Mark
+Number
+13(d)(ii)   random                          accept erratic/irregular
+            spontaneous                     /not regular/not steady
+                                            /not constant
+                                            /not predictable
+                                                                       (1)
+Question    Acceptable Answers                          Extra Information           Mark
+Number
+14(a)       Electromagnet                               accept Electric magnet
+                                                                                    (1)
+
+
+
+Question    Acceptable Answers                          Extra Information           Mark
+Number
+14(b)       any two, (1) each, from:                    dna any response
+              • to prevent a short/shorting/short       related to heat
+                 circuit                                insulation or safety
+              • iron is a conductor
+              • (so that) current/electricity goes
+                 through wire/coil/each turn
+              • to prevent current/electricity going
+                 through nail
+                                                                                    (2)
+
+
+
+Question    Acceptable Answers                          Extra Information           Mark
+Number
+14(c)(i)    it will pick up magnetic materials          allow any example of a
+                                                        magnetic material
+                                                        e.g. (iron) filings/allow
+                                                        paperclips
+
+            or show field pattern using iron filings
+
+            or it will repel (one pole/end of) a        ignore ‘attract to
+            magnet/compass needle                       magnet’
+                                                                                    (1)
+14(c)(ii)   idea that when circuit switched off/nail    not ‘will lose its
+            removed from coil, nail quickly loses its   magnetism over a period
+            magnetism                                   of time’
+                                                                                    (1)
+Question   Acceptable Answers        Extra Information         Mark
+Number
+15(a)      (negative) electrons      dna ‘negative charges’    1
+
+           (dry) cloth ….. balloon   both required             1
+                                     correct order essential
+           friction                                            1
+                                                               (3)
+
+
+
+Question   Acceptable Answers        Extra Information         Mark
+Number
+15(b)      positive /+                                         1
+
+           opposite/unlike           Accept ‘different’        1
+                                                               (2)
+Question    Acceptable Answers         Extra Information            Mark
+Number
+16(a)       ice
+                                                                    (1)
+
+
+
+Question    Acceptable Answers         Extra Information            Mark
+Number
+16(b)(i)    melting/melt(s)            accept ‘change of state’
+                                                                    (1)
+
+
+
+Question    Acceptable Answers         Extra Information            Mark
+Number
+16(b)(ii)   evaporation/evaporating    aps
+                                       dna ‘boiling’
+                                                                    (1)
+
+
+
+Question    Acceptable Answers         Extra Information            Mark
+Number
+16(c)       close packed               dna                          1
+                                       ‘close packed regular’
+
+            random/irregular/erratic   accept                       1
+                                       ‘in different directions’
+                                       /‘at different speeds’
+                                       /‘at different velocities’
+                                                                    (2)
+
+                                                PAPER TOTAL: 100 MARKS
+Further copies of this publication are available from
+International Regional Offices at www.edexcel.com/international
+
+For more information on Edexcel qualifications, please visit www.edexcel.com
+Alternatively, you can contact Customer Services at www.edexcel.com/asktheexpert or on + 44 1204 770 696
+
+Edexcel Limited. Registered in England and Wales no.4496750
+Registered Office: One90 High Holborn, London, WC1V 7BH
+

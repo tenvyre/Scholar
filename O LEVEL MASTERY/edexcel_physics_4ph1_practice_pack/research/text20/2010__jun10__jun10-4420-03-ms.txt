@@ -1,0 +1,399 @@
+Mark Scheme (Results)
+Summer 2010
+
+
+IGCSE
+
+
+
+
+IGCSE Physics (4420) Paper 03
+IGCSE Science (Double Award) (4437) Paper 09
+
+
+
+
+ Edexcel Limited. Registered in England and Wales No. 4496750
+ Registered Office: One90 High Holborn, London WC1V 7BH
+Edexcel is one of the leading examining and awarding bodies in the UK and throughout the
+world. We provide a wide range of qualifications including academic, vocational, occupational
+and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support they need
+to help them deliver their education and training programmes to learners.
+For further information, please call our GCE line on 0844 576 0025, our GCSE team on 0844 576
+0027, or visit our website at www.edexcel.com.
+
+
+
+
+If you have any subject specific questions about the content of this Mark
+Scheme that require the help of a subject specialist, you may find our Ask
+The Expert email service helpful.
+
+Ask The Expert can be accessed online at the following link:
+
+http://www.edexcel.com/Aboutus/contact-us/
+
+
+
+Alternately, you can speak directly to a subject specialist at Edexcel on our
+dedicated Science telephone line: 0844 576 0037
+
+
+(If you are calling from outside the UK please dial + 44 1204 770 696 and
+state that you would like to speak to the Science subject specialist).
+
+
+
+
+Summer 2010
+Publications Code UG0224296
+All the material in this publication is copyright
+
+© Edexcel Ltd 2010
+IGCSE PHYSICS 4420/03 – SUMMER 2010
+
+aps         accept phonetic spelling
+
+dna         do not accept
+
+dop         dependent on previous
+
+ecf         error carried forward
+
+nwn         no working necessary
+
+owtte       or words to that effect
+
+pot         power of ten
+
+
+
+Question   Acceptable Answers       Extra Information                            Mark
+Number
+1(a)(i)    six/6                    aps
+                                                                                 (1)
+
+
+
+Question   Acceptable Answers       Extra Information                            Mark
+Number
+1(a)(ii)   0.8 (N)                  ecf from (a)(i) e.g. (5 x 0.1) + 0.2 = 0.7
+                                    (N)
+
+                                    allow (1) for correct method
+                                    (n × 0.1) + 0.2 but wrong calculation or
+                                    wrong n (i.e. not 6 or ecf)
+                                    e.g. (6 x 0.1) + 0.2 = 0.7
+                                                                                 (2)
+
+
+
+Question   Acceptable Answers       Extra Information                            Mark
+Number
+1(b)(i)    21.2 (cm)
+                                                                                 (1)
+
+
+
+Question   Acceptable Answers       Extra Information                            Mark
+Number
+1(b)(ii)   9 (mm)                   allow (1) for correct method
+                                    e.g. 221 – answer to (b)(i) in mm
+
+                                    allow (1) for 0.9 (cm) or other pot error
+                                                                                 (2)
+Question   Acceptable Answers                 Extra Information              Mark
+Number
+1(c)(i)    all the range from the origin to   expect a clear mark at the
+           the end of the straight line       top of the section and an
+           section                            indication whether the
+                                              section is above or below
+                                              this mark
+
+                                              do not credit a response
+                                              which exceeds this range
+                                                                             (1)
+1(c)(ii)   starts at the origin, similar to   allow a (steep) curve
+           original but steeper               (but not if it bends back on
+           must not cut original line         itself)
+                                                                             (1)
+Question    Acceptable Answers                  Extra Information         Mark
+Number
+2(a)(i)     measuring cylinder                  aps
+            graduated cylinder
+                                                dna
+                                                cylinder
+                                                measuring tube
+                                                beaker
+                                                measuring beaker
+                                                                          (1)
+
+Question    Acceptable Answers                  Extra Information         Mark
+Number
+2(a)(ii)    38 (cm3)                            dna 39
+                                                                          (1)
+
+Question    Acceptable Answers                  Extra Information         Mark
+Number
+2(a)(iii)   56 (g)                              dna 056      56.0 56.00
+                                                                          (1)
+
+Question    Acceptable Answers                  Extra Information         Mark
+Number
+2(b)(i)     straight line between both points   must use ruler/straight   1
+                                                edge
+            28(g)                               dop
+                                                must be intercept of      1
+                                                graph
+                                                                          (2)
+2(b)(ii)    y-step                              ignore size of triangle   1
+            x step
+
+            = 0.8 (g/cm3)                       exception                 1
+                                                ¾ = 0.75
+                                                                          (2)
+Question    Acceptable Answers                 Extra Information      Mark
+Number
+2(b)(iii)   any three (1) each
+
+               1. can plot more points         ignore
+               2. can draw line of best        more accurate
+                  fit/straight line rather     can take average
+                  than curve                   ensures no anomalies
+               3. reason why two points is
+                  unsatisfactory
+               4. extends the range
+               5. increases reliability
+               6. identifies anomalous
+                  results
+               7. repeat or ignore anomalies
+               8. can see if density remains
+                  constant
+                                                                      (3)
+Question   Acceptable Answers                      Extra Information           Mark
+Number
+3(a)(i)    metre rule(r)
+           100 cm rule(r)
+           measuring tape
+           tape measure
+           rule(r)
+           metre stick
+                                                                               (1)
+
+Question   Acceptable Answers                          Extra Information       Mark
+Number
+3(a)(ii)   difficulty
+           measuring to the centre/filament            owtte e.g. ‘you         1
+           of the lamp                                 cannot put the metre
+                                                       rule to the filament’
+                                                       ignore references to
+                                                       orientation of metre
+                                                       rule
+
+           any two (1) each:
+           explanation
+           measure between glass and filament          dna remove glass        2
+
+           add to reading (of rule)
+
+           view from the side or top
+
+           mark/note position level with filament
+           (on glass)
+
+           mark/note centre of base
+
+           measure from the point specified dop
+
+           while lamp is off/before lamp is on
+                                                                               (3)
+
+
+Question   Acceptable Answers                       Extra Information          Mark
+Number
+3(b)       either
+           so that only light from the lamp                                    1
+
+           affects the panel / cells / voltage      Ignore experiment(al)      1
+           / results /readings                      /test /investigation
+
+           or
+           so that there is no background                                      1
+           /external light
+
+           to affect the panel / cells / voltage    ignore experiment(al) /    1
+            / results /readings                     test /investigation
+                                                                                (2)
+Question    Acceptable Answers             Extra Information                   Mark
+Number
+3(c)(i)
+               d/cm             V/mV       columns either way round
+                14               190
+                30               104
+                38                80
+                50                56
+                70                34
+                90                26
+
+            appropriate headings           d and V are minimum                 1
+                                           description of variables
+                                           accept distance,length, voltage,
+                                           millivoltage, p.d. , potential
+                                           difference, millivoltmeter
+                                           reading, emf
+                                           dna volts, millivolts
+
+            all in order                                                       1
+                                           ascending or descending
+
+
+            units given in heading or                                          1
+                                           seen at least once and with no
+            in body of table               contradiction
+            centimetres/cm
+            and as millivolts/mV
+
+
+                                                                               (3)
+
+Question    Acceptable Answers                       Extra Information             Mark
+Number
+3(c)(ii)    both axes labelled correctly and         same criteria as for          1
+            with                                     column headings
+            correct units
+
+                                                     each incorrect or             2
+            all points plotted correctly to half     missing (-1)
+            a small square                           down to (0) for points
+
+                                                                                   1
+                                                     do not credit dot to
+            curve of best fit                        dot with or without the
+                                                     use of a ruler
+                                                                                   (4)
+3(c)(iii)   correct reading from candidate’s
+            line to within 1 mm (half a small
+            square)
+                                                                                   (1)
+Question   Acceptable Answers                        Extra Information     Mark
+Number
+4(a)       …is the same at every/all point(s)        owtte
+            along the wire
+           or constant                               dna uniform
+                                                                           (1)
+4(b)       switch                                                          1
+
+           either identified as a push or            dop                   1
+           button switch
+            or     on/closed
+                                                                           (2)
+
+
+
+Question   Acceptable Answers                        Extra Information     Mark
+Number
+4(c)(i)    meter X = 4.6                             allow 4.60            1
+           meter Y = 8.2                             allow 8.20            1
+                                                                           (2)
+
+
+
+Question   Acceptable Answers                        Extra Information     Mark
+Number
+4(c)(ii)   Y                                         allow                 1
+           …in series (with the nichrome wire)       not in parallel
+                                                     X is in parallel
+                                                     X is a voltmeter
+                                                                           (1)
+
+Question   Acceptable Answers               Extra Information              Mark
+Number
+4(d)(i)    0.32                                                            1
+           2.7
+
+           0.12 (Ω)         scores both marks nwn                          1
+
+
+                            allow (1) if clear evidence that the correct
+                            calculation has been carried out for example
+                            0.1185185185…
+                                                                           (2)
+4(d)(ii)   data is (only) correct to two        dna decimal places         1
+           sig. figs
+
+           (so) the answer cannot be                                       1
+           correct to more than two sig.
+           figs.
+                                                                           (2)
+4(d)(iii)   0.12                                 ecf for R from (d)(i)             1
+            0.26
+
+            =(0).46                              scores both marks nwn             1
+
+
+                                                 allow (1) for (0).0046 or other
+                                                 pot error
+
+
+                                                 no significant figure penalty
+                                                 0.461538461… allow ecf
+                                                                                   (2)
+
+4(d)(iv)    Any two points for (1) each
+
+                •     calculation is based on only one (pair
+                      of) result(s)
+
+                •   (percentage)
+                    error/inaccuracy/unreliability
+                    (in the original measurements) is likely
+                    to be carried forward
+
+            •       any quantitative reference to
+                    uncertainty in length, voltage or
+                    current
+
+                •     no other value to compare it with
+                                                                                   (2)
+
+
+
+
+Question    Acceptable Answers                            Extra Information        Mark
+Number
+4(e)(i)     any one point                                 dna
+                                                          human error
+            error reading the meter (s) /                 not accurate
+            remembering reading/recording
+            reading
+
+            reading is changing owtte
+                                                                                   (1)
+Question   Acceptable   Extra Information                                   Mark
+Number     Answers
+4(e)(ii)                examples
+
+                        use a
+           action (1)   fridge/heat source / water bath / fan /air
+                        conditioning /ice / boiling water / small current
+                        etc
+
+           reason (1)
+                        cool / heat up / remove heat /reduce heating
+                        owtte
+           additional
+           detail (1)
+                        safety feature / experimental detail /
+                                                                            (3)
+
+                                                            PAPER TOTAL: 50 MARKS
+Further copies of this publication are available from
+International Regional Offices at www.edexcel.com/international
+
+For more information on Edexcel qualifications, please visit www.edexcel.com
+Alternatively, you can contact Customer Services at www.edexcel.com/asktheexpert or on + 44 1204 770 696
+
+Edexcel Limited. Registered in England and Wales no.4496750
+Registered Office: One90 High Holborn, London, WC1V 7BH
+

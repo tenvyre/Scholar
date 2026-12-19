@@ -1,0 +1,451 @@
+Mark Scheme (Results)
+
+January 2012
+
+
+
+International GCSE Physics (4PH0)
+Paper 1P
+Science Double Award (4SC0) Paper
+1P
+Edexcel and BTEC Qualifications
+Edexcel and BTEC qualifications come from Pearson, the world’s leading
+learning company. We provide a wide range of qualifications including
+academic, vocational, occupational and specific programmes for employers.
+For further information, please call our GCE line on 0844 576 0025, our
+GCSE team on 0844 576 0027, or visit our qualifications website at
+www.edexcel.com. For information about our BTEC qualifications, please call
+0844 576 0026, or visit our website at www.btec.co.uk.
+
+If you have any subject specific questions about this specification that
+require the help of a subject specialist, you may find our Ask The Expert
+email service helpful.
+
+Ask The Expert can be accessed online at the following link:
+
+http://www.edexcel.com/Aboutus/contact-us/
+
+Alternatively, you can speak directly to a subject specialist at Pearson about
+Edexcel qualifications on our dedicated Science telephone line: 0844 576
+0037
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We
+believe in every kind of learning, for all kinds of people, wherever they are
+in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an
+international reputation for raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+January 2012
+Publications Code UG030801
+All the material in this publication is copyright
+© Pearson Education Ltd 2012
+INTERNATIONAL GCSE PHYSICS 4PH0 4SC0 /1P – JANUARY 2012
+
+ Question
+                                      Answer                               Notes                       Marks
+ number
+1 (a) (i)       A                                                                                              1
+
+         (ii)   B                                                                                              1
+
+   (b)   (i)    C                                                                                              1
+
+         (ii)   nearest above (DOP)                                                                            1
+
+         (iii) Comment on device –                                                                             1
+               (plastic) insulator / does not conduct;   (double) insulated / no current (through) /           1
+                                                         cannot become live
+                Comment on user -
+                no risk of shock / electrocution;        No electricity reaches user / person cannot
+                                                         touch live parts
+Question
+                              Answer                              Notes                       Marks
+ number
+2 (a)      density = mass/volume              ACCEPT equivalent rearrangement                     1
+                                              ACCEPT suitable abbreviations e.g.   = m/v or
+                                              d = m/v
+                                              REJECT equation ‘triangles’ alone
+
+  (b)      D                                                                                      1
+
+  (c)                                         Reject weight                                       1
+
+           Measuring               Quantity
+           instrument              measured
+
+           measuring               volume
+           cylinder
+
+           electronic              mass
+           balance
+Question
+                                   Answer                                                Notes                        Marks
+ number
+2 (d)         MAX TWO FOR EACH                                                                                            4
+
+              measuring cylinder –                                   Ignore repetition wherever seen
+              eyes to water level / perpendicular view;
+              to avoid parallax;
+              measurement at bottom of meniscus;
+              measuring cylinder on flat surface / clean cylinder;
+
+              electronic balance –                                   Ignore clean balance
+              place on stable surface /avoid disturbing balance;
+              set to zero / check zero;
+              finding mass without an with water – (tare or
+              subtraction);
+
+
+
+  (e)   (i)   temperature / type of water (e.g. salinity, not         DO NOT ACCEPT answers referring to keeping          1
+              ‘heavy’)                                               the apparatus the same
+
+        (ii) can also affect the density / volume (DOP)               ACCEPT arguments that follow through e.g.           1
+                                                                     increasing temperature will increase the
+                                                                     volume, therefore decreasing the density
+                                                                     REJECT idea that mass is affected by change in
+                                                                     temperature
+Question
+                                Answer                                                Notes                  Marks
+ number
+3 (a)      (stopping distance =) thinking distance + braking     Could be reversed                               1
+           distance
+
+  (b)      Any two of:                                           Ignore references to time                       2
+
+           as speed increases / car goes faster,
+           the (thinking/braking/stopping) distance
+           increases;
+
+           as thinking distance increases so does braking
+           distance;
+                                                                 Allow use of values from graph
+           difference in pattern between thinking/braking
+           distances identified;
+           e.g:                                                  Reject: thinking distance proportional to
+           increase in thinking distance < increase in braking   braking distance
+           distance /
+           increase in thinking distance is linear or
+           proportional /
+           increase (in braking / stopping) is non linear /
+           WTTE
+
+
+  (c)      30 (m)                                                ALLOW any value from 28 to 32 m                 1
+Question
+                                        Answer                                 Notes                    Marks
+ number
+3 (d)         use the minimum / lowest values obtained     REJECT find the average                          1
+
+  (e)   (i)   thinking distance –
+              no change;                                                                                    2
+              depends on speed/ driver / reaction (time)
+                                                                                                            2
+        (ii) braking distance –                            Ignore reference to time e.g. takes longer
+             increase;                                     Ignore skidding, sliding, slippery road
+             less friction/ less grip
+Question
+                                      Answer                                         Notes                        Marks
+ number
+4 (a)          change in direction of waves at a boundary      ALLOW change in speed                                  1
+                                                               ALLOW idea of ‘boundary’ such as changing
+                                                               medium, or examples such as ‘going from air
+                                                               into a glass block’
+
+  (b)          correct label for i                              ALLOW labels written out in full as “incidence”       2
+                                                               or “angle of incidence” etc
+               correct label for r
+                                                               REJECT if angles are the wrong way around
+
+  (c)   (i)    refractive index = sin i / sin r                ALLOW ‘n’ for refractive index                         1
+
+                                                               REJECT speed in 1/speed in 2
+
+        (ii)                                                                                                      MAX 6
+               Method max 4 marks:
+               draw around block;
+               mark positions of incident and emergent rays;   Accept pin or pencil method
+               (remove block and) draw refracted ray;
+               measure i;                                      Ignore mention of protractor
+               measure r;
+               measure angle(s) to the normal;
+               range of values;                                i.e. different values of i not just repeating
+
+               Data max 2 marks:
+               (graph of) sin i against sin r;
+               graph is straight line; DOP
+               gradient gives refractive index; DOP
+Question
+                                  Answer                                           Notes                        Marks
+ number
+5 (a)      D                                                                                                        2
+
+           parallel field (DOP)                               ACCEPT equally spaced and straight / equally
+                                                              spaced and do not change direction
+
+  (b)      two (permanent / bar) magnets                      ACCEPT points made on an annotated diagram            3
+
+           pole pieces arranged correctly e.g. North facing   REJECT description of poles as positive /
+           South                                              negative
+
+           idea of magnets being the correct distance apart   ACCEPT “close together”, “not touching”
+                                                              ACCEPT idea that field is produced in the space
+                                                              between the N pole of one magnet and the S
+                                                              pole of the other
+
+                                                              REJECT answers that are clearly referring to
+                                                              electromagnets
+Question
+                                     Answer                                          Notes                    Marks
+ number
+6 (a) (i)     rocks / radon (gas) / space / cosmic / Sun /     REJECT named radiation e.g. gamma                  1
+              medical sources / from carbon atoms in living
+              things
+
+        (ii) Any three from                                                                                    Max
+             Remove source / with no source present;                                                             3
+             measure background / count;                       ACCEPT take readings (of background) / read
+             repeat / find mean / average value;               background
+             subtract (background value) from experimental
+             values (with source);
+
+  (b)   (i)   GRAPH                                                                                               5
+              S                                                Orientation unimportant
+              A                                                Quantity and unit on both axes
+              P
+              P
+              L                                                Single smooth curve
+
+        (ii) value consistent with graph                                                                          1
+             (should be 0.9 – 1.4 minutes)
+
+  (c)         (gamma) can be detected outside the body /can    Ignore ionising ability                            3
+              pass through;
+
+              half life related to use –
+              long enough to get around the body (for use as
+              tracer);                                         Reject “cause less damage” without reference
+                                                               to activity or time
+              half life related to patient safety -
+              falls to low levels soon after use;
+ Question
+                                        Answer                                                Notes                          Marks
+ number
+7 (a)           ANY THREE                                                                                                        3
+                vibration / oscillation of (air) molecules / particles;   need to include what is vibrating
+                longitudinal;
+                directions of vibration and propagation are parallel;     no need to mention molecules / particles
+                compression / rarefaction /pressure wave;
+
+  (b)   (i)     0.01 s                                                     ALLOW 2 s.f. / 2 sig figs / 2 significant             1
+                                                                          figures
+
+        (ii)    speed = distance / time                                   ACCEPT equivalent rearrangement                        1
+                                                                          ACCEPT suitable abbreviations e.g. s = d/t
+                                                                          or v = s/t
+                                                                          REJECT equation ‘triangles’ alone
+
+        (iii)    Student             Mean time in s     Speed of Sound    1 mark each correct COLUMN (ignoring                   3
+                                                        in m/s            sf);;
+                 Andrew              0.45               330               mean time values as shown in mark
+                 Kefe                0.5                300               scheme
+                                                                          speed = 150/mean time (allow ecf)
+
+                                                                          1 mark for all significant figures correct;
+                                                                          (i.e. 2 s.f. in first row, 1 s.f. in second row)
+ Question
+                                   Answer                                               Notes                 Marks
+ number
+7 (c)       ANY 5 relevant points, e.g.                               Answers should ideally relate to how    MAX 5
+            Explanation of what reaction time is;                    appropriate the precision of the
+            Reaction time affects readings / reaction time does      measurements was, linking this to the
+            matter;                                                  number of significant figures merited
+            Reaction times vary;
+            Reaction times do not cancel out;                        Consideration of reaction time and its
+            Reaction time should be considered / allowed for;        measurement may score a number of
+            Kefe is right (about reaction times);                    marks
+            reaction time typically at least 0.1 s;
+            which is large compared to measured times / large %
+            error;
+            time should only be to 1 s.f.;
+            so final value should also be to 1 s.f. / Kefe’s value
+            more suitable;
+            3 s.f. inappropriate;
+            closer to accepted value does not mean more
+            accurate;
+ Question
+                                      Answer                                        Notes                       Marks
+ number
+8 (a) (i)     voltage = current x resistance                    ACCEPT equivalent rearrangement                     1
+                                                                ACCEPT suitable abbreviations e.g. V = I x R
+                                                                REJECT V = I x
+                                                                REJECT equation ‘triangles’ alone
+
+      (ii)    1.2 x 4.0;                                                                                            2
+              4.8 (V);
+
+      (iii)   12 – 4.8;                                         ECF on (ii)                                         2
+              7.2 (V);
+
+      (iv) E = VIt (NO MARK)                                    ECF on (iii)                                        3
+           time conversion to seconds (5.0 x 60);
+           7.2 x 1.2 x (5.0 x 60);
+           2600 (J);                                            Allow 2592 or 2590
+                                                                ALLOW 2500/2520 (J) for full marks (using 7
+                                                                V)
+                                                                ALLOW 42 (J) or 43.2 (J) for 2 marks (using 5
+                                                                mins)
+
+      (v)     idea of energy losses                                                                                 2
+
+              rate of energy loss = rate of energy supply (at   NB this statement alone scores (2) as it
+              steady temp)                                      includes idea of energy loss
+ Question
+                                   Answer                                           Notes                     Marks
+ number
+8 (b) (i)     X – series,                                       BOTH REQUIRED for the mark                        1
+              Y – parallel
+
+       (ii)   THREE SUITABLE, e.g.-                             ALLOW REVERSE ARGUMENTS in terms of           Max 3
+                                                                parallel circuits but do not award the same
+              series advantage – fewer wires;                   mark twice
+              series advantage – lower resistance values;
+              series disadvantage – one fails, circuit fails;   IGNORE refs to efficiency
+              series disadvantage – no independent control;     ACCEPT correct answers that link to battery
+                                                                voltage / current, etc
+Question
+                                    Answer                                               Notes                    Marks
+ number
+9 (a)         gravity                                                                                                 1
+
+  (b)   (i)   6960 (km)                                                                                               1
+
+        (ii) equation quoted (NO MARK)                                                                                3
+             conversion of km OR min;                               ECF on (i)
+             v = (2 x π x 6 960 000) / (96 x 60);
+             7600;                                                  Allow for rounding errors
+
+  (c)         EITHER                                                                                                  3
+              grav pe reduces when closer;                          Grav force increases so ke increases = 1
+              (so) ke increases;                                    (mixing arguments)
+              because total energy conserved;
+              OR
+              gravitational attraction / field strength increases   REJECT ‘gravity higher’ ‘gravity stronger’
+              when closer;                                          ACCEPT ‘pull of gravity’ ‘force of gravity’
+
+              mass remains constant;
+              so accelerates;
+
+
+  (d)   (i)   electromagnetic (spectrum)                            Accept transverse (waves)                         1
+
+        (ii) Any two from                                           Idea of comparison must be there                  2
+             X-rays have shorter wavelength; ORA
+             X-rays have higher frequency; ORA                      REJECT ‘visible light can be seen’ / eq
+             X-rays have higher energy; ORA
+             X-rays have greater penetration range; ORA
+             X-rays have greater effects on living tissue; ORA
+ Question
+                                      Answer                                            Notes                         Marks
+  number
+10 (a) (i)      GPE = mass x g x height                            ACCEPT equivalent rearrangement                        1
+                                                                   ACCEPT suitable abbreviations e.g. GPE = mgh
+                                                                   ACCEPT ‘gravity’ or ‘gravitional field strength’
+                                                                   or ‘acceleration due to gravity’ for g
+
+         (ii)   78 x 10 x 5;                                                                                              2
+                3900 (J);
+
+         (iii) 3900;                                                Accept 4000 J                                         2
+               J / joule;                                          REJECT ‘Nm’ for ‘J’
+                                                                   ALLOW kJ only if it matches the value (i.e. 3.9)
+
+   (b)   (i)    efficiency = useful energy output / total energy   ALLOW 'power' for 'energy'                             1
+                input
+
+         (ii)   in one second –                                    Allow                                                  3
+                useful energy out = (30 x 3900) / 60;              useful energy out = (30 x 4000) / 60;
+                efficiency = 1950 / 7500;                          efficiency = 2000 / 7500;
+                0.26 / 26%                                         0.27 / 27%
+
+                                                                   CQ on a(ii)
+
+   (c)          right general shape                                                                                       3
+
+                reasonably correct proportions / 3kW and 12 kW
+                seen
+                                                                   ACCEPT “input / waste / useful” or “electrical /
+                correctly labelled                                 kinetic or GPE / waste heat or sound”
+ Question
+                                 Answer                                      Notes                   Marks
+ number
+11 (a)      78 seen;                                                                                     3
+
+            = 78 / 60;                                 acceleration = (final v – starting v)/time;
+
+            1.3;                                       CORRECT ANSWER WITH NO WORKING = (3)
+
+   (b)      air resistance (when moving);              ACCEPT drag                                       3
+                                                       IGNORE wind resistance
+                                                       IGNORE friction with ground
+                                                       ‘friction’ alone needs qualification
+            increases as velocity / speed increases;
+            reducing resultant force;                  REJECT ‘reaches terminal velocity’
+ Question
+                                 Answer                                         Notes                        Marks
+ number
+12 (a)      ANY FOUR –                                                                                       Max 4
+            Conduction from hot plate to pan;
+            conduction through pan;
+            conduction from pan to water;
+            convection in the water;
+            conduction from water to potato;
+            conduction through potato;
+
+   (b)      ANY THREE –                                     no marks for whether or not the statement is     Max 3
+            microwaves are electromagnetic waves;          true
+            penetrate (a few cm) into the food;
+            cause water molecules to vibrate more / heat
+            water;                                         needs ref to water, not just particles /
+            conduction through the rest of the potato      molecules
+                                                           needs conduction ref, not just spreads out
+
+   (c)      Any five from                                                                                    Max 5
+            Electromagnetic induction;                     Effect named – not just ‘induction’ (given in
+            coil creates magnetic field around it;         question)
+            which cuts through the metal pan;
+            field alternates / changes;
+            inducing a voltage in the pan;
+            causing a current in the pan;                  Pan heating must be linked to current, not just
+            current makes the pan get hot;                 ‘the pan gets hot’
+
+            which heats the water by conduction;
+            water convects energy to potato;
+
+
+                                                                                        PAPER TOTAL: 120 MARKS
+Further copies of this publication are available from
+Edexcel Publications, Adamsway, Mansfield, Notts, NG18 4FN
+
+
+Telephone 01623 467467
+Fax 01623 450481
+Email publication.orders@edexcel.com
+Order Code xxxxxxxx January 2012
+
+
+
+For more information on Edexcel qualifications, please visit
+www.edexcel.com/quals
+
+
+
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

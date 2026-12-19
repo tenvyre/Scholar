@@ -1,0 +1,420 @@
+Mark Scheme (Results)
+
+
+January 2021
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the
+details on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all kinds of
+people, wherever they are in the world. We’ve been involved in education for over 150 years,
+and by working across 70 countries, in 100 languages, we have built an international reputation
+for our commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+January 2021
+Publications Code 4PH1_2PR_2101_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2021
+General Marking Guidance
+
+
+
+            •   All    candidates        must     receive     the      same
+                treatment. Examiners must mark the first candidate in
+                exactly the same way as they mark the last.
+            •   Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme
+                not according to their perception of where the grade
+                boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award
+                zero marks if the candidate’s response is not worthy of
+                credit according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded
+                and exemplification may be limited.
+            •   When examiners are in doubt regarding the application
+                of the mark scheme to a candidate’s response, the team
+                leader must be consulted.
+            •   Crossed out work should be marked UNLESS the
+                candidate has replaced it with an alternative response.
+ Question
+                                       Answer                                       Notes              Marks
+ number
+1 (a)   (i)      B – QR;                                                                                    1
+
+                 A is not correct as the substance is a solid
+                 C is not correct as the substance is a liquid
+                 D is not correct as the substance is boiling
+
+         (ii)    A – PQ;                                                                                    1
+
+                 B is not correct as the substance is part solid,
+                 part liquid
+                 C is not correct as the substance is a liquid
+                 D is not correct as the substance is boiling
+
+         (iii)   any irregular, spaced out collection of particles;                                         1
+
+         (iv)    D – they move quickly and randomly;                                                        1
+
+                 A is not correct as this is how particles in a solid
+                 move
+                 B is not correct as only particles at 0 K can
+                 theoretically be stationary
+                 C is not correct as this is how particles in a liquid
+                 move
+
+
+
+   (b)   (i)     thermometer;                                              allow temperature sensor,        1
+                                                                           temperature probe
+
+         (ii)    80 (°C);                                                                                   1
+
+
+
+   (c)           temperature difference = 27 (°C);                                                          3
+                 substitution;                                             allow ECF from incorrect
+                                                                           temperature difference
+                 evaluation;
+                                                                           37296, 10080 = 2 marks
+                 e.g.
+                 ∆T = 37 - 10 = 27 (°C)
+                 energy = 1.2 × 840 × 27
+                 (energy =) 27 000 (J)                                     allow 27216, 27220, 27200
+
+
+
+
+                                                                         (Total for Question 1 = 8 marks)
+ Question
+                                       Answer                               Notes            Marks
+ number
+2 (a)   (i)      centre of gravity / centre of mass;               allow centre of weight         1
+
+         (ii)    balance / newtonmeter;                            allow newton scales            1
+                                                                   ignore scales
+
+
+
+   (b)   (i)     moment = force × (perpendicular) distance;        allow standard                 1
+                                                                   symbols and
+                                                                   rearrangements e.g.
+                                                                   moment = F × d
+                                                                   ignore m for moment
+
+         (ii)    substitution;                                                                    1
+
+                 e.g.
+                 0.68 × 4.3 (= 2.924 N cm)
+
+         (iii)   idea that anti-clockwise moment = clockwise       stated or implied by           3
+                 moment;                                           working
+                 rearrangement;
+                 evaluation;                                       allow ECF from (ii)
+
+                 e.g.
+                 2.9 = F × 11
+                 F = 2.9 / 11
+                 (F =) 0.26 (N)                                    allow 0.2636…-
+                                                                   0.2658…
+                                                                   allow 0.27
+                                                                   condone 0.263
+
+
+
+
+                                                               (Total for Question 2 = 6 marks)
+ Question
+                                     Answer                                      Notes            Marks
+ number
+3 (a)           (to the) left;                                          allow towards A, away          2
+                                                                        from B
+                                                                        ignore backwards
+                (because) repulsion (due to like magnetic poles);       reject if mention of
+                                                                        charge
+
+
+
+  (b)   (i)     0.045 (kg m/s);                                         allow ‘the same’               1
+
+        (ii)    momentum of B after collision = 0.045 – (-0.021);                                      2
+                evaluation;
+                                                                        allow 0.024 for 1 mark
+                e.g.
+                0.045 - −0.021                                          allow 0.045 + 0.021
+                (momentum =) 0.066 (kg m/s)
+
+        (iii)   substitution into                                       allow ECF from (ii)            2
+                F = change in momentum / time taken;
+                evaluation;                                             use of 0.024 from (ii)
+                                                                        gives 0.126… (N)
+
+                e.g.
+                F = 0.066 / 0.19
+                (F =) 0.35 (N)                                          allow 0.347… (N)
+
+        (iv)    (to the) right;                                         allow towards B, away          1
+                                                                        from A
+
+
+
+
+                                                                    (Total for Question 3 = 8 marks)
+ Question
+                                       Answer                                   Notes           Marks
+ number
+4 (a)   (i)     speed = frequency × wavelength;                        allow standard             1
+                                                                       symbols and
+                                                                       rearrangements e.g. v
+                                                                       =f×λ
+
+         (ii)   determination of period;                                                          5
+                conversion from ms to s;
+                evaluation of frequency;
+                substitution into v = f × λ;                           allow ECF from
+                                                                       incorrect frequency
+                evaluation of speed;                                   -1 for POT error
+                                                                       175, 700 (m/s) = 3
+                                                                       marks
+                e.g.
+                period = 4 squares
+                period = (4 × 1 =) 4 ms                                allow 0.004 (s)
+                frequency (= 1/4 × 10-3) = 250 (Hz)
+                speed = 1.4 × 250
+                speed = 350 (m/s)
+
+
+
+   (b)          any five from:                                         ignore descriptions of     5
+                                                                       different experimental
+                                                                       methods
+                MP1.     reference to reaction time;                   allow description of
+                                                                       reaction time issues
+
+                MP2.     suggestion that light flash and sound may
+                       not be at the same time;
+
+                MP3.     idea that distance is too short (to give
+                       accurate value);
+
+                MP4.    idea that ruler is not appropriate to          allow suggestion that
+                       measure this distance;                          trundle wheel/tape
+                                                                       measure should be
+                                                                       used
+                MP5.     idea of mis-counting the number of ruler
+                       lengths;
+
+                MP6.     idea of zero error on ruler;
+
+                MP7.     idea of ruler not going in a straight line;   allow ground not being
+                                                                       level
+                MP8.     idea of lack of repeats;
+
+                MP9.    idea that time of travel is too short to be
+                       measured by a human;
+(Total for Question 4 = 11 marks)
+ Question
+                                           Answer                             Notes             Marks
+ number
+5 (a)                                                                 allow alternative               3
+                                                                      method of finding the
+                                                                      time taken and then
+                                                                      using average speed =
+                                                                      distance/time
+                substitution into v2 = u2 + 2as;
+                rearrangement;
+                evaluation;
+                                                                      1371-1372 = 2 marks
+                e.g.
+                752 = (02 +) 2 × 4.1 × s
+                s = 5 625 / 8.2
+                (s =) 690 (m)                                         allow 686, 685.9756…
+
+
+
+   (b)   (i)    any two from:                                                                         2
+                 MP1. idea of radiation that is always present /
+                        present everywhere;
+                  MP2. idea of no ‘obvious’ source;
+                  MP3. any valid source of background radiation
+                        given e.g. radon/rocks/cosmic rays/medical
+                        or military activity/the Sun etc.;
+
+         (ii)   any three from:                                                                       3
+                 MP1. idea that excessive exposure time can be
+                        harmful/increases risk;
+                  MP2. idea that dosage is higher (at maximum
+                        height);
+                  MP3. idea that increased risk of cancer;            allow cell mutation for
+                                                                      cancer
+                  MP4. idea that there is less atmosphere to
+                        absorb cosmic radiation;
+                  MP5. cosmic rays/radiation is increased;
+
+
+
+
+                                                                   (Total for Question 5 = 8 marks)
+ Question
+                                       Answer                                   Notes                Marks
+ number
+6 (a)       any two from:                                                                              2
+             MP1. CMBR appears to be the same in all directions /
+                  is everywhere;
+             MP2. (which) implies all parts of the Universe were in     allow implication of
+                  contact a long time ago;                              idea of coming from
+                                                                        single point
+             MP3. wavelength has increased (as the universe has         allow red-shift of
+                 expanded);                                             radiation
+                                                                        allow frequency has
+                                                                        decreased
+             MP4. Universe was (significantly) hotter long ago;         allow RA
+
+
+
+   (b)      change in wavelength = 78 (nm);                             ignore units                   4
+            substitution;
+            rearrangement;
+            evaluation;                                                 -1 for POT error
+                                                                        use of incorrect source
+                                                                        wavelength gives
+                                                                        3.4 × 107 (m/s) = 3
+                                                                        marks
+            e.g.
+            (683 – 605 =) 78 (nm)
+            78 / 605 = v / c
+            v = 3.0 × 108 × (78/605)
+            (v =) 3.9 × 107 (m/s)                                       allow 3.86… × 107 (m/s)
+
+
+
+
+                                                                  (Total for Question 6 = 6 marks)
+ Question
+                                         Answer                                  Notes             Marks
+ number
+7 (a)            movement of electrons;                                                                2
+                 bucket gains electrons;                                scores both marks
+
+
+
+   (b)           (droplets in each stream are) like/same charge;                                       2
+                 (like charges) repel;                                  ignore attraction to
+                                                                        bucket
+
+
+
+   (c)   (i)     use of KE = ½mv2;                                      stated or implied by           3
+                                                                        working
+                 substitution;
+                 evaluation;                                            -1 for POT error
+                                                                        allow 4.4 × 10-8,
+                                                                        4.47 × 10-8 = 2 marks
+                 e.g.
+                 KE = ½mv2
+                 KE = ½ × 6.2 × 10-9 × 3.82
+                 (KE =) 4.5 × 10-8 (J)                                  allow 4.4764 × 10-8 (J)
+
+         (ii)    substitution into Q = It;                              stated or implied by           3
+                                                                        working
+                 rearrangement;
+                 evaluation;                                            -1 for POT error
+
+                 e.g.
+                 1.1 × 10-10 = current × 9.2 × 10-3
+                 current = 1.1 × 10-10 / 9.2 × 10-3
+                 current = 1.2 × 10-8 (A)                               allow 1.195… × 10-8 (A)
+
+         (iii)   substitution into E = QV;                              allow valid substitution       3
+                                                                        into E=VIt
+                                                                        ignore units
+                 conversion of kV to V;                                 allow 1700 or ×1000
+                                                                        seen anywhere in
+                                                                        working
+                 evaluation;                                            -1 for POT error
+
+                 e.g.
+                 E = 1.1 × 10-10 × 1.7
+                 1.7 kV = 1700 V
+                 (E =) 1.9 × 10-7 (J)                                   allow 1.87 × 10-7 (J),
+                                                                        1.88 × 10-7 (J),
+                                                                        1.8768 × 10-7 (J)
+
+
+
+
+                                                                   (Total for Question 7 = 13 marks)
+ Question
+                                    Answer                                  Notes                 Marks
+ number
+8 (a)          any four from:                                                                       4
+                MP1. idea that step-down means secondary        allow RA
+                     voltage is less than primary voltage;
+                MP2. current in (primary) coil produces
+                     magnetic field;
+                MP3. the current is changing / has frequency    allow recognition that
+                     of 50 Hz;                                  alternating current is used
+                MP4. causing a (changing) magnetic field in
+                     the core;
+                MP5. the core strengthens the magnetic field;
+                MP6. the secondary coil experiences a           allow ‘secondary is cut by
+                     changing magnetic field;                   (changing) field lines’
+                MP7. which induces a voltage in the             allow current for voltage
+                     secondary coil;
+
+
+
+  (b)   (i)    (Np/Ns) = (Vp/Vs);                               allow any correct                   1
+                                                                rearrangement
+                                                                allow ”i(nput) and
+                                                                o(utput)” or “1 and 2”for
+                                                                “p(rimary) and
+                                                                s(econdary)”
+                                                                allow correct word
+                                                                equation
+                                                                ignore ‘P’ for ‘N’
+                                                                condone ‘T’, ’t’ or ‘n’ for ‘N’
+                                                                condone ‘coils’ for ‘turns’
+
+        (ii)   substitution;                                                                        3
+               rearrangement;
+               evaluation;
+
+               e.g.
+               (160/45) = 12/Vs
+               Vs = 12 / (160/45)
+               (Vs =) 3.4 (V)                                   allow 3.375 (V)
+
+
+
+
+                                                                Total for Question 8 = 8 marks)
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

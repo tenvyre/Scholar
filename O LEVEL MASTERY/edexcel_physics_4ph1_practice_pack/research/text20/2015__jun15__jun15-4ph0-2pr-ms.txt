@@ -1,0 +1,370 @@
+Mark Scheme (Results)
+
+Summer 2015
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH0) Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body.
+We provide a wide range of qualifications including academic, vocational, occupational and
+specific programmes for employers. For further information visit our qualifications websites
+at www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using
+the details on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all kinds
+of people, wherever they are in the world. We’ve been involved in education for over 150
+years, and by working across 70 countries, in 100 languages, we have built an
+international reputation for our commitment to high standards and raising achievement
+through innovation in education. Find out more about how we can help you and your
+students at: www.pearson.com/uk
+
+
+
+
+Summer 2015
+Publications Code UG042367
+All the material in this publication is copyright
+© Pearson Education Ltd 2015
+     General Marking Guidance
+
+ All candidates must receive the same treatment. Examiners must mark
+  the first candidate in exactly the same way as they mark the last.
+ Mark schemes should be applied positively. Candidates must be rewarded
+  for what they have shown they can do rather than penalised for
+  omissions.
+ Examiners should mark according to the mark scheme not according to
+  their perception of where the grade boundaries may lie.
+ There is no ceiling on achievement. All marks on the mark scheme should
+  be used appropriately.
+ All the marks on the mark scheme are designed to be awarded.
+  Examiners should always award full marks if deserved, i.e. if the answer
+  matches the mark scheme. Examiners should also be prepared to award
+  zero marks if the candidate’s response is not worthy of credit according to
+  the mark scheme.
+ Where some judgement is required, mark schemes will provide the
+  principles by which marks will be awarded and exemplification may be
+  limited.
+ When examiners are in doubt regarding the application of the mark
+  scheme to a candidate’s response, the team leader must be consulted.
+ Crossed out work should be marked UNLESS the candidate has replaced
+  it with an alternative response.
+Question
+                              Answer         Notes            Marks
+ number
+1 a         B;                                                    1
+
+            E;                                                    1
+
+  b   i     p = m.v                    in words or                1
+                                       accepted symbols
+                                       do not accept ‘M’
+                                       for momentum
+
+
+      ii    substitution;                                         3
+            evaluation;
+            e.g.
+            900 x 15
+            14 000                     13 500
+
+            unit = kg m/s OR N s;      Independent
+                                       Allow
+                                       kg ms-1
+
+      iii   KE = ½ m.v2;               in words or                1
+                                       accepted symbols
+                                       allow
+                                       speed for velocity
+
+      iv    substitution;                                         2
+            evaluation;
+            e.g.
+            0.5 x 900 x 152
+            100 000(J)                 101 250
+                                       Allow
+                                       101 000
+
+
+                                                total = 9 marks
+Question                                                          Notes
+                             Answer                                                     Marks
+ number
+2 a                                                                                       4
+
+                    Type of           Deflected     Deflected            Not
+                   radiation          upwards      downwards          deflected
+
+                     alpha               ()
+
+                     beta                                
+
+                    gamma                                                 
+
+                   neutrons                                               
+
+                    protons              
+                                         each correct ;;;;
+
+  b    i    any sensible suggestion (however         Allow RA                             1
+            phrased);                                condone phrases such as
+            e.g.                                      air particles interact with
+             alpha has a small range in air            alpha
+             alpha would not hit the gold leaf       air particles interfere with
+             alpha would be deflected                  alpha
+             alpha would collide with the air
+               {particles/molecules/RA}              ignore
+             alpha would ionise the {air/            react
+               particles/molecules}                   diffracting
+                                                      to create a vacuum
+       ii   any TWO results from:                    NB:                                  2
+                                                     no mark for structure of atom or
+            MP1. most went (straight) through;       deductions
+
+            MP2. (the paths of)a few were            allow bent
+              deflected at an acute/small
+              angle;                                 allow
+                                                     for obtuse
+            MP3. (the paths of) very few were             large
+              {deflected through an obtuse                >90
+              angle / backscattered};                for backscattered
+                                                          bounced off the gold foil
+   c        MP 2, 4 can be shown on a                Ignore                               4
+            diagram                                  ALL comments about electrons
+            any FOUR explanations or deductions
+            from:                                    NB to get MP 3, 5 a causal
+                                                     link is needed
+            MP1. Small nucleus;
+            MP2. mostly empty space;
+            MP3. because not many α deflected /
+              because most α go straight
+              through;
+                                                     allow
+            MP4. Positive OR high mass nucleus;      protons are in the centre
+            MP5. which causes deflection of          repulsion, recoil
+              positive (or low mass) α;              idea that α same charge as
+                                                     nucleus
+                                                                  total = 11 marks
+Question
+                               Answer                            Notes          Marks
+number
+3   a i      moment = force x (perpendicular) distance   in words or accepted     1
+             (from pivot)                                symbols
+
+        ii   MP1. calc of 1 correct moment (about the                             3
+               pivot);                                   in words or in
+             MP2. stated equivalence of clockwise        numbers
+               moment= anticlockwise moment
+               /principle of moments;                    allow working in cm
+             MP3. final value;                           or m
+
+             e.g.
+             2 x 60 =120       (one mark)
+             2 x 60= 10 x FN     (two marks)
+             FN = 2 x 60
+                  10
+             =12 (N)             (three marks)
+
+
+    b        MP1. Increases (force on newtonmeter);      may be shown by a        3
+                                                         calculation
+             MP2. (because) weight of bar has a
+               moment;
+                                                         allow
+             MP3. in same direction (clockwise) as 2 N   FN = 62(N) for three
+               weight;                                   marks
+                                                         total = 7 marks
+Question
+                          Answer                           Notes             Marks
+ number
+4 a      one of:                                                               1
+         iron is (soft) magnetic;                 allow RA for steel
+         iron loses its magnetism easily;
+
+   b       these can be shown on a labelled       allow                        3
+           diagram
+
+           MP1. current carrying (insulated)      wire shown connected
+             wire;                                to a battery
+                                                  solenoid = MP2 only
+           MP2. wrapped into coil;
+
+           MP3. wrapped on iron core;
+
+   c       Any two ideas from:                    do not give marks for        2
+                                                   ‘the door closes’/eq
+                                                   electricity
+                                                   power
+                                                  allow
+           MP1. current/ voltage reduces OR eq;   current stops
+                                                  circuit broken
+
+           MP2. magnetic field of em reduces;        iron plate no longer
+                                                      magnetised
+           MP3. (magnetic) force holding the
+             iron plate to the magnet no longer
+             present;
+
+                                                           total = 6 marks
+Question
+                         Answer                              Notes               Marks
+ number
+5 a                                                                                1
+
+            D
+
+  b   i     Any two ideas from:                  allow                             2
+
+            MP1. it acts as water bath;
+
+
+            MP2. gives more gradual heating or   water distributes temperature
+                cooling                          (more) evenly /RA for air
+            OR
+              gives (easier/better) control of
+            temperature;
+                                                 very high temperature
+            MP3. protects the thermistor
+              against direct heating/prevents
+              intense heating;
+
+
+
+      ii    B;    in parallel across the                                           1
+            thermistor in series with the
+            thermistor
+
+  c   i     ignore orientation of the graph                                        4
+            suitable scales marked on both axes (> 50% of grid used);
+            both axes labelled with quantity and unit;
+            points within ± ½ small square;;
+
+      ii    anomalous point at 60, 2350;                                           1
+      iii   LOBF;                                                                  1
+            should go through 60, 1750 approx
+            no obvious abrupt changes of
+            gradient
+d   i    water boils at 100C/OWTTE;                                         1
+
+    ii   any sensible method to get temp   doing experiment in a fridge is   1
+         between 0 and 20;                 not sensible, but allow if
+         e.g.                              ‘walk-in’ fridge is mentioned
+         add ice to water
+         use cold water from tap/fridge
+
+
+                                                      total = 12 marks
+Question
+                             Answer                             Notes            Marks
+ number
+6 a    i    number of waves/cycles = 3.5;            3.5 seen or implied           2
+
+            0.60 = 0.17 (m);                         0.1714 (m)
+            3.5                                      17 cm
+                                                     17.14 cm
+
+                                                     For 1 mark only
+                                                     17 (m), 17.14(m), 0.2
+                                                     (m), 0.15 (m), 0.085
+                                                     (m)
+
+      ii    wave speed = frequency x wavelength      allow words or accepted       1
+                                                     symbols and
+                                                     rearrangements
+      iii   substitution;                            allow ecf from ai             3
+            rearrangement;
+            evaluation;
+            eg.
+            3.0x108 = 0.17 x f   (1 mark)
+
+            3.0x108 /0.17        (2 marks)
+
+            1.8 x 109 (Hz)       (3 marks)           1.76 x 109 (Hz)
+                                                     1.75 x 109 (Hz)
+
+                                                     POT = -1
+  b   i     diffraction;                                                           1
+
+      ii    any two from:                                                          2
+
+            MP1. microwaves not diffracted as        must have quantifier-e.g
+              much;                                  ‘little’
+                                                     ignore ‘microwaves not
+                                                     diffracted’
+            MP2. diffraction (only seen) when size
+              of barrier/gap comparable to
+              wavelength;
+
+            MP3. radio-waves have (much) longer      wavelength of
+              wavelength than microwaves/RA;         microwaves (much)
+                                                     smaller than size of
+                                                     barrier
+                                                     allow an implied
+                                                     comparison
+
+
+
+                                                                total =9 marks
+Question
+                             Answer                            Notes            Marks
+ number
+7          6 marks from with a MAX of 2 from any                                  6
+           one area                                      allow other sensible
+                                                         points
+           benefits of nuclear fuel
+           MP1. no CO2 emitted / no smoke emitted;
+           MP2. does not contribute to global            no green-house
+             warming;                                    effect
+           MP3. reliable/not weather dependant;
+           MP4. small volume of waste;
+           MP5. concentrated energy source/ not
+             much transport costs to bring fuel;
+           MP6. power stations are relatively small;
+
+           disadvantages of nuclear fuel
+           MP7. difficult to dispose of waste;
+           MP8. accidents can spread radiation
+              widely / risk of radiation leak;
+           MP9. nuclear fuel is toxic / harmful /        Allow waste
+              radioactive / difficult to handle / long
+              half-life;
+           MP10. decommissioning costs are very
+              high;
+           MP11. increased security risk/ terrorist
+              attack;
+
+           benefits of biomass
+           MP12. abundant sources / uses waste
+             products from farms
+             /houses/renewable;
+           MP13. uses materials which would produce
+             CO2 anyway, so no net emission;
+           MP14. can be used to create different
+             products (e.g. manure) as well as
+             energy;
+           MP15. reduces landfill;
+           MP16. (source is) relatively cheap;
+
+           disadvantages of biomass
+           MP17. relatively inefficient;
+           MP18. can increase methane in                 causes acid rain
+              atmosphere/can increase green-house
+              gases;
+           MP19. may require more land;
+           MP20. high transport costs to collect raw
+              material;
+           MP21. can be smelly;
+           MP22. often seasonal power source
+              /variable output source;
+           MP23. can be storage costs for biogas;
+                                                               total = 6 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

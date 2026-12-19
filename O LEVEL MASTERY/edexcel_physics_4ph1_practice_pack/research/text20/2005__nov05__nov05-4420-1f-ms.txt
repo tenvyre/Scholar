@@ -1,0 +1,339 @@
+IGCSE PHYSICS 4420, NOVEMBER 2005 MARK SCHEME
+
+Paper 1F
+
+Question 1
+
+       Answer(s)                          Extra information
+
+(a)    pull                               do not credit if any ambiguity           1
+
+(b)    friction      (1)
+       gravity      (1)                   allow ‘weight’
+       electrostatic (1)                  allow ‘electrical’ or ‘electricity’      3
+
+(c)    small mass of lorry                all three correct (2)
+       slow speed of lorry                any two correct (1)
+       short reaction time of driver      otherwise         (0)                    2
+
+(d)    stationary/ stopped/not moving                                              1
+(i)
+(d)    A and C                            or C and A                               1
+(ii)
+       gradient/slope                                                              1
+
+                                                                        Total 9 marks
+
+Question 2
+
+(a)    orange (1)                         both correct but order reversed (1)
+       green (1)                                                                   2
+
+(b)    (visible) light                    or visible spectrum                      1
+(i)
+
+(b)    frequency                          do not credit if any ambiguity           1
+(ii)
+
+(c)    cooking/heating food/drink (1)     allow ‘for ovens’ and ‘in kitchens’
+                                          do not credit just ‘for heating’ or
+                                          satellite transmissions
+       communications/communicating (1)                                            2
+
+(d)    sterilise                          or ‘kill germs on’                       1
+
+(e)    burn it                            assume ‘it’ refers to skin
+                                          do not credit ‘sunburn’/’cancer’
+                                          do not credit just ‘redden it’
+                                          do not credit just ‘damage/destroy
+                                          it’                                      1
+
+                                                                        Total 8 marks
+Question 3
+
+(a)    (13 A) fuse                            allow any rating below 13 A but do
+(i)                                           not credit any rating above 13 A       1
+
+(a)    any two (1) each of
+(ii)
+       •   (electric) shock
+       •   water conducts electricity         or your (wet) skin would conduct
+                                              do not credit ‘water and electricity
+                                              don’t mix’
+                                              do not credit ‘explode’ ‘blow up’
+                                              ‘fire’
+       •   which could kill you/ be lethal/   allow ‘electrocution’
+           fatal/ give you a heart attack
+           cause a burn                                                              2
+
+(b)    current (1)                            or ‘load’
+                                              do not credit ‘voltage’ ‘power’
+                                              ‘juice’
+       melt/ fuse/ burn (1)                                                          2
+
+(c)    C and D                                allow any method which
+(i)                                           unambiguously shows this e.g. both
+                                              ringed                                 1
+
+(c)    no conducting path from inside to      allow ‘metal conducts electricity
+(ii)   outside/ from outside to inside (2)    but plastic/non-metal does not’ for
+                                              (1)                                    2
+
+                                                                          Total 8 marks
+
+Question 4
+
+(a)    elastic/ strain                                                               1
+
+(b)    kinetic                                allow gravitational (potential)        1
+                                              do not credit just ‘potential’
+
+(c)    friction                               or air resistance                      1
+                                              or (force of) gravity
+                                              or weight
+
+(d)    gravitational                                                                 1
+
+                                                                          Total 4 marks
+Question 5
+
+(a)    convection (current(s))                                                          1
+(i)
+(a)    gets less                                                                        1
+(ii)
+(b)    any three (1) each of
+
+       •   (it is) an insulator                assume ‘it’ refers to the blanket
+                                               take poor conductor to be
+                                               equivalent to insulator throughout
+       •   made of wool/material which is      not just ‘made of wool’ for this
+           an insulator                        point
+       •   trap/holds air
+       •   (still air) is an especially/very   unless this is the only mark for
+           good insulator                      ‘insulation’ must have appropriate
+                                               qualification to gain credit             3
+
+                                                                             Total 5 marks
+
+Question 6
+
+(a)    solid               (1)                 do not credit ‘ice’
+(i)    melting             (1)                 accept ‘melts’
+       boiling/evaporation (1)                 accept ‘boils’/’evaporates’              3
+
+(b)    … are about as far apart …    (1)       accept any unambiguous method of
+                                               indicating the answer
+       … move randomly               (1)       if more than two indicated mark
+                                               only the first two going down the
+                                               list                                     2
+
+(c)    any two (1) each
+
+       hit it/collide with it                  assume ‘it’ refers to the inside of
+                                               the cylinder
+       exert a force on it                     ignore any reference to corrosion or
+                                               similar
+       (hence) exert (a) pressure (on the
+       surface)                                                                         2
+
+                                                                             Total 7 marks
+
+Question 7
+
+(a)    iron    (1)                             accept any unambiguous indication
+                                               of the correct answers
+       steel   (1)                             deduct (1) each (minimum total = 0)
+                                               for more than two responses              2
+
+(b)    iron    (1)                             accept any unambiguous indication
+                                               of the correct answers
+       steel   (1)                             deduct (1) each (minimum total = 0)
+                                               for more than two responses              2
+(c)    bring (ends of) bars close (to each
+       other in turn) (1)
+
+       the pair (of bars) which repel are    or the one/(bar) magnet which only
+       the (bar) magnets                     attracts/ is attracted/ never repels/
+                                             is never repelled is the one which is
+                                             not a (bar) magnet                      2
+
+                                                                         Total 6 marks
+
+Question 8
+
+(a)    Geiger-Muller tube    (1)             accept any unambiguous indication       2
+                                             of the correct answers
+       photographic film     (1)             deduct (1) each (minimum total = 0)
+                                             for more than two responses
+
+(b)    Nucleus        (1)                    ‘No good researcher ever used
+                                             isotopes’
+       gamma/γ        (1)
+
+       rocks          (1)                    or isotopes
+
+       electrons      (1)
+
+       unstable       (1)
+
+       isotopes       (1)                                                            6
+
+                                                                         Total 8 marks
+
+Common questions
+
+Question 9
+
+(a)    longitudinal                                                                  1
+
+(b)    use and recall v = f x λ                                                      1
+
+       384 x 0.86 = 330 (m/s)                                                        1
+
+(c)    no                                                                            1
+(i)
+(c)    not within (audible) range            frequency too high
+(ii)   of 20 – 20 000 Hz                                                             1
+
+                                                                         Total 5 marks
+Question 10
+
+(a)    insulator                              zero if both boxes ticked for one      1
+                                              row
+       insulator                                                                     1
+
+(b)    1 mark each for any two
+
+       •    (electrons) move from the cloth
+
+       •    to the rod
+
+       •    electrons are negative(ly
+            charged)                                                     Maximum     2
+
+(c)    to the rod / right                                                            1
+(i)
+(c)    positive /similar charges repel
+(ii)
+       or
+
+       opposite / unlike charges attract                                             1
+
+                                                                          Total 6 marks
+
+Question 11
+
+(a)    five correctly plotted points          ± half a small square
+
+                                              -1 for each misplot or missing plot
+                                              to a maximum of 2                      2
+
+       best straight line                     through 0,0 and at least one point
+                                              on either side of the line             1
+
+(b)    2.9 (cm)                               2.8 – 3.0 cm read from graph ± half
+                                              small square                           1
+
+(c)    not linear relationship for large      beyond elastic limit
+       loads OWTTE                                                                   1
+
+(d)    (helical)spring                        allow (metal) wire                     1
+(i)
+(d)    straight region indicates wire or      any other reason why it might be
+(ii)   spring (1)                             spring/wire
+
+       curved line would be seen for          any reason why it isn’t rubber band
+       rubber band (1)
+
+       extension too great for wire (1)       reason why it isn’t wire
+       not allowed if answered wire in (i)                               Maximum     2
+
+                                                                          Total 8 marks
+Question 12
+
+(a)
+
+
+
+
+                                                                                   3
+
+(b)    none/zero                                                                   1
+(i)
+(b)    particle moving parallel to the
+(ii)   field(lines)                                                                1
+
+                                                                        Total 5 marks
+
+Question 13
+
+(a)    light to                                                                    1
+
+       electrical                                                                  1
+
+(b)    6000 / 120                           6000 / 2 = 3000                        1
+(i)                                         scores 1
+       = 50(W)                                                                     1
+
+(b)    1 mark each for any two
+(ii)
+       rays change angle of incidence at
+       roof (1)
+
+       clouds/weather conditions (1)
+
+       no sun at night (1)                                            Maximum      2
+
+                                                                        Total 6 marks
+
+Question 14
+
+(a)    reflection                                                                  1
+
+(b)    draw reflected ray                   angles of incidence and reflection     1
+                                            equal by eye
+
+       draw second ray from cat tail        ditto                                  1
+       reflected in mirror
+
+       drawn reflected rays converge at C                                          1
+
+
+                                                                        Total 4 marks
+Question 15
+
+(a)   a.c.                               not ‘cell is d.c.’                      1
+1
+(a)   larger voltage                                                             1
+2
+(b)   lamps in parallel with cell                                                1
+
+      each lamp can be switched off/on
+      independently                                                              1
+
+                                                                     Total 4 marks
+
+Question 16
+
+(a)   correct substitution once into
+(i)
+                   mass
+      density =                                                                 1
+                  volume
+
+      copper 9 000 iron     8 000                                               1
+
+(a) iron                                                                        1
+(ii)
+(a) copper                                                                      1
+(iii)
+(b) measure length, (breadth, width)     OWTTE                                  1
+
+      with a rule                                                               1
+
+      multiply together or cube it                                              1
+
+                                                                     Total 7 marks
+
+                                                         Total for Paper: 100 Marks
+

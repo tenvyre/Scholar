@@ -1,0 +1,328 @@
+              IGCSE Physics 4420 03 4437 09
+              Mark Scheme (Results)
+              Summer 2008
+
+
+               IGCSE
+
+
+
+
+           IGCSE Physics 4420 03 4437 09
+
+
+
+
+Edexcel Limited. Registered in England and Wales No. 4496750
+Registered Office: One90 High Holborn, London WC1V 7BH
+IGCSE PHYSICS 4420-03 / 4437 09 MARK SCHEME
+
+Question     Correct Answer                           Acceptable    Reject        Mark
+Number                                                Answers
+1 (a)        55 (g)                                                 any other
+                                                                    answer          (1)
+
+Question     Correct Answer                           Acceptable    Reject        Mark
+Number                                                Answers
+1 (b)(i)     measuring cylinder                       graduated     just
+                                                      cylinder      ‘cylinder’      (1)
+
+Question     Correct Answer                           Acceptable    Reject        Mark
+Number                                                Answers
+1 (b)(ii)    68 (cm3)                                               64
+                                                                                    (1)
+
+Question     Correct Answer            Acceptable Answers           Reject        Mark
+Number
+1 (b)(iii)   18 (cm3)                  allow candidate’s answer
+                                       to (b)(ii) – 50                              (1)
+                                       example (64 – 50 =) 64
+                                       (cm³)
+
+Question     Correct Answer            Acceptable Answers                Reject   Mark
+Number
+1 (c)(i)     3.1                       or correct to 2 sig. fig. from
+                                       candidate’s answer to (b)                     2
+                                       (iii)
+                                       and mass shown as any
+                                       value
+                                       other than 68
+
+                                       or correct calculation =
+                                       3.06
+                                       or from                                       1
+                                       candidate’s answer to (b)
+                                       (iii)                                        (2)
+                                       and mass shown as any
+                                       value other than 68
+
+Question     Correct Answer                           Acceptable        Reject    Mark
+Number                                                Answers
+1 (c)(ii)    readings (of mass / volume) (only) to                                       1
+             2 sig. fig.
+
+             (so) the calculation/density cannot be                                      1
+             more accurate (than this)
+                                                                                    (2)
+Question    Correct Answer                      Acceptable Answers   Reject     Mark
+Number
+1 (d)(i)    density is the same                 or ‘mass is                         1
+                                                (directly)
+            the stones are the same             proportional to
+            type/rock /material                 volume’(2) marks                    1
+            /substance
+                                                or ‘volume is
+                                                (directly)
+                                                proportional to                    (2)
+                                                mass’ (2) marks
+
+
+Question    Correct Answer                            Acceptable     Reject     Mark
+Number                                                Answers
+1 (d)(ii)   no because results not particularly       or words to    do not         1
+            precise                                   that effect    credit
+                                                                     ‘yes’
+                                                                      or just
+                                                                     ‘no’
+
+                                                      accept any                    1
+            e.g. she read the volume to the           reasonably
+            nearest 5 g                               qualified
+                                                      comment
+            e.g the mass of stone P is really
+            between 29.5 and 30.5                     or any other
+                                                      similar
+            e.g. the density of stone P could be      example
+            30.5 ÷ 10.5 (= 2.9 g/cm3 to 2 sig.                                     (2)
+            fig.)
+
+
+                                                                      (Total 12 marks)
+Question     Correct Answer                           Acceptable   Reject         Mark
+Number                                                Answers
+2 (a)(i)     torch with slit /ray box/ laser/light                 just
+             box                                                   ‘torch’          (1)
+             /ray projector                                        just
+                                                                   ‘lamp’
+
+
+Question     Correct Answer                           Acceptable   Reject         Mark
+Number                                                Answers
+2 (a)(ii)    mark two points (with a pencil)                       just ‘use
+             (and connect with a ruler)                            a ruler’
+                                                                                    (1)
+
+Question     Correct Answer                           Acceptable   Reject         Mark
+Number                                                Answers
+2 (a)(iii)   22 (degrees)                                          any other
+                                                                   response         (1)
+
+Question     Correct Answer                           Acceptable   Reject         Mark
+Number                                                Answers
+2 (b)        17 (degrees)                                          any other
+                                                                   response         (1)
+
+Question     Correct Answer         Acceptable Answers                   Reject   Mark
+Number
+2 (c)(i)     appropriate headings description of x e.g. angle                        1
+                                    between start and new position
+                                    of mirror
+                                    description of y e.g. angle
+             all in order           between incident ray and                         1
+                                    reflected ray
+             unit given as degrees/                                                  1
+
+
+                                    seen anywhere at least once and w
+                                    no contradiction
+
+                                    example
+
+                                    x measured in ˚    y measured in ˚
+                                          6                  39
+                                         11                  49
+                                         17                  57
+                                         19                  65                     (3)
+                                         23                  73
+                                         25                  77
+Question     Correct Answer                       Acceptable Answers         Reject   Mark
+Number
+2 (c)(ii)    both axes labelled                                                          1
+
+             x on the X axis and y on the Y a                                            1
+
+             all points plotted correctly         incorrect (-1) each down               3
+             i.e. to within 1 mm                  to (0) for points
+
+                                                  a ‘blob’ (more than
+                                                  half a small square
+                                                  across is incorrect
+                                                                                         1
+             17,57 identified as anomalous/
+             unexpected                                                                  1
+
+             straight line for the other points
+                                                  do not give
+                                                  consequential credit                  (7)
+                                                  for mistakes
+
+
+Question     Correct Answer       Acceptable Answers                         Reject   Mark
+Number
+2 (c)(iii)   67 (degrees)         correct reading from candidate’s gra
+                                  to within 1 mm (half a small square)
+                                                                                        (1)
+
+                                                                         (Total 15 marks)
+Question     Correct Answer          Acceptable            Reject                Mark
+Number                               Answers
+3 (a)        to reduce heat loss     allow                 do not credit any
+             (from the (small)       ‘to stop/prevent      suggestion of
+             beaker)                 heat loss’            electrical
+                                                           insulation or
+                                     or to insulate the    prevention of
+                                     beaker                breakage
+                                                                                       (1)
+
+Question     Correct Answer                            Acceptable   Reject       Mark
+Number                                                 Answers
+3 (b)        (gently) stir (the water before taking
+             the temperature)
+                                                                                       (1)
+
+Question     Correct Answer                           Acceptable    Reject       Mark
+Number                                                Answers
+3 (c)(i)     5.4                                      5.40…                              1
+             6.8                                      6.80…                              1
+                                                                                       (2)
+
+Question     Correct Answer                           Acceptable    Reject       Mark
+Number                                                Answers
+3 (c)(ii)    ammeter                                  ameter        ampmeter
+                                                                                       (1)
+                                                      ametre        a meter
+
+                                                                    current
+                                                                    meter
+
+
+Question     Correct Answer                           Acceptable    Reject       Mark
+Number                                                Answers
+3 (c)(iii)   voltmeter                                volt meter    Voltameter
+                                                                    voltage            (1)
+                                                                    meter
+
+Question     Correct Answer               Acceptable Answers        Reject       Mark
+Number
+3 (c)(iv)
+             23 (˚C) and 31 (˚C)          or correct difference                         1
+             8 (˚C)                       between candidate’s                           1
+                                          readings. e.g. 37 and
+                                          49 to give 12
+                                                                                 (2)
+Question   Correct Answer            Acceptable Answers        Reject          Mark
+Number
+3 (d)      Any two (2) each          examples                                     2
+
+           appropriate point (1)     heat loss (1)                                2
+                                     by evaporation / from     do not accept
+           amplification or linked   the surface of the        responses
+           point (1)                 water (1)                 such as ‘the
+                                                               thermometer/
+                                     readings would not be     timer may not
+                                     constant / would          be accurate’
+                                     change(1)
+                                     because of increase /
+                                     change in resistance(1)
+
+                                     some heating taking
+                                     place
+                                     while the variable
+                                     resistor
+                                     being adjusted(2)
+
+                                     (very) difficult to
+                                     ensure
+                                     identical mass of
+                                     water (1) because
+                                     some drops remain in                        (4)
+                                     measuring cylinder(1)
+
+                                     (very) difficult to
+                                     ensure
+                                     identical starting
+                                     temperature (1)
+                                     because room
+                                     temperature not
+                                     constant (1)
+
+                                     temperature will not
+                                     exceed 100 oC (1)
+                                     when water boils (1)
+
+
+
+                                                                   (Total 12 marks)
+Question     Correct Answer                          Acceptable   Reject   Mark
+Number                                               Answers
+4 (a)        straight line drawn and instructions
+             followed and point D marked
+                                                                             (1)
+
+Question     Correct Answer                          Acceptable   Reject   Mark
+Number                                               Answers
+4 (b)        instruction followed
+                                                                             (1)
+
+Question     Correct Answer          Acceptable Answers           Reject   Mark
+Number
+4 (c)        instructions followed   must be labelled ‘normal’
+                                     and must point to ‘l a’ in
+                                     the words ‘oil and’
+                                     or must be at 90o to the
+                                     surface                                 (1)
+
+Question     Correct Answer          Acceptable Answers           Reject   Mark
+Number
+4 (d) (i)    60 (degrees)            in the range 59 ↔ 61
+                                                                             (1)
+
+Question     Correct Answer          Acceptable Answers           Reject   Mark
+Number
+4 (d) (ii)   35 (degrees)            in the range 34 ↔ 36
+                                                                             (1)
+Question   Correct Answer              Acceptable Answers              Reject   Mark
+Number
+4 (e)      any two (3) each            examples                                    3
+
+           relevant problem            difficult to see the path                   3
+           identified (1)              of the light (1)
+                                       through some kinds of oil
+           appropriate solution        (1)
+           indicated (1)               so use a (very) transparent
+                                       oil (1)
+           explanation/expansion (of
+           either) (1)                 difficult to mark the path
+                                       of the light (1)
+                                       so use a transparent
+           scope for a wide variety    container of oil (1)
+           of responses                lift up so you can see
+           the examples show the       where
+           principles of the mark      the light arrives on (the
+           scheme                      inside of)
+                                       the bottom of the
+                                       container (1)
+
+                                       difficult to measure the
+                                       angles (1)                                 (6)
+                                       use a 360˚ protractor (1)
+                                       held so that the 0˚ - 180˚
+                                       line
+                                       is along the surface of the
+                                       oil (1)
+
+
+                                                                     (Total 11 marks)
+
+                                                          PAPER TOTAL 50 MARKS
+

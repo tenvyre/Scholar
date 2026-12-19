@@ -1,0 +1,381 @@
+Mark Scheme (Results)
+
+June 2014
+
+
+Pearson Edexcel International GCSE
+Physics (4PH0/2PR)
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning
+company. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers. For further
+information, please visit our website at www.edexcel.com.
+
+Our website subject pages hold useful resources, support material and live feeds
+from our subject advisors giving you access to a portal of information. If you
+have any subject specific questions about this specification that require the help
+of a subject specialist, you may find our Ask The Expert email service helpful.
+
+www.edexcel.com/contactus
+
+
+
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We believe
+in every kind of learning, for all kinds of people, wherever they are in the world.
+We’ve been involved in education for over 150 years, and by working across 70
+countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+January 2014
+Publications Code UG039704
+
+All the material in this publication is copyright
+© Pearson Education Ltd 2014
+General Marking Guidance
+
+
+
+• All candidates must receive the same treatment. Examiners must
+        mark the first candidate in exactly the same way as they mark
+        the last.
+• Mark schemes should be applied positively. Candidates must be
+      rewarded for what they have shown they can do rather than
+      penalised for omissions.
+• Examiners should mark according to the mark scheme not according
+      to their perception of where the grade boundaries may lie.
+• There is no ceiling on achievement. All marks on the mark scheme
+       should be used appropriately.
+• All the marks on the mark scheme are designed to be awarded.
+        Examiners should always award full marks if deserved, i.e. if
+        the answer matches the mark scheme. Examiners should also
+        be prepared to award zero marks if the candidate’s response is
+        not worthy of credit according to the mark scheme.
+• Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification
+    may be limited.
+• When examiners are in doubt regarding the application of the
+    mark scheme to a candidate’s response, the team leader must
+    be consulted.
+• Crossed out work should be marked UNLESS the candidate has
+     replaced it with an alternative response.
+Question
+                                  Answer                                Notes                 Marks
+ number
+1 a           A (Joule);                                                                        1
+
+  b            The cell converts Chemical energy into                                           2
+              Electrical energy;;
+
+              The lamp converts this energy into Light and                                      1
+              Thermal energy (BOTH needed);                  either order for the second
+                                                             sentence
+
+  c   (i)     14(J);                                                                            1
+
+      (ii)    Efficiency = (useful) energy output ;          allow                              1
+                              (total) energy input           • x 100(%)
+
+
+      (iii)   Substitution;                                   do not allow                      2
+              Evaluation;                                    • inverted substitution
+              e.g.                                           e.g. 50/36 =1.39
+              (efficiency =) 36
+                             50
+              (=) 0.72                                       Allow
+                                                             • 72%
+                                                             • correct answer without
+                                                                 working (bald answer)
+                                                                 for both marks
+
+
+                                                                         (Total for Question 1 = 8 marks)
+ Question
+                                      Answer                                    Notes                  Marks
+ number
+2 (a)            B (hit the walls of the container harder)                                               1
+
+    (b)          (average) KE (of particles) decreases ( as the      ignore                              2
+                 temperature falls);                                 • ‘ particles freeze’
+                                                                     • KE is lost
+                 AND one of
+                 • (because) they move slower;                       allow
+                 • idea that at 0 K the particles have no kinetic    • ‘it’ for average KE
+                   energy;                                           • absolute zero for 0 K
+                 • idea that at 0 K the particles are not moving;
+
+2   (c)   (i)    300 K;                                                                                  1
+
+
+    (c)   (ii)   both temperatures seen in Kelvin;                    no mark for equation as it         3
+                 Substitution;                                       is given on page 2
+                 (Rearrangement and) Evaluation;                     allow
+                                                                     • 210 000 = P2 for 1
+                  e.g.                                                   mark 27        81
+                 210 000 = P2            this would get 2 marks if
+                 seen                                                •   630 (kPa) for 2 marks
+                 300      354
+                                                                     •   bald answer 248 (kPa)
+                 210 000 x 354 = P2      this would get 2 marks if       for 3 marks
+                 seen                                                •   answers which round to
+                  300                                                    250
+
+                 (P2) =250(kPa)           this is 3 marks            Power of Ten error (POT)
+                                                                     =-1
+
+
+                                                                                 (Total for Question 2 = 7 marks)
+    Question
+                                       Answer                                      Notes                Marks
+    number
+3    (a)         B;                                                                                             1
+
+
+
+     (b)   (i)   MP1. Axes labelled with units;                        •   ignore orientation of                5
+                 MP2. Correct scales (to occupy at least ¼ of the          graph
+                   area of the graph and in sensible intervals);       •   scale intervals on axes
+                 MP3. Plotting;                                            should be 2 or 5 or 10
+                 MP4. Plotting;                                        •   points should be less
+                 MP5. straight line of best fit which extends beyond       than 0.5 sq in diameter
+                   given data points;                                  •   -1 each incorrect plot to
+                                                                           max of -2
+                                                                       •   tolerance = +/- ½
+                                                                           square
+                                                                       •   if zero is not included,
+                                                                           then line should go
+                                                                           through all points
+                                                                           except 3rd or 4th
+                                                                       •   if zero included, look for
+                                                                           balance of points
+(ii)    Attempt to find slope or gradient of line ;          Δ seen
+        AND                                                  or two lines from same axis
+        evaluation of value;                                 seen
+        matching unit;                                       or rise/run seen
+         e.g.                                                value in range of 310-350                     3
+        = 0.6/0.0018                                         allow
+         = 333                                               0.333 km/s
+           m/s                                               0.333 m/ms
+
+(iii)   Any one specific variable from the experiment;       These must be specific to                     1
+         e.g.                                                the experiment
+        hitting the block in the same place                  Accept same
+                                                             • temperature
+        Use the same microphone/timer/wires                  • humidity
+                                                             • density
+        Ensure there is no ‘hammer bounce’                   • draughts
+                                                             • force
+                                                             • block
+
+                                                             ignore
+                                                             • ‘keep everything the
+                                                                same’
+                                                             • use control variables
+                                                             • repeat experiment
+
+(iv)    Any 2 suggestions from                               ignore imprecise                          2
+        MP1. repeat the time readings (for each distance);   suggestions e.g.
+        MP2. measure the distance to the sensor of the       • ‘be careful with timer’
+          microphone;                                        • ‘change the distance’
+        MP3. use wider range of distance readings (<0.62
+          or >1.38);
+        MP4. use intermediate distances (between points);
+
+
+                                                                       (Total for Question 3 = 12 marks)
+ Question
+                                   Answer                                      Notes               Marks
+ number
+4 (a) (i)    Any three from                                         Condone                                3
+             MP1. parallel field shown inside the core;             dotted lines
+
+             MP2. one complete line from a pole and to the
+               other pole;                                          Reject
+                                                                    Crossing field lines for MP3
+             MP3. at least three lines at each pole with a          only
+               minimum of two correctly curved lines;               conflicting arrows for MP4
+                                                                    only
+             MP4. Arrow on any external field line from N or into
+               S;
+
+
+
+
+      (ii)   idea that strength of magnetic field is increased;      allow                                 1
+                                                                    concentrates the magnetic
+                                                                    field
+                                                                    ignore
+                                                                    • ‘channels the magnetic
+                                                                        field’/eq
+                                                                    • references to soft iron
+                                                                    • references to easily
+                                                                        magnetised
+                                                                        /demagnetised
+(b)   any two from:-                                    NB do not credit repeat of              2
+                                                       stem (remain attached is
+      MP1 Steel is magnetically hard material/eq ;     in the stem)
+
+      MP2 Steel becomes (permanently) magnetised;
+
+      MP3 Steel remains magnetised (when current
+      switched off) /paper clips remain attracted to
+      steel;
+
+
+
+
+                                                                         (Total for Question 4= 6 marks)
+ Question
+                                  Answer                 Notes              Marks
+ number
+5 (a)   i    Step down (transformer);                                        1
+
+        ii   (VP/VS) = (NP/NS);                Allow                         1
+                                               • equation in words
+                                               • standard abbreviations
+                                                   :- s, p, in, out, 1, 2
+                                               • N, n or T for number of
+                                                   turns
+                                               • Rearrangements e.g.
+                                               (VS/VP) = (NS/NP)
+                                               VS= (VP) (NS/NP)
+                                               VP= (VS) (NP/NS)
+
+       iii   Substitution;                     Do not credit the equation    2
+             (rearrangement and) evaluation;   in words or symbols
+             e.g.
+             230 = primary turns
+             25         100
+
+             920 (Turns)
+                                               bald answer gains full
+                                               marks
+Question
+                                  Answer                                 Notes                     Marks
+number
+  (b)      Any 5 from                                          allow flux for magnetic               5
+                                                               field
+           MP1. it steps up or steps down the voltage;
+                                                               Allow increases or
+           MP2. current in (primary) coil produces magnetic    decreases voltage
+             field;
+
+           MP3. the current is changing /has frequency of 50
+             Hz;
+
+           MP4. causing a (changing) magnetic field in the
+             core;                                             Allow concentrates for
+                                                               strengthens
+           MP5. the core strengthens the magnetic field;
+                                                               Allow flux changes in
+           MP6. field lines interact with (secondary) coil;    secondary coil
+
+           MP7. which induces a voltage in the secondary       Allow induces a current/eq
+             coils;
+
+           MP8. transformer won’t work with (steady) d.c.      NB do not credit repeat of
+                                                               stem
+
+
+                                                                                    (Total for Question 5= 9 marks)
+ Question
+                                     Answer                                    Notes                  Marks
+ number
+6 (a)       electrons move;                                         Allow                                2
+                                                                    negative charges for
+            from balloon to cloth;                                  electrons
+                                                                    Ignore all references to
+                                                                    • positive electrons
+                                                                    • explanations in terms
+                                                                        of movement of
+                                                                        positive charge
+
+  (b)       Idea that movement is due to attraction;                Allow unlike charges                 2
+                                                                    attract
+            between negative charges in the hair and (positive)
+            balloon (however expressed);
+
+
+
+  (c)       The balloon is an insulator;                            Allow poor conductor                 1
+
+
+  (d)       A sensible suggestion including movement of              Allow                               1
+            electrons;                                              • ‘charge(s)’ for
+            e.g.                                                        electrons
+            electrons move from air/water/hair onto balloon         • the charge on the
+            charges move from the hair into the air                     balloon is neutralised
+            water is a conductor so electrons move (into air/from   Ignore all references to
+            balloon)                                                ‘positive charge’
+
+
+
+                                                                                       (Total for Question 6= 6 marks)
+ Question
+                                      Answer                                   Notes            Marks
+ number
+7 (a)         Any 2 from                                              Allow                             2
+                                                                     references to strong /
+              air bags;                                              laminated / safety glass
+              side impact beams/bars;                                ignore
+              crumple zones /collapsible bumpers;                    unqualified bumpers
+              collapsible steering column /wheel;
+
+  (b)   (i)   Any four from                                          Ignore                             4
+                                                                     • references to
+              MP1. same momentum change (with or without a              momentum reducing
+                seatbelt);                                           • word equation
+
+              MP2.   (but) time of impact increases;
+
+              MP3.   (which) reduces rate of momentum change;
+
+              MP4.   (therefore) reducing the (average) force;
+
+              MP5.   the seat belt stretches (during collision);
+
+              MP6. (which) increases the area over which the force
+                acts;
+
+              MP7.   (hence) pressure on body reduces;
+
+
+  (b) (ii) A sensible suggestion;                                                                       1
+           e.g.
+           there is a higher momentum (transfer in collision)
+           there is a larger force during impact
+           straps have a greater area over which force acts
+           larger area of straps reduces the pressure
+(c)   Momentum (of car and dummy) reduces to zero;                               1
+      OR
+      All momentum is absorbed by the Earth;
+
+                                                     (Total for Question 7= 8 marks)
+ Question
+                                   Answer             Notes                 Marks
+ number
+8 (a)       momentum = mass × velocity;       Allow rearrangements            1
+                                              and standard
+                                              abbreviations
+                                              p=mxv
+
+  (b)       Equation;                                                         3
+            Substitution and rearrangement;
+            Evaluation;
+
+            e.g.
+             m1 x v1 = m2 x v2
+
+            10 000 x 4.5 / 1500               bald answer = 3 marks
+                                              POT =-1
+            30(m/s)
+
+                                                         (Total for Question 8= 4 marks)
+

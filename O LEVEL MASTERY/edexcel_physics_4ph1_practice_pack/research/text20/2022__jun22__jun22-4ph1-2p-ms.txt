@@ -1,0 +1,470 @@
+Mark Scheme (Results)
+
+
+
+
+Summer 2022
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH1) Paper 2P
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page
+at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across
+70 countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2022
+Question Paper Log Number P70953A
+Publications Code 4PH1_2P_2206_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2022
+General Marking Guidance
+
+               All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as they
+                mark the last.
+               Mark schemes should be applied positively. Candidates must
+                be rewarded for what they have shown they can do rather than
+                penalised for omissions.
+               Examiners should mark according to the mark scheme not
+                according to their perception of where the grade boundaries
+                may lie.
+               There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+               All the marks on the mark scheme are designed to be awarded.
+                Examiners should always award full marks if deserved, i.e. if
+                the answer matches the mark scheme. Examiners should also
+                be prepared to award zero marks if the candidate’s response
+                is not worthy of credit according to the mark scheme.
+               Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+               When examiners are in doubt regarding the application of the
+                mark scheme to a candidate’s response, the team leader must
+                be consulted.
+               Crossed out work should be marked UNLESS the candidate has
+                replaced it with an alternative response.
+ Question
+                                      Answer                                 Notes              Marks
+  number
+1 (a)           rate of doing work / rate of energy transfer;      condone “amount of             1
+                                                                   energy transferred each
+                                                                   second”
+                                                                   accept “energy transferred
+                                                                   per second”
+                                                                   allow correct formula
+                                                                   allow correct word
+                                                                   equation
+
+                                                                   reject idea of P = IV
+                                                                   reject “amount of energy
+                                                                   in a given time”
+
+
+   (b)          results table constructed with appliance column    allow alternative              2
+                and power column;                                  orientation with two rows
+                                                                   condone power in 1st
+                                                                   column
+                                                                   ignore names given to non-
+                                                                   power heading
+                power column heading to include correct unit;      reject if units given with
+                                                                   raw data
+
+
+   (c)   (i)    213 W identified;                                                                 1
+
+         (ii)   omission of anomalous result;                      allow ECF from (c)(i)          3
+                mean calculated;
+                candidate's mean correctly rounded and expressed
+                to 3 significant figures;
+
+                e.g.
+                mean power = [199 + 202 + 200 + 201 + 201] ÷ 5
+                mean power = 200.6 (W)
+                mean power = 201 (W)
+                                                                   203 (W) scores 2 marks
+                                                                   202.667…(W) scores 1 mark
+
+
+
+
+                                                                     Total for Question 1 = 7 marks
+ Question
+                                     Answer                                  Notes               Marks
+ number
+2 (a)           D (kg m/s);                                                                        1
+
+                A is incorrect because this would be from mass / velocity
+                B is incorrect because this would be from mass2 × velocity
+                C is incorrect because this would be from mass × velocity2
+
+  (b)    (i)    idea that (total) momentum before (collision)    allow references to               1
+                = (total) momentum after (collision) (in the     explosion/event, rather than
+                absence of external forces);                     collision
+                                                                 ‘momentum is conserved’ is
+                                                                 insufficient
+
+         (ii)   setting up equation using conservation of        using either substitution of      3
+                momentum;                                        correct values or
+                                                                 algebraically
+                rearrangement;
+                evaluation;
+
+                e.g.
+                0 = [1.9 × 3.7] + [2.9 × v]                      allow
+                                                                 [1.9 × 3.7] = [2.9 × v]
+                v = -7.03 / 2.9
+                (v =) -2.4 (m/s)                                 allow 2.42… (m/s)
+                                                                 ignore sign of final answer
+
+                                                                 correct evaluation of object
+                                                                 Q’s momentum i.e. (-)7.03
+                                                                 (kg m/s) scores 1 mark if no
+                                                                 other mark scored
+
+   (c)                                                           ignore references to              3
+                                                                 hard/soft floors
+                                                                 ignore references to
+                                                                 absorbing force or reduction
+                                                                 in ‘impact’
+                                                                 ignore references to energy
+
+                idea of carpet increases impact time;            allow RA
+
+                carpet reduces rate of change of momentum        allow RA
+                (for the same speed or momentum of egg);         allow reference to given
+                                                                 equation or word equation
+                                                                 allow reduces deceleration
+                                                                 or acceleration
+
+                (carpet) reduces force;                          allow RA
+
+
+
+
+                                                                        Total for Question 2 = 8 marks
+ Question
+                                        Answer                        Notes             Marks
+  number
+3 (a)    (i)     substitution;                                                            2
+                 evaluation;
+
+                 e.g.
+                 (P =) 1.2  5.0
+                 (P =) 6.0 (W)                               allow 6 (W)
+
+         (ii)    substitution using same power as (a)(ii);   allow ECF from (a)(i)        3
+                 rearrangement;
+                 evaluation;
+
+                 e.g.
+                 6.0 = I  230
+                 (I =) 6.0 / 230
+                 (I =) 0.026 (A)                             allow 0.03 (A)
+
+   (b)   (i)     charge = current  time;                    allow rearrangements         1
+                                                             and standard symbols
+                                                             e.g. Q = I  t
+                                                             reject c, C for current,
+                                                             charge
+         (ii)    substitution of 1.2 A for current;                                       3
+                 correct evaluation in seconds;              -1 POT error
+                 evaluation in minutes;                      mark independently
+
+                 e.g.
+                 10500 = 1.2  time OR t = 10 500 / 1.2
+                 (t =) 8750 (s)
+                 (t =) 150 minutes                           allow 146, 145.83…
+
+                                                             145 minutes gets 2
+                                                             marks only
+                                                             condone fractional
+                                                             minutes i.e. 145 5/6
+                                                             min)or combined
+                                                             minutes & seconds i.e.
+                                                             145:50
+
+
+         (iii)   time will be less / eq;                                                  2
+                 (because) current is greater;               allow numerical
+                                                             statement e.g. “current
+                                                             is now 2.1A”
+                                                             reject reference to
+                                                             input current
+(c)   any four from:                                       accept input/output for      4
+                                                           primary/secondary
+
+      MP1.   (step-down) transformer decreases voltage;    allow idea of fewer
+                                                           turns on secondary
+                                                           (than primary) including
+                                                           on the diagram (e.g.
+                                                           clearly more turns
+                                                           drawn and P/S coils
+                                                           labelled)
+
+      MP2.   current in (primary) coil produces magnetic   allow (primary) coil
+             field;                                        becomes an
+                                                           electromagnet
+
+
+      MP3.   current is changing / alternating;            allow ‘current is a.c.’
+
+      MP4.   causing a (changing) magnetic field in the    allow reference to
+             core;                                         magnetise and
+                                                           demagnetise
+      MP5.   the core strengthens the field (at the
+             secondary coil) /eq;
+
+      MP6.   field lines interact with secondary coil;     allow field lines cutting
+                                                           secondary coil
+      MP7.   which induces a voltage in the secondary      allow induces a current
+             coil;                                         in the secondary coil
+
+      MP8.   transformers won’t work with (constant)
+             d.c.;
+
+                                                           Total for Question 3 = 15 marks
+  Question
+                                         Answer                                  Notes             Marks
+  number
+4  (a)                                                                 units (if given) must be       2
+                                                                       consistent with data
+                                                                       i.e. 20 Hz - 20kHz
+                20 (Hz);
+                to 20 000 (Hz);
+
+                                                                       max 1 mark if non-
+                                                                       frequency unit given
+   (b)   (i)    microphone;                                            ignore sound sensor,           1
+                                                                       ultrasound detector
+
+         (ii)   any three from:                                                                       3
+                MP1. idea of adjusting oscilloscope to obtain steady   e.g. “freeze the
+                      trace /eq;                                       screen”
+
+                MP2. idea of adjusting time base to display (at
+                     least) one cycle on screen /eq;
+
+                MP3. Idea of evaluating number of squares for full     condone reference to a
+                     cycle /eq;                                        wavelength rather than
+                                                                       a time period or full
+                                                                       cycle
+                MP4. multiply number of squares (for full cycle) by
+                     time base /eq;
+
+
+   (c)   (i)    number of squares for full cycle;                                                     2
+                correct evaluation of time period from candidate’s     reject answer that
+                number of squares;                                     clearly uses the
+                                                                       amplitude scale for 0
+                                                                       marks
+
+                e.g.
+                one full cycle = 6 squares
+                time period = (6  5  10-6) = 3  10-5 (s)            allow 30  10-6 (s)
+
+
+         (ii)   substitution into f = 1/T;                             allow ECF from (c)(i)          2
+                evaluation;
+
+                e.g.
+                f = 1 / 3  10-5
+                (f =) 3.3  104 (Hz)                                   allow 33 333.3…,
+                                                                       33 300, 33 000 etc (Hz)
+                                                                       allow 30 000
+
+
+
+
+                                                                         Total for question 4 = 10 marks
+  Question
+                                           Answer                                     Notes                Marks
+  number
+5    (a)            all ticks correct = 3 marks                                                                3
+                    3-4 ticks correct = 2 marks
+                    1-2 ticks correct = 1 mark
+
+
+
+
+     (b)                                                                 ignore references to                  2
+                                                                         structural integrity of reactor
+
+                    prevents radiation escaping (the reactor core)       allow absorbs radiation
+                    /eq ;                                                allow idea of protecting
+                                                                         workers outside the core
+
+                    by absorbing (high energy) neutrons/fission          ignore imprecise technical
+                    products/gamma;                                      language e.g. can't pass
+                                                                         through, is stopped by etc.
+
+
+                                                                         condone “can’t penetrate”
+
+
+
+
+     (c)     (i)    evaluation of total mass of U-235;                                                         2
+                    evaluation of number of U-235 atoms;                 -1 for POT error
+                                                                         allow ECF from non-use of 3%
+                                                                         i.e. {2.3/2.25/ 2.26} × 1022
+
+                    e.g.
+                    mass = 3.0%  0.0088 = 2.64  10-4 kg
+                    number = (2.64  10-4 / 3.90  10-25) = 6.8  1020   allow 6.77  1020
+
+             (ii)   use of energy ratio;                                 allow ECF from (c)(i) giving          2
+                                                                         9.6 × 10-13
+                    correct evaluation;
+
+                    e.g.
+                    energy = 2.17  1010 / 6.77  1020
+                    energy = 3.2  10-11 (J)                             allow 3.21  10-11
+
+                                                                         allow 9.6(4…) × 10-13 (ECF
+                                                                         2.25 or 2.3 x 1022 from (i))
+
+                                                                              Total for question 5 = 9 marks
+ Question
+                                  Answer                                      Notes            Marks
+ number
+6 (a)       idea that universe is expanding / getting larger;                                    2
+            idea that universe is cooling;
+
+
+   (b)      MAX four from:                                                                       6
+            MP1. identification of cosmic (microwave)
+                  background radiation (CMBR);
+
+            MP2.   CMBR appears to be the same in all
+                   directions/is everywhere;
+
+            MP3.   which implies all parts of the Universe were    allow idea of coming
+                   in contact a long time ago;                     from single point or
+                                                                   singularity
+
+            MP4.   wavelength has increased as the universe        allow 'frequency has
+                   has expanded;                                   decreased as the
+                                                                   universe has expanded'
+
+            MP5.   universe was (significantly) hotter long ago;   allow RA
+
+
+            MAX four from:
+            MP6. identification of red shift of galaxies;
+
+            MP7.   the further the galaxy is (from Earth), the     condone “star” for
+                   greater the red-shift;                          “galaxy” for MP7-10
+
+            MP8.   larger redshift means faster movement of
+                   galaxies;
+
+            MP9.   (therefore) the further away, the faster the    accept speed of
+                   galaxy moves away;                              galaxies increases (is
+                                                                   directly proportional to)
+                                                                   with increased
+                                                                   distance;
+
+            MP10. galaxies moving apart from each other            accept ‘relationship
+                  implies expansion from a single point or         between speed and
+                  since the Big Bang;                              distance’ for ‘galaxies
+                                                                   moving apart from each
+                                                                   other’
+                                                                   allow singularity for
+                                                                   single point
+
+
+
+
+                                                                     Total for question 6 = 8 marks
+ Question
+                                       Answer                                   Notes           Marks
+  number
+7 (a)            energy to change temperature by 1°C;                  accept 1 K                 2
+
+                 per kilogram of mass;                                 DOP
+   (b)           any two from:                                                                    2
+                  MP1. leave block in oven for longer / check it is
+                        definitely at 220°C;
+
+                 MP2. idea of transferring block from oven to water
+                      as quickly as possible;
+
+                 MP3. adding insulation to the container (of water);   e.g. wrap it in wool
+
+                 MP4. place a lid on container (of water);
+
+                 MP5. use container (of water) with low (specific)     e.g. use a polystyrene
+                      heat capacity or low thermal conductivity;       cup
+
+                  MP6. idea of repeating and {average/remove
+                       anomalies};
+   (c)   (i)     38 (°C);                                                                         1
+
+         (ii)    (38 – 20 =) 18 °C;                                                               1
+
+         (iii)   substitution;                                         allow ECF from (c)(ii)     3
+                 rearrangement of ΔQ = m  c  ΔT;                     -1 for POT
+                 evaluation;
+
+                 e.g.
+                 190 000 = 2.3 × c × 18
+                 c = 190 000 / (2.3  18)
+                 (c = ) = 4600 (J/kg °C)                               allow 4589.37…, 4590
+                                                                       etc
+(d)                                                             ignore where lines            4     exp
+                                                                intersect the time axis
+                                                                throughout
+
+      line has two downward sloping sections of different       sections do not need to
+      gradient;                                                 be straight, but one
+                                                                must be clearly steeper
+                                                                than the other
+      horizontal line at 0 oC in between downward sloping       reject this MP if there is
+      sections;                                                 more than one
+                                                                horizontal line lower
+                                                                than 38 and higher than
+                                                                -20
+
+
+      line starts at 38 oC and finishes at -20 oC;              ignore start/finish time
+
+      initial downward sloping line has smaller gradient than   by eye
+      final downward sloping line;
+                                                                note: responses with
+                                                                initial downward
+                                                                section and final
+                                                                downward section
+                                                                parallel (by eye) can
+                                                                only score MP2 and MP3
+
+
+
+
+                                                                  Total for Question 7 = 13 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

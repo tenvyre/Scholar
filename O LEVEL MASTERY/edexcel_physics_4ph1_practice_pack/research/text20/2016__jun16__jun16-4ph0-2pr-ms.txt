@@ -1,0 +1,397 @@
+Mark Scheme (Results)
+
+Summer 2016
+
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH0) Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit our
+qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively, you
+can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been involved
+in education for over 150 years, and by working across 70 countries, in 100
+languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more
+about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2016
+Publications Code 4PH0_2PR_1606_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2016
+General Marking Guidance
+
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than penalised
+    for omissions.
+   Examiners should mark according to the mark scheme not according
+    to their perception of where the grade boundaries may lie.
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may be
+    limited.
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+Question
+                              Answer                                  Notes          Marks
+ number
+1  (a)      2 value line with top line & lower line at    ignore spacing of pulses     2
+           constant heights;                              judge by eye
+           straight up/down lines;
+
+
+           e.g. typical ‘top hat’ waveform
+                                                          allow waveform with 3
+                                                          distinct values at +X,
+                                                          zero and – X
+
+
+
+
+   (b)     any two described advantages from:-               accept                    2
+
+           MP1. information density e.g. digital carry
+             more information ( per second );
+
+           MP2. quality e.g. maintain quality over        clearer
+             longer distances;
+
+           MP3. easier to reduce noise/less affected by
+             noise;
+
+           MP4. regeneration e.g. able to boost signal    easier to process
+           to original strength;
+
+
+                                                          total marks = 4
+  Question
+                              Answer                Notes                  Marks
+  number
+2  (a)         A                                                             1
+
+   (b)   (i)   suitable scales;           Must use > half width and         4
+                                           half height of grid
+                                          to nearest ½ square, up to
+               6 points plotted;;          two marks available for this,
+                                           -1 each error
+                                          reject dot to dot
+                                          allow a reasonably smooth
+               curve of best fit;          curve, points should be
+                                           evenly distributed about the
+                                           line
+(ii)    V= I x R                                 in words, or accepted symbols       1
+                                                or rearranged
+
+(iii)   value of I from graph;                  allow ECF from graph                 4
+        rearranged equation/sub into
+        equation;                               answers without working can
+        evaluation;                             gain full marks
+        unit;
+        e.g.
+        I= 1.6 (±1/2 a small square)
+        10 = 1.6 x R OR      R = 10/1.6         R= 6.25
+        R= 6.3                                  allow answers which round to a
+         / ohms                                number in the range 5.8 to 6.3
+
+(iv)    any three descriptions from:-            allow                               3
+        MP1. as V increases I increases (at     as I increases V increases
+           first);
+
+        MP2. constant gradient/constant R       graph line linear (at first)
+          (at first);
+
+        MP3. I is proportional to V;
+
+
+        MP4. gradient changes at high           nonlinear above ~ 15 V
+          voltage/eq;                           graph is less steep at high
+                                                voltage
+
+
+        MP5. I smaller (than previously)       R increases for V > 15V (to
+          for V > 15V;                          ~8)
+
+                                                 ignore
+                                                slows down
+                                                positive correlation
+
+
+
+(v)     any two conclusions from:-               allow                               2
+        MP1. resistance is constant at first;   V and I are proportional at first,
+                                                it obeys Ohms law at first
+
+
+        MP2. resistance is not constant /       non-ohmic /does not obey
+          resistance increases as V (or I)      Ohms law / V and I are not
+          increases;                            proportional
+
+        MP3. because X gets hot(ter);           increasing temperature
+
+        MP4. X is a filament lamp;
+
+                                                total marks = 15
+ Question
+                                 Answer                             Notes          Marks
+ number
+3 (a) (i)       any two from:-                                                       2
+                MP1. travels at speed of 3 x 108 m/s;         travel at the same
+                                                              speed /speed of
+                MP2. travels in a vacuum;                     light
+
+                MP3. transverse wave;
+
+                MP4. transfer energy / information;
+
+                MP5. can be reflected/refracted/diffracted;
+
+
+
+        (ii)    B   gamma rays;                                                      1
+
+
+
+  (b)   (i)     step- up;                                                            1
+                                                               allow
+        (ii)                                                   equation in any       1
+                                                              rearrangement
+
+
+
+
+        (iii)   substitution;                                  sub and               3
+                rearrangement;                                rearrangement in
+                evaluation;                                   either order
+                e.g.
+                 230 = 110
+                2000     ns
+
+                ns = 110 x2000
+                       230
+
+                ns = 960                                      956.52, 957
+
+
+        (iv)    to protect user from high voltage/eq;          allow                 1
+                                                              plastic is an
+                                                              insulator
+                                                              to prevent
+                                                              (electric) shock
+
+                                                              Total 9 marks
+ Question
+                             Answer                            Notes           Marks
+ number
+4 (a) (i)     uranium/plutonium;                        allow chemical           1
+                                                       symbols
+
+       (ii)   (particles) formed after fission/after   do not allow              2
+              U breaks up;                             after decay
+
+              plus any one from:-                      allow gamma
+              neutron;                                 (radiation)
+              daughter nuclei;
+              named products;
+
+
+      (iii)   MP1 they are (still) radioactive/         allow harmful to         2
+                emit ionising radiation /eq;           people/environment
+
+              MP2 they last for a very long
+                time/have a long half-life/eq;
+
+      (iv)    it slows down neutrons/eq;                ignore absorbs           1
+                                                       neutrons
+
+      (v)     any two ideas from:-                                               2
+              MP1 fewer neutrons would be              more neutrons
+                absorbed;                              available
+
+              MP2 fission rate would increase /        the reaction would go
+                /(reactor) become critical ;           out of control
+                                                       do not accept “turns
+                                                       into a bomb”
+              MP3 too much energy produced
+                (too fast);
+
+              MP4   meltdown of core/reactor;          meltdown of ‘it’
+(b)   (i)    773(K);                                    1
+
+      (ii)   substitution;                              3
+                               no mark for the
+             rearrangement;
+                               equation
+             evaluation;
+             e.g.              rearrangement and
+                               substitution in either
+             8.4 = P2          order
+             773 1170
+
+             P2 = 8.4 x 1170
+                    773
+
+             13 (MPa)          12.7
+                               allow ecf from (b)(i)
+                               for all 3 marks
+                               if calculation seen
+                               with C for T1 instead
+                               of K, then max mark
+                               =2
+                               answer of 19.7 (MPa)
+                               with no working = 1
+                               mark
+                               total marks = 12
+Question
+                            Answer                          Notes        Marks
+ number
+5 (a) (i)    p=mxv                                     accept answer       1
+                                                       in words,
+                                                       standard
+                                                       symbols or
+                                                       rearranged
+
+        (ii) statement of conservation of momentum;                        4
+             calculation of momentum before seen;
+             use of correct mass for momentum after;
+             evaluation of velocity;
+
+            e.g.                                       allow in words
+            m1v1 =m2v2
+            43.2 x 4.10 OR 177(.12) seen
+            (m2=) 45.7
+            (v=) 3.88 (m/s)                            3.9, 3.876
+
+
+
+  (b)       MP1. boy and skateboard move                                   2
+              backwards/in opposite direction to the
+              ball;
+
+            Either
+            MP2. because of conservation of
+                momentum/eq;
+            MP3. because of Newton’s 3rd law/eq;
+
+
+                                                       total marks = 7
+Question
+                               Answer                             Notes         Marks
+number
+ 6         five suitable comments:                          ignore comments       5
+           O/P = output power                              about
+            Wind                                            renewable
+              wind O/P is (far) too low (to meet           non-renewable
+               demand)/the lowest;                          green-house
+              (can’t rely on) wind O/P is weather             effect
+               dependent;                                   climate change
+                                                            pollution
+           Gas
+            gas O/P (too) low /need many gas power
+             stations (to meet demand);
+            gas (turbine) is the fastest to start up;
+
+           Tidal
+            tidal gives the highest O/P;
+            tidal only occurs at fixed times (so is not
+              useful);
+
+           Nuclear
+            nuclear O/P is (relatively) high;
+            nuclear takes too long to start up;
+                                                           can’t be used for
+           Coal                                            sudden need/RA
+            coal O/P is second highest;
+            coal second fastest to start up;
+
+           Evaluation statement(s)
+            none of them is enough to meet the power
+             demand;
+            nuclear/wind/tidal would be unsuitable;
+                OR
+                coal or gas could be suitable;
+                OR
+                a mixture of stations would be suitable;
+
+            Costs                                          e.g. coal is most
+           allow 1 mark for relevant statement                expensive fuel
+                                                           gas is second most
+                                                              expensive fuel
+
+
+                                                           total marks =5
+Question
+                                Answer                           Notes             Marks
+ number
+7 (a) (i)       lever arm / bolt moves to the left;                                  1
+
+                                                          allow
+         (ii)    to return the metal bar (and lever) to   pulls it back (again)      1
+                the right/eq
+
+
+   (b)   (i)    F1d1 =F2d2;                                 accept answer in         1
+                                                          words, standard
+                                                          symbols or
+                                                          rearranged
+                                                          clockwise
+                                                          (moments) =
+                                                          anticlockwise
+                                                          (moments
+
+         (ii)   substitution;                                                        3
+                                                           rearrangement and
+                rearrangement;
+                                                          substitution in either
+                evaluation;
+                                                          order
+                e.g.
+                110 x 22 = 38 x F2
+
+                F2 = 110 x 22
+                      38
+                63.7 (N)
+                                                          63.684 (N)
+                                                          -1 for incorrect
+                                                          rounding
+
+
+
+         (iii) any two from                               allow correct re-          2
+               MP1 (since distance to A greater)          calculation with dB
+                  moment is greater;
+               MP2 distance to B is constant / still
+                  110 cm;
+               MP3 (hence) force will increase;
+
+
+                                                          total marks = 8
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London WC2R 0RL
+

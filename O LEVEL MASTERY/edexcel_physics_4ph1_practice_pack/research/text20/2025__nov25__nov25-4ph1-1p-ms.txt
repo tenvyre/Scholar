@@ -1,0 +1,722 @@
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper   thealevelphysicstutor.com
+
+
+
+
+         Mark Scheme (Results)
+
+         November 2025
+         Pearson Edexcel International GCSE in Physics
+         4PH1/1P
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper   thealevelphysicstutor.com
+
+
+
+
+              Edexcel and BTEC Qualifications
+
+
+                    Edexcel and BTEC qualifications are awarded by Pearson, the UK’s
+                    largest awarding body. We provide a wide range of qualifications
+                    including academic, vocational, occupational and specific
+                    programmes for employers. For further information visit our
+                    qualifications websites at www.edexcel.com or www.btec.co.uk.
+                    Alternatively, you can get in touch with us using the details on our
+                    contact us page at www.edexcel.com/contactus
+
+
+
+
+              Pearson: helping people progress, everywhere
+
+              Pearson aspires to be the world’s leading learning company. Our aim is to help
+              everyone progress in their lives through education. We believe in every kind of
+              learning, for all kinds of people, wherever they are in the world. We’ve been
+              involved in education for over 150 years, and by working across 70 countries,
+              in 100 languages, we have built an international reputation for our
+              commitment to high standards and raising achievement through innovation in
+              education. Find out more about how we can help you and your students at:
+              www.pearson.com/uk
+
+
+
+
+              November 2025
+              Question Paper Log Number P78770RA
+              Publication Code 4PH1_1P_2511_MS
+              All the material in this publication is copyright
+              © Pearson Education Ltd
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper   thealevelphysicstutor.com
+
+
+
+
+              General Marking Guidance
+
+              • All candidates must receive the same treatment. Examiners must mark the
+                 first candidate in exactly the same way as they mark the last.
+              • Mark schemes should be applied positively. Candidates must be rewarded
+                 for what they have shown they can do rather than penalised for omissions.
+              • Examiners should mark according to the mark scheme not according to
+                 their perception of where the grade boundaries may lie.
+              • There is no ceiling on achievement. All marks on the mark scheme should be
+                 used appropriately.
+              • All the marks on the mark scheme are designed to be awarded. Examiners
+                 should always award full marks if deserved, i.e. if the answer matches the
+                 mark scheme. Examiners should also be prepared to award zero marks if
+                 the candidate’s response is not worthy of credit according to the mark
+                 scheme.
+              • Where some judgement is required, mark schemes will provide the
+                 principles by which marks will be awarded and exemplification may be
+                 limited.
+              • When examiners are in doubt regarding the application of the mark scheme
+                 to a candidate’s response, the team leader must be consulted.
+              • Crossed out work should be marked UNLESS the candidate has replaced it
+                 with an alternative response.
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper                 thealevelphysicstutor.com
+
+
+
+
+        Question
+                                               Answer                                       Notes              Marks
+        number
+       1 (a) (i)        A (Betelgeuse);                                                                          1
+
+                        B is incorrect because Sirius A is the hottest
+                        C is incorrect because Sirius B is hotter than
+                         Betelgeuse
+                        D is incorrect because the Sun is hotter than
+                         Betelgeuse
+
+                (ii)    A (Betelgeuse);                                                                          1
+
+                        B is incorrect because its mass is about the same as
+                          the Sun
+                        C is incorrect because Sirius B is the same mass as
+                          the Sun and is already a white dwarf
+                        D is incorrect because the Sun will not become a
+                          supernova
+
+                (iii)   any two from:                                            allow RA throughout             2
+                                                                                 ignore comments about
+                                                                                 colour, mass and
+                                                                                 evolutionary stage
+                        MP1. Sirius B is smaller than the Sun;
+                        MP2. Sirius B is more dense than the Sun;                allow Sirius B has a higher
+                                                                                 value of g
+                        MP3. Sirius B contains less hydrogen than the Sun;
+                        MP4. fusion doesn’t take place in Sirius B but does
+                             take place in the Sun;
+                        MP5. Sirius B is hotter than the Sun;
+                        MP6. Sirius B emits less light than the Sun;             allow Sirius B has smaller
+                                                                                 brightness / absolute
+                                                                                 magnitude / luminosity
+
+
+          (b)           conversion of time into seconds;                                                         3
+                        substitution;                                            allow ecf from incorrect or
+                                                                                 no conversion
+                        evaluation;
+                                                                                 answer of 3.7… × 109 scores
+                                                                                 2 marks
+                        e.g.
+                        50 years = 50 × 365 × 24 × 60 × 60 OR 1.5768 × 109 (s)
+                        orbital speed = 2π × 29.7 (× 109) / 1.5768 (× 109)
+                        (orbital speed =) 118 (km/s)                             allow 120, 118.2…, 118.3…
+                                                                                 (km/s)
+
+
+
+                                                                                    Total for Question 1 = 7 marks
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper               thealevelphysicstutor.com
+
+
+
+
+         Question
+                                                 Answer                                   Notes              Marks
+         number
+        2 (a)             substitution;                                                                        2
+                          evaluation;
+
+                          e.g.
+                          (distance =) 14 × 30
+                          (distance =) 420 (m)
+
+
+            (b)   (i)     B (distance travelled between seeing the obstacle                                    1
+                          and applying the brakes);
+
+                          A is incorrect because this is the braking distance
+                          C is incorrect because this is the stopping distance
+                          D is incorrect because this is part of the braking
+                          distance
+
+                  (ii)    C (worn tyres on the car);                                                           1
+
+                          A is incorrect because this would decrease the
+                          braking distance
+                          B is incorrect because this increases the thinking
+                          distance
+                          D is incorrect because this would decrease the
+                          braking distance
+
+                  (iii)   speed (of the car);                                    allow velocity                1
+
+
+
+
+                                                                                    Total for Question 2 = 5 marks
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper               thealevelphysicstutor.com
+
+
+
+
+        Question
+                                         Answer                                        Notes                    Marks
+        number
+       3 (a)        any two from:                                      ignore comments relating to                 2
+                                                                       electric shock etc.
+                    if the current is too high;                        allow current surge
+                    idea of isolating device;                          allow stops the current, breaks the
+                                                                       circuit, cuts the power
+                    idea of no danger of overheating;                  allow idea that it prevents fires
+
+
+          (b)       idea that fuse can’t be reset;                     allow fuse has to be replaced               2
+                                                                       ignore fuse melts/blows
+                    idea that fuse is slower (to break the circuit);   allow idea that fuse is less sensitive
+
+
+          (c)       any two from:                                                                                  2
+                    in the event of a fault;                           allow description of a fault e.g. live
+                                                                       wire touching metal case (of an
+                                                                       appliance), drilling through a cable
+                                                                       ignore comments relating to too
+                                                                       much current etc.
+
+                    current flows in earth wire;                       allow charge/electrons for current
+                                                                       allow current goes to earth/ground
+                                                                       allow idea that it provides low
+                                                                       resistance path to earth
+
+                    trips the circuit breaker;                         allow idea that it prevents an
+                                                                       electric shock
+
+
+
+                                                                                  Total for Question 3 = 6 marks
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper        thealevelphysicstutor.com
+
+
+
+
+        Question
+                                            Answer                                 Notes                 Marks
+        number
+      4   (a)       substitution;                                                                            2
+                    evaluation to 3 s.f.;
+
+                    e.g.
+                    (work done =) 120 × 3.7
+                    (work done =) 444 (J)
+
+
+           (b)      substitution OR rearrangement;                     allow use of g = 9.8, 9.81            2
+                                                                       condone symbol for g being
+                                                                       used in the substitution rather
+                                                                       than the value
+                    evaluation;                                        allow 1.49…(kg)
+
+                    e.g.
+                    12 = mass × 10 × 0.82 OR mass = GPE / [g x h]
+
+                    (mass =) 1.5 (kg)                                  allow 1.46…(kg)
+
+
+           (c)        MP1. energy can’t be destroyed;                  allow statement that energy is        2
+                                                                       conserved
+
+                    with any one of:                                   allow wasted / lost /
+                                                                       dissipated for transferred
+                      MP2. energy transferred to thermal/heat store;   ignore transferred to GPE, KE
+                      MP3. energy transferred to surroundings;         allow heat is transferred to
+                                                                       surroundings
+                      MP4. energy transferred due to friction;
+
+
+
+
+                                                                            Total for Question 4 = 6 marks
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper              thealevelphysicstutor.com
+
+
+
+
+         Question
+                                                  Answer                                Notes              Marks
+         number
+       5  (a)             correct mass number and atomic number for α;         expect 42α                    3
+                          mass number for thorium = 234;                       allow ecf from α if
+                                                                               equation balances
+                          atomic number for uranium = 92;                      allow ecf from α if
+                                                                               equation balances
+
+
+           (b)                                                                 allow neutron becomes         2
+                                                                               a proton (and an
+                                                                               electron) for 2 marks
+                          number of neutrons decreases by 1;                   allow (atomic) mass
+                                                                               number stays the same
+                          number of protons increases by 1;                    allow atomic number
+                                                                               increases by 1
+
+
+            (c)   (i)     any one from:                                                                      1
+                          wearing gloves (whilst handling rock);               allow other methods of
+                                                                               not directly touching
+                                                                               rock e.g. use of tongs
+                          taking care not to drop rock;
+                          storing rock in container (when not being used);
+
+                  (ii)    any one from:                                        ignore use of protective      1
+                                                                               clothing e.g. mask,
+                                                                               goggles, lead apron etc.
+                          minimising exposure time;
+                          maximising distance from rock;                       allow use of tongs
+                          use of a screen between rock and teacher/students;
+                          storing rock in (lead) box (when not being used);
+
+                  (iii)   ignoring anomaly;                                                                  3
+                          mean correctly calculated;                           allow ecf if anomaly
+                                                                               included or if 58 is also
+                                                                               considered anomalous
+                          evaluation to 2 s.f.;                                independent mark
+
+                          e.g.                                                 54.8, 54.7, 54.75, 51
+                                                                               score 2 marks
+                                                                               50.8 scores 1 mark
+                          mean count rate = [54 + 58 + 52 + 55] ÷ 4
+                          mean count rate = 54.75
+                          mean count rate = 55
+
+
+
+
+                                                                                Total for Question 5 = 10 marks
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper                thealevelphysicstutor.com
+
+
+
+
+         Question
+                                               Answer                                     Notes             Marks
+          number
+        6 (a)   (i)      magnet poles labelled correctly;                       N on left and S on right      3
+                         at least three more straight lines drawn such that     ignore lines drawn
+                         they are equally spaced and parallel with existing     outside the rectangular
+                         line;                                                  space between the
+                                                                                magnets for this mark
+                         arrows on all field lines between the poles pointing   reject if any field lines
+                         to the right;                                          drawn between poles
+                                                                                have contradictory
+                                                                                arrows
+
+                 (ii)    EITHER:                                                all marking points can        3
+                                                                                be awarded from
+                                                                                labelled diagram
+                         MP1. use of (plotting) compass;
+                         MP2. movement of compass/use of multiple
+                              compasses;
+                         MP3. idea of joining of dots;
+
+                         OR
+
+                         MP1. use of (sprinkled) iron filings/eq.;
+                         MP2. idea of tapping to distribute filings;
+                         MP3. use of (plotting) compass to show direction;
+
+                 (iii)   iron;                                                  condone nickel, cobalt        1
+
+
+           (b)   (i)     4 rows correct = 3 marks;                              reject row if more than       3
+                                                                                one tick
+                         2-3 rows correct = 2 marks;                            allow other symbols
+                                                                                instead of ticks
+                         any 1 row correct = 1 mark;
+
+                         e.g.
+
+
+
+
+                 (ii)    suitably labelled axes with quantity and unit;         ignore orientation of         3
+                                                                                axes
+                         suitable scale;                                        reject multiples of 0.3
+                                                                                plotted points must
+                                                                                occupy at least 50% of
+                                                                                the grid on both scales
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper             thealevelphysicstutor.com
+
+
+
+
+                        data plotted correctly to nearest ½ square;
+
+
+
+
+                        e.g.
+
+
+
+
+                (iii)   adequate straight line of best fit;                  reject dot-to-dot lines       1
+
+                (iv)    straight line drawn;                                 ECF if line same shape         2
+                                                                             as drawn in (iii)
+                        line starts at same point (0,0.00) and has smaller   allow larger gradient if
+                        gradient if length plotted on x-axis;                force plotted on x-axis
+
+
+
+                                                                               Total for Question 6 = 16 marks
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper                thealevelphysicstutor.com
+
+
+
+
+      Question
+                                             Answer                                        Notes                   Marks
+      number
+     7 (a)            correct symbol;                                        must be a V inside a circle e.g.        2
+
+                      symbol in parallel with resistor R;                    allow an incorrect symbol for
+                                                                             the voltmeter for this mark, but
+                                                                             must be identifiable/labelled as
+                                                                             a voltmeter
+
+
+         (b)   (i)    voltage = current × resistance;                        allow standard symbols and              1
+                                                                             rearrangements e.g.
+                                                                             I=V÷R
+                                                                             condone lower case symbols
+                                                                             ignore c, C for current
+
+               (ii)   substitution;                                                                                  3
+                      rearrangement;
+                      evaluation in milliamps;                               mark independently
+                                                                             answer of 0.002375,
+                                                                             0.00238, 0.00237, 0.0024 scores
+                                                                             2 marks
+                      e.g.
+                      1.9 = current × 800 OR I = V ÷ R
+                      current = 1.9 ÷ 800
+                      current = 2.4 (mA)                                     allow 2.375, 2.38 (mA)
+                                                                             condone 2.37 (mA)
+
+
+         (c)          MP1. resistance (of LDR / circuit) decreases (with                                             4
+                           increased brightness);
+                      MP2. current increases;
+                      MP3. voltage of fixed resistor increases;              allow R, resistor R for fixed
+                                                                             resistor
+                      MP4. battery/total voltage remains constant (so        allow circuit voltage for total
+                           voltage across LDR decreases);                    voltage
+
+                      OR
+
+                      MP1. resistance of LDR decreases (with increased
+                           brightness);
+                      MP2. LDR resistance is a smaller proportion/fraction
+                           of total resistance;
+                      MP3. voltage from battery is split/shared between
+                           LDR and resistor;
+                      MP4. (so) voltage (across LDR) is proportional to      ignore quotation of V=I×R
+                           resistance (so voltage across LDR decreases);
+
+
+         (d)          any two from:                                                                                  2
+                       MP1. current increases;
+                       MP2. increase in number of paths/branches;
+                       MP3. resistance (of parallel combination) is lower;
+
+                                                                                 Total for Question 7 = 12 marks
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper           thealevelphysicstutor.com
+
+
+
+
+         Question
+                                             Answer                                 Notes              Marks
+         number
+        8 (a)         reference to using a displacement method;            ignore filling pot with       4
+                                                                           water
+                      measuring cylinder used (to measure volume of        allow graduated
+                      water);                                              cylinder for measuring
+                                                                           cylinder
+                                                                           ignore beaker
+                      repeating and average;                               allow repeating to
+                                                                           identify anomalous
+                                                                           results
+                      further experimental detail relating to accuracy;
+                      e.g.
+                           • lack of splashing
+                           • reading measuring cylinder at eye level
+                           • placing measuring cylinder on flat surface
+                           • ensure pot is fully submerged
+                           • ensure eureka can/bowl is (completely) full
+                              prior to submerging pot
+                           • no trapped air in pot
+
+
+            (b)       (top pan) balance;                                   allow mass balance,           1
+                                                                           electronic balance,
+                                                                           digital balance,
+                                                                           weighing scale
+                                                                           ignore
+                                                                           (electronic/digital)
+                                                                           scale(s)
+
+
+            (c)       evaluation of mass of liquid;                                                      4
+                      substitution into formula;                           allow ecf from incorrect
+                                                                           mass
+                      rearrangement;
+                      evaluation;                                          −1 for POT error
+
+                      e.g.
+                      mass of liquid = 6.8 − 1.2 = 5.6 (kg)
+                      920 = 5.6 ÷ volume
+                      volume = 5.6 ÷ 920
+                      (volume =) 0.0061 (m3)                               allow 0.006,
+                                                                           0.00608… (m3)
+
+
+
+                                                                              Total for Question 8 = 9 marks
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper            thealevelphysicstutor.com
+
+
+
+
+         Question
+                                             Answer                                   Notes              Marks
+         number
+        9 (a)         D (gradient of the line);                                                            1
+
+                      A is incorrect because this gives the distance
+                      travelled
+                      B is incorrect because axes are a feature of all
+                      graphs not connected with acceleration
+                      C is incorrect because not all graphs have curves
+
+
+            (b)       B (Q);                                                                               1
+
+                      A (P) is incorrect as the car is still increasing in
+                      velocity
+                      C (R) is incorrect as the car has been decelerating
+                      for some time
+                      D (S) is incorrect as the car has stopped moving
+
+
+            (c)       any two from:                                                                        2
+                       MP1. air resistance increases (with increasing        allow drag/friction for
+                            speed);                                          air resistance
+                       MP2. resultant force decreases;
+                       MP3. acceleration decreases;                          allow velocity increases
+                                                                             at decreasing rate
+                                                                             ignore accelerates at
+                                                                             decreasing rate
+                       MP4. gradient decreases;                              condone slope
+                                                                             decreases
+
+
+            (d)       idea that distance = area (under line);                allow statement that          3
+                                                                             distance = average
+                                                                             speed × time
+
+                      attempt at calculating area of correct triangle;       condone misreading
+                                                                             speed for this mark e.g.
+                                                                             using speed = 85, 88
+
+                      correct evaluation;                                    must be 180 (m)
+                                                                             no ECF from use of
+                                                                             speed = 85, 88
+
+                                                                             allow alternative valid
+                                                                             methods e.g.
+                                                                             using v2 = u2 + 2as with
+                      e.g.                                                   calculated acceleration
+                      distance = area
+                      distance = 0.5 × 90 × 4.0
+                      (distance =) 180 (m)
+
+
+
+
+                                                                                Total for Question 9 = 7 marks
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper                thealevelphysicstutor.com
+
+
+
+
+      Question number                                Answer                                Notes               Marks
+     10     (a)            any two from:                                                                            2
+                           idea that waves transfer energy;                       allow waves transfer
+                                                                                  information
+                           by vibrations / oscillations;
+                           idea that waves don’t transfer mass/matter;
+
+
+            (b)            ray of light drawn reflecting from mirror at the       ray does not need an              2
+                           point of the incident ray;                             arrow
+                                                                                  condone ray reflecting
+                                                                                  to left of incident ray
+                                                                                  reject refracting ray
+                           angle of reflection correct;                           reflected ray should
+                                                                                  pass through the word
+                                                                                  “mirror” in sentence
+                                                                                  above if extrapolated
+
+
+            (c)     (i)    critical angle = 49(°);                                allow 48-50(°)                    1
+
+                    (ii)   substitution;                                          allow ecf from (i)                3
+                           rearrangement;
+                           evaluation;
+
+                           e.g.
+                           sin 49 = 1/n
+                           n = 1/sin 49
+                           (n =) 1.3                                              allow answers in the
+                                                                                  range 1.30 to 1.35
+
+                   (iii)   higher refractive index means lower critical angle;    allow blue light has              3
+                                                                                  lower critical angle
+                           angle of incidence will be greater than critical
+                           angle;
+                           blue light will undergo total internal reflection;     allow TIR for total
+                                                                                  internal reflection
+                                                                                  allow if seen on
+                                                                                  diagram
+
+
+
+                                                                                 Total for Question 10 = 11 marks
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper            thealevelphysicstutor.com
+
+
+
+
+          Question
+                                            Answer                                    Notes             Marks
+           number
+        11            any five from:                                         allow any marking point       5
+                                                                             if seen on labelled
+                                                                             diagram
+                       MP1. idea that air is heated (by candle under tube    allow air particles move
+                            B);                                              faster / gain KE
+                                                                             ignore smoke is heated
+                       MP2. (heated) air expands;                            allow air particles move
+                                                                             further apart
+                                                                             ignore particles expand
+                       MP3. density of (heated) air decreases;               ignore particle density
+                                                                             decreases
+                       MP4. hot air rises through tube B;
+                       MP5. idea that cool air is drawn in (through tube A   ignore smoke moving
+                            to replace air that has left box);               through tube A
+                       MP6. idea that the process repeats;
+
+
+
+
+                                                                              Total for Question 11 = 5 marks
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper                thealevelphysicstutor.com
+
+
+
+
+        Question
+                                               Answer                                      Notes              Marks
+        number
+      12 (a)    (i)      idea that (particles) move in                          allow particles move in         2
+                         different/unpredictable directions;                    all/any directions
+                                                                                ignore random directions
+                         idea that (particles) move at                          allow particles have
+                         different/unpredictable speeds;                        different velocities,
+                                                                                kinetic energies
+                                                                                ignore random speeds
+
+                 (ii)    idea that a force is produced (on the walls);          ignore pushing on walls         2
+                         pressure is force on an area;                          allow p = F/A
+
+                 (iii)   MP1. pressure decreases;                                                               3
+
+                         with any two from:
+                          MP2. (average) speed of particles does not change;    allow kinetic energy for
+                                                                                speed
+
+                         MP3. particles travel greater distance / time
+                              between collisions increases;
+
+                         MP4. particles collide less frequently (with walls     allow statement of Boyle’s
+                              of container);                                    law e.g. p1V1 = p2V2
+
+                         MP5. decrease in (average) force (of particles on      allow pressure is inversely
+                              walls) / increase in area (for collisions);       proportional to volume
+
+
+           (b)   (i)     substitution;                                          allow use of g = 9.8, 9.81      3
+                                                                                condone symbol for g being
+                                                                                used in the substitution
+                                                                                rather than the value
+                         rearrangement;
+                         evaluation;                                            allow 0.229…, 0.230…
+
+                                                                                0.22 (m) scores 2 mark only
+                         e.g.
+                         1850 = height × 820 × 10
+                         height = 1850 / 8200
+                         (height =) 0.23 (m)                                    allow evaluations that
+                                                                                round to 0.23 (m)
+                                                                                condone 0.225 (m)
+
+                 (ii)    any two from:                                                                          2
+                         mercury is denser (than oil);
+                         height difference for mercury will be small(er);
+                         idea that a (very) large pressure difference could     allow (very) large pressure
+                         cause a very/too large height difference (if mercury   difference could cause
+                         not used as the liquid);                               manometer to overflow
+
+
+           (c)           conversion of initial temperature into kelvin;                                         4
+                         substitution;                                          allow ECF from incorrectly
+                                                                                or non converted
+                                                                                temperature
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Mark Scheme · Question Paper        thealevelphysicstutor.com
+
+
+
+
+                      rearrangement;
+                      correct evaluation in °C;                         ignore 37.1 (°C)
+
+                                                                        award 2 marks for not
+                                                                        converting temperature
+                                                                        units when supported by
+                                                                        working
+                                                                        = 17(.17…) (°C)
+                      e.g.
+                      16 °C = 289 K
+                      232 / 289 = 249 / T2
+                      T2 = 249 × 289 / 232
+                      (T2 = 310 K =) 37 (°C)                            allow 37.2, 37.1767… (°C)
+
+
+
+
+                                                                         Total for Question 12 = 16 marks
+

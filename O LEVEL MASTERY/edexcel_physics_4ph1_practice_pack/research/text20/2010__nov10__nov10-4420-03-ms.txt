@@ -1,0 +1,349 @@
+Mark Scheme (Results)
+November 2010
+
+
+IGCSE
+
+
+
+
+IGCSE Physics (4420) Paper 03
+IGCSE Science (Double Award) (4437) Paper 09
+
+
+
+
+ Edexcel Limited. Registered in England and Wales No. 4496750
+ Registered Office: One90 High Holborn, London WC1V 7BH
+Edexcel is one of the leading examining and awarding bodies in the UK and throughout the
+world. We provide a wide range of qualifications including academic, vocational, occupational
+and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support they
+need to help them deliver their education and training programmes to learners.
+For further information, please call our GCE line on 0844 576 0025, our GCSE team on 0844
+576 0027, or visit our website at www.edexcel.com.
+
+
+
+
+If you have any subject specific questions about the content of this Mark
+Scheme that require the help of a subject specialist, you may find our Ask
+The Expert email service helpful.
+
+Ask The Expert can be accessed online at the following link:
+
+http://www.edexcel.com/Aboutus/contact-us/
+
+
+
+Alternately, you can speak directly to a subject specialist at Edexcel on
+our dedicated Science telephone line: 0844 576 0037
+
+
+(If you are calling from outside the UK please dial + 44 1204 770 696 and
+state that you would like to speak to the Science subject specialist).
+
+
+
+
+November 2010
+All the material in this publication is copyright
+
+© Edexcel Ltd 2010
+IGCSE PHYSICS 4420/03 4437/09 – November 2010
+
+
+      The following abbreviation has been used
+
+      dna           do not allow
+Question   Acceptable Answers                       Extra Information           Mark
+Number
+1(a)       44-45 (mm)
+                                                                                   (1)
+
+Question   Acceptable Answers                       Extra Information           Mark
+Number
+1(b)       stopwatch /stop clock / chronometer
+           /timer
+                                                                                   (1)
+
+Question   Acceptable Answers                       Extra Information           Mark
+Number
+1(c)(i)    same length of rod in the water/air      allow ‘cork in the same            1
+                                                    position (on rod)’
+           same thickness/radius/diameter / width                                      1
+
+                                                    dna features that should
+                                                    be constant e.g. same
+                                                    water temperature,
+                                                    time, wax
+                                                                                   (2)
+
+Question   Acceptable Answers                       Extra Information           Mark
+Number
+1(c)(ii)
+           ANY TWO                                  allow any feature(s)
+              •   same (starting) temperature of    not already given
+                  the (hot) water                   credit
+
+              •   same room temperature
+                                                    allow ‘tank filled to the
+                                                    same level’
+              •   same volume/mass of (hot)
+                  water (in the tank)
+
+              •   same time (20 s)
+                                                    dna allow ‘same amount
+                                                    of wax’
+              •   same type of wax (same melting
+                  point)
+                                                                                   (2)
+
+Question   Acceptable Answers                       Extra Information           Mark
+Number
+1(d)(i)    does not fit the pattern                 allow ‘is not similar to
+           (of the other results)                   the other results’
+                                                                                   (1)
+
+Question   Acceptable Answers                       Extra Information           Mark
+Number
+1(d)(ii)   ignore it/do not use it to calculate     allow ‘repeat (that part
+           the average                              of) the experiment’
+
+                                                                                   (1)
+Question   Acceptable Answers                         Extra Information         Mark
+Number
+1(e)(i)    axes both labelled with unit                                                1
+
+           all data correctly transposed from the     allow vertical axis not          1
+           table                                      starting from zero
+
+           all columns the same width                                                  1
+           (up to and including 20 mm wide)
+
+                                                                                   (3)
+
+Question   Acceptable Answers                         Extra Information         Mark
+Number
+1(e)(ii)
+           ANY ONE
+
+              •    for a line graph both variables
+                  should be continuous
+
+              •    the names (of the metals are not
+                  continuous they) are categoric
+
+              •   only one quantity has a
+                  value/number
+
+              •   the points on the line (between
+                  data points) are meaningless
+
+              •   the slope (of the line(s))
+                  is meaningless
+
+                                                                                   (1)
+Question   Acceptable Answers                            Extra Information            Mark
+Number
+2(a)       to prevent light getting to other parts       Allow ‘absorbs light’ but           1
+           of the panel                                  not ‘absorbs heat’
+
+           so that only some of the panel is                                                 1
+           exposed/different areas of the panel
+           can be exposed
+                                                                                         (2)
+
+Question   Acceptable Answers                            Extra Information            Mark
+Number
+2(b)       to prevent light from the room reaching
+           the panel/interfering with the result
+                                                                                         (1)
+
+Question   Acceptable Answers                            Extra Information            Mark
+Number
+2(c)       distance between the (centre of) the          accept ‘the same distance’          1
+           lamp and the (centre of) the panel
+                                                         allow ‘same voltage
+           voltage/current/power (to the lamp)           supply’                             1
+           /light intensity
+                                                                                         (2)
+
+Question   Acceptable Answers                            Extra Information            Mark
+Number
+2(d)(i)    (milli)voltmeter                                                                  1
+
+           370 (mV)                                                                       1
+                                                                                         (2)
+
+Question   Acceptable Answers                           Extra Information             Mark
+Number
+2(d)(ii)   64 (cm2 )
+                                                                                         (1)
+
+Question   Acceptable Answers                 Extra Information                       Mark
+Number
+2(e)(i)    appropriate headings                                                              1
+
+           units given in (cm2)and in                                                        1
+           (mV)
+                                                     A / cm2              V / mV
+           all in order                                 26                  110              1
+                                                        40                  160
+                                                        60                  250
+                                                        78                  320
+                                                        90                   30
+                                                       120                  500
+
+                                                                                         (3)
+Question    Acceptable Answers                   Extra Information                Mark
+Number
+2(e)(ii)    both axes labelled correctly and                                             1
+            with area on the x axis
+
+            both axes with correct units         maximum penalty of 1 mark               1
+                                                 for unit error/omission in (e)
+            scale of 10 mm equivalent to 50                                              1
+            mV on the y axis
+
+            all points plotted correctly         -1 for each error                       2
+                                                 down to zero
+                                                 dna ‘blobs’
+
+
+            line of best fit                     dna tramlines or                        1
+                                                 dot to dot
+                                                 with or without a ruler
+                                                                                     (6)
+
+Question    Acceptable Answers                 Extra Information                  Mark
+Number
+2(e)(iii)   in the range 410 - 420             or correct reading from
+                                               candidate’s line
+                                                                                     (1)
+Question    Acceptable Answers                  Extra Information               Mark
+Number
+3(a)        ray box / laser / torch plus slit   dna ‘light box’
+                                                                                   (1)
+
+Question    Acceptable Answers                  Extra Information               Mark
+Number
+3(b)        place paper under the block                                                1
+
+
+            mark two points on the ray          the points may be marked with          1
+                                                pins or with a pencil
+
+
+                                                                                   (2)
+
+
+Question    Acceptable Answers                  Extra Information               Mark
+Number
+3(c)(i)     line drawn at P, at right angles    line does not have to be a
+            to the surface, goes up and         dashed line
+            down and labelled
+                                                                                   (1)
+
+
+Question    Acceptable Answers                  Extra Information               Mark
+Number
+3(c)(ii)    angle i = 60 (o)                    or in the range 59-61                  1
+
+            angle r = 37 (o)                    or in the range 36-38               1
+                                                                                   (2)
+
+Question    Acceptable Answers                  Extra Information               Mark
+Number
+3(c)(iii)   answer/result is to ten                                                    1
+            (significant) figures / more
+            than (two) sig. Figs / needs to
+            be rounded
+
+            data is only correct to two                                                1
+            (sig.) figs.
+
+             result cannot be more                                                     1
+            accurate than the data (from
+            which it comes)
+
+                                                                                   (3)
+Question   Acceptable Answers                       Extra Information     Mark
+Number
+3(d)
+           ANY THREE
+                                                    do not credit ‘more
+              •   (averaging is) more reliable      accurate’
+
+              •   results from one pair
+                  (of measurements)
+                  may not be accurate
+
+              •   (averaging generally) helps to
+                  cancel out (possible) errors
+
+              •   allows an anomalous (pair of)
+                  measurement(s) to be identified
+                  (and ignored)
+
+                                                                             (3)
+Question   Acceptable Answers                            Extra Information          Mark
+Number
+4(a)       either
+
+           compressibility/softness/water content        dna ‘pressure exerted             1
+           of the mud                                    by the dinosaur’
+
+           the greater this is the deeper the                                              1
+           footprint(s) (will be)
+
+           or
+                                                         allow an argument that
+           if the dinosaur was moving faster             leads to the opposite
+           /accelerating                                 conclusion
+                                                         e.g. ‘during running the
+           the force on the mud would have been          feet make lighter
+           greater/the footprints would be deeper        contact with the
+                                                         ground and footprint is
+                                                         shallower’
+                                                                                       (2)
+
+Question   Acceptable Answers                             Extra Information          Mark
+Number
+4(b)(i)    horizontal line at two equivalent levels
+           on the wooden block
+                                                                                       (1)
+
+Question   Acceptable Answers                   Extra Information                    Mark
+Number
+4(b)(ii)   14 – 15 (mm)
+                                                                                       (1)
+
+
+
+Question   Acceptable Answers                   Extra Information                    Mark
+Number
+4(c)(i)    some appropriate indication                                                     1
+           of counting /tallying / dots or
+           shading on the diagram
+                                                                                           2
+           some appropriate method of           for example
+           calculation                          total of complete squares
+                                                plus
+                                                half the total of the incomplete
+                                                squares
+                                                                                       (3)
+
+Question   Acceptable Answers                   Extra Information                    Mark
+Number
+4(c)(ii)   100 cm2
+                                                                                       (1)
+Further copies of this publication are available from
+International Regional Offices at www.edexcel.com/international
+
+For more information on Edexcel qualifications, please visit www.edexcel.com
+Alternatively, you can contact Customer Services at www.edexcel.com/asktheexpert or on + 44 1204 770 696
+
+Edexcel Limited. Registered in England and Wales no.4496750
+Registered Office: One90 High Holborn, London, WC1V 7BH
+

@@ -1,0 +1,616 @@
+Mark Scheme (Results)
+
+
+Summer 2024
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 1PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2024
+Question Paper Log Number P73428A
+Publications Code 4PH1_1PR_2406_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2024
+General Marking Guidance
+
+
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+            •   Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+            •   Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+  Question
+                                       Answer                  Notes           Marks
+  number
+1   (a)   (i)    infrared;                          allow IR                         1
+
+
+          (ii)   ultraviolet;                       allow UV                         1
+
+    (b)   (i)    heating food / eq;                                                  1
+                 communication;
+                 radar;
+
+          (ii)   sterilising (equipment or food);   ignore cleaning                  1
+                                                    (equipment)
+                 treating cancer;                   ignore chemotherapy
+                 medical imaging;
+                 medical tracing techniques;
+
+
+
+
+                                                    Total for Question 1 = 4 marks
+  Question
+                                      Answer                                 Notes              Marks
+  number
+2  (a)           any of:                                                                          1
+
+                 ● idea that circuit breaker can easily be reset;   allow ‘does not need to
+                                                                    be replaced’ cf fuse
+                 ● idea that circuit breaker turns off circuit
+                   more quickly;
+
+
+   (b)    (i)    power = current × voltage;                         allow standard symbols        1
+                                                                    and rearrangements
+                                                                    e.g. P = I × V
+                                                                    ignore C,c for current
+
+          (ii)   substitution;                                                                    3
+                 evaluation in W;
+                 evaluation in kW;
+
+                 e.g.
+                 power = 11 × 230
+                 (power =) 2500 (W)                                 allow 2530 W if
+                                                                    candidate’s intention is
+                                                                    clear i.e. removal of ‘k’
+                                                                    or 2530 with W seen.
+                 (power =) 2.5 (kW)                                 allow 2.53 (kW)
+
+
+    (c)          any of:                                            ignore reference to an        1
+                                                                    electric fault in the
+                                                                    heater
+                 ● idea that there are likely to be other
+                   appliances on same circuit;
+                 ● fuse in heater may be rated at less than 16A;
+                 ● idea that heater may have a (thermal) safety
+                   cut-out;
+                 ● idea that thermostat turns off heater;
+
+
+
+                                                                     Total for Question 2 = 6 marks
+  Question
+                                        Answer                                 Notes             Marks
+  number
+3   (a)    (i)    × 1600 seen in working OR ÷ 3600 seen in working;   allow ÷ 602                      2
+                  speed = 179 (m/s);                                  allow any answer that
+                                                                      would round to 179
+                                                                      condone 180
+                                                                      NB 1600 × 403 = 644800
+           (ii)   idea of measuring time taken (to travel between                                      3
+                  markers);
+
+                  use of appropriate instrument to measure time;      allow stopwatch, timer,
+                                                                      (stop)clock, light gates
+                  use of speed = distance / time;                     condone any subject of
+                                                                      equation.
+
+
+
+    (b)                                                               ignore vertical arrows           3
+
+                  length of arrow equal to given arrow;               judge by eye
+
+                  arrow drawn horizontally to the left;
+
+                  arrow labelled “air resistance”;                    allow drag, friction
+                                                                      ignore wind resistance
+
+
+
+
+                                                                      Total for Question 3 = 8 marks
+  Question
+                                       Answer                                  Notes             Marks
+  number
+4  (a)           one mark for each correct tick;;;;                                                4
+
+                                                                      if 5 or more ticks given
+                                                                      then -1 for each
+                                                                      additional tick
+
+
+
+
+    (b)          idea of the temperatures being different;                                         2
+
+                 Sun is hotter than Betelgeuse;                       also scores first mark
+                                                                      allow RA
+
+
+    (c)   (i)    idea that there are no particles in space (between   allow space is a vacuum      1
+                 Sun and Earth);
+
+          (ii)   shiny / white / silver;                                                           2
+                 poor absorber of (IR) radiation;                     accept good reflector of
+                                                                      radiation
+                                                                      accept ‘does not
+                                                                      absorb’
+                                                                      ignore references to
+                                                                      emission
+                                                                      ignore references to
+                                                                      conduction
+                                                                      allow ‘heat’ or ‘energy’
+                                                                      for ‘radiation’
+
+
+
+                                                                       Total for Question 4 = 9 marks
+  Question
+                                        Answer                                 Notes              Marks
+  number
+5   (a)                                                               marks can be awarded          5
+                                                                      from candidate’s
+                                                                      diagram
+                   MP1. use balance to measure mass;                  allow (weighing) scales
+
+                                                                      reject scale
+                   MP2. use of measuring cylinder to measure
+                        volume;
+
+                   PLUS
+
+                   Any three from:
+
+                   MP3. ensure balance reads zero before placing
+                        rock;
+                   MP4. ensure balance is on a level surface;
+                   MP5. ensure rock is dry when measuring its mass    allow measure mass
+                                                                      before volume
+                   MP6. recording volume before rock added to         fill displacement can to
+                        water                                         ‘top’ or ‘spout’/eq
+                   MP7. finding difference in volume of water after   catch displaced volume
+                        rock added                                    when rock added
+                   MP8. ensure rock is fully submerged;
+                   MP9. ensure no water is spilt / all water
+                        collected by measuring cylinder;
+                   MP10. read measuring cylinder at eye level / on    ignore unqualified
+                        a level surface;                              reference to ‘avoid
+                   MP11. read to bottom of water meniscus;            parallax’
+
+
+    (b)      (i)   density = mass / volume;                           allow standard symbols        1
+                                                                      and rearrangements
+                                                                      e.g. ρ = m / V
+                                                                      allow d for density
+
+          (ii)     idea that different materials have different                                     4
+                   densities;
+
+                   correct evaluation of density for at least one     A = 2.38 or 2.4 (g/cm3)
+                   rock;                                              B = 2.1(3) (g/cm3)
+                                                                      C = 2.1(3) (g/cm3)
+                   correct evaluation of density for all rocks;
+
+                   conclusion from density values that rock A is      ecf incorrect densities
+                   made from a different material (so student is      if candidate’s
+                   correct);                                          conclusion is consistent
+
+
+
+
+                                                                        Total for Question 5 = 10 marks
+  Question
+                                         Answer                                   Notes              Marks
+  number
+6   (a)    (i)     angle of incidence = 40 (o);                         allow 38-42                    2
+                   angle of refraction = 23 (o);                        allow 21-25
+
+
+           (ii)    n = sin(i)/sin(r);                                   allow rearrangements           1
+                                                                        reject n = i/r
+
+
+           (iii)   substitution of candidate’s values into formula;     allow ecf from (i)             3
+                   evidence of sines of angles;                          i.e 0.642... for sin(40),
+                                                                        0.390... for sin(23)
+                   evaluation;                                          reject 1.73913 or any
+                                                                        value clearly angle of
+                                                                        incidence divided by
+                                                                        angle of refraction
+
+                   e.g.
+
+                   n = sin(40)/sin(23)
+                   n = 1.6(5)
+                                                                         NB - using extreme
+                                                                        values from (i), n
+                                                                        rounds the range 1.46
+                                                                        to 1.87
+
+
+
+
+    (b)    (i)     single ray emerges and extended to horizontal ray;                                  2
+                   ray bends away from normal by eye;
+(ii)   idea that F moves away from the prism;              i.e. the crossing point is    3
+                                                           further away or moves
+                                                           out
+
+       idea that red ray bends less than green at either
+       interface;
+
+
+       idea that red ray bends less than green at both
+       interfaces;                                         allow angle of
+                                                           refraction is smaller at
+                                                           second interface
+
+                                                           allow angle of
+                                                           refraction is larger at
+                                                           first interface
+
+                                                           allow angle of
+                                                           refraction is closer to
+                                                           angle of incidence/eq
+
+                                                           condone ‘less
+                                                           refraction’
+
+
+
+
+                                                            Total for Question 6 = 11 marks
+  Question
+                                        Answer                                     Notes             Marks
+  number
+7  (a)            circuit symbols for variable resistor, ammeter and     allow variable power          4
+                  voltmeter drawn correctly;                             supply
+                  variable resistor drawn in series with battery and     allow potentiometer
+                  component X;                                           circuit if clear
+
+                  ammeter drawn in series with component X;
+
+                  voltmeter drawn in parallel with component X;
+    (b)   (i)     straight line of best fit drawn with points            ignore extrapolation          1
+                  distributed equally either side;                       below V = 1.5V
+
+          (ii)    use of voltage = current × resistance;                 seen in words or              5
+                                                                         symbols or implied by
+                                                                         working
+                  correct reading of current from graph;                 allow ecf from (i)
+                  substitution OR rearrangement;                         ignore non-conversion
+                                                                         of mA to A at this point
+                  evaluation;
+                  matching unit;                                         expect Ω but allow kΩ if
+                                                                         matched to appropriate
+                                                                         value
+                                                                         -1 POT error
+                  e.g.
+                  V=I×R
+                  current = 2.35 (×10-3) (A)                             allow 2.3-2.4 (mA)
+                  4.2 = 2.35 (×10-3) × R OR R = V / I
+                  (resistance =) 1800                                    allow 1750 – 1826
+                  ohms / Ω
+
+          (iii)   D (4.2 joules per coulomb);                                                          1
+
+                  A is incorrect because this is the unit for current
+                  B is incorrect because this is the reciprocal of the
+                  unit for power
+                  C is incorrect because this is the unit for power
+
+          (iv)    graph for lamp should be a curve;                      allow line is straight        2
+
+                  (because) a lamp does not obey Ohm’s Law/ lamp         allow reference to
+                  does not have I directly proportional to V.            (direct) proportionality
+
+                  component X is a resistor;                             allow component X is an
+                                                                         ohmic conductor
+
+                                                                         accept component X
+                                                                         could be a lamp but it’s
+                                                                         not warm enough yet
+                                                                         for the graph to curve
+                                                                         for 2 marks
+
+
+                                                                          Total for Question 7 = 13 marks
+  Question
+                                         Answer                                   Notes           Marks
+  number
+8  (a)    (i)     B (78);                                                                           1
+
+                  A is incorrect because this is the number of protons
+                  C is incorrect because this is the number of
+                  nucleons
+                  D is incorrect because this is the number of
+                  nucleons + protons
+
+          (ii)    time taken;                                            allow “how long it         2
+                                                                         takes”
+                                                                         reject “half the time”
+                  and either of
+                  for (radio)activity to halve;                          allow count rate for
+                                                                         activity
+                  for half of the (radioactive) {nuclei / atoms /        ignore substance
+                  isotope / mass} to decay;
+
+          (iii)   one mark for each correct cross drawn                  curve from (iv) can be     3
+                                                                         used to infer correct
+                                                                         data points
+                  (8, 8000);
+                  (16, 4000);
+                  (24, 2000);
+
+          (iv)    smooth curve of best fit drawn;                        can be used to infer       2
+                                                                         points in (iii)
+
+                  correct reading of time to decrease to 5000;           ecf candidate’s curve
+                                                                         within 1 square
+
+                                                                         NB - perfect curve
+                                                                         would give answer
+                                                                         between 13-14 days
+    (b)   (i)     Geiger(-muller) tube/ GM tube / photographic film      allow detector or          1
+                  / scintillator;                                        counter for tube
+                                                                         ignore radiation
+                                                                         detector
+
+          (ii)    idea that gamma is more penetrating than beta;         RA                         1
+                                                                         allow gamma less
+                                                                         ionising (power) than
+                                                                         beta
+(c)   any three from:                                      RA                            3
+       MP1. gamma is less ionising than beta;
+
+      MP2. beta is more likely to cause cell damage        allow named damage
+           than gamma;                                     e.g. cancer, cell
+                                                           mutation etc.
+
+      MP3. technetium decays more quickly;                 ignore half-life of
+                                                           technetium is less
+      MP4. technetium is in the body for less time/short
+           time;
+
+
+
+                                                            Total for Question 8 = 13 marks
+    Question
+                                          Answer                                Notes              Marks
+    number
+9   (a)    (i)    elastic (potential) / EPE;                                                         1
+
+           (ii)   mechanically/mechanical (working);                                                 1
+
+          (iii)   the person/the hand/the fingers;                     allow chemical (energy        1
+                                                                       of the student)
+
+    (b)    (i)    curve/variable gradient/not linear;                  accept ‘unloading and         1
+                                                                       loading are different’
+                                                                       ignore reference to
+                                                                       proportionality
+
+           (ii)   line returns to {origin/start/(0,0)/no extension};   ignore reference to           2
+                                                                       shape
+                                                                       allow returns to original
+                                                                       length
+                  when the force is removed/ unloaded;                 condone ‘when
+                                                                       unloading’
+
+    (c)    (i)    substitution into given equation “v2 = u2 + 2as”;    ignore sign                   4
+                                                                       accept mgh = ½ m v2
+                  re-arrangement;
+                  evaluation;
+                  answer to 2 sig figs;                                independent mark
+
+                  e.g.
+                  02 = (13)2 + (2 × -10 × s)
+                  height = 169 / 20
+                  (height =) 8.45 (m)
+                  (height =) 8.5 (m)
+
+           (ii)   any five from:                                                                     5
+
+                   MP1. band has weight;                               allow ‘has gravitational
+                                                                       force’
+                                                                       ignore ‘has gravity’
+                   MP2. no drag at highest point;                      allow ‘air resistance’
+                                                                       for ‘drag’
+                   MP3. resultant force is downwards;
+
+                   MP4. band accelerates;                              allow ‘speed increases’
+
+                   MP5. (once band is moving) there is drag
+                                                                       MP6 automatically
+                   MP6. drag increases (while accelerating);           scores MP5
+
+                   MP7. resultant force decreases;
+
+                   MP8. (so) acceleration decreases;
+
+
+                                                                        Total for Question 9 = 15 marks
+  Question
+                                       Answer                                Notes              Marks
+  number
+10 (a)           (coil rotates) through magnetic field / cutting    allow idea of coil             2
+                 field lines;                                       experiencing a changing
+                                                                    flux
+
+                 voltage is induced;                                ignore current is
+                                                                    induced
+                                                                    accept p.d. or potential
+                                                                    difference for ‘voltage’
+
+    (b)   (i)    idea that d.c. is current in one direction only;                                  2
+                 diode allows current flow in one direction
+                 only/eq;
+
+          (ii)                                                      ignore references to           2
+                                                                    energy
+                 higher speed generates higher voltage;
+                                                                    allow higher tier
+                                                                    answers in terms of
+                                                                    increased flux linkage
+                                                                    i.e cutting field lines
+                                                                    faster
+
+                                                                    accept p.d. or potential
+                                                                    difference for ‘voltage’
+
+                 higher voltage causes higher current;
+
+
+    (c)          substitution into given equation ‘E = IVt’;                                       3
+                 rearrangement;
+                 evaluation;                                        -1 POT error
+                                                                    treat misconversion of
+                                                                    time as a POT error
+
+                 e.g.
+                 14 000 = I × 7.2 × 8400
+                 (current =) 14000 / (7.2 × 8400)
+                 (current =) 0.23 (A)                               allow 0.23…(A)
+                                                                    allow 0.2 (A)
+
+
+                                                                      Total for Question 10 = 9 marks
+  Question
+                                    Answer                                  Notes              Marks
+   number
+11   (a)                                                           allow atoms or particles      2
+                                                                   for ‘molecules’
+
+             idea that (large number of) molecules moving
+             randomly;                                             can be acquired from
+                                                                   diagram by showing
+                                                                   arrows of different
+                                                                   lengths (by eye) or
+                                                                   different directions (by
+                                                                   eye)
+
+             idea of equal rate of collisions in each direction;   condone idea of equal
+                                                                   number in each
+                                                                   direction
+
+
+
+
+     (b)     evaluation of new volume;                                                           4
+             substitution into p1V1 = p2V2;                        ecf different yet
+                                                                   incorrect volume
+             rearrangement;
+             evaluation of new pressure;                           -1 POT error
+
+             e.g.
+             V2 = (130 × 5.0/8.4 =) 77 (cm3)                       allow 77.38…
+             100 × 130 = p2 × 77
+             (p2 =) 100 × 130/77
+             (p2 =) 170 (kPa)                                      allow any value that
+                                                                   rounds to 170 (kPa)
+
+
+
+
+                                                                    Total for Question 11 = 6 marks
+ Question
+                                   Answer                           Notes             Marks
+  number
+12   (a)    substitution into given equation,                                           4
+            efficiency = useful output energy (x 100%)
+                          total output energy;
+
+            rearrangement;
+
+            evaluation of total output energy;              11250 (J) seen
+                                                           -1 POT here
+
+            evaluation of wasted energy;                   i.e. subtracting 1800
+                                                           (J) from candidate’s
+                                                           total output energy
+                                                           or calculating 84% of
+                                                           total output energy
+
+                                                           ecf wrong total output
+                                                           energy
+
+
+            e.g.
+
+
+            0.16 = 1800/total output
+            total output = 1800 / 0.16
+            total output = 11 250 (J)
+            (wasted energy = 11250 - 1800 =) 9500 (J)      allow 9450 (J)
+
+
+    (b)     any two from:                                                               2
+
+            MP1.    wrap beaker in insulation;             allow use a plastic
+                                                           beaker or beaker with
+                                                           better insulating
+                                                           properties
+            MP2.    cover top of beaker;                   allow ‘use a lid’
+
+            MP3.    fully immerse boiling tube in water;   allow use a smaller
+                                                           boiling tube
+            MP4.    shiny outer layer to the beaker;
+
+            MP5.    use a thinner (walled) boiling tube
+                                                           i.e. use a metal boiling
+            MP6.    use a better conducting boiling tube   tube
+
+
+
+                                                           Total for Question 12 = 6 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

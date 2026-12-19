@@ -1,0 +1,403 @@
+Mark Scheme (Results)
+
+January 2016
+
+International GCSE
+Physics (4PH0) Paper 2P
+
+Pearson Edexcel Certificates in
+Physics (KPH0) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning
+company. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers. For further
+information, please visit our website at www.edexcel.com.
+
+Our website subject pages hold useful resources, support material and live feeds
+from our subject advisors giving you access to a portal of information. If you
+have any subject specific questions about this specification that require the help
+of a subject specialist, you may find our Ask The Expert email service helpful.
+
+www.edexcel.com/contactus
+
+
+
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We believe
+in every kind of learning, for all kinds of people, wherever they are in the world.
+We’ve been involved in education for over 150 years, and by working across 70
+countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+January 2016
+Publications Code UG043304
+All the material in this publication is copyright
+© Pearson Education Ltd 2016
+General Marking Guidance
+
+
+
+    All candidates must receive the same treatment. Examiners must
+     mark the first candidate in exactly the same way as they mark the
+     last.
+    Mark schemes should be applied positively. Candidates must be
+     rewarded for what they have shown they can do rather than
+     penalised for omissions.
+    Examiners should mark according to the mark scheme not according
+     to their perception of where the grade boundaries may lie.
+    There is no ceiling on achievement. All marks on the mark scheme
+     should be used appropriately.
+    All the marks on the mark scheme are designed to be awarded.
+     Examiners should always award full marks if deserved, i.e. if the
+     answer matches the mark scheme. Examiners should also be
+     prepared to award zero marks if the candidate’s response is not
+     worthy of credit according to the mark scheme.
+    Where some judgement is required, mark schemes will provide the
+     principles by which marks will be awarded and exemplification may
+     be limited.
+    When examiners are in doubt regarding the application of the mark
+     scheme to a candidate’s response, the team leader must be
+     consulted.
+    Crossed out work should be marked UNLESS the candidate has
+     replaced it with an alternative response.
+Question
+                            Answer                       Notes      Marks
+ number
+1 (a)      B – force;                                                 1
+
+  (b)      B – energy;                                                1
+
+  (c)      A - gravitational potential energy;                        1
+
+  (d)      D – the vertical forces on it are balanced;                1
+
+
+                                                                 Total 4 marks
+ Question
+                               Answer                          Notes               Marks
+ number
+                                                                               4
+2 (a)            10 000;                               allow 9800, 9810, 10          2
+                 N;                                    allow “newton(s)”
+                                                       marks are
+                                                       independent
+
+  (b)    (i)     density = mass / volume;              allow abbreviation,           1
+                                                       e.g. ρ = m/V, d = m/V
+                                                       or rearrangements
+
+         (ii)    substitution OR rearrangement;        award if either seen in       2
+                                                       working
+                 evaluation;
+
+                 e.g. 2300 = 1000/volume
+                 = 0.43 (m3)                           allow 0.4, 0.434,
+                                                       0.435, 0.4347...
+                                                       condone 0.44
+
+   (c)   (i)     bar chart / bar graph;                condone histogram             1
+
+         (ii)    any 1 from:                                                         1
+                 MP1. idea that (density) data is      discrete, categoric,
+                      discontinuous;                   non/not continuous
+                 MP2. materials have non-numerical
+                      values / are not quantifiable;
+                 MP3. material types identified as
+                      categories;
+                 MP4. idea that a line graph would
+                      indicate continuity;
+
+         (iii)   cork is less dense                                                  2
+                 OR
+                 water is denser;
+                 cork 25%, ¼ as dense                  accept correct
+                 OR                                    calculation of both
+                 water four times denser;              densities for 2 marks
+
+
+
+                                                                               Total 9 marks
+ Question
+                                   Answer                    Notes            Marks
+ number
+3 (a)          any one line correct for one mark;        more than one          2
+               all three lines correct for two marks;;   line to a box
+                                                         does not score
+
+
+
+
+  (b)   (i)    18;                                                              2
+               192;
+
+
+
+
+        (ii)   decreases / OWTTE;                        ignore                 1
+                                                         “molecules slow
+                                                         down”
+
+
+        (iii) remains constant / no change / nothing;                           1
+
+
+
+                                                                          Total 6 marks
+ Question
+                               Answer                              Notes             Marks
+ number
+4 (a) (i)      MP1. (due to) friction (between car and   allow idea of materials       2
+                    ground/air);                         rubbing
+
+               MP2. idea of electron transfer;           allow ‘scraped off’ for
+                                                         transfer
+                                                         ignore “charge”, “static”
+                                                         reject (for MP2 mark)
+                                                         protons moving /
+                                                         positive electrons
+
+        (ii)   idea of an insulator OR insulating        e.g. rubber tyre              1
+               material (between car and ground);        allow RA e.g. ‘tyre is a
+                                                         non-conductor’
+
+                                                         ignore comments
+                                                         relating to charge being
+                                                         unable to move e.g. ‘car
+                                                         not earthed’
+
+  (b)    (i)   (otherwise there would be a risk of)      ignore “to avoid travel       1
+               shock / spark / fire / explosion;         sickness”
+
+                                                                                       2
+        (ii)   any 2 from:
+
+               MP1. metal (strap) is a conductor;
+
+               MP2. (hence) idea of current / charge     reject references to
+                    moving (in the strap/metal/wire);    positive charge/protons
+
+               MP3. (electrons flow) between             allow ideas of “earthing”
+                    earth/ground/road and car;           or “grounding”
+                                                         e.g. “It (charge/car) is
+                                                         earthed by the strap”
+
+
+                                                                               Total 6 marks
+ Question
+                                  Answer                         Notes            Marks
+ number
+5 (a)           idea that higher frequency gives higher   allow reverse             1
+                pitch;                                    argument
+                                                          condone idea of
+                                                          proportionality /
+                                                          linearity
+
+   (b)   (i)    (wave) speed = frequency ×                allow abbreviation,       1
+                wavelength                                e.g.
+                                                          v = f × λ or
+                                                          rearrangements
+
+         (ii)   substitution into correctly rearranged                              2
+                equation;
+                evaluation;
+
+                e.g.
+                (v =) 340 / 160
+                (v =) 2.1 (m)                             allow 2.125, 2.12,
+                                                          2.13
+                                                          or 2 (if supported)
+
+
+   (c)   (i)    straight line of best fit drawn within    line does not need to     1
+                indicated area;                           be extended beyond
+                                                          data range for this
+                                                          mark
+
+
+
+
+         (ii)   line of best fit extended to 20°C;                                  2
+                student’s own value from graph ± half
+                a square;
+(d)   any 2 from:                                                        2
+      MP1. speed (of sound) decreases (with   allow ‘sound slows
+           temperature);                      down’
+                                              ignore references to
+                                              particle speed
+      MP2. frequency is constant;
+
+      MP3. so wavelength decreases (with      allow λ is smaller
+           temperature);
+
+
+
+
+                                                                   Total 9 marks
+ Question
+                                 Answer                               Notes             Marks
+ number
+6 (a)          idea that background activity should be                                     1
+               subtracted (from each reading);
+
+
+  (b)          time taken;                                    allow “how long it           2
+                                                              takes”
+
+               and either
+               for amount of (radioactive) nuclei / atoms     allow
+               / isotope to halve;                             decay by half
+                                                               decay to half
+               OR
+               for (radio)activity to halve                   ignore particles /
+                                                              molecules,
+                                                              “breakdown”,
+                                                              “reactivity”
+                                                              reject if implies a
+                                                              single nucleus/atom
+
+  (c)   (i)    evidence of use of graph;                      e.g. lines to two            2
+                                                              correct points on
+                                                              graph or appropriate
+                                                              subtraction shown in
+                                                              working
+               56 ± 3 (s);
+
+        (ii)   any 1 from:                                    allow                        1
+               MP1. idea of {more accurate / smoother}        more points to plot on
+                    curve;                                    graph
+
+               MP2. idea that activity changes quickly;       decays quickly
+
+               MP3. idea that decay takes very little time;   (sample has) short
+                                                              half life
+
+
+                                                                                   Total 6 marks
+Question
+                             Answer                               Notes             Marks
+ number
+7 (a)                                                      ignore breaking of         3
+                                                           field lines as they
+                                                           pass through the
+                                                           centre of the coil
+           MP1. at least one straight, vertical central    by eye
+                field line;
+           MP2. any field line drawn circling the wire /   condone spiral
+                at least one peripheral field loop;        drawn round wire
+           MP3. field directions correct and consistent
+                throughout and shown on at least
+                two lines;
+
+
+
+
+   (b)     any 3 from:                                     allow                      3
+           MP1. idea of magnetic fields interacting;       field lines crossing
+                                                           ignore ‘cutting’
+           MP2. idea of (magnetic) attraction or           reject mention of
+                repulsion;                                 electrostatic force or
+                                                           charge
+
+           MP3. reversing current reverses direction
+                of magnetic field / force;
+
+           MP4. some comparison with magnets, e.g.         mention of having
+                like poles repel, unlike poles attract;    ‘poles’
+
+
+
+                                                                             Total 6 marks
+ Question
+                                Answer                        Notes               Marks
+ number
+8 (a)   (i)       385 (J);                                                          1
+
+
+           (ii)                                      reverse calculation e.g.
+                                                     calculating a voltage or
+                                                     charge gains 1 mark
+                                                     max.
+                  substitution into E=QV;                                           2
+                  evaluation to at least 2 s.f.;
+                                                     if no other mark given
+                                                     allow 1 mark for 106 or
+                                                     1000000 seen in
+                                                     working
+                  e.g.
+                  (E =) 385 × 180 000                allow ecf from 8(a)(i)
+                  (E =) 69 000 000 (J) / 69 (MJ)     value
+
+
+          (iii)   MP1. idea of energy wasted;        allow not 100%                 2
+                                                     efficient, energy lost
+                  MP2. appropriate mechanism;        e.g. heat in wires
+
+8   (b)    (i)    charge = current × time;           allow abbreviations e.g.       1
+                                                     Q=I×t
+                                                     or rearrangements
+
+
+           (ii)   substitution;                      ignore not converting          3
+                  rearrangement;                     time to seconds until
+                  evaluation;                        evaluation
+
+                  e.g.
+                  180 000 = current x (110 x 60)     allow 27.3, 27.27…
+                  (current =) 180 000 / (110 × 60)
+                  (current =) 27 (A)
+                                                     1600, 1640, 1636 etc.
+                                                     gain 2 marks
+
+                                                     if no other mark given
+                                                     allow 1 mark for 60
+                                                     seen anywhere in
+                                                     working (attempt to
+                                                     convert to seconds)
+
+
+
+                                                                              Total 9 marks
+Question
+                          Answer                         Notes            Marks
+ number
+9          any 5 from:                                                      5
+           MP1. increased voltage (with step up   allow ‘steps up
+                transformer);                     voltage’
+
+           MP2. (therefore) reduced current;
+
+           MP3. current linked to heating;
+
+           MP4. (therefore) less {energy /
+                power} is lost / wasted (in
+                transmission);
+
+           MP5. reference to P=I2R equation;      allow P=IV if clear
+                                                  that V is the voltage
+                                                  drop across the
+                                                  cables.
+           MP6. example of an efficiency          e.g. good conductor,
+                enhancing detail of cables;       low resistance, large
+                                                  diameter
+           MP7. example of an efficiency          e.g. low resistance
+                enhancing detail of transformer   coils, coils wrapped
+                construction;                     on top of each other,
+                                                  soft iron core,
+                                                  laminated core
+           MP8. step down transformer reduces     allow ‘steps down
+                voltage / increases current;      voltage’
+
+
+
+
+                                                                      Total 5 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London WC2R 0RL
+

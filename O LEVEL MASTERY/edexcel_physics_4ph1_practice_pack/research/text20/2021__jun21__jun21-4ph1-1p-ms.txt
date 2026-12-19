@@ -1,0 +1,534 @@
+Mark Scheme (Results)
+
+
+Summer 2021
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH1) Paper 1P and Science (Double
+Award) (4SD0) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2021
+Question Paper Log Number 67159
+Publications Code 4PH1_1P_2106_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2021
+General Marking Guidance
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+            •   Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+            •   Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+ Question
+                                       Answer                                      Notes             Marks
+ number
+1 (a) (i)       C (white);                                                                             1
+
+                A is incorrect because its temperature is the second
+                lowest
+                B is incorrect because its temperature is the lowest
+                D is incorrect because its temperature is the second
+                highest
+
+        (ii)    D (white dwarf);                                                                       1
+
+                A is incorrect because the Sun is not massive
+                enough to form a black hole
+                B is incorrect because the Sun is not massive
+                enough to form a neutron star
+                C is incorrect because the Sun is not massive
+                enough to form a supernova
+
+        (iii)   C (supernova);                                                                         1
+
+                A is incorrect because this is during the middle of
+                the life cycle
+                B is incorrect because this is an early stage of the
+                life cycle
+                D is incorrect because this is a late stage in the life
+                cycle of stars like our Sun
+
+
+  (b)           arrow pointing from the comet to the star;                accept any arrow             2
+                                                                          pointing from comet to
+                                                                          star within shaded area
+                                                                          ignore starting position
+                                                                          of arrow
+                force labelled ‘gravitational’;                           allow ‘gravity’ or
+                                                                          ‘weight’
+
+
+
+
+                                                                            Total for Question 1 = 5 marks
+ Question
+                                  Answer                       Notes             Marks
+ number
+2 (a)       (plotting) compass(es);                   allow suspended              1
+                                                      magnet, magnetometer
+                                                      allow higher level
+                                                      responses e.g. Hall
+                                                      probe, search coil
+
+
+  (b)       one mark for each correct indication;;;   2 marks max. if more         3
+                                                      than three indications
+                                                      given
+
+
+
+
+   (c)      any two from:                                                          2
+            difficult to magnetise;                   allow idea of taking a
+                                                      long time to magnetise
+            difficult to demagnetise;                 allow idea of taking a
+                                                      long time to
+                                                      demagnetise
+            idea that it retains its magnetism;
+
+
+
+
+                                                        Total for Question 2 = 6 marks
+ Question
+                                       Answer                                  Notes             Marks
+ number
+3 (a) (i)       neutron;                                                                           1
+
+        (ii)    nucleus/nuclei splitting;                              condone nucleus/nuclei      2
+                                                                       breaking apart
+                releasing (two) daughter nuclei / neutrons /           ignore daughter cells
+                energy;                                                allow smaller/lighter
+                                                                       nuclei for daughter
+                                                                       nuclei
+
+        (iii)   neutrons released (by fission) are absorbed by         condone atoms for           2
+                other (uranium) nuclei;                                nuclei
+                causing fission/splitting in other (uranium) nuclei;   condone atoms for
+                                                                       nuclei
+
+
+  (b)           concrete / lead / (thick) steel;                                                   1
+
+
+  (c)           graphite;                                                                          4
+                slow;
+                boron;
+                absorb;
+
+
+
+
+                                                                       Total for Question 3 = 10 marks
+ Question
+                                       Answer                                    Notes            Marks
+  number
+4 (a)   (i)      use of acceleration = change in velocity / time;       seen anywhere in             3
+                                                                        working
+                                                                        allow clear indication
+                                                                        that acceleration is
+                                                                        gradient
+                 substitution;
+                 evaluation;                                            ignore minus sign
+
+                 e.g.
+                 acceleration = change in velocity / time
+                 acceleration = (-)30 / 6.2
+                 (acceleration =) (-)4.8 (m/s2)                         allow
+                                                                        (-)4.8 to (-)5.0 (m/s2)
+
+         (ii)    clear indication that distance is area under line;                                  3
+                 understanding braking distance is area of triangle
+                 section only;
+                 evaluation;
+                                                                        54 (m) = 1 mark
+                                                                        147 (m) = 2 marks
+                 e.g.
+                 distance = area
+                 distance = 0.5 × 30 × 6.2
+                 (distance =) 93 (m)
+                                                                        accept alternative
+                                                                        method using ecf
+                                                                        answer from (a)(i) and
+                                                                        v2 = u2 + 2as giving
+                                                                        93.75 (m)
+
+         (iii)   thinking distance:                                                                  4
+                 increase in thinking distance;
+                 (due to) increased reaction time;
+
+                 braking distance:
+                 no effect on braking distance;
+                 (due to) no effect on braking time / braking force;    allow idea that braking
+                                                                        distance does not
+                                                                        depend on human
+                                                                        factors
+
+
+   (b)           A;                                                                                  1
+
+                 B is incorrect because it does not show deceleration
+                 C is incorrect because the distance cannot change
+                 abruptly and the car is moving throughout
+                 D is incorrect because the first portion shows that
+                 the car is not moving
+
+
+
+                                                                        Total for Question 4 = 11 marks
+ Question
+                                       Answer                                          Notes                    Marks
+  number
+5 (a)            both ammeter and voltmeter symbols correct;                                                      3
+                 ammeter drawn in series with LED;
+                 voltmeter drawn in parallel with LED;
+
+
+   (b)   (i)     axes scales cover 50% of the grid in both directions   reject if either scale uses multiples     3
+                 and have a sensible, continuous scale;                 of 3, 7 or 9 or if discontinuous
+                                                                        ignore orientation
+                 both axes labelled with quantities and units;
+                 all data plotted correctly;                            reject if either scale is
+                                                                        discontinuous
+                                                                        data should be plotted to within
+                                                                        half a small square
+
+         (ii)    (0.35,2.5) circled;                                                                              1
+
+         (iii)   smooth curve drawn with approximately even             allow ecf from (i) so judge curve         1
+                 distribution of points either side ignoring anomaly;   for the student’s plotting
+
+
+
+
+         (iv)    (data are) continuous/not discrete;                                                              1
+
+         (v)     voltage = current × resistance;                        allow standard symbols and                1
+                                                                        rearrangements
+                                                                        reject C, c for current
+
+         (vi)     MP1. voltage across resistor = 0.015 × 270;           allow 15 × 270 for this mark              4
+                  MP2. voltage across resistor is 4.05 (V);             allow 4.0, 4.1 (V) scores MP1 and
+                                                                        MP2
+                  MP3. voltage across power supply = voltage
+                       across LED + voltage across resistor;
+                  MP4. voltage across power supply is                   allow 4.65, 4.6 (V)
+                       (4.05 + 0.60 =) 4.7 (V);
+                                                                        V = 4050.6 (V) = 3 marks
+                                                                        allow alternative method of
+                                                                        calculating resistance of LED to
+                                                                        find total resistance of circuit
+
+
+
+                                                                             Total for Question 5 = 14 marks
+                                       Answer                                   Notes             Marks
+6   (a)          any four from:                                        allow clear annotations      4
+                                                                       on diagram
+                 MP1. water near heater is heated;
+                 MP2. (heated) water expands;                          accept ‘particles move
+                                                                       apart from each
+                                                                       other’/’particles spread
+                                                                       out’
+                                                                       reject particles expand
+                 MP3. density of (heated) water decreases;
+                 MP4. lower density / warm water rises;
+                 MP5. cooler / denser water sinks;
+                 MP6. process repeats / is continuous;
+
+
+    (b)   (i)    temperature increases with time;                                                   2
+                 idea that rate of temperature increase reduces;
+                                                                       allow ‘temperature
+                                                                       increases at a
+                                                                       decreasing rate’/ EQ for
+                                                                       2 marks
+
+          (ii)   temperature rise is quicker when container is         allow empty container        3
+                 empty;                                                reaches higher
+                                                                       temperature
+                 with any two explanations from:                       ignore comments about
+                                                                       conduction
+                   •   particles move around quicker/have more KE      allow particles in gases
+                       in gases;                                       are more free to move
+                   •   convection current is faster in gases;
+                   •   energy transfer (by convection) is quicker;
+                   •   mass of air in empty container less than mass   allow less particles in
+                       of water in full container;                     empty container
+                   •   specific heat capacity of air is lower than     allow RA
+                       water;
+
+
+
+                                                                         Total for Question 6 = 9 marks
+ Question
+                                          Answer                                    Notes           Marks
+ number
+7 (a)           any two from:                                                                         2
+                MP1. alphas do not penetrate as far;                         allow RA
+                MP2. alphas are more ionizing;                               allow RA
+                MP3. alphas are more likely to collide (with material);      allow RA
+                MP4. alphas have more mass / move slower;                    allow RA
+
+
+  (b)   (i)     (nuclei with) same numbers of protons;                       allow (nuclei with)      2
+                                                                             same atomic
+                                                                             number
+                (nuclei with) different numbers of neutrons;                 allow (nuclei with)
+                                                                             different mass
+                                                                             number
+
+        (ii)    one mark for each correct number;;                                                    2
+
+
+
+
+        (iii)   any indication that 2100 million years is 3 half-lives;                               5
+                evaluation of number of uranium nuclei after 1 half-life;    3200 (million)
+                                                                             uranium nuclei
+                                                                             after one half-life
+                (after 2100 million years) there are 800 million uranium     scores first three
+                nuclei;                                                      marks
+                (after 2100 million years) there are 5600 million thorium    allow total number
+                nuclei;                                                      of nuclei is
+                                                                             constant
+                5600 (million) / 800 (million) = 7;                          allow
+                                                                             7 × 800 = 5600
+
+
+
+                                                                          Total for Question 7 = 11 marks
+ Question
+                                      Answer                               Notes             Marks
+ number
+8 (a)          two magnets with opposite poles facing;            accept annotated             2
+                                                                  diagram for either mark
+               poles brought close to each other;                 accept from diagram if
+                                  A
+                                                                  magnets drawn closer
+                             B                                    together than the
+                                                                  thickness of their poles
+                                                                  i.e. A < B (on diagram)
+
+
+  (b)   (i)    any three from:                                                                 3
+               MP1. ammeter displays a current/reading (in one
+                     direction);
+               MP2. (because) a voltage is induced;
+               MP3. induced voltage gives a current;
+               MP4. ammeter reading goes negative / shows         allow ‘an alternating
+                     current in opposite direction;               current / a.c. is
+                                                                  produced’
+               MP5. (because) wire changes direction;
+
+        (ii)   any four from:                                                                  4
+               MP1. ammeter reading / current is greater (than
+                     before);
+               MP2. because wire moving quicker;
+               MP3. more field lines cut (per second);
+               MP4. gives a larger induced voltage;
+               MP5. frequency of alternating current increases;   allow idea that
+                                                                  direction of current
+                                                                  changes more
+                                                                  frequently
+
+
+
+                                                                    Total for Question 8 = 9 marks
+ Question
+                                          Answer            Notes             Marks
+ number
+9 (a)           use of v2 = u2 + 2as;              seen anywhere in             4
+                                                   working
+                substitution;                      allow use of g=9.8, 9.81
+                rearrangement;
+                evaluation;
+                                                   allow alternative
+                                                   method using
+                                                   mgh = 1/2mv2
+                e.g.                               final answer of 44 (m/s)
+                                                   is 2 marks only
+                v2 = u2 + 2as
+                v2 = (0) + 2 × 10 × 2.2
+                v = √44
+                (v =) 6.6 (m/s)                    allow 6.63…(m/s),
+                                                   6.56…(m/s)
+                                                   6.5 scores 3 marks only
+
+
+   (b)   (i)    vertical arrow drawn upwards;      ignore labels                1
+                                                   reject if more than one
+                                                   arrow drawn unless
+                                                   resultant force is
+                                                   clearly labelled
+
+         (ii)   substitution into F = ma;                                       3
+                rearrangement;
+                evaluation;                        -1 for POT error
+
+                e.g.
+                18 000 = 4100 × a
+                a = 18 000 / 4100
+                (a =) 4.4 (m/s2)                   allow 4.39…(m/s2)
+
+
+
+
+                                                     Total for Question 9 = 8 marks
+  Question
+                                      Answer                             Notes                Marks
+  number
+10 (a)            use of p = h × density × g;                allow mark if formula on its        3
+                                                             own is seen in working
+                  conversion of 57 cm into 0.57 m;
+                  evaluation;                                allow use of g = 9.8, 9.81
+                                                             470 000, 467 000,
+                                                             467 400, 458 052,
+                                                             458 519.4 etc. score 2 marks
+                  e.g.
+                  pressure difference = 57 × 820 × 10
+                  pressure difference = 0.57 × 820 × 10
+                  (pressure difference =) 4700 (Pa)          allow 4670, 4674, 4580.52,
+                                                             4585.194 etc.
+
+
+    (b)   (i)     substitution into W = m × g;               no mark for formula on its own      3
+                                                             allow use of g = 9.8, 9.81
+                  evaluation;                                -1 for POT error e.g.
+                                                             incorrectly changing kg to g
+                  correct unit;                              mark independently
+
+                  e.g.
+                  W = 24 × 10
+                  (W =) 240                                  allow 235.2, 235.44
+                  newtons / N
+
+          (ii)    substitution into p = F/A;                 no mark for formula on its own      2
+                                                             allow ecf from (i)
+                  evaluation;
+
+                  e.g.
+                  p = 240 / 1.2
+                  (p =) 200 (Pa)
+
+          (iii)   substitution into p = F/A;                 no mark for formula on its own      3
+                                                             allow ecf from (ii)
+                  rearrangement;
+                  evaluation;
+
+                  e.g.
+                  200 = F / 4.8
+                  F = 200 × 4.8
+                  (F =) 960 (N)
+
+
+    (c)                                                      allow marks if the meaning is       4
+                                                             clear e.g. allow +,  for
+                                                             increase etc.
+                  GPE of piston X = decrease;
+                  GPE of piston Y = increase;
+                  chemical energy of piston Y = no change;
+                  kinetic energy of piston Y = no change;
+
+
+
+
+                                                                  Total for Question 10 = 15 marks
+  Question
+                                        Answer                                 Notes             Marks
+  number
+11 (a) (i)     line drawn in top-right quadrant;                      accept if drawn on           2
+                                                                      diagram 1 instead of
+                                                                      diagram 2
+               correct angle by eye;                                  DOP
+
+        (ii)   32 (degrees);                                          allow in range               1
+                                                                      31-33 (degrees)
+
+       (iii)   refractive index =                                     allow standard symbols       1
+               sin(angle of incidence) / sin(angle of refraction);    and rearrangements
+                                                                      e.g.
+                                                                      ‘i’ for angle of
+                                                                      incidence
+                                                                      ‘r’ for angle of
+                                                                      refraction
+                                                                      ‘n’ for refractive index
+
+       (iv)    substitution;                                          allow ecf from (ii)          2
+               evaluation to at least 3s.f.;
+
+               e.g.
+               n = sin(64) / sin (32)
+               n = 1.70                                               allow 1.696…
+
+        (v)    sin(c) = 1 / n;                                        allow standard symbols       1
+                                                                      and rearrangements
+
+       (vi)    substitution OR rearrangement;                         allow ecf from (iv)          2
+               evaluation;
+
+               e.g.
+               sin(c) = 1/1.7 OR c = sin-1(1/n)
+               (c =) 36 (degrees)                                     allow 36.03…(degrees)
+
+
+        (b)    light undergoes total internal reflection;             allow TIR for ‘total         3
+                                                                      internal reflection’
+               angle of incidence is above the critical angle;
+               light (would be) going from more (optically) dense     allow idea that light
+               to less (optically) dense;                             would speed up if it
+                                                                      travelled through the
+                                                                      boundary / light travels
+                                                                      faster in air than in
+                                                                      material
+
+
+
+                                                                     Total for Question 11 = 12 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

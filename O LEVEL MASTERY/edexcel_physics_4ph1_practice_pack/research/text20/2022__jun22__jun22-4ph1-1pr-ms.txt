@@ -1,0 +1,591 @@
+Mark Scheme (Results)
+
+
+
+
+Summer 2022
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH1) Paper 1PR
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2022
+Question Paper Log Number P70952A
+Publications Code 4PH1_1PR_2206_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2022
+General Marking Guidance
+
+
+
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+            •   Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+            •   Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+ Question
+                                  Answer                                  Notes             Marks
+  number
+1 (a)       D – a star;                                                                       1
+
+            A and C cannot be correct because satellites orbit
+            planets
+            B cannot be correct because comets orbit stars
+
+  (b)       D – universe;                                                                     1
+
+            A cannot be correct because there are billions of
+            galaxies in the Universe
+            B and C cannot be correct because there are
+            billions of stars and their solar systems in each
+            galaxy
+
+  (c)       B – moon;                                                                         1
+
+            A cannot be correct as there are billions of stars
+            and their solar systems in each galaxy
+            C cannot be correct because moons orbit planets
+            and those planets orbit stars
+            D cannot be correct because a solar system
+            includes stars planets and moons
+
+
+  (d)       Earth has a larger mass than the Moon;               accept reverse               1
+                                                                 argument
+                                                                 allow Earth has a larger
+                                                                 density
+                                                                 condone referring to
+                                                                 Moon as a planet
+                                                                 condone idea of
+                                                                 different mass
+                                                                 ignore reference to size
+                                                                 (Total for Question 1 = 4 marks)
+ Question
+                                       Answer                                       Notes             Marks
+ number
+2 (a)       ;;;;                                                                                        4
+
+
+
+
+   (b)      skin burns;                                                      apply ‘list’ principle     1
+                                                                             allow 'damage to
+                                                                            skin cells'
+
+   (c)      reduce time of exposure/                                                                    1
+            increase distance from source/                                   apply ‘list’ principle
+            introduce more material between source and person;
+
+            e.g.
+            suncream, clothing, sunglasses, staying indoors, stay behind
+            glass windows, only stay outside for 20 minutes without sun
+            protection
+
+                                                                     (Total for Question 2 = 6 marks)
+ Question
+                                     Answer                               Notes               Marks
+  number
+3 (a)    (i)     voltmeter in parallel with component X;                                        1
+
+
+         (ii)    light dependent resistor / LDR;                                                1
+
+
+   (b)   (i)     evidence of use of graph;                                                      2
+                 1700 (ohms);                              accept range 1650-1750 (ohms)
+                                                           allow full marks for 1700
+
+         (ii)    evidence of use of voltage = current x    allow use of standard                3
+                 resistance;                               symbols e.g. V = I × R
+                                                           accept v, V, i , I, r, R
+                 substitution;                             allow ECF from (i)
+                 evaluation;
+
+                 correct answer = 3.1 (V)
+
+                 e.g.
+                 V = IR
+                 V = 0.0018 × 1700
+                 V = 3.06 (V)
+
+         (iii)   brightness decreases;                     reject reference to covering the     2
+                                                           lamp reducing the brightness of
+                                                           the lamp
+                 plus ONE from:
+
+                 resistance (of circuit) increases;
+                 current in circuit decreases;
+                                                                  (Total for Question 3 = 9 marks)
+ Question
+                                            Answer                                       Notes               Marks
+  number
+4 (a)            zero/0 (N);                                                                                   1
+
+
+   (b)   (i)     pressure = depth × density × gravitational field strength;   allow use of standard            1
+                                                                              symbols e.g. p = h × ρ × g
+                                                                              allow ‘d’ for ‘h’
+                                                                              reject ‘gravity’ for ‘g’ in
+                                                                              formula
+
+         (ii)    substitution;                                                                                 2
+                 evaluation;                                                  -1 POT error
+
+                 e.g.
+                 pressure = depth × density × gravitational field strength
+                 pressure = 0.041 × 1000 × 10                                 allow use of 9.8(1) for ‘g’
+                 pressure = 410 (Pa)                                          giving 401.8…
+
+         (iii)   pressure = force ÷ area;                                     allow use of standard            1
+                                                                              symbols e.g.P = F ÷ A
+
+
+         (iv)    substitution or re-arrangement;                              substitution and                 2
+                                                                              rearrangement in either
+                                                                              order
+                 evaluation;                                                  allow correctly rounded
+                                                                              values e.g. 0.697
+                                                                              allow use of candidate’s
+                                                                              unrounded value even if
+                                                                              not approx 400
+
+                 e.g.
+                 pressure = force ÷ area
+                 400 = force ÷ 0.0017
+                 force = 400 × 0.0017 = 0.68 (N)
+
+
+         (v)     upwards force greater than weight of cube;                                                    2
+                 resultant force upwards;
+
+                                                                              allow idea of ice being less
+                                                                              dense than water for 1
+                                                                              mark.
+                                                                        (Total for Question 4 = 9 marks)
+ Question
+                                   Answer                                   Notes              Marks
+ number
+5 (a)       ;;;                                                    1 star in correct place       3
+                                                                   scores 1 mark
+              Coolest                                  Hottest     2 stars in correct places
+                                                                   scores 2 marks
+                  B         A      Sun      Sirius      Rigel      3 marks for all stars in
+                                                                   correct places
+
+                                                                   accept colours instead
+                                                                   of names
+                                                                   i.e.
+                                                                   red, orange, yellow,
+                                                                   white
+                                                                   condone a mix i.e.
+                                                                   Betelgeuse, orange,
+                                                                   yellow, Sirius
+
+  (b)       any THREE from                                                                      3
+
+                  MP1.       red supergiant;                       allow super red giant
+                  MP2.       supernova;
+                  MP3.       neutron star;
+                  MP4.       (or) black hole;                      2 marks max for any
+                                                                   incorrect order
+                                                                   including incorrect
+                                                                   stages e.g. dust/gas
+                                                                   cloud or protostar
+
+   (c)      any pair of readings from the graph;                                                 4
+            correct substitution into formula to find constant;    allow ECF for this mark
+                                                                   alone
+             different pair of readings used correctly to find
+            constant;
+             statement that the results agree with the             DOP
+            conclusion;
+                                                                    allow idea that the
+                                                                   constants are not the
+             e.g.                                                  same so that the results
+            when temp = 10 kK wavelength = 280 nm                  do not agree with the
+            280 × 10 = 2800                                        conclusion
+            140 × 20 = 2800
+             constants are the same so results agree with
+            proposal
+
+                                                                  (Total for Question 5 = 10 marks)
+ Question
+                                         Answer                                        Notes             Marks
+ number
+6 (a)            any FOUR from:                                               ignore references to         4
+                   MP1. idea of magnetic field around coil (when              induction
+                 current flows);
+
+                  MP2. idea of interaction between fields of magnet
+                 and coil;
+
+                  MP3. idea of force on coil from magnet;
+
+                  MP4. idea of alternating force on cone;
+                                                                              allow ‘tube’ for ‘cone’
+                  MP5. cone vibrates;
+
+                  MP6. idea that cone forces air to vibrate;
+
+                  MP7. longitudinal wave formed;                              allow idea of series of
+                                                                              compressions and
+                                                                              rarefactions
+   (b)   (i)     substitution;                                                                             2
+                 evaluation;                                                  -1 for POT error
+                 correct answer = 0.11 (W)
+                 e.g. power = current × voltage = 0.15 × 0.75
+
+                 power = 0.1125 W
+
+         (ii)    suitable linear scale chosen (>50% of grid used);            ignore orientation           3
+                 axes labelled with quantities and units;
+                 all plotting correct to nearest half square;
+
+         (iii)   attempt at fitting first two points and fitting rest of      ecf candidate’s              2
+                 points separately;                                           plotting
+                 single curve with a peak within one large square of
+                 third point;                                                 max 1 mark for straight
+                                                                              line consistent with
+                                                                              candidate's plotting
+   (c)           any FOUR from:                                                                            4
+                  MP1. for diagram 4, cell voltage no longer shared;          accept voltages in
+                                                                              parallel are the same
+                                                                              accept voltage is
+                                                                              shared in diagram 3
+                  MP2. means current through each loudspeaker is
+                 doubled;
+                  MP3. so current from supply is four times higher;           accept idea of current
+                                                                              from each branch adds
+                                                                              to give total current in
+                                                                              cell
+                   MP4. correct use of ‘R = V/I’;
+                   MP5. (so) total resistance is a quarter of that from       accept higher order
+                 the series case;                                             answers in terms of
+                                                                              series and parallel
+                                                                              equations
+                                                                              accept calculation of
+                                                                              both circuit’s total
+                                                                              resistance
+                                                                           (Total for Question 6 = 15 marks)
+ Question
+                                       Answer                                      Notes              Marks
+ number
+7 (a)           idea of radiation from sources in the environment;        allow idea of ‘no other       2
+                                                                          sources present’
+                idea that background is ever present/all around;
+
+
+  (b)    (i)    time taken;                                                allow "how long it           2
+                and either of                                             takes"
+                                                                          reject "half the time"
+
+                for the (radio)activity to halve;                         allow count rate for
+                for half of the (radioactive) nuclei / atoms/ isotope     activity
+                /mass to decay;                                           ignore substance
+
+         (ii)   evidence of graph used correctly;                         i.e. line drawn across        2
+                3.8 (days);                                               from 600 to curve and
+                                                                          down to time axis
+                                                                          allow full marks for 3.8-
+                                                                          3.85
+
+   (c)          4 (for alpha nucleon number);                                                           3
+                2 (for alpha proton number);
+                86 (for Rn proton number);                                ECF for incorrect alpha
+                                                                          proton number then
+                                                                          multiplied by 3
+
+   (d)          any TWO from:                                                                           2
+
+                 MP1. idea of irradiation of internal organs;             allow idea that there is
+                                                                          no ‘dead skin’ layer for
+                                                                          alphas to penetrate
+                                                                          allow ‘damages tissue’
+                                                                          or ‘damages cells/DNA’
+                 MP2. alphas are {highly/very/most} ionizing;
+
+                 MP3. causes mutations/cancer;
+
+
+                                                                        (Total for Question 7 = 11 marks)
+ Question
+                                     Answer                                   Notes             Marks
+ number
+8 (a) (i)      any FOUR from:                                        condone reference to         4
+                                                                     letting the ice melt
+                MP1. measure mass;
+                MP2. use (mass) balance;                             allow scales
+                                                                     reject scale
+
+                 MP3. measure diameter;
+                 MP4. use ruler/callipers/micrometer;
+                 MP5. further experimental detail e.g. use set
+               square against ruler/use callipers in different
+               orientations/fully submerged/avoid splashing;
+                 MP6. repeat readings and take average;
+                 MP7. use formula to find volume of a sphere e.g.
+               V = 4/3 πr3 ;
+                 MP8. use density = mass ÷ volume;                   allow use of
+                                                                     displacement method
+                                                                     and measuring cylinder
+                                                                     for MP3, MP4, MP7
+
+        (ii)   substitution into equation density = mass ÷ volume;   allow use of standard        3
+                                                                     symbols e.g. D = M ÷ V
+                                                                     accept ρ for density
+               evaluation;                                           -1 for POT error
+               unit i.e g/cm3;                                       independently marked
+
+
+                                                                     accept unit matching
+                                                                     calculation i.e. if mass
+                                                                     converted into kg
+
+               correct answer = 0.85 g/cm3                           accept 0.854 or 0.855
+
+               e.g. density = mass ÷ volume
+               density = 0.94 ÷ 1.1
+               density = 0.8545…
+               density = 0.85 g/cm3
+  (b)          any TWO from:                                         allow ‘cloud’ for ‘air’      2
+                 MP1. warm air rises;
+                 MP2. warm air expands;                              allow air particles
+                                                                     spread out
+                                                                     reject ‘particles
+                                                                     expand’
+                MP3. warm air is less dense than cold air;
+                MP4. a convection current is formed;
+
+                                                                     (Total for Question 8 = 9 marks)
+ Question
+                                   Answer                                  Notes             Marks
+ number
+9 (a)       molecules collide with walls;                         allow particles or           3
+                                                                  atoms
+            collisions provide force on walls;
+            force per unit area gives a pressure;                 formula alone is
+                                                                  insufficient
+
+  (b)       any TWO from:                                                                      2
+              MP1. number of molecules in container decreases;     allow particles or
+              MP2. increase in temperature increases speed or     atoms
+            KE of molecules;
+              MP3. molecules have a high enough speed or KE to
+            escape;
+
+
+   (c)      any TWO from:                                          accept RA throughout        2
+              MP1. idea fewer collisions per unit time gives      accept "lower
+            lower force;                                          frequency of collisions"
+                                                                  ignore collisions
+                                                                  between molecules
+             MP2. idea that each collision is less hard;
+             MP3. (lower force per unit area gives) lower
+            pressure;
+             MP4. pressure outside container is larger than       allow force (from air
+            pressure in can;                                      pressure) is lower
+                                                                  inside than outside
+             MP5. pressure difference causes a force;
+
+                                                               (Total for Question 9 = 7 marks)
+  Question
+                                       Answer                                      Notes            Marks
+  number
+10 (a) (i)      any THREE from:                                            condone current for        3
+                trolley changes direction;                                voltage
+                induction depends on direction of relative motion;        ignore idea induction
+                                                                          depending on speed
+                idea that voltage has changed directon (as sign of
+                voltmeter reading depends on direction of
+                voltage);
+                idea that at ends of motion, voltage is zero;
+
+         (ii)   speed may change/                                                                     1
+                magnetic field may not be uniform;                        accept idea that
+                                                                          magnetic field may
+                                                                          change
+                                                                          allow idea of entering
+                                                                          or leaving field
+
+   (b)   (i)    substitution;                                             substitution and            3
+                re-arrangement;                                           rearrangement in either
+                                                                          order
+                evaluation;                                               -1 POT error
+
+                correct answer: 1.8 × 10-4 (A)
+
+                e.g.
+                charge = current × time
+                1.4 × 10-4 = current × 0.78
+                current = (1.4 × 10-4) ÷ 0.78 = 1.79 × 10-4 (A)
+
+         (ii)                                                             allow use of standard       3
+                                                                          symbols e.g. E = Q × V
+                                                                          allow v,V for voltage
+                                                                          reject C,c for charge
+                substitution;                                             substitution and
+                re-arrangement;                                           rearrangement in either
+                                                                          order
+                evaluation;
+                correct answer: 1.6 × 10-2 (V)                            -1 POT error
+
+                e.g.
+                energy = charge × voltage
+                2.3 × 10-6 = 1.4 × 10-4 × voltage
+                voltage = (2.3 × 10-6) ÷ (1.4 × 10-4) = 1.64 × 10-2 (V)
+
+                                                                      (Total for Question 10 = 10 marks)
+   Question
+                                             Answer                                      Notes          Marks
+   number
+11   (a)    (i)     line drawn at 90 degrees to side of boat at point where    ignore normal inside         1
+                    direction of travel touches boat;                          boat
+
+
+            (ii)    66 (degrees);                                              accept in range 64-68        1
+                                                                               degrees
+
+
+            (iii)   three wavefronts parallel and constant wavelength;         by eye;                      3
+                                                                               condone different
+                                                                               wavelength to
+                                                                               incident wavefronts
+                    to the right of the normal and above boat surface;
+                    correct angle of reflection;                               by eye;
+
+
+
+
+                                                                                allow ‘reflected ray’
+                                                                               if no other mark
+                                                                               awarded
+
+
+
+
+     (b)    (i)     transverse (waves/particles) vibrate at right angles to    allow                        2
+                    the direction of travel of the wave;                       ‘vibrations/oscillates
+                                                                               at…’
+                                                                               allow ‘perpendicular
+                                                                               to’ for ‘at right
+                                                                               angles’
+                    longitudinal (waves/particles) vibrate along line of       allow ‘energy
+                    direction of travel of the wave;                           transfer’ for ‘travel’
+                                                                               allow ‘(anti-)parallel
+                                                                               to’ for ‘along’
+
+            (ii)    wavelength or distance between wavefronts smaller;                                      3
+                    speed of waves is constant;
+                    reference to wave equation v = fλ ;                         if no other marks
+                                                                               awarded, 1 mark for
+                                                                               reference to Doppler
+                                                                               effect
+
+                                                                       (Total for Question 11 = 10 marks)
+  Question
+                                        Answer                                Notes            Marks
+  number
+12 (a)           use of u=0 (m/s);                                   accept loss of GPE =        4
+                                                                     gain in KE
+                 correct substitution into ‘v2 = u2 + 2aS’;          reject use of v=0 for
+                                                                     this MP
+                 correct evaluation of v2;                           v2 = 26000
+                                                                     accept 25506, 25480
+
+                                                                     reject v2 = 2600 if no
+                                                                     a=10 seen.
+                 correct evaluation of v;                             ignore sign
+
+                 correct answer = 160 (m/s)                          accept
+                                                                     159.7059..,159.62....
+
+                 e.g.
+                 v2 = u2 + 2aS
+                 v2 = 02 + (2 × 10 × 1300)
+                 v2 = 26000
+                 v = 161.245... (m/s)
+
+
+    (b)   (i)    any THREE from:                                     ignore ‘upthrust’           3
+                  MP1. reference to weight and air resistance;       accept drag for AR
+
+                 MP2. air resistance larger than weight (when        accept ‘resultant or
+                  parachute opens);                                  unbalanced force is
+                                                                     upwards ‘
+                                                                     allow idea of increased
+                                                                     AR
+                 MP3.    reference to ‘F = ma’;
+                 MP4.    acceleration is upwards;                    ignore ‘decelerates’ or
+                                                                     ‘slows down’
+                 MP5. air resistance decreases as parachutist
+                  slows down;
+
+          (ii)   any THREE from:                                                                 3
+                  MP1. GPE reduces as height above ground
+                 reduces;
+                  MP2. KE reduces as speed reduces;
+                  MP3. friction force does mechanical work on        accept ‘works
+                 parachutist;                                        mechanically’
+                  MP4. thermal store of parachutist increases;
+                  MP5. thermal transfer between (warm)               accept ‘energy lost to
+                 parachutist and (cold) air;                         the surroundings’
+                                                                     accept idea of
+                                                                     conversion to heat
+                                                                     energy via friction
+                  MP6. thermal transfer happens by conduction or
+                 radiation;
+
+
+
+                                                                 (Total for Question 12 = 10 marks)
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

@@ -1,0 +1,476 @@
+Mark Scheme (Results)
+
+Summer 2013
+
+
+
+
+International GCSE
+Physics (4PH0) Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning company.
+We provide a wide range of qualifications including academic, vocational, occupational and
+specific programmes for employers. For further information visit our qualifications websites
+at www.edexcel.com or www.btec.co.uk for our BTEC qualifications.
+Alternatively, you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+If you have any subject specific questions about this specification that require the help of a
+subject specialist, you can speak directly to the subject team at Pearson.
+Their contact details can be found on this link: www.edexcel.com/teachingservices.
+
+
+You can also use our online Ask the Expert service at www.edexcel.com/ask. You will need
+an Edexcel username and password to access this service.
+
+
+
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We believe in every
+kind of learning, for all kinds of people, wherever they are in the world. We’ve been
+involved in education for over 150 years, and by working across 70 countries, in 100
+languages, we have built an international reputation for our commitment to high standards
+and raising achievement through innovation in education. Find out more about how we can
+help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2013
+Publications Code UG036620
+All the material in this publication is copyright
+© Pearson Education Ltd 2013
+Question
+                                Answer           Notes   Marks
+number
+           A   activity
+                                                           1
+1 (a)
+           A   alpha particle
+                                                           1
+  (b)
+           B   beta particle
+                                                           1
+  (c)
+           A   alpha particle
+                                                           1
+  (d)
+                                         Total            4
+ Question
+                                           Answer                                    Notes                Marks
+ number
+2 (a)
+               B                                                                                            1
+
+  (b)          #1. states principle of moments ;                          Ignore bald ‘500/2 =250’
+        (i)
+               #2. moment= force X (perpendicular) distance from pivot:   Accept for #2:
+                                                                          in words or in recognisable
+               #3. calculates one moment about either A or B;             symbols or in numbers             4
+                                                                          from the diagram
+               #4. takes moments at B;
+
+
+
+
+               e.g.
+                                                                          Accept qualitative
+               moments clockwise = moments anticlockwise
+                                                                          alternative for last 2
+               •   moment = weight x distance
+                                                                          marking points:
+               •   500 x 1
+                                                                           ‘2 forces so divide weight
+               •   1 x 500 = Ax2
+                                                                          in half’ OWTTE = 1 mark
+                                                                          if then qualified by distance
+                                                                          consideration = 2 marks
+
+
+
+        (ii)    Upward Force at point B                                   allow arrow for clockwise         1
+               250(N);                                                    or anticlockwise
+Question
+                              Answer                                      Notes                  Marks
+number
+(c)   i
+               Arrow down from painter; (vertical,
+                                                                                                   1
+               below feet)
+
+
+
+
+                                                                                    =0
+
+
+
+
+          ii   Both forces increase;
+
+                                                          ignore:
+                                                          • both moments increase                  2
+               Force at B larger than force at A / RA ;   • ‘force B is larger’
+
+                                                                                         Total    9
+Question
+                                       Answer                   Notes               Marks
+ number
+3 (a)  i   Any ONE sensible suggestion from           allow:                          1
+           ensuring good contact;                    • to prevent slipping
+           increasing friction;                          sideways
+           increasing pressure;                      • make it easier to control
+
+
+     ii    Keep a fair test / controlled variable;
+                                                                                      1
+                                                     allow: it not an independent
+                                                     variable
+                                                     ignore: all mention of
+                                                     accuracy
+  Question
+                                                     Answer                                          Notes                  Marks
+  number
+3 (b)    (i)      (Type of) surface(s);                                                  do not accept:                       1
+                                                                                        • a (single) named surface
+                                                                                        • type of block                       1
+          (ii)    4.5;                                                                  • material of block
+
+
+          (iii)   Axes labelled- quantity and unit;                                     allow
+                                                                                        force (N)
+                  Linear scale such that longest bar occupies at least half the grid;   force/N
+
+                  Plotting---ignore order of bars                                       tolerance is +/- 0.5 small sq         4
+                  5 bars correctly plotted;;
+                  If only 3 bars correctly plotted allow 1 mark for plotting            allow ecf from table
+
+                                                                                        ALL data plotted correctly as
+                                                                                        floating “x’s” gets only one mark
+                                                                                        for plotting
+  (Average)
+  force                                                                                 Reject both plotting marks if a
+   in N
+                                                                                        line graph is drawn (only scale
+                                                                                        and axes marks are available in
+                                                                                        this case)
+
+
+
+
+                                      (Type of) Surface
+  Question                                  Answer                                    Notes         Marks
+  number
+3   (c)      Any two of the following five ideas:                                                       2
+                                                                                Ignore:
+             #1 different experimental set-up;                                  • unqualified
+                  e.g.                                                             ‘broken N-
+                • different masses/weights                                         meter’
+                • different kind of wooden block                                • human error
+                • different speed of pull                                       • ‘strength of
+                                                                                   pull’
+             #2 variable friction;                                              • anomalous
+                  e.g.                                                             results
+                • the surfaces were not uniformly smooth                        • surface area of
+                • the wooden block did not move evenly across the surface          surface
+
+             #3 errors in the force meter reading;
+                  e.g.
+                • errors recording the force on the N-meter
+                • faulty scale on N-meter
+                • zero errors / different ranges of N-meters used
+                • different angle of N-meter
+
+             #4 different contact;
+                  e.g.
+                • the weights on the block may not have been evenly placed on
+                    the block
+                • the block was not pressed down onto the surface evenly
+
+             #5 friction reduces as the experiment progresses;
+                   e.g.
+                • the wooden block becomes smoother as the experiment
+                    proceeds
+                • it moves over the surface more easily as the experiment
+                    progresses
+                • lubricant on block
+Question
+                            Answer                               Notes               Marks
+number
+           Any two from:
+           Pressure less;
+                                                        Load is the same/wood is
+3 (d)                                                                                  2
+           Area larger;                                 thinner
+
+           Use of formula P =F/A;
+           Any TWO sensible suggestions;;               allow:                         2
+  (e)                                                   •      named lubricants
+           e.g.                                         •       change the
+           place a lubricant between the two surfaces   surfaces so that are not
+                                                        so rough
+           make the surfaces smoother                   •      reduce the area (of
+                                                        contact)
+           decrease weights /masses on block            •      decrease mass of
+                                                        block
+                                                                             Total    14
+Question
+                                      Answer                                       Notes                Marks
+ number
+4 (a)      C Silver                                                                                       1
+
+
+  (b)      Must be in the correct context                               Do not award marks for
+                                                                       repeat of stem
+           Any two from:                                               Accept:
+                                                                        lifting sheet for A, metal
+                                                                       plate for B
+
+           •   negative charge moves or electrons move;                charge is not enough for first
+                                                                       MP
+           •   (charge moves through wire) from plate B / to lifting
+               sheet A;
+                                                                       A has gained electrons /B
+                                                                       has lost electrons for 2
+           •   therefore produces unbalanced /net charge on A/B;       marks
+
+                                                                       Ignore references to ‘poles’
+                                                                       ‘current’                          2
+                                                                        Reject ideas about positive
+                                                                       charge moving
+  Question
+                               Answer                               Notes             Marks
+  number
+4 (c)         Must be in the correct context               Ignore unqualified
+             Any two from                                  ‘opposite charges
+                                                           attract’
+
+             •   (top of) dust becomes positive;           allow an answer in
+                                                           terms of charge              2
+             •   negative charge on lifting sheet A        separation e.g. induced
+                 attracts dust;                            charge on dust (‘top’
+                                                           positive ‘bottom’
+                                                           negative)
+             •   force of attraction > weight of dust;
+
+
+  (d)        Answers must be in the context of the          do not credit repeat of
+             stream of water and charged rod               stem
+
+             •   the water (molecules) have a charge;                                   2
+
+             •   opposite charges attract / like charges   allow (negatively)
+                 repel;                                    charged rod attracts
+                                                           (positively) charged
+                                                           water
+
+
+                                                           Total                       7
+  Question
+                              Answer                                Notes                      Marks
+  number
+5   (a) (i)     idea that                       allow:                                           1
+                Energy source which cannot be   •      can’t be used again
+                replaced;                       •      supply is limited in time
+                                                •      can’t be replenished (for a long
+                                                time)
+                                                •      can’t be regenerated
+
+                                                ignore:
+                                                •       can’t be recycled
+                                                •       can’t be stored
+                                                •       unqualified ‘finite/limited/will run
+                                                out’
+                                                •       not sustainable
+                                                •       can be used up
+         (ii)   Any from for 1 mark;            allow:                                           1
+                                                crude oil
+                Coal                            fossil (fuel(s))
+                Oil or named fuel               petrol
+                Gas                             diesel
+                                                gasoline
+                                                kerosene
+                                                paraffin
+                                                methane
+                                                butane
+                                                propane
+
+                                                ignore:
+                                                burning
+                                                fuel(s)
+  Question
+                             Answer                                    Notes                    Marks
+  number
+5  (b)   (i)   AT WIND FARM: any one from                                                         3
+                                                     allow:
+               •     Step-up transformer used at     description of a transformer
+               the wind farm;
+
+               •     voltage increased (for
+               transmission);
+
+               DURING TRANSMISSION: any one
+               from                                  Allow small voltage loss in transmission
+
+               •      transmitted at (high voltage
+               and) low current;
+
+               •     no/little energy is wasted
+               during transmission;
+
+               AT CITY END: any one from
+
+               •      Step down transformer at
+               ‘other end’/OWTTE;
+
+               •     voltage reduced to 230V/for
+               safety/for homes;
+ Question
+                                      Answer                                         Notes                   Marks
+  number
+5 (b)  (ii)   Answer to a maximum of SIX marks to include:                                                     6
+               up to 4 ideas from advantages
+              and                                                       If a single word list, penalise by
+              up to 4 ideas from disadvantages                          ONE mark
+              Annotate with ticks /underlining
+                                                                         accept suitable/sensible
+              advantages                                                alternatives
+              1. Renewable energy resource;
+              2. No /little carbon emission or air pollution OR will    ignore:
+                 not add to global warming OR little pollution;         • environmentally friendly
+              3. Source of energy is free OR low running costs;         • cheaper than fossil fuels
+              4. Brings employment/construction to some remote          • kills birds /harming animals
+                 areas OR good for the local economy;                   • unqualified ‘expensive’ /‘high
+              5. Lots of energy available OR abundant source               costs’
+                 OR wind farm can generate large amounts of             • safer
+                 electricity;                                           • carbon-neutral
+              6. wind turbines can be more efficient than               • unqualified ‘more efficient’/
+                 conventional power stations;                              ’high efficiency’
+
+              disadvantages
+              1. Unsightly/ugly OR can damage views/ blight
+                 landscapes / local people may find them an
+                 intrusion;
+              2. Can be noisy/ causes noise pollution;
+              3. Only work when the wind blows/ above certain wind
+                 speed OR no constant output of electricity OR not
+                 reliable;
+              4. Each generator can only generate a small amount
+                 of electricity OR many are needed to supply the
+                 amount of electricity required for a city;
+              5. Costly to construct /maintain;
+              6. can only be placed in certain areas OR require large
+                 areas;
+                                                                                                    Total     11
+    Question
+                                    Answer                                       Notes                     Marks
+    number
+6     (a)    (i)    Momentum = mxv;                        in words or in recognisable symbols               1
+
+                    Substitution into correct equation;
+             (ii)   Evaluation;
+                    consistent unit;                                                                         3
+                                                           Allow:
+                    E.g.                                    use of g (→300)
+                    Momentum = 0.1 x 3                     but unit must match
+
+                    Solution 0.3                           allow:
+                                                           • kg m s-1
+                    kg m/s                                 • Ns
+
+            (iii)   Momentum is conserved                                                                    1
+                                                              ignore:
+                                                              • because it has the same mass and
+                                                              velocity
+                                                              any discussion of energy
+    (b)             prediction:
+                    Two balls at the opposite end of the   Allow:
+                    cradle move up/away; (balls D and E    E moves off with 2v                               2
+                    rise up)
+
+                    any one sensible reason:
+                       • idea that momentum is still       ignore
+                          conserved in this collision      •      ‘the other balls remain still’
+                       • total momentum of the system is   •      inelastic (collisions)
+                          constant                         •      mention of energy
+                       • there is twice the momentum of
+                          one ball so the momentum is
+                          transferred to two balls;
+
+                                                                                                   Total    7
+    Question
+                                        Answer                                 Notes            Marks
+    number
+      7 (a)     standard definition of wavelength;                   allow:
+               e.g.                                                  from clear diagram
+               • distance between two points on a wave/ two peaks/   crest for peak               1
+                   two troughs
+               • distance between each wavefront
+               • distance travelled by wave in one time period
+                                                                     ignore:
+                                                                     • ‘the length of a wave’
+                                                                     • ‘distance taken for 1
+                                                                        cycle’
+                                                                     • distance between one
+                                                                        wave and the next one
+
+
+7    (bi)      Speed of wave = frequency x wavelength;                allow:
+                                                                     in any rearrangement
+                                                                     v= f.λ
+                                                                                                  1
+     (bii)     substitution into any form of the equation ;
+
+               evaluation;
+
+               e.g.                                                  accept for 1 mark
+               3(m/s) = 1.5(Hz) x λ                                   3
+                                                                     1.5
+               (λ) = 2(m);                                                                        2
+  Question
+                                    Answer                                       Notes           Marks
+  number
+7   (ci)                                                              allow:
+             Diffraction;                                             • diffraction seen in
+                                                                          (cii)
+             And one of                                               • recognisable spelling
+                                                                          for ‘diffraction’
+                                                                                                   2
+             •   The incoming wave spreads out at the gap;            ignore:
+                                                                      • the wave gets bigger
+             •   The energy carried by the wave spreads out ;         • wave is bent
+                                                                      • (wavefront is)
+                                                                         curved
+
+
+7   (cii)    idea that (diffraction only apparent when) λ and size
+             of gap comparable/RA;
+
+             wavelength of light is very small / smaller than water   Allow RA
+             waves /smaller than the gap;
+                                                                                                   2
+
+
+                                                                                         Total    9
+Further copies of this publication are available from
+Edexcel Publications, Adamsway, Mansfield, Notts, NG18 4FN
+
+
+Telephone 01623 467467
+Fax 01623 450481
+Email publication.orders@edexcel.com
+Order Code UG036620 Summer 2013
+
+
+
+For more information on Edexcel qualifications, please visit our website
+www.edexcel.com
+
+
+
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

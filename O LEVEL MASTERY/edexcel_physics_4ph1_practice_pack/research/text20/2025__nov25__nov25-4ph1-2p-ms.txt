@@ -1,0 +1,617 @@
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper   thealevelphysicstutor.com
+
+
+
+
+         Mark Scheme (Results)
+
+         November 2025
+         Pearson Edexcel International GCSE in Physics
+         4PH1/2P
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper   thealevelphysicstutor.com
+
+
+
+
+              Edexcel and BTEC Qualifications
+
+
+                    Edexcel and BTEC qualifications are awarded by Pearson, the UK’s
+                    largest awarding body. We provide a wide range of qualifications
+                    including academic, vocational, occupational and specific
+                    programmes for employers. For further information visit our
+                    qualifications websites at www.edexcel.com or www.btec.co.uk.
+                    Alternatively, you can get in touch with us using the details on our
+                    contact us page at www.edexcel.com/contactus
+
+
+
+
+              Pearson: helping people progress, everywhere
+
+              Pearson aspires to be the world’s leading learning company. Our aim is to help
+              everyone progress in their lives through education. We believe in every kind of
+              learning, for all kinds of people, wherever they are in the world. We’ve been
+              involved in education for over 150 years, and by working across 70 countries,
+              in 100 languages, we have built an international reputation for our
+              commitment to high standards and raising achievement through innovation in
+              education. Find out more about how we can help you and your students at:
+              www.pearson.com/uk
+
+
+
+
+              November 2025
+              Question Paper Log Number P78771RA
+              Publication Code 4PH1_2P_2511_MS
+              All the material in this publication is copyright
+              © Pearson Education Ltd
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper   thealevelphysicstutor.com
+
+
+
+
+              General Marking Guidance
+
+               •   All candidates must receive the same treatment. Examiners must mark the
+                   first candidate in exactly the same way as they mark the last.
+               •   Mark schemes should be applied positively. Candidates must be
+                   rewarded for what they have shown they can do rather than penalised for
+                   omissions.
+               •   Examiners should mark according to the mark scheme not according to
+                   their perception of where the grade boundaries may lie.
+               •   There is no ceiling on achievement. All marks on the mark scheme should
+                   be used appropriately.
+               •   All the marks on the mark scheme are designed to be awarded. Examiners
+                   should always award full marks if deserved, i.e. if the answer matches the
+                   mark scheme. Examiners should also be prepared to award zero marks if
+                   the candidate’s response is not worthy of credit according to the mark
+                   scheme.
+               •   Where some judgement is required, mark schemes will provide the
+                   principles by which marks will be awarded and exemplification may be
+                   limited.
+               •   When examiners are in doubt regarding the application of the mark
+                   scheme to a candidate’s response, the team leader must be consulted.
+               •   Crossed out work should be marked UNLESS the candidate has replaced
+                   it with an alternative response.
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper          thealevelphysicstutor.com
+
+
+
+
+       Question Number                       Answer                               Notes                Marks
+       1   (a)             idea of loss of electrons;               allow “negative charge” for           1
+                                                                    electrons
+
+
+
+
+           (b)     (i)     0.57 (N);                                ignore sign                           1
+
+
+                   (ii)    substitution;
+                           evaluation;
+                           correct answer = 2.4 N cm                correct answer scores 2 marks
+
+                           e.g. moment = force × distance           allow 2.39, 2.394 (N cm)
+                                                                                                          2
+                           moment = 0.57 × 4.2                      condone 2, 2.3 (Ncm)
+                           moment = 2.394 (N cm)                    allow for 2 marks 0.024 Nm,
+                                                                    0.0239 Nm, 0.2394 Nm if
+                                                                    candidate has made unit clear
+                                                                    or 1 mark if unit is
+                                                                    incorrect/not clear
+
+
+                                                                                                          1
+                   (iii)   candidate’s answer from (ii);            allow rounded or unrounded
+                                                                    ignore sign
+
+
+                   (iv)    arrow going downwards;                   by eye
+                                                                                                          1
+                                                                    ignore length of arrow
+                                                                    ignore label
+
+                                                                            Total for question 1: 6 marks
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper             thealevelphysicstutor.com
+
+
+
+
+       Question Number                             Answer                                   Notes          Marks
+
+
+        2     (a)   (i)    idea that gravitational field strength and diameter are      allow ‘the           1
+                           both continuous variables;                                  data’,’this
+                                                                                       data’ etc for
+                                                                                       both variables
+
+                                                                                       allow RA i.e.
+                                                                                       ‘not discrete’
+                                                                                       or ‘not
+                                                                                       discontinuous’
+                                                                                       or ‘not
+                                                                                       categoric’
+
+                    (ii)   data from a single row selected;                                                  4
+                           constant calculated;                                        allow values
+                                                                                       next to table
+                           constant for a second row calculated;                       ignore POT
+                                                                                       ignore SF
+
+                           valid conclusion consistent with comparison of (at least)
+                           two constant values;
+                                                                                       unrounded
+                                                                                       values for the
+                                                                                       constant are:
+                                                                                       1656200000
+                                                                                       1652400000
+                                                                                       1675800000
+                                                                                       1670400000
+
+                           C (mass)
+              (b)          A does not affect gravitational field strength                                    1
+                           B does not affect gravitational field strength
+                           D does not affect gravitational field strength
+
+                                                                               Total for question 2: 6 marks
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper           thealevelphysicstutor.com
+
+
+
+
+        Question Number                              Answer                              Notes            Marks
+          3      (a)    (i)    momentum = mass × velocity;                       p=m×v                      1
+
+
+
+                       (ii)    substitution;                                                                2
+                               correct evaluation;                               accept any answer
+                                                                                 that rounds to 8.6
+                               e.g.                                              (m/s)
+                               120 000 = 14 000 × v
+                               v = 120 000 ÷ 14 000 = 8.57
+                               momentum = 8.6 (m/s) to 2 s.f.
+
+
+                       (iii)   initial momentum – final momentum;                                           3
+                               substitution into given formula;
+                               correct evaluation;
+                               correct answer: 9.3 (s)                           accept any answer
+                               e.g.                                              that rounds to 9.3 (s)
+                               change in momentum = 120 000 – 63 000 (kg m/s)
+                               change in momentum = 57 000 (kg m/s)              accept any answer
+                                                                                 that rounds to 20 (s)
+                                                                                 for 1 mark
+
+                                                                                 accept any answer
+                                                                                 that rounds to 10 (s)
+                                                                                 for 1 mark
+                               time = change in momentum ÷ force
+                               time = 57 000 ÷ 6100
+                               time = 9.3 (s)
+
+
+                 (b)                                                             ignore references to       3
+                                                                                 electrical energy,
+                                                                                 sound energy
+                               transferred mechanically;                         reject mechanical
+                                                                                 energy
+
+                               the KE store of the turbine increases;            allow ‘...to the KE
+                                                                                 store of the turbine’
+                                                                                 reject mechanical
+                                                                                 energy
+                               some energy is transferred to the thermal store
+                               of the surroundings/turbine;
+
+                                                                                 alternate:
+
+                                                                                 MP1 ‘KE of water
+                                                                                 transfers to KE of
+                                                                                 turbine’
+                                                                                 MP2 idea that not all
+                                                                                 of the KE of water
+                                                                                 goes to KE of turbine
+                                                                                 i.e. most of the KE of
+                                                                                 the water goes to
+                                                                                 the KE of the
+                                                                                 turbine’
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper       thealevelphysicstutor.com
+
+
+
+
+                                                                            MP3 reference to
+                                                                            some (of the KE of
+                                                                            water) is lost as heat
+                                                                            or thermal energy to
+                                                                            the surroundings
+
+                                                                            NB marks can only be
+                                                                            scored either from
+                                                                            the original or
+                                                                            alternate, not from
+                                                                            both
+
+
+
+
+                 (c)         Any two from:                                  ignore power,               2
+                                                                            station, power
+                             coal;                                          station, energy
+                             gas;
+                             oil;
+                             petrol;
+                             diesel;
+                             kerosene;
+                             uranium;
+                             plutonium;
+                             nuclear;
+                             fossil fuels;
+
+
+
+                                                                           Total for question 3: 11 marks
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper              thealevelphysicstutor.com
+
+
+
+
+       Question Number                          Answer                                   Notes              Marks
+
+        4    (a)                                                                allow MPs from                5
+                                                                                (labelled) diagram
+                           MP1 measure the period;                              allow ‘time for one
+                                                                                wave / cycle’ or ‘time
+                                                                                between two
+                                                                                consecutive
+                                                                                peaks/troughs’ for
+                                                                                period
+                           MP2 (determine frequency by using) f = 1/T;          allow reasonable
+                                                                                alternatives for
+                           PLUS                                                 measure e.g.
+                                                                                determine, calculate
+                           any THREE from:
+
+                           MP3 use of a mic(rophone);
+
+                           MP4 reference to a steady trace/eq;
+
+
+                           MP5(by) counting the squares (for at least one       allow idea of
+                                                                                adjustment to a set
+                           wave);                                               number of waves
+                           MP6 (and) multiplying number of squares by the
+                           time base/eq;
+
+                           MP7 for two or more waves and averaging;
+                                                                                e.g. find time for
+                                                                                multiple waves and
+                                                                                dividing by number of
+                                                                                waves
+                                                                                unqualified ‘repeat and
+                                                                                average’ does not score
+                                                                                MP
+
+
+             (b)     (i)   attempt at measuring average period;                                               3
+                           one period = 5.6 squares;                            allow 5.4-5.8
+                           period = 5.6 squares × 0.5 = 2.8 ms;                 allow ECF on number of
+                                                                                squares
+
+
+                    (ii)   candidate uses answer to (i), in seconds, in given   accept correct rounded        1
+                           formula and evaluated correctly;                     or unrounded figure
+                                                                                e.g. 357, 357.1 etc
+
+                           e.g.
+                           period = 0.0028 seconds
+                           frequency = 1/T = 1/0.0028
+                           frequency = 360 (Hz) to 2sf
+
+                                                                                  Total for question 4: 9 marks
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper              thealevelphysicstutor.com
+
+
+
+
+       Question Number                              Answer                                 Notes           Marks
+      5    (a)     (i)     (at least) one field line (which does not cross) and is    e.g. see diagram       2
+                           consistent with the correct field line pattern;            for non-
+                                                                                      exhaustive
+                                                                                      examples of
+                                                                                      acceptable field
+                                                                                      lines
+                                                                                      apply list
+                                                                                      principle
+                                                                                      reject field lines
+                           arrow head on at least one field line that is consistent   that start/finish
+                           with current direction in solenoid;                        on a wire
+
+
+
+
+                   (ii)    clear indication from the candidate which end is north     however ressed         1
+                           consistent with their field line and no further than two   (but including
+                           wires ‘in’.                                                "N" or "North")
+                                                                                      accept ECF from
+                                                                                      (i)
+
+          (b)      (i)     Np / Ns = Vp/Vs                                            any correct            1
+                                                                                      rearrangment.
+                                                                                      Allow word
+                                                                                      equation
+                                                                                      Allow “T”,
+                                                                                      “turns” for N.
+                                                                                      Allow clear yet
+                                                                                      different
+                                                                                      annotation from
+                                                                                      primary and
+                                                                                      secondary i.e. p
+                                                                                      and s, 1 and 2, A
+                                                                                      and B etc.
+
+                   (ii)    substitution;                                                                     3
+                           rearrangement;                                             NB substitution
+                           correct evaluation;                                        into an
+                                                                                      incorrectly
+                                                                                      arranged
+                                                                                      formula scores
+                                                                                      zero.
+
+                           e.g.
+                           180/345 = Vp/230
+                           Vp = 230 × 180 / 345
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper     thealevelphysicstutor.com
+
+
+
+
+                           Vp = 120 V
+
+
+
+                   (iii)   step up (transformer);                                                    1
+
+
+                   (iv)    alternating (current)/a.c.;
+                                                                                                     1
+
+
+
+
+                                                                         Total for question 5: 9 marks
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper             thealevelphysicstutor.com
+
+
+
+
+       Question Number                          Answer                                  Notes              Marks
+       6     (a)          substitution into given equation;                   allow ∆λ for change in         3
+                                                                              wavelength
+
+                          rearrangement to find wavelength;                   POT error –1 here on
+                                                                              either ∆λ or λ
+                                                                              evidence of ∆λ of 29 nm
+                                                                              scores first 2 marks
+                          correct evaluation;
+
+
+                           e.g.
+                          (λ - 506)/506 = 1.7 × 104/ 3.0 × 105
+                          λ = 506 × (1.7 × 104/ 3.0 × 105) + 506
+                          λ = 534.7 (nm)
+                                                                              accept any value that
+                                                                              rounds to 530 (nm)
+
+                                                                              accept any value that
+                                                                              rounds to 29nm (change
+                                                                              in wavelength) as final
+                                                                              answer for 2 marks
+
+                                                                              accept any value that
+                                                                              rounds to 480 nm
+                                                                              (subtraction of change
+                                                                              in wavelength) for 2
+                                                                              marks
+
+                                                                              wrong change in
+                                                                              wavelength added to
+                                                                              506 nm gives 1 mark
+
+             (b)          Any TWO from:                                                                      2
+                          the universe is expanding / eq;                     i.e. galaxies are moving
+                                                                              away from each other;
+
+                          idea that (recession) velocity increases with       i.e. ‘galaxies’ velocities
+                          distance/eq;                                        (away from Earth)’ for
+                                                                              ‘recession velocity’
+
+                          explicit statement that galaxy C is moving faster   e.g. C is twice as fast as
+                          than galaxy B (from Earth);                         B
+
+                          double the distance (from Earth) will give double   allow higher order
+                          the speed;                                          thinking e.g. distance
+                                                                              and velocity
+                                                                              proportional
+                          idea that galaxy C is moving four times faster
+                          than galaxy A and galaxy B is moving two times
+                          faster than galaxy A;
+             (c)          Any TWO from:                                       accept RA                      2
+                          MP1 idea that wavelength of CMB has increased
+                          over time (as the universe has expanded);
+
+                          MP2 Universe was (significantly) hotter in the
+                          past/eq;
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper      thealevelphysicstutor.com
+
+
+
+
+                          MP3 temperature is inversely proportional to
+                          wavelength (of CMB)
+
+
+
+                                                                            Total for question 6: 7 marks
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper           thealevelphysicstutor.com
+
+
+
+
+           Question Number                           Answer                             Notes             Marks
+       7          (a)   (i)    (stop)watch / (stop)clock / timer/chronometer;   ignore ‘light gate’         1
+                                                                                apply list principle
+                        (ii)   B (temperature of block);                                                    1
+
+                               A and D cannot be correct as they are control
+                               variables here
+                               C cannot be correct as it is the independent
+                               variable here
+
+                  (b)          temperature change of 405 degrees;               allow (450 – 45) seen       3
+                               substitution into given formula or correct re-   mark independently
+                               arrangement with mass as subject;
+                               correct evaluation;
+
+                               e.g.
+                               temperature change = 450 – 45 = 405 degrees
+                               energy supplied = mass × 910 × 405
+                               mass = 440 000 / (910 × 405)
+                               mass = 1.2 (kg) (to 2sf)                         1.1938.... (kg)
+                                                                                allow any answer
+                                                                                that rounds to 1.2
+                                                                                (kg) for 3 marks
+                                                                                any POT error in
+                                                                                otherwise correct
+                                                                                answer scores 2
+                                                                                marks
+
+                                                                                substitution of 450,
+                                                                                45 or 495 for the
+                                                                                temperature change
+                                                                                into the correct
+                                                                                equation with
+                                                                                correct SHC and
+                                                                                energy change scores
+                                                                                1 mark only
+
+
+                  (c)          idea of high speed;                               ignore ’freely’            2
+                               idea of randomness;
+
+
+                  (d)                                                           accept annotation of        2
+                                                                                graph for either mark
+                               MP1 temperature rises at a different rate/eq;
+                               MP2 melting point would be different/eq;         allow idea that 'flat
+                                                                                part would be at a
+                                                                                different temp'
+                                                                                allow higher order
+                                                                                idea that ‘flat part
+                                                                                would be a different
+                                                                                length’
+
+                                                                                Total for question 7: 9 marks
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper          thealevelphysicstutor.com
+
+
+
+
+           Question Number                             Answer                           Notes           Marks
+       8          (a)         Any THREE from                                                              3
+
+                              MP1 neutron absorbed by (uranium) nucleus
+                              MP2 (uranium) nucleus becomes unstable
+                              MP3 nucleus splits producing two                   condone
+                              (smaller/daughter) nuclei and (some) neutrons      ‘undergoes fission’
+                                                                                 for ‘splits’
+                                                                                 condone named
+                                                                                 isotopes e.g.
+                              MP4 neutrons absorbed by other (uranium) nuclei    krypton and barium
+
+
+
+
+                  (b)         fusion: joining of nuclei/eq;                      condone ‘fusing’         2
+
+                              radioactive decay: idea of (spontaneous) release   accept any named
+                              of particle(s) from the nucleus;                   particle e.g.
+                                                                                 alpha/helium
+                                                                                 nucleus,
+                                                                                 beta/electron,
+                                                                                 gamma, neutron
+                                                                                 ignore reference to
+                                                                                 ‘splitting’
+                                                                                 accept higher order
+                                                                                 idea of a decrease
+                                                                                 in
+                                                                                 instability/increase
+                                                                                 in stability
+
+
+                  (c)         0; (for the neutron)                                                        2
+
+                              3; (for the hydrogen)
+
+                  (d)         Any TWO from:                                                               2
+
+                              nuclei are both positive so (electrostatically)
+                              repel;
+
+
+                                                                                 ORA for MP2 and
+                              high temperature means high KE or high speed;      MP3
+
+                              (high temperature and/or high pressure means)      allow idea of
+                              nuclei can get close enough to fuse;               high(er) probability
+                                                                                 of fusion
+
+                                                                                 allow particles for
+                                                                                 nuclei for this MP
+                                                                                 only
+
+                  (e)   (i)   C (half-life)                                                               1
+
+                              A is not the half-life
+                              B is not the half-life
+                              D is not the half-life
+
+                                                                                                          3
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Mark Scheme · Question Paper       thealevelphysicstutor.com
+
+
+
+
+                       (ii)
+                              original activity halved at least once;
+                                                                              however ressed
+                              60 years corresponds to 5 half lives;           e.g. 60 ÷ 12 = 5
+
+
+
+                              correct evaluation;
+
+
+
+                              e.g. 72->36->18->9->4.5->2.25 (kBq)             accept 2.2 or 2.3
+                                                                              (kBq)
+
+
+
+                                                                              36 (kBq) scores 1
+                                                                              mark only
+
+                                                                              accept any correct
+                                                                              activity from
+                                                                              another incorrect
+                                                                              number of halvings
+                                                                              for 2 marks
+
+                                                                              e.g. 18, 9, 4.5,
+                                                                              1.125 etc
+
+                                                                        Total for question 8: 13 marks
+

@@ -1,0 +1,351 @@
+Mark Scheme (Results)
+
+
+November 2020
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress in
+their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across 70
+countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we can
+help you and your students at: www.pearson.com/uk
+
+
+
+
+Autumn 2020
+Publications Code 4PH1_2PR_2011_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2020
+General Marking Guidance
+
+
+
+            •   All candidates must receive the same treatment. Examiners must mark the
+                first candidate in exactly the same way as they mark the last.
+            •   Mark schemes should be applied positively. Candidates must be rewarded
+                for what they have shown they can do rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme not according to their
+                perception of where the grade boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark scheme should be
+                used appropriately.
+            •   All the marks on the mark scheme are designed to be awarded. Examiners
+                should always award full marks if deserved, i.e. if the answer matches the
+                mark scheme. Examiners should also be prepared to award zero marks if
+                the candidate’s response is not worthy of credit according to the mark
+                scheme.
+            •   Where some judgement is required, mark schemes will provide the principles
+                by which marks will be awarded and exemplification may be limited.
+            •   When examiners are in doubt regarding the application of the mark scheme
+                to a candidate’s response, the team leader must be consulted.
+            •   Crossed out work should be marked UNLESS the candidate has replaced it
+                with an alternative response.
+ Question
+                                        Answer                                       Notes               Marks
+ number
+1 (a) (i)       idea of rubbing / friction;                                                                 2
+                with another insulator;                                  allow suitable named
+                                                                         insulator e.g. duster, cloth,
+                                                                         hair etc.
+
+        (ii)    C (-0.0052 C);                                                                              1
+
+                A is incorrect because this is equivalent to -520 mC
+                B is incorrect because this is equivalent to -52 mC
+                D is incorrect because this is equivalent to -0.52 mC
+
+        (iii)   A (the rod has gained negatively charged electrons);                                        1
+
+                B is incorrect because electrons are not positively
+                charged
+                C is incorrect because this would make the rod
+                positively charged
+                D is incorrect because electrons are not positively
+                charged
+
+        (iv)    suitable method of demonstrating;                        e.g.                               2
+                                                                         • place rod on electroscope
+                                                                         • place rod near stream of
+                                                                           water from a tap
+                                                                         • place rod near hair
+                                                                         • place rod above small
+                                                                           pieces of paper
+                                                                         • place rod near another
+                                                                           (charged) rod
+                correct observation;                                     e.g.
+                                                                         • leaf on electroscope
+                                                                           deflects
+                                                                         • water moves towards rod
+                                                                         • hair moves towards rod
+                                                                         • paper moves towards rod
+                                                                         • rods move towards/away
+                                                                           from each other
+
+
+  (b)   (i)     photocopiers / inkjet printers / smoke precipitators /   allow any correct use              1
+                (electrostatic) spray painting;
+
+        (ii)    risk of a spark;                                                                            2
+                (causing) explosion / fire;
+
+
+
+
+                                                                                     Total for Question 1 = 9 marks
+ Question
+                                  Answer                             Notes               Marks
+  number
+2 (a)       substitution OR rearrangement;                                                  2
+            evaluation;                                 -1 for POT error
+
+            e.g.
+            1.25 × 1018 = 1 / T OR T = 1/f
+            (T =) 8.00 × 10-19 (s)                      allow 8 × 10-19 (s)
+
+
+   (b)      use of v = f × λ;                           seen as a formula or implied        3
+                                                        by working
+                                                        allow v, c, s for speed
+                                                        allow λ for wavelength
+            substitution OR rearrangement;
+            evaluation;                                 -1 for POT error
+
+            e.g.
+            v=f×λ
+            3.00 × 108 = 1.25 × 1018 × λ OR λ = v / f
+            (λ =) 2.40 × 10-10 (m)                      allow 2.4 × 10-10 (m)
+
+
+
+                                                                     Total for Question 2 = 5 marks
+ Question
+                                        Answer                                Notes               Marks
+  number
+3 (a)   (i)      X drawn at the base of the weight arrow;        judge by eye                        1
+
+         (ii)    weight = mass × gravitational field strength;   allow standard symbols and          1
+                                                                 rearrangements
+                                                                 e.g. W = m × g
+                                                                 ignore ‘gravity’ for g
+
+         (iii)   substitution;                                                                       2
+                 evaluation;                                     -1 for POT error only e.g.
+                                                                 from incorrectly converting
+                                                                 kg to g
+
+                 e.g.
+                 (W =) 130 × 10                                  allow g = 9.8, 9.81
+                 (W =) 1300 (N)                                  allow 1274, 1275.3
+
+
+   (b)   (i)     in equilibrium / when balanced;                                                     2
+                 (sum of) clockwise moment(s) = (sum of) anti-   allow idea that net moment is
+                 clockwise moment(s);                            zero
+
+         (ii)    correct expression for either moment;           allow ecf from (a)(iii)             3
+                 correct use of principle of moments;
+                 evaluation of distance X;
+
+
+                 e.g.
+                 1300 × 0.30 OR 520 × X
+                 1300 × 0.30 = 520 × X
+                 X = 0.75 (m)
+
+
+
+
+         (iii)   (length of plank =) 1.5 (m);                    allow ecf from (b)(ii)              1
+
+
+
+
+                                                                             Total for Question 3 = 10 marks
+ Question
+                                           Answer                                  Notes               Marks
+  number
+4 (a)    (i)     measure the distance between microphones;                                                3
+                 suitable instrument to measure distance;              e.g. ruler / tape measure
+                 use of speed = distance ÷ time;
+
+         (ii)    idea that time will be very small / too hard to       allow idea that human              1
+                 measure by a human;                                   reaction time is an issue
+                                                                       ignore speed of sound is very
+                                                                       fast / eq.
+
+
+   (b)   (i)     idea that air needs to be same temperature at all     allow idea that speed will         1
+                 points between microphones;                           change if temperature not
+                                                                       constant
+                                                                       ignore ‘fair test’
+
+         (ii)    correctly calculate average;                                                             2
+                 given to 1 decimal place;                             DOP
+                                                                       59.9 scores 1 mark
+                 e.g.
+                 59.97 = 1 mark                                        allow 59.96, 60
+                 60.0 = 2 marks
+
+         (iii)   point at (40, 358) circled;                                                              1
+
+         (iv)    repeat it / discard it;                               allow repeat experiment            1
+                                                                       condone ‘ignore it’
+
+         (v)     line graph suitable for continuous data;              allow ‘data is continuous’         2
+                 both variables are continuous;
+
+         (vi)    idea that speed increases as temperature increases;   ignore positive correlation        2
+                 idea of a linear relationship;                        reject mark if relationship
+                                                                       described as directly
+                                                                       proportional
+
+
+
+                                                                                  Total for Question 4 = 13 marks
+ Question
+                                       Answer                                        Notes               Marks
+ number
+5 (a) (i)       C (nuclear);                                                                                1
+
+                A is incorrect because chemical reactions do not happen in the Sun
+                B is incorrect because the kinetic store of particles increases during nuclear fusion
+                D is incorrect because the thermal store of the Sun remains constant whilst fusion is
+                taking place
+
+        (ii)    B (by radiation);                                                                           1
+
+                A is incorrect because transfers by heating cannot happen in a vacuum
+                C is incorrect because there is no electrical circuit or flow of ions
+                D is incorrect because the transfer does not happen due to forces
+
+
+  (b)   (i)     evaluation of total power / conversion of hours to      allow ×3600 seen anywhere in        3
+                seconds;                                                working
+                evaluation of energy in J;
+                evaluation of energy in MJ;
+
+                e.g.
+                power = (1000 × 15 =) 15 000 (m2)
+                   OR time = (2 × 60 × 60 =) 7200 (s)
+                energy = (15 000 × 7200 =) 108 000 000 (J)
+                energy = (108 000 000 ÷ 1 000 000 =) 108 (MJ)
+
+        (ii)    substitution into ΔQ = m × c × ΔT;                                                          4
+                rearrangement;
+                evaluation of ΔT;                                       -1 for POT error
+                evaluation of final temperature;                        allow ECF from incorrect ΔT
+
+                e.g.
+                100 000 000 = 1100 × 4200 × ΔT
+                ΔT = 100 000 000 / (1100 × 4200)
+                (ΔT =) 22 (°C)                                          allow 23.3…, 21.6…
+                T = (20 + 22 =) 42 (°C)                                 allow 41.6-43.8 (°C)
+
+        (iii)   any sensible suggestion;                                                                    1
+                e.g.
+                     • heating process is not 100% efficient
+                     • energy also heats up pipes / not all energy is   allow energy transferred to
+                        transferred to water                            (solar) panel
+                     • some energy is transferred to the                ignore ‘heat is lost’
+                        surroundings
+                     • power of Sun may change
+
+
+
+                                                                                    Total for Question 5 = 10 marks
+ Question
+                                      Answer                                  Notes                Marks
+ number
+6 (a) (i)      (in solids) particles vibrate only;                                                   3
+               (in liquids) particles slide over each other;
+               (in gases) particles move freely / randomly;
+
+
+  (b)   (i)    energy starts in a chemical store (in the fuel);                                      3
+               energy is transferred by heating;                  allow transfer by convection /
+                                                                  radiation
+               to a thermal store (in the water);                 allow kinetic store of water
+                                                                  allow heat energy for thermal
+                                                                  energy
+
+        (ii)   horizontal line shows the change of state;         can be shown on graph              2
+               (because) temperature remains constant during
+               change of state;
+
+
+
+                                                                              Total for Question 6 = 8 marks
+ Question
+                                       Answer                                     Notes               Marks
+ number
+7 (a)           coil of wire;                                                                            3
+                current in the wire;                                  current may be inferred from
+                                                                      diagram
+                iron core;
+
+
+  (b)           down;                                                 allow force arrow drawn            1
+                                                                      pointing down on diagram
+
+
+   (c)   (i)    time taken;                                                                              2
+                for {activity / number of (radioactive) nuclei /      allow atoms for nuclei
+                amount of isotope / count rate} to halve;
+
+         (ii)   any two from:                                                                            2
+                 MP1. radiation unlikely to penetrate out of walls;
+                 MP2. (more than) two half-lives have passed;
+                 MP3. amount of barium-133 remaining is less (than    allow idea that activity /
+                      25%);                                           amount of radiation is (much)
+                                                                      less than before
+                MP4. visitors exposed to radiation for very short
+                     time;
+
+
+
+                                                                                  Total for Question 7 = 8 marks
+ Question
+                                  Answer                                      Notes               Marks
+ number
+8 (a)       Universe began as hot / dense point;                 allow idea that Universe            3
+                                                                 started as a single point
+            Universe has expanded since the Big Bang;
+            Universe has cooled since the Big Bang;
+
+
+  (b)       any four from:                                                                           4
+             MP1. presence of cosmic microwave background        allow CMBR
+                  radiation;
+             MP2. CMBR comes from all directions;                allow CMBR is uniform
+             MP3. CMBR (began as gamma radiation and)
+                  wavelength increased (as Universe expanded);
+             MP4. red-shift of galaxies;
+             MP5. further/faster galaxies show a greater red-
+                  shift;
+             MP6. red-shift indicates that galaxies are moving
+                  away from each other;
+             MP7. relative abundance of helium;                  allow large amount of helium
+             MP8. helium formed when Universe was hot enough
+                  to fuse protons;
+
+
+
+                                                                              Total for Question 8 = 7 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

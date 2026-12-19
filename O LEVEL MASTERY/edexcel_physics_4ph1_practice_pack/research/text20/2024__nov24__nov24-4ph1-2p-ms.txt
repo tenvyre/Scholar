@@ -1,0 +1,544 @@
+Mark Scheme (Results)
+
+November 2024
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+November 2024
+Question Paper Log Number P75953A
+Publications Code 4PH1_2P_2411_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2024
+General Marking Guidance
+
+
+
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+            •   Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved, i.e. if the answer matches the mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+            •   Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+ Question
+                                   Answer                                 Notes               Marks
+ number
+1 (a)       B - electron;
+
+            A cannot be correct as a beta particle is not an EM                                   1
+            wave
+            C cannot be correct as a helium nucleus is the same
+            as an alpha particle
+            D cannot be correct as a beta particle is not a
+            neutron
+
+
+
+
+   (b)      B - helium nucleus;
+
+            A cannot be correct as an alpha particle is not an
+            EM wave
+            C cannot be correct as a neutron is merely a                                          1
+            constituent particle of an alpha particle
+            D cannot be correct as a proton is merely a
+            constituent particle of an alpha particle
+
+
+
+            top line: 4;                                                                          3
+  (c)
+            bottom left box: 93
+
+            bottom right box: 2;
+
+
+                                                                  Total for question 1= 5 marks
+ Question
+                                          Answer                               Notes              Marks
+  number
+2 (a)            idea of negative charge transfer;                                                    2
+
+                 cloth loses electrons;                               this statement alone
+                                                                      scores 2 marks.
+                                                                      allow rod takes
+                                                                      electrons off the cloth
+                                                                      for 2 marks
+
+
+   (b)   (i)     electrons flow (through metal/towards Earth)/eq ;     accept ‘charge(s)’ for         2
+                                                                      ‘electrons’
+                 then stop flowing / eq;                              accept idea that rod
+                                                                      has discharged or has
+                                                                      been neutralised
+
+         (ii)    charge = current × time;                             allow standard                  1
+                                                                      symbols and
+                                                                      rearrangements e.g.
+                                                                      ‘Q=It’
+                                                                      ignore ‘C’ for current
+                                                                      or charge
+
+         (iii)   conversion of ms to s;                               mark independently              3
+
+                 substitution;                                        allow ECF from missing
+                                                                      or wrong conversion
+
+                 correct evaluation;                                  accept answer in
+                                                                      either decimal or
+                                                                      standard form
+                                                                      reject evaluation of
+                                                                      answer expressed as a
+                 eg.                                                  fraction
+                 charge = current × time
+                 charge = 6.8 × 10-6 × 3.7 × 10-3
+                 charge = 2.516 × 10-8 (C)
+
+                 correct answer = 2.5 × 10-8 (C)
+                                                                      allow any incorrect
+                                                                      answer that rounds to
+                                                                      2.5 × 10n for 2 marks
+
+                                                                     Total for question 2 = 8 marks
+    Question
+                                           Answer                             Notes               Marks
+    number
+3    (a)             (total) momentum before (collision) = (total)                                    1
+                     momentum after (collision) / eq;
+
+                                                                     ignore equation i.e.
+                                                                     m1u1 + m2u2 = m1v1 +
+                                                                     m 2v 2
+
+
+     (b)       (i)   39 (kg m/s);                                    ignore sign                      1
+
+
+           (ii)      momentum = mass × velocity;                       allow standard                 1
+                                                                     symbols and
+                                                                     rearrangements
+                                                                      e.g. v = p ÷ m
+
+           (iii)     substitution or rearrangement;                                                   2
+                     correct evaluation;
+
+                     eg.
+                     39 = 8.1 × speed
+                     speed = 39 ÷ 8.1
+                     speed = 4.814… (m/s)
+
+                     correct answer: 4.8 (m/s)                       accept any answer that
+                                                                     rounds to 4.8
+                                                                     allow 5 (m/s)
+
+           (iv)      substitution of time and change in momentum     accept use of F = ma             2
+                     into given formula;                             AND a = (v-u) ÷ t with
+                                                                     ECF from (iii)
+
+
+
+
+                     correct evaluation;                             ignore sign
+
+                     eg. force = (change in momentum) ÷ time
+                     taken                                           accept any answer that
+                     force = 39 ÷ 0.56                               rounds to 70 (N) for 2
+                     force = 69.6…. (N)                              marks
+                     correct answer = 70 (N)
+
+
+               (v)   magnitude: candidate’s answer to (iv);                                           2
+                     direction: right / eq;
+
+
+
+
+                                                                     Total for question 3 = 9 marks
+  Question
+                                       Answer                                    Notes                  Marks
+  number
+4  (a)    (i)     X drawn anywhere in rectangle on main sequence        by eye and use extreme            1
+                  as shown below;                                       left edge of red giant
+                                                                        blob as a guide
+
+          (ii)    red giants in top right encircled as shown below;     allow any loop that               1
+                                                                        overlaps correct area
+                                                                        only
+
+
+
+
+    (b)           any two from:                                          ignore reference to              2
+                                                                        absolute magnitude
+                      •   hot / high (surface) temperature;
+                      •   bright/ high luminosity / high power;
+                      •   white/blue-white/blue;
+                      •   high mass;
+
+
+    (c)   (i)     any attempt at an average over more than one          mark independently                2
+                  period;
+                  answer in range 150 000 - 160 000 (s);
+
+          (ii)    candidate’s answer to (i) substituted into given      ignore POT for this MP            2
+                  formula;
+                  correct evaluation;                                   -1 POT penalty
+
+                  eg. frequency = 1 ÷ 155 000                           i.e. answer in range
+                  frequency = 6.45… × 10-6 (Hz)                         6.25 – 6.67 × 10-6 (Hz)
+                                                                        for correct answer to
+                  frequency = 6.5 × 10-6 (Hz)                           (i)
+                                                                        accept any answer that
+                                                                        rounds to 6 or 7 × 10-6
+                                                                        (Hz) for 2 marks
+
+
+
+          (iii)   brightness of an object at a standard distance        allow intensity, power,           1
+                  (from the Earth) / eq;                                luminosity for
+                                                                        brightness AND
+                                                                        allow any distance for
+                                                                        idea of ‘standard
+                                                                        distance’
+
+          (iv)    idea that the stars are not the same distance                                           2
+                  away;                                                 allow RA
+                  {star A/ brighter star} is nearer / eq;               this statement alone
+                                                                        scores 2 marks
+
+                                                                      Total for question 4 = 11 marks
+ Question
+                                     Answer                                 Notes            Marks
+  number
+5 (a)                                                                                          5
+
+
+                MP1 Mass found on balance;                           accept “scales”
+                                                                     reject “scale”
+
+                MP2 Time determined using
+                    timer/stopwatch/stopclock;
+
+
+
+
+                MP3 temperature change determined;                   allow ‘determined
+                i.e. temperature change= final temp – initial temp   time for a given
+                                                                     temp change’
+
+                MP4 rearrangement of formula sheet equation;         accept “E = VIt” for
+                i.e. c = energy /(m x temp change)                   ‘energy supplied’
+                                                                     and for MP5 also
+
+                                                                     accept SHC found
+                                                                     using method
+                                                                     involving calculating
+                                                                     the gradient of a
+                                                                     temperature-time
+                                                                     graph
+                PLUS
+
+                ONE from
+
+                MP5 Energy supplied = voltmeter reading x            can be awarded if
+                    ammeter reading x time;                          seen for MP4
+                                                                     allow use of
+                                                                     joulemeter to
+                                                                     determine energy
+
+                MP6 Mass of liquid = mass of water + cup – mass of   however expressed
+                    cup;                                             i.e. zero balaance
+                                                                     when empty cup on
+                                                                     balance
+
+                MP7 Entire experiment repeated and averaged;         not just unqualified
+                                                                     ‘repeat and average’
+
+                MP8 Liquid stirred (throughout);
+
+                MP9 Keep taking temperature after heater
+                    switched off for max temp;
+                                                                     ignore reference to
+                                                                     insulation or lid
+
+
+   (b)   (i)   C - boiling;                                                                    1
+        A cannot be correct because the substance is already
+        a liquid
+        B cannot be correct because the substance is being
+        heated
+        D cannot be correct because the substance is being
+        heated and is not a gas
+
+(ii)    35 (C);                                                                             1
+
+
+(iii)
+                                                               ECF candidate’s time          3
+                                                               taken and temp
+                                                               change
+        energy supplied = 48 × appropriate time taken in
+        seconds;
+
+
+        rearrangement with SHC as subject;                     accept dimensionally
+                                                               correct substitution
+                                                               into formula for this
+                                                               mark
+
+                                                               condone wrong
+                                                               power of ten for any
+                                                               substitution
+        correct evaluation;
+
+        eg.:
+        energy supplied = 48 × 15 × 60 = 43200 J
+        energy supplied = m × c × (temp change)                allow 39 (J/kg oC)
+        43200 = 0.53 × c × 35                                  for 2 marks (missed
+        c = 43200 ÷ (0.53 × 35)                                conversion from
+        c = 43200 ÷ 18.55                                      minutes to seconds)
+
+        c = 2328.84… (J/kg oC)                                 allow answer that
+                                                               rounds to 2.6 for 1
+        Correct answer = 2300 (J/kg oC)                        mark
+
+                                                               allow answer that
+                                                               rounds to 1300 for 3
+                                                               marks
+
+                                                               allow answer that
+                                                               rounds to 4700 for 2
+                                                               marks
+
+                                                           Total for question 5 = 10 marks
+ Question
+                                       Answer                                  Notes                Marks
+  number
+6 (a)    (i)    moment = force × (perpendicular) distance           allow standard symbols and        1
+                                                                   rearrangements e.g. ‘F =
+                                                                   moment/d’
+                                                                   condone ‘M = F × d’
+
+
+         (ii)   substitution into correct formula for one force;                                      3
+
+                attempt to combine two moments;                    accept however expressed
+                                                                   -1 POT error
+                correct evaluation;
+
+                eg.
+                moment of one force = 8.1 × 2.6 (cm)               allow answers that round to
+                moment of one force = 21.06 (N cm)                 84 for 2 marks
+                total moment = 21.06 × 2 = 42.12 (N cm)
+
+                correct answer = 42 (N cm)
+
+   (b)          arrangement:                                       mark can be scored from a          3
+                at least one from                                  diagram
+                closely packed /eq;                                e.g. ‘all touching’, ‘not as
+                                                                   closely packed as the solid’
+                random/irregular (arrangement);
+
+
+
+
+                motion:
+                at least one from
+                random (motion);
+                idea of flow of particles;                         e.g. “particles slide over
+                                                                   each other”
+                                                                   ignore ‘move freely’
+
+
+                                                                   Total for question 6 = 7 marks
+Question
+                Answer                                             Notes                        Marks
+number
+7 (a)    (i)    kinetic energy (store);                            accept thermal store             2
+                                                                   reject ‘heat’
+                increases;
+                                                                   accept ‘KE (store) of
+                                                                   air/wind to KE (store) of
+                                                                   turbine for 2 marks
+
+                                                                   accept ‘...to KE (store)
+                                                                   of turbine for 1 mark
+         (ii)   thermal (store);                                   ignore ‘heat'                    2
+
+                increases;                                         DOP
+
+
+
+
+   (b)   (i)    efficiency = useful energy (output) ÷ total        accept omission of 100%          1
+                energy(output) x100%                               accept power for energy
+                                                                   condone input for output
+                                                                   in denominator
+
+
+         (ii)   KE = ½ m v2 seen;                                  accept substitution              4
+
+                evaluation of KE of blades;                        correct KE is 462 080 (J)
+
+
+
+                substitution of candidate’s value for blades’ KE
+                and wind KE into efficiency equation;
+
+
+
+                evaluation of efficiency;                          allow correct decimal
+                                                                   expression
+
+                                                                   allow correct %
+                                                                   expression with % sign
+
+                                                                   ignore fractional final
+                                                                   answer
+
+
+                e.g.
+                KE of blades = ½ × 16 000 × (7.6) 2
+                KE of blades = 462 080 (J)
+                efficiency = (KE of blades/KE of wind) x 100%
+                efficiency = (462 080 ÷ 1 200 000) × 100%
+                efficiency = 38.506… %
+
+                correct answer = 39%
+                                                                   Total for question 7 = 9 marks
+Question
+           Answer                                                     Notes                     Marks
+number
+8 (a)                                                                 ignore any attempt at       2
+                                                                      using speed of sound
+
+           suitable instrument e.g. metre wheel, trundle wheel,       condone ruler
+           tape measure, laser (range-finder);
+
+           repeat and take an average;                                allow idea of a
+                                                                      straight/flat tape
+                                                                      measure
+                                                                      allow idea of measuring
+                                                                      perpendicular to wall
+                                                                      allow ensuring use of
+                                                                      trundle wheel in a
+                                                                      straight line
+
+   (b)     use of average speed = distance ÷ time taken;                                          3
+           substitution;                                              scores first two MP
+           evaluation;
+
+           eg.:
+           speed = distance ÷ time taken
+           speed = 130 (m) ÷ 0.35 (s)
+           speed = 371.428… (m/s)
+           speed = 370 m/s
+                                                                      accept answer that
+                                                                      rounds to 190 (m/s) for
+                                                                      2 marks (use of 65 m)
+
+                                                                      accept answer that
+                                                                      rounds to 370 (m/s) for
+                                                                      3 marks
+   (c)     any four from:                                                                         4
+
+           MP1       idea of original method did not repeat (and      need to repeat (and
+                 average)                                             average)
+                                                                      repeating (and
+                                                                      averaging) would
+                                                                      improve experiment
+           MP2       mention of (human) reaction time;
+
+           MP3       critique of accuracy of distance measurement;
+
+           MP4       reference to sound becoming inaudible because
+                 of distance;
+
+           MP5       reference to large distance reducing effect of   allow RA
+                 timing errors;
+
+           MP6      reference to uncontrolled variables; e.g.
+                 temperature, humidity, wind, noise
+
+
+                                                                       ignore ‘repeat and
+                                                                      average’
+   (d)                                                                ignore use of               2
+                                                                      oscilloscope to
+                                                          measure wavelength or
+                                                          period
+                                                          ignore unqualified use
+                                                          of microphone
+any two from:
+
+reduction of timing inaccuracy:
+
+MP1 idea of datalogging (with a microphone/sound
+    meter);
+MP2 idea of electronic start and/or stop timing (with a
+    microphone/sound meter);
+MP3 larger distance (gives larger time);
+MP4 idea of longer time may reduce effect of reaction
+    time;
+MP5 produce a regular sound that coincides with echo;
+
+improvement of distance measurement:
+
+MP6 use a laser-based distance measure/use a map
+    (and scale) to pinpoint start and finish;
+
+
+other:
+
+MP7 idea of removing noise/wind; e.g. do the
+    experiment indoors, shielding a microphone, wait
+    for a windless time
+MP8 drawing a distance-time graph for different
+    distances and finding gradient;
+
+                                                    Total for question 8 = 11 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

@@ -1,0 +1,386 @@
+Mark Scheme (Results)
+
+
+January 2022
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH1) Paper 2PR
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2022
+Question Paper Log Number P70714A
+Publications Code 4PH1_2PR_2201_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2022
+General Marking Guidance
+
+
+
+               All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+               Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+               Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+               There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+               All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+               Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+               When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+               Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+ Question
+                                      Answer                                Notes              Marks
+ number
+1 (a) (i)      each tick correctly placed in each row;;;;           more than one tick in        4
+                                                                    a row negates the
+                                                                    mark
+
+
+
+
+        (ii)   petrol generator;                                                                 1
+
+
+  (b)          any two from:                                        ignore statements            2
+                                                                    relating to cost
+                MP1. idea of noise pollution;                       ignore bald ‘pollution’
+                MP2. idea of visual pollution;                      ignore bald ‘pollution’
+                MP3. idea that turbine only generates electricity
+                     when the wind blows;
+                MP4. difficult for output to match demand;          ignore ‘do not
+                                                                    generate much
+                                                                    electricity/energy’
+                MP5. wind is a dilute source of energy;             allow idea that wind
+                                                                    farms take up a lot of
+                                                                    space
+                MP6. can cause harm to migrating flocks of birds;
+
+
+
+
+                                                                              Total for Question 1 = 7 marks
+ Question
+                                       Answer                               Notes              Marks
+  number
+2 (a)    (i)    substitution into F = (mv – mu)/t;                                                3
+                evaluation;                                        -1 if POT error
+                correct direction;                                 independent mark
+                                                                   208.3… scores 2 marks
+                                                                   max. if given with
+                                                                   correct direction
+                e.g.
+                (F =) (6.7 - −4.2) / 0.012
+                (F =) 910 (N)                                      allow 908.3…(N)
+                (direction =) right                                allow forwards
+                                                                   ignore compass
+                                                                   directions
+                                                                   0.9083… scores 1 mark
+
+         (ii)   same forces as in (a)(i) AND opposite direction;   allow ECF from (a)(i) for      1
+                                                                   both points
+                                                                   allow ECF for compass
+                                                                   direction only if
+                                                                   opposite to direction
+                                                                   given in (i)
+
+                e.g.
+                (F =) 910 (N) AND (direction =) left
+
+
+   (b)          any three from:                                                                   3
+                MP1. idea that there is a change of momentum
+                      (when ball hits player);
+                MP2. (equipment) increases (impact) time;
+                MP3. decreases rate of change of momentum (of
+                      ball);
+                MP4. decreases force (on player);
+                MP5. decreases pressure (on player);               allow spreads force
+                                                                   over larger area
+
+
+
+                                                                              Total for Question 2 = 7 marks
+ Question
+                                       Answer                              Notes              Marks
+ number
+3 (a)           any five from:                                    allow alternative             5
+                                                                  approach using echoes
+                                                                  from a wall
+                MP1. idea that students stand a large distance    allow stated distance if
+                     apart;                                       50m or greater
+                                                                  allow a large distance
+                                                                  from a wall (at least
+                                                                  25m)
+                MP2. measure distance with tape measure /         ignore ruler
+                     trundle wheel;
+                MP3. start timing when see blocks hit together;   allow idea of setting of
+                                                                  a rhythm if wall method
+                                                                  used
+                MP4. stop timing when hear sound from blocks      allow dividing total
+                     being hit together;                          time by number of hits
+                                                                  if wall method used
+                MP5. measure time with stopclock / stop watch;    ignore timer
+                MP6. take repeats and determine mean;             allow take repeats to
+                                                                  identify anomalies
+                MP7. use of speed = distance / time;              allow use of speed =
+                                                                  2×distance / time if
+                                                                  wall method used
+                MP8. use of a distance-time graph to find speed
+                     from gradient;
+
+
+  (b)   (i)     mean calculated correctly;                                                      2
+                expressed to 2 decimal places;                    DOP
+
+                e.g.
+                (mean time =) 0.866… (s)
+                (mean time =) 0.87 (s)                            0.86 scores 1 mark only
+
+        (ii)    idea of ignoring or repeating the anomaly;        ignore ‘repeat the            1
+                                                                  experiment’
+
+        (iii)   300m distance chosen;                             allow greatest distance       2
+                                                                  allow 200m only if
+                                                                  justified with a speed
+                                                                  of sound argument
+                idea that reaction time is likely to be less      allow idea that it gives
+                significant at greater distances;                 a speed closest to the
+                                                                  true value
+                                                                  allow idea that readings
+                                                                  from trials show least
+                                                                  variation
+
+
+
+                                                                            Total for Question 3 = 10 marks
+ Question
+                                        Answer                                   Notes              Marks
+ number
+4 (a)           substitution into P = E / t;                                                           3
+                rearrangement;
+                evaluation;                                            -1 for POT error
+
+                e.g.
+                1.2 × 105 = 4.0 × 106 / time
+                (time =) 4.0 × 106 / 1.2 × 105
+                (time =) 33 (s)                                        allow 33.3…
+
+
+  (b)    (i)    idea that current only passes (a point) in one         allow does not change           1
+                direction;                                             direction
+
+         (ii)   any three from:                                                                        3
+                MP1. provides a connection / current to the coil /
+                      commutator;
+                MP2. idea of reverses the current in the coil;         allow idea of swapping the
+                                                                       contacts
+                MP3. every half turn;
+                MP4. reverses (coil) field / polarity / force (every
+                     half turn);
+                MP5. so that force is always in the same direction;    allow moment for force
+                MP6. so that the motor keeps turning (the same
+                     way);
+
+
+   (c)   (i)    chemical;                                              allow thermal / heat            1
+
+         (ii)   idea of conservation of energy;                        allow “energy can’t be          3
+                                                                       created or destroyed” / eq
+                idea that energy is transferred (from kinetic store    allow energy transferred
+                of car);                                               electrically
+                to chemical store (of battery pack);
+
+
+
+
+                                                                                 Total for Question 4 = 11 marks
+ Question
+                                        Answer                                   Notes               Marks
+ number
+5 (a) (i)       neutron / n;                                                                           1
+
+        (ii)    correct evaluation;                                                                    2
+                given to 1s.f.;                                        independent mark
+
+                e.g.
+                (number =) 3.3…× 1011
+                (number =) 3 × 1011
+
+        (iii)   any three from:                                        allow RA in terms of high       3
+                                                                       temperature/pressure
+                                                                       allow
+                                                                       atoms/particles/hydrogen
+                                                                       for nuclei
+                MP1. nuclei move (too) slowly at low temperature;      allow nuclei not having
+                                                                       enough KE
+                MP2. nuclei interact/collide less often at low         allow less chance of
+                     temperature;                                      collisions
+                MP3. nuclei repel each other;
+                MP4. nuclei cannot get close enough / don’t have
+                     chance to undergo fusion;
+
+
+  (b)   (i)     nucleus must be moving;                                allow travelling for moving     2
+                                                                       reject if implication that
+                                                                       movement is caused by the
+                                                                       force
+                downwards;
+
+        (ii)    increase magnetic field strength / increase speed of   allow use stronger magnets      1
+                nucleus / increase temperature of reactor;
+
+
+
+                                                                                  Total for Question 5 = 9 marks
+  Question
+                                            Answer                                  Notes               Marks
+  number
+6  (a)              a (large) collection of (billions of) stars;          allow solar systems for         1
+                                                                          stars
+
+
+    (b)             D (the universe);                                                                     1
+
+                    A is not the correct answer because a nebula is a gas cloud
+                    B is not the correct answer because a red giant is a star
+                    C is not the correct answer because a solar system consists of a star and planets
+
+
+    (c)      (i)    galaxy A is moving towards Earth;                     allow 1 mark for galaxies       3
+                    galaxy B is moving away from Earth;                   moving in opposite
+                                                                          directions if neither of
+                                                                          these marks scored
+                    galaxy B is moving faster than galaxy A;
+
+             (ii)   correct evaluation of Δλ;                                                             4
+                    substitution into Δλ/λ = v/c;                         allow ECF from incorrect
+                                                                          Δλ if clear from working
+                                                                          can be in nm or m
+                                                                          -1 if 657.81 used as λ
+                    rearrangement;
+                    evaluation;
+                                                                          allow 3 marks max. if
+                                                                          galaxy A used, giving
+                                                                          v = 109 681…
+                                                                          729 693…, 731 473…
+                                                                          score 2 marks
+                                                                          620 239 etc.
+                                                                          scores 3 marks
+                    Δλ = (657.81 – 656.45 =) 1.36 (nm)
+                    1.36/656.45 = v/3108
+                    (v =) 1.36  3108 / 656.45
+                    (v =) 620 000 (m/s)                                   allow 621 524 etc.
+
+
+
+
+                                                                             Total for Question 6 = 9 marks
+ Question
+                                  Answer                                    Notes              Marks
+ number
+7 (a)       attempt to draw tangent to the curve at 70°C;                                        4
+            attempt at finding gradient of tangent;
+            correct evaluation of gradient;                        allow range of 0.030-
+                                                                   0.045
+            final answer given as negative;                        independent mark
+
+            e.g.
+            tangent seen on graph at 70°C
+            gradient = [57-79]/600
+            gradient = −0.037 (°C/s)
+
+
+  (b)       curve drawn of similar shape to original starting at                                 2
+            82 °C;
+            curve drawn above original;
+
+
+
+
+                                                                      Total for Question 7 = 6 marks
+ Question
+                                       Answer                               Notes              Marks
+ number
+8 (a) (i)      idea that the dome loses electrons;                 however expressed             1
+                                                                   reject if idea that
+                                                                   positive charge has
+                                                                   been transferred
+
+        (ii)   substitution into E = V × I × t;                    ignore units                  3
+               rearrangement;
+               evaluation;                                         -1 for POT error
+
+               e.g.
+               0.50 = 120 000 × I × 15
+               I = 0.50 / [120 000 × 15]
+               (I =) 2.8 × 10-7 (A)                                allow 0.000 000 277…(A)
+                                                                   condone 2.7 × 10-7 (A)
+
+
+  (b)   (i)    any three from:                                                                   3
+               MP1. metal case loses electrons;                    allow metal case
+                                                                   becomes (positively)
+                                                                   charged
+               MP2. (because) metal case is a conductor;
+               MP3. dome and metal case have the same charge;
+               MP4. repulsion between dome and metal case;
+
+        (ii)   any four from:                                                                    4
+               MP1. repulsive force from dome decreases as
+                     separation increases;
+               MP2. named downward force e.g. weight, air
+                     resistance acts on the case;
+               MP3. (eventually, resultant) downwards force acts
+                     on case;
+               MP4. causing the case to slow down;
+               MP5. kinetic energy decreases;
+               MP6. gravitational potential energy increases;
+               MP7. kinetic energy becomes zero (at maximum        allow speed becomes
+                     height);                                      zero
+
+
+
+                                                                     Total for Question 8 = 11 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

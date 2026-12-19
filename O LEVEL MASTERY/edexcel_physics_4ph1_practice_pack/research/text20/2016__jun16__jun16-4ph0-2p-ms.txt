@@ -1,0 +1,444 @@
+Mark Scheme (Results)
+
+Summer 2016
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH0) Paper 2P
+
+Pearson Edexcel Level 1/Level 2 Certificate
+in Physics (KPH0) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit
+our qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively,
+you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been involved
+in education for over 150 years, and by working across 70 countries, in 100
+languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more
+about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2016
+Publications Code 4PH0_2P_1606_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2016
+General Marking Guidance
+
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than penalised
+    for omissions.
+   Examiners should mark according to the mark scheme not according
+    to their perception of where the grade boundaries may lie.
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may be
+    limited.
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+ Question
+                             Answer                 Notes       Marks
+ number
+1 (a)       A – alpha particle;                                        1
+
+
+  (b)       A – alpha particle;                                        1
+
+
+  (c)       B – 50 cm;                                                 1
+
+
+  (d)       D - the proton number increases by 1;                      1
+
+
+
+                                                       Total 4 marks
+  Question
+                             Answer                             Notes             Marks
+  number
+2   (a)        B - light;                                                             1
+
+   (b)   (i)   (signal has) two values;               accept                          1
+                                                       on or off
+                                                       0 and 9
+                                                       0 and 1
+                                                       1 and 9
+                                                       two signal
+                                                         strengths/states
+                                                       binary
+                                                       it is a square
+                                                         wave(form)
+
+                                                      ignore
+                                                        all at 9
+                                                        up and down
+                                                        true and false
+
+         (ii) any two of:                             ignore references to            2
+                                                      analogue signals
+
+               MP1. (idea of) increasing the bit      allow
+                    rate / sending more bits in the   more bits / pulses per
+                    same time;                        second
+
+                                                      condone
+                                                      increase frequency
+
+               MP2. (idea of) an additional level /   allow
+                    strength;                         a named extra level e.g.
+                                                      ‘use 4.5 as well’
+
+               MP3. (idea of) increased bandwidth     allow
+                    / range of transmission           wider bandwidth
+                    frequencies;
+                                                      ignore
+                                                      ‘broadband’
+
+               MP4. (idea of) multiplexing;           allow
+                                                      use more than one channel
+
+                                                      condone
+                                                      add extra signals
+
+               MP5. (idea of) quantisation            allow
+                    (algorithm);                      compression of data
+
+
+                                                                     Total 4 marks
+  Question
+                                Answer                               Notes            Marks
+  number
+3   (a)         MP1. pitch is frequency;                 allow                            2
+                                                         ‘it’ for pitch
+
+                                                         ignore references to
+                                                         amplitude, wavelength
+                MP2. any one of:
+                   whether sound/note sounds high
+                     or low;
+                   high sound has high frequency        allow
+                     ORA;                                vibrates more often / with
+                                                         shorter time period
+
+                                                         ‘high pitch has high
+                                                         frequency’ ORA gains 2
+                                                         marks
+
+   (b)   (i)    ruler / measuring tape;                                                   2
+                oscilloscope / mobile phone app / data   ignore
+                logger / (guitar) tuner;                 microphone
+                                                         frequency meter
+                                                         frequency gauge
+                                                         frequency counter
+
+         (ii)   dependent – frequency / pitch;                                            2
+                independent – length (of pipe);
+
+   (c)          any three of:                                                             3
+                MP1. repeat AND average the readings;
+                MP2. (measure a) larger range of
+                      values;
+                MP3. (measure some) intermediate
+                      values;
+                                                         accept ‘measure more
+                                                         values’ for 1 mark if
+                                                         NEITHER MP2 nor MP3
+                                                         awarded
+                MP4. improved precision of a named       e.g. ‘use a cm ruler’,
+                     variable / instrument;              ‘measure frequency in
+                                                         mHz’ etc.
+                                                         ignore references to
+                                                         accuracy
+                MP5. control a named variable (e.g.      allow ‘blow with
+                     temperature);                       controlled apparatus’
+                MP6. plot a graph of frequency and       allow ‘plot a graph of the
+                     length;                             results’
+                MP7. deal with anomalies;                allow ‘identify anomalies’
+
+
+                                                                          Total 9 marks
+  Question
+                                  Answer                            Notes            Marks
+  number
+4   (a)   (i)   arrows on two or more {lines from N to S      accept arrows              1
+                and/or clockwise on loops around wire};       beside lines
+                                                              showing correct
+                                                              directions
+
+                                                              reject contradicting
+                                                              arrows (i.e. one
+                                                              correct and one
+                                                              incorrect)
+
+
+
+          (ii) horizontal arrow (by eye);                     accept                     2
+                                                               arrow not passing
+                                                                through wire
+                                                               unlabelled arrow
+                                                                if clear
+                pointing to the left;                         DOP
+
+
+    (b)         EITHER:                                       Lines can start/end        2
+                                                              at faces or edges of
+                                                              poles
+                Uniform field drawn
+                MP1. single straight line drawn
+                     perpendicular to and between poles;
+                MP2. additional straight lines drawn either
+                     side that are parallel and evenly
+                     spaced (by eye);
+
+                OR
+
+                Non-uniform field drawn
+                MP1. central straight line(s) drawn
+                     perpendicular to and between poles;
+                MP2. correctly curved lines drawn either
+                     side of the centre and drawn
+                     symmetrically (by eye);
+                                                              ignore all arrows
+                                                              on lines
+(c)                                               ignore references        3
+                                                  to iron filings
+
+                                                  award marks if
+                                                  clear in diagram
+
+                                                  if contradiction
+                                                  between words and
+                                                  diagram, go by the
+                                                  diagram
+      MP1. place compass around magnet and
+           note / mark its direction;
+      MP2. place compass in new position          allow use of
+           and note / mark its direction again;   additional
+                                                  compass(es)
+      MP3. directions linked together to find a
+           field line / pattern;
+
+
+                                                           Total 8 marks
+ Question
+                                     Answer                              Notes         Marks
+  number
+5 (a)   (i)      work done = force × distance (moved);            Accept correct           1
+                                                                  symbols e.g.
+                                                                  W=Fxd
+                                                                  W=Fxs
+
+         (ii)    substitution;                                                             2
+                 evaluation;
+
+                 e.g. (work =) 140 × 39
+                 5500 (J)                                         5460
+
+         (iii)   same answer as 5(a)(ii)                          allow ‘the same’         1
+
+   (b)   (i)     X in line with the weight arrow and vertically   judge alignment          1
+                 between the tail of the arrow and the top of     with weight arrow
+                 the wheelbarrow (not including the logs);        by eye
+
+
+
+
+         (ii)    moment = force × (perpendicular) distance        condone                  1
+                 (from pivot);                                    M=Fxd
+                                                                  M=Fxs
+
+         (iii)   principle of moments (stated or implied);                                 4
+                 total distance hand to pivot calculated;         accept 1.4 or
+                                                                  0.6 + 0.8 seen in
+                                                                  working
+                 substitution showing either correct moment (or   accept 282 seen in
+                 both);                                           working
+                 final rearrangement and evaluation;
+
+                 e.g. (total) clockwise (moment) = (total)
+                 anticlockwise (moment)
+                 (distance) = 0.6 + 0.8 = 1.4 m
+                 470 × 0.6 = F × 1.4
+                 F = 470 × 0.6 / 1.4 = 200 (N)                    allow 201, 201.43
+
+                                                                  350, 352, 353,
+                                                                  352.5 gets 2 marks
+
+
+                                                                      Total 10 marks
+ Question
+                                Answer                            Notes            Marks
+  number
+6 (a)   (i)     momentum = mass x velocity;               words or correct             1
+                                                          symbols
+                                                          p=mxv
+                                                          reject M for
+                                                          momentum
+
+        (ii)    substitution;                                                          2
+                evaluation;                               ignore - signs
+                e.g.
+                (p =) 0.50 x 3.1
+                (p =) 1.6 (kg m/s)                        allow 1.55
+                                                          1 mark max for 1.5
+
+        (iii)   substitution into correct equation;       no mark for equation         2
+                                                          as given in paper
+                                                          allow ECF from (ii)
+                evaluation;                               ignore - signs
+                e.g.
+                F = 1.55(- 0) ÷ 0.070
+                (F =) 22 (N)                              allow F in range 22-
+                                                          23 (N) inclusive
+
+                                                          allow method using
+                                                          F=ma.
+
+  (b)           any two of:                               ignore references to         2
+                                                          balanced forces
+                MP1. (forces) equal;
+                MP2. (forces) opposite OR up and
+                     down;
+                MP3. mention of Newton’s third law;
+                                                          ‘every action has an
+                                                          equal and opposite
+                                                          reaction’ scores 2
+                                                          marks
+
+  (c)           any two of:                                                            2
+                MP1. pressure is force / area;            allow pressure is
+                                                          inversely proportional
+                                                          to area
+                MP2. forces (on wood and hammer) are
+                     equal;
+                MP3. smaller area of nail is in contact   award if clear which
+                     with wood / ORA;                     end of the nail has
+                                                          the smaller area
+
+                                                                       Total 9 marks
+  Question
+                                     Answer                           Notes            Marks
+  number
+7   (a)            idea of transfer of electrons;              reject if positive          2
+                                                               electrons seen
+                   due to friction (between floor and          allow ‘rubbing’ for
+                   shoes/wheels);                              friction
+                                                               ‘electrons are
+                                                               rubbed off’ only
+                                                               scores 1 mark.
+
+    (b)      (i)   charge = current × time;                    words or correct            1
+                                                               symbols
+                                                               e.g. Q = I × t
+
+
+          (ii)     substitution and rearrangement;                                         3
+                   evaluation;                                 -1 for POT error
+                   unit;                                       A or mA
+                                                               mark
+                                                               independently
+                   e.g.
+                   (I =) 0.0017 ÷ 0.075
+                   (I =) 0.023 A                               0.02, 0.0227 etc.
+                                                               condone 0.022,
+                                                               0.0226 etc.
+
+                                                               23 mA gets 3
+                                                               marks
+
+    (c)            any three of:                                                           3
+                   MP1. metal button is a conductor (to        allow ‘metal
+                         earth);                               conducts electricity’
+                   MP2. idea of there being a voltage / p.d.
+                         between man and button/earth;
+                   MP3. idea of {discharge / movement /        allow charge for
+                         flow / transfer} of electrons;        electrons
+                                                               condone transfer of
+                                                               positive charge
+                   MP4. current in man’s body;
+                                                               award 1 mark for
+                                                               idea that shock
+                                                               was from static
+                                                               electricity if no
+                                                               other mark
+                                                               awarded
+
+
+                                                                        Total 9 marks
+ Question
+                                 Answer                               Notes            Marks
+ number
+8 (a)       any four of:                                       allow particles for         4
+                                                               molecules
+            MP1. (due to) convection;
+            MP2. (heated) air expands OR molecules move        reject ‘molecules
+                 apart;                                        expand’
+            MP3. (heated) air becomes less dense;              reject ‘molecules
+                                                               become less dense’
+            MP4. hot / less dense air rises;
+            MP5. idea that air entering from outside is
+                 cool(er);
+            MP6. (above the cooling tower) air cools and
+                 {contracts / becomes more dense};
+            MP7. cool / denser air falls (outside the
+                 cooling tower);
+            MP8. process (of convection) is repeated /
+                 continuous;
+
+            e.g. (diagram for MP4, MP5, MP7 and MP8)
+
+
+
+
+                           hot         cool
+
+
+
+
+   (b)      any three of:
+            MP1. temperature proportional to (average                                     3
+                 kinetic) energy;
+
+            MP2. idea that particles leave the surface /
+                 escape the liquid / turn into a gas;
+
+            MP3. highest energy particles leave the liquid;    allow idea that gas
+                                                               particles have
+                                                               higher (average
+                                                               kinetic) energy /
+                                                               speed than particles
+                                                               in liquid;
+            MP4. idea that (average kinetic) energy of
+                 (remaining particles in) liquid is reduced;   allow (average)
+                                                               speed of particles in
+                                                               liquid reduced
+
+                                                                       Total 7 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London WC2R 0RL
+

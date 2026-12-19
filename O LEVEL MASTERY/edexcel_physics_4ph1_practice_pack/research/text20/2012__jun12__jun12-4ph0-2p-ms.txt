@@ -1,0 +1,395 @@
+Mark Scheme (Results)
+
+Summer 2012
+
+
+
+International GCSE
+Physics (4PH0) Paper 2P
+
+Edexcel Level 1/Level 2 Certificate
+Physics (KPH0) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning
+company. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information, please
+visit our website at www.edexcel.com.
+
+Our website subject pages hold useful resources, support material and live feeds
+from our subject advisors giving you access to a portal of information. If you have
+any subject specific questions about this specification that require the help of a
+subject specialist, you may find our Ask The Expert email service helpful.
+
+www.edexcel.com/contactus
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Our aim is to help everyone progress in their lives through education. We believe in
+every kind of learning, for all kinds of people, wherever they are in the world. We’ve
+been involved in education for over 150 years, and by working across 70 countries,
+in 100 languages, we have built an international reputation for our commitment to
+high standards and raising achievement through innovation in education. Find out
+more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2012
+Publications Code UG032772
+All the material in this publication is copyright
+© Pearson Education Ltd 2012
+INTERNATIONAL GCSE PHYSICS PAPER 2P – SUMMER 2012
+
+
+     Question
+                                          Answer                             Accept            Reject       Marks
+      number
+     1 (a) (i)      C (planet);                                                                                  1
+
+             (ii)   A (comet);                                                                                   1
+
+       (b)          C (gravitational force);                                                                     1
+
+
+                                                                                                        Total 3 marks
+
+     Question
+                                          Answer                             Accept            Reject       Marks
+      number
+     2 (a) (i)      3;                                               Three /3.0
+                                                                                                                 1
+
+
+             (ii) 0.002 (s) / 2ms ;                                  0.001 ecf only if 2ai=6                     2
+
+                                                                     correct answer without
+                    500 (Hz) / 0.5kHz                                working for 2 marks
+
+                                                                     1000 ecf only if 2ai =6
+
+
+       (b)          All of waves at smaller amplitude (can vary);    Any wave form                              2
+                    All of complete waves at higher frequency (can   Accept two diagrams
+                    vary);                                           that clearly show the
+                                                                     candidate’s intention
+
+                                                                                                        Total 5 marks
+Question
+                                     Answer                            Accept                 Reject            Marks
+ number
+3 (a)         Line that shows direction of the magnetic        Line that shows the                                  1
+              force/field;                                     way a compass would
+                                                               point
+                                                               Line from (N) pole to
+                                                               (S) pole
+                                                               Ignore Line between
+                                                               poles
+
+  (b)   (i)   Arrows on two or more lines from N to S and/or   Accept arrows beside     Contradicting arrows       1
+              clockwise on loops around wire;                  lines showing correct    (i.e. one correct and
+                                                               directions               one incorrect)
+        (ii) Arrow horizontal (by eye) ;                       Arrow not passing                                    2
+             Pointing to the right;                            through wire
+                                                               Unlabelled arrow if
+                                                               clear
+  (c)         Field (in square) is not uniform;                                                                     2
+              Field direction is constant / field lines are    Ignore lines are
+              parallel/same direction;                         straight
+
+                                                               Field is stronger
+                                                               towards the right
+                                                               /nearer the wire /
+                                                               where the lines are
+                                                               close together ORA for
+                                                               2 marks
+
+
+                                                                                                         Total 6 marks
+Question
+                               Answer                          Accept          Reject   Marks
+ number
+4 (a) (i)   Anomaly clearly identified (20.44 mm);                                          1
+
+      (ii) Averaging seen /162.7÷8 /142.26 ÷7;                                              3
+           Anomaly excluded/ ÷7 seen ;
+           Final answer rounded to 2 decimal places;   Ignore sig figs in
+           e.g.: 20.32 (mm)                            working
+
+
+                                                       Allow full marks for
+                                                       correct answer, no
+                                                       working, i.e.:
+                                                       20.32 (mm) = 3 marks
+
+                                                       If no working accept
+                                                       these other bald
+                                                       answers:
+                                                       20.3228.. etc (mm)= 2
+                                                       marks
+                                                       20.34 (mm) = 2
+                                                       marks
+                                                       20.3375.. (mm) = 1
+                                                       mark
+                                                       20.33 (mm) = 1 mark
+Question
+                                Answer                                Accept         Reject   Marks
+ number
+4 (b)      Any two of:                                                                           2
+                                                               Accept reverse
+           Yes / No (no mark)                                  arguments
+
+           MP1 Good way of measuring small values /
+           Measures a larger value;
+
+           MP2 Taking a larger measurement might reduce
+           (%) errors;                                         Ignore comments
+                                                               about human error
+           MP3 Not actually measuring what is required (a
+           particular coin);
+
+           MP4 Possible to make a maths error e.g. when        Ignore reference to
+           dividing / counting /rounding;                      caliper precision
+
+           MP5 Not all coins are necessarily the same / idea   Ignore comments
+           of anomalous coin / bent / worn;                    about gaps
+Question
+                               Answer                                 Accept         Reject       Marks
+ number
+4 (c)      Any three of:                                      Ignore information                      3
+                                                              about calculating or
+                                                              finding volume
+
+           MP1Measure/find mass;
+                                                              Accept “Weighing” to
+                                                              find mass
+           MP2 Using a named instrument - e.g. (top pan)      Ignore measuring
+           balance, scale(s);                                 weight
+
+           MP3 A sensible experimental precaution: e.g.
+           Repeat readings / measure mass of several of
+           coins and divide/ check balance zero;
+
+           MP4 Formula to use (density = mass ÷ volume);
+
+           MP5 A correct density unit mentioned (e.g. kg/m3   Ignore volume = πr2h
+           );
+
+
+
+
+                                                                                              Total 9 marks
+Question
+                                   Answer                                Accept              Reject   Marks
+ number
+5 (a)      Refraction into glass towards the normal (r > 0);     Accept dotted lines                      4
+                                                                 Ignore any reflections
+
+           Angle of incidence and angle of refraction both       Ignore a second
+           labelled correctly at the same surface;               incorrectly labelled pair
+
+           Refraction at the lower surface into air away from
+           the normal;
+
+           Emergent ray parallel to incident ray after correct
+           refraction (by eye);
+
+
+
+                           i
+                               P
+
+
+                               r
+ Question
+                                   Answer                          Accept             Reject   Marks
+ number
+5 (b) (i)    One mark for either sin i or sin r correct;   sin i = 0.866;                          1
+                                                           sin i = 0.8660;
+                                                           sin r = 0.559;
+                            i                  60°         sin r = 0.5592;
+                            r                  34°
+                                                           Ignore degree sign
+                          sin i                0.87
+                                                           Ignore any other
+                          sin r                0.56        values
+
+
+
+      (ii)   n = sin i ÷ sin r;                            Accept                                  1
+                                                           refractive index = sin i
+                                                           ÷sin r
+
+
+      (iii) Two marks for correct answer                   Accept for one mark                    2
+            Refractive index = 1.55;;                      only any other value in
+            Or                                             the range
+            Refractive index = 1.6;;                        1.5 < n < 1.6;
+            Or                                             Any power of 10 error,
+            Refractive index = 1.5;;                       e.g. 155.36;
+Question
+                                 Answer                                 Accept             Reject        Marks
+ number
+5 (c)      Any three of:                                        Ignore reference to                          3
+                                                                critical angle
+           MP1 any mention of repetition / take an average      Ignore second glass
+           of readings;                                         block
+                                                                Ignore different colours
+           MP2 vary i to obtain more values ;
+
+           MP3 plot a graph of sin i against sin r ;
+           OR
+           Calculate/work out/ find n;
+
+           MP4 find gradient of graph ;
+           OR
+           Calculate average of n;
+
+           MP5 sensible experimental precaution /
+           improvement to method (e.g. mark lines on paper,
+           thinner beam, fix block firmly in position, remove
+           anomalies, sharper pencil, use a more precise
+           protractor e.g. ½º);
+
+
+                                                                                                    Total 11 marks
+Question
+                                  Answer                                  Accept           Reject       Marks
+ number
+6 (a) (i)     voltage = current x resistance;                     V=IxR                                      1
+                                                                   Accept
+                                                                  rearrangements
+
+        (ii) Substitution and rearrangement (of correct           Ignore calculations of                     2
+             equation);                                           voltage or resistance
+             Answer given to at least 3 s.f.;
+             e.g. 230 / 22                                        10.5 A (= 10 A)
+             = 10.45 (A)    (≈ 10 A)
+
+  (b)   (i)   Any two of:                                         Ignore any reference                      2
+              MP1 As a safety device / reduces danger /reduces    to electric shock
+              hazards;
+              MP2 In case of fault / short;                       More than 13A
+              MP3 Idea of excessive current;
+              MP4 Prevents (wires or appliance)
+              overheating/fire;
+                                                                                                            2
+
+        (ii) MP1 Because total current (in motor and heater) is    Accept reverse
+             more than 2A;                                        arguments
+
+              MP2 A 2 A fuse would blow / melt / would need to
+              be replaced / circuit would be broken;
+
+
+
+                                                                                                    Total 7 marks
+ Question
+                                     Answer                             Accept            Reject        Marks
+ number
+7 (a) (i)       Work done = force x distance (in direction of   W=Fxd                                       1
+               force);                                          d=W/F
+                                                                F=W/d
+
+
+        (ii)   Substitution (in correct equation);                                                          2
+               Answer;
+               e.g.: W = 1.7 x 0.46 = 0.78 (J);;                0.782
+
+
+        (iii) Response must match 7a(ii) ;                      Accept word answer                          1
+              e.g. 0.78 ;                                       e.g. “the same”
+
+  (b)   (i)    KE is zero /less / decreased;                    No KE                                       1
+                                                                The KE is transferred
+                                                                (to other forms)
+
+        (ii)   Centre of gravity is lower;                      Centre of mass is lower                     1
+                                                                Height is lower and
+                                                                reference to mgh
+
+
+                                                                                                   Total 6 marks
+Question
+                              Answer                                   Accept           Reject       Marks
+ number
+8        An explanation including any five of these ideas (in                                            5
+         any order):                                            Accept reverse
+                                                                arguments, e.g. beta
+           MP1 alpha particles have less penetrating power      particles have more
+           /less range ;                                        penetrating power etc
+
+                                                                Ignore comparisons of
+           MP2 alphas have more charge;                         energy/ velocity/
+           MP3 alphas cause more ionization;                    momentum
+           MP4 alphas are bigger / have more mass;
+
+
+           MP5 (slowing) force on alpha particles is larger;
+           MP6 (kinetic) energy of alpha lost quickly causing
+           ionization;
+           MP7 (larger) alpha particles are more likely to
+           collide with atoms;
+
+
+
+                                                                                                 Total 5 marks
+ Question
+                                     Answer                                 Accept            Reject        Marks
+ number
+9 (a) (i)      momentum = mass x velocity;                                                                      1
+
+
+        (ii)   Substitution into correct equation;                                                              3
+               Calculation;
+               e.g. momentum = 0.15 x 6 = 0.9;;
+               Unit: kg m/s;                                        kg ms-1 Ns
+
+
+        (iii) 0.9 = (0.15 + 0.05) x v;                               Ecf from 8(a) (ii)                         2
+              v = 0.9 ÷ 0.2 = 4.5 (m/s);                            (i.e. answer for 8aii ÷
+                                                                    0.2
+                                                                    or answer for 8aii x 5)
+
+
+  (b)          The student is wrong;                                Student is right if the                     2
+               Because variables are not controlled;                mass of the second
+               e.g. mass of cloth different, mass of (other) tins   cloth is 0.3 kg;;
+               different, cloth velocity not measured
+                                                                    Student is right if the
+                                                                    momentum of the
+                                                                    second cloth is 1.8 kg
+                                                                    m/s;;
+
+                                                                    (assuming all tins are
+                                                                    0.05 kg/ throws new
+                                                                    cloth with exactly the
+                                                                    same velocity)
+
+
+                                                                                                       Total 8 marks
+
+
+                                                                                              PAPER TOTAL: 60 MARK
+Further copies of this publication are available from
+Edexcel Publications, Adamsway, Mansfield, Notts, NG18 4FN
+
+
+Telephone 01623 467467
+Fax 01623 450481
+Email publication.orders@edexcel.com
+Order Code xxxxxxxx Summer 2012
+
+
+
+For more information on Edexcel qualifications, please visit our website
+www.edexcel.com
+
+
+
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

@@ -1,0 +1,717 @@
+Mark Scheme (Results)
+
+Summer 2012
+
+
+
+International GCSE
+Physics (4PH0) Paper 1P
+Science Double Award (4SC0) Paper 1P
+
+Edexcel Level 1/Level 2 Certificate
+Physics (KPH0) Paper 1P
+Science (Double Award) (KSC0) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning
+company. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information, please
+visit our website at www.edexcel.com.
+
+Our website subject pages hold useful resources, support material and live feeds
+from our subject advisors giving you access to a portal of information. If you have
+any subject specific questions about this specification that require the help of a
+subject specialist, you may find our Ask The Expert email service helpful.
+
+www.edexcel.com/contactus
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Our aim is to help everyone progress in their lives through education. We believe in
+every kind of learning, for all kinds of people, wherever they are in the world. We’ve
+been involved in education for over 150 years, and by working across 70 countries,
+in 100 languages, we have built an international reputation for our commitment to
+high standards and raising achievement through innovation in education. Find out
+more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2012
+Publications Code UG032798
+All the material in this publication is copyright
+© Pearson Education Ltd 2012
+INTERNATIONAL GCSE PHYSICS PAPER 1P – SUMMER 2012
+
+
+
+
+  Question
+                                           Answer                       Notes                         Marks
+   number
+ 1 (a)                  A - microwave(s)            REJECT ‘micro’                                        2
+                        B - X–rays                  REJECT ‘X’
+                                                    ACCEPT capital or lower case X, with or without
+                                                    hyphen
+     (b)          (i)   C                                                                                 1
+
+
+
+           (ii)         D                                                                                 1
+
+
+
+
+                                                                                                  Total 4 Marks
+Question
+                                   Answer                                                Notes                            Marks
+ number
+2 (a) (i)    total;                                                ACCEPT TIR for 2 marks                                      1
+             internal;                                             ‘total refraction’ = 1, ‘internal refraction’ = 1           1
+             (reflection)                                          ‘total internal refraction’ = 1 (list principle)
+                                                                   ‘reflection’ alone = 0
+        (ii) Any ONE of                                            ANSWER may be given on the DIAGRAM                          1
+             (Angle of) reflection ;                               REJECT single letter ‘r’
+             θ > critical angle;                                   REJECT θ = critical angle
+             45º / 45 degrees / 45
+
+
+  (b)        Internal reflection at Y;                             IGNORE any diagram arrows                                   3
+             Second internal reflection at lower right surface;
+             Approximately correct reflections at both faces and
+             emerging parallel (by eye);
+
+
+
+
+                                                                                                                       Total 6 Marks
+Question
+                                  Answer                                             Notes                         Marks
+ number
+3          Any FOUR of                                                                                                  4
+           Reaction time of driver (inc comment on              ACCEPT ‘thinking distance / time’ as an
+           drink/drugs / driver paying attention / driver       alternative to these points
+           distracted /driver tired);                           IGNORE ‘condition of driver’
+
+                                                                ACCEPT ‘braking distance (of the car)’ as an
+           Condition of car’s brakes/force applied to brakes;   alternative to these three ‘condition’ points
+           Condition of car’s tyres;                            IGNORE ‘condition of car’
+           Condition of road surface (inc ice/water/mud
+           /friction ideas);
+
+           Stopping distance of car;
+
+           Velocity / speed / behaviour of rabbit (across
+           road);
+
+           Distance of rabbit from car;
+
+           Visibility factor (e.g. fog / dirty windscreen);
+                                                                i.e. momentum of car and velocity of car and
+                                                                mass of car only scores two of the marks
+           ALLOW MAXIMUM of TWO from these                      available
+           Kinetic energy of car;
+           Momentum of car;
+           Velocity / speed of car;
+           Mass / weight of car / number of passengers;
+
+
+
+                                                                                                                Total 4 Marks
+Question
+                                   Answer                                            Notes                          Marks
+ number
+4 (a) (i)     pressure = force ÷ area;                          pressure = force ÷ area                                 1
+                                                                area = force ÷ pressure
+                                                                force = pressure x area
+                                                                Accept standard symbols (P, F, A) – upper or
+                                                                lower case acceptable for this item
+                                                                REJECT relationship ‘triangle’ on its own
+
+        (ii) Substitution into correct equation / 8 times the   Correct final value = 2 irrespective of working         2
+             force;
+             Calculation;
+             e.g. pressure = 8 x 0.036 ÷ 0.0013 =               Final value of 27.7 or 28 scores 1 (since it is a
+                                                                correct calculation that has missed the x8
+                                                                factor)
+
+              220 (Pa)                                          ALLOW
+                                                                222 (Pa), 221.5…… (Pa), 220 (Pa)
+                                                                for final value
+                                                                NO significant figure penalty
+
+  (b)   (i)   (total) force is unchanged / the same;                                                                    2
+              same mass/number/weight (of coins);               ACCEPT
+                                                                ‘force is the same because the weight is the
+                                                                same’=2
+                                                                ‘force is the same because the mass is the
+                                                                same’=2
+        (ii) Reduced / less;                                                                                            1
+
+              ONE of -
+              (reduced) by a factor of 8;                                                                               1
+              same mass/weight/force spread over a larger       NOT ACCEPT ‘larger surface area’ alone
+              area;
+              calculates the new pressure;
+
+
+                                                                                                                Total 7 Marks
+ Question                                                                                                          Mark
+                                    Answer                                            Notes
+  number                                                                                                            s
+5    (a) (i)     moment = force x (perpendicular) distance       ACCEPT Moment = F x d or correct                     1
+                 (from the pivot);                               rearrangement
+                                                                 REJECT moment = force x distance moved
+                                                                 REJECT ‘m’ or ‘M’ for ‘moment’
+
+          (ii)   Substitution in correct equation;                                                                    3
+                 Calculation;                                    Correct final value = 2 irrespective of working
+                 Consistent Units;
+
+                 e.g. If calculated in metres
+                 7 x 0.04;
+                 0.28 or 0.3;
+                 Nm;                                             ACCEPT newton metres, N.m
+                                                                 REJECT ‘nm’, ‘NM’, J, N/m
+                 e.g. If calculated in centimetres
+                 7 x 4;
+                 28 or 30;
+                 Ncm;                                            ACCEPT newton centimetres, N.cm
+                                                                 REJECT ‘ncm’, ‘NCM’, J, N/cm
+
+    (b)          Length/distance to pivot of lever R less than   ACCEPT Less than 0.04 m                               2
+                 lever A / closer to pivot; ORA                  IGNORE ‘less leverage’
+
+
+                 So more (force) needed to cause the same        ACCEPT appropriate use of equation / Force =
+                 moment; ORA (i.e. if force was the same,        14 N
+                 moment would be less)
+
+                                                                 ACCEPT Overcoming friction for one mark
+
+                                                                 IGNORE references to principle of moments
+                                                                 (stated or implied)
+
+                                                                 REJECT ‘momentum’ for ‘moment’
+                                                                                                               Total 6 Marks
+ Question
+                                     Answer                                                Notes                   Marks
+  number
+6   (a) (i)    170 x 0.74;                                               Correct final value = 2 irrespective of      2
+                                                                         working
+
+                                                                         If final value is incorrect, award one
+                                                                         mark for correct working
+
+                                                                         OR
+
+               126 (m);                                                  ACCEPT 125.8 (m) for one mark
+
+        (ii)   Any two of                                                ACCEPT any other reasonable point            2
+               Miscounted number of paces;                               IGNORE ‘used no measuring equipment’
+               Guessed / estimated pace length;                          IGNORE ‘human error’ alone
+               Uneven pace length;
+               Measuring the shadow, not the wheel;
+               Given to the nearest metre;
+               ground may not be flat;
+               shadow is different at different times of the day;
+               shadow may have changed during measuring;
+               may not have walked in a straight line;
+               may not have walked across the centre of the shadow;
+
+        (iii) Any one of                                                 ACCEPT other reasonable points                1
+              Repeat and remove anomalies;                               ‘Repeat’ alone is insufficient
+              check measurement of pace;
+              use of tape measure / metre rule / trundle wheel / click
+              wheel / step counter / GPS receiver;
+                                                                         IGNORE ‘measure the actual London
+                                                                         Eye’ (doesn’t improve the accuracy of
+                                                                         this method)
+   Question
+                                           Answer                                     Notes                  Marks
+    number
+ 6    (b)   (i)   Suitable scale chosen (>50% of grid used);                                                    5
+cont
+                  Axes labelled with scales and units;                  Units required on each axis
+                                                                        On the time axis, accept ‘min(s)’
+                                                                        but not ‘m’
+
+                  Plotting to nearest half square (minus one for each   Two marks for plotting – lose one
+                  plotting /                                            mark for each mistake to a
+                  scale error);;                                        maximum of losing two marks
+
+                                                                        Judged by eye
+                  Line (curve) of best fit acceptable;                  Not ‘dot-to-dot’, line should pass
+                                                                        within one small square of each
+                  Sample graph:                                         plotted point
+
+                                                                        ACCEPT graph plotted with axes
+                                                                        either way round
+  Question
+                                          Answer                                            Notes               Marks
+  number
+6    (b)   (ii) 120 (m)                                                       ACCEPT 120±5 (m);                     1
+     (b)   (iii) Yes (no mark)                                                Accept NO if back up by incorrect     1
+                 Because 122 m is within tolerance / error zone /             value for (b) (ii)
+                 uncertainty of altimeter reading / (altimeter is) correct to
+                 nearest 5m / reading may not have been at the very top; REJECT inconsistent answers (e.g.
+                                                                              ‘no’ followed by reasoning that
+                                                                              supports ‘yes’)
+
+                                                                           IGNORE ‘only 2m away’, ‘very
+                                                                           close to’, ‘nearly the same’, ‘rough
+                                                                           estimate’ – key marking point is
+                                                                           uncertainty, not closeness
+
+                                                                                                             Total 12 Marks
+Question
+                                   Answer                                                Notes                          Marks
+ number
+7 (a)      Any 4 of:                                                                                                        4
+           heat loss is reduced / traps heat;                      seen anywhere in the answer
+
+           relating to the air being an insulator –
+           air is a (good) insulator / air insulates / air is      ACCEPT ‘air stops conduction / air does not
+           insulation / air is a bad conductor /air reduces        conduct’
+           conduction;
+
+           relating to the blanket / fibres being an insulator –   ACCEPT ‘blanket’, ‘fibres’, ‘cloth’, ‘fabric’, etc
+           blanket is a (good) insulator / blanket insulates /     as the same thing – ‘it’ refers to the blanket
+           blanket is insulation / blanket is a bad conductor /    ACCEPT ‘blanket stops conduction / blanket
+           blanket reduces conduction;                             does not conduct’
+
+           relating to convection –
+           air is trapped / blanket traps air / air movement       ACCEPT ‘air cannot move’
+           reduced;                                                IGNORE ‘keeps out cold air’
+
+           convection (currents) reduced / convection
+           (currents) stopped;
+
+           relating to sweating –                                  NOT ACCEPT ‘stops sweating’
+           sweat cannot evaporate;
+
+           (so) less cooling effect from sweating;
+
+  (b)      Mark is for the reason and must match yes / no                                                                  1
+           statement
+           Any ONE of -
+           Yes / right                                             IGNORE shiny
+           (Al / foil / heat) reflects;
+           Al is a poor absorber/emitter (of radiation);
+                                                                   ACCEPT answers that refer to the blanket if
+           No / wrong                                              they imply a relevant point, e.g. ‘no, because
+           (Al / foil) is a (good) conductor / bad insulator;      the blanket would conduct away less heat’
+                                                                                                                        Total 5 Marks
+ Question                                                                                                  Mark
+                               Answer                                         Notes
+  number                                                                                                    s
+8 (a)           A (background radiation)                                                                      1
+
+   (b)                                                    WTTE throughout this part                           2
+
+                Any TWO of
+                1. Range / penetration of alpha           ACCEPT ‘cannot penetrate skin’ / ‘travel a few
+                radiation is low;                         cm in air’
+
+                                                          ACCEPT ‘all around us’, ‘more likely to come
+                2. Radon (is a gas so) particles /atoms   into contact’,
+                mobile                                    ACCEPT ‘contained’, ‘stays in detector’
+                OR
+                americium (solid so) particles / atoms    ACCEPT ‘can be breathed in’, ‘can get inside
+                stay in place;                            body’, ‘can damage (internal) cells /organs’
+                                                          ACCEPT ‘high up’, ‘far from people’
+                3. Radon can be inhaled / damage
+                internal tissue
+                OR
+                radiation from americium stays within
+                smoke detector / absorbed by the
+                plastic;
+
+
+  (c)    (i)    A (86)                                                                                        1
+
+         (ii)   B (134)                                                                                       1
+
+  (d)     (i)   Bq / becquerel(s);                        ACCEPT approximate / phonetic spellings of          1
+                                                          becquerel / Becquerel / bekerel
+                                                          REJECT B, BQ, bQ, bq
+Question                                                                                             Mark
+                             Answer                                   Notes
+number                                                                                                s
+      (ii)    Time for halving / time for 50%                                                           2
+              decrease;                          ACCEPT Number of radon-220 nuclei
+              of the (radio)activity / no of
+              (radioactive) atoms / no of        IGNORE references to ‘mass’
+              (radioactive) nuclei /emissions;
+
+
+
+
+      (iii)   55±4 (s);;                         Answer in tolerance, but without obvious              2
+                                                 working gain full marks
+
+                                                 IGNORE misread from graph if answer within
+                                                 tolerance
+
+                                                 If final value missing or outside tolerance, look
+                                                 for evidence of using graph correctly for one
+                                                 mark
+                                                 e.g. appropriate use of activity axis such as
+                                                 lines across at 600 Bq and 300 Bq. or single
+                                                 line across at 350 Bq)
+
+                                                                                                      Total 10 Marks
+ Question
+                                 Answer                                              Notes                        Marks
+ number
+9 (a)       C (longitudinal waves)                                                                                    1
+
+  (b)       FIVE marking areas –                                 ACCEPT points made on a labelled diagram             5
+
+            Reference to speed = distance travelled ÷ time       Need not be explicit, could be through
+            taken;                                               description, e.g. ‘and then divide the 100m by
+                                                                 the time measured’
+
+            Measuring a time (of travel) for a known distance     examples –
+            / measuring distance for a known time (of travel);   ‘stand a known distance away from a wall and
+                                                                 time how long it takes for an echo to come
+                                                                 back’
+                                                                 ‘put two microphones on a bench connected to
+                                                                 a CRO to measure the time it takes for a sound
+                                                                 to go from one microphone to the other’
+            Further appropriate detail for making a              stand at opposite sides of a room and time how
+            measurement;                                         long it takes for sound to go across’
+
+                                                                 examples –stating suitable equipment and some
+                                                                 indication of how to use it, e.g.
+                                                                 ‘have your partner facing away from you and
+                                                                 start the timer when you make a sound – when
+                                                                 they hear the sound they turn round and you
+            Idea of repeats / averaging / range of values;       stop the timer’
+
+            Realistic values for experiment to work              Details of ALL relevant measurements NOT
+            suggested;                                           required, just one example
+
+
+
+                                                                 e.g. – realistic –
+                                                                 ‘have your partner stand 100m away’
+                                                                 ‘stand 50m from a wall...time echo’
+                                                                 ‘place two microphones 1m apart...’
+                                                                e.g. – not realistic –
+             ALTERNATIVE APPROACH –                             ‘have students stand 10m apart and time when
+                                                                they hear the sound...’
+             reference to speed = frequency x wavelength;       ‘use timers to measure the sound across a
+             indication of set up (e.g. signal generator and    classroom’
+             CRO);
+             method to find wavelength (e.g. standing waves);   If no indication of values given – e.g. ‘spread
+             method to find frequency (e.g. via timebase of     out on the school field’ then this mark is NOT
+             CRO);                                              accessible
+             additional relevant experimental detail;
+
+(c)   (i)    316 (±2) (m/s)                                                                                             1
+
+      (ii)   Speed of sound decreases with height;              IGNORE ‘inversely proportional’                         2
+                                                                IGNORE ‘*(directly) proportional’
+                                                                ACCEPT ‘negative correlation
+
+             Idea of linear relationship /constant rate;
+
+
+      (iii) Yes / Right (no mark)                                ACCEPT correct reference to graph, e.g.                2
+            Aeroplane does not need to fly so fast (to make a   figures;
+            sonic boom);
+            Speed of sound lower (higher up) (ORA);             IGNORE references to not being able to hear the
+                                                                boom from that high up
+
+                                                                IGNORE repetition from the stem – ‘so it is
+                                                                easier for the plane to make a sonic boom’
+
+                                                                IGNORE all references to
+                                                                pressure/resistance/drag/friction/plane travels
+                                                                faster/
+
+
+
+                                                                                                                  Total 11 Marks
+ Question
+                                 Answer                                            Notes                          Marks
+ number
+10          Bright light low resistance/Dim light high       ACCEPT Correct answers shown on a labelled               3
+            resistance;                                      sketch graph (light / intensity / light intensity
+                                                             acceptable for one axis, resistance for the
+            Idea of an inverse relationship between R and    other)
+            intensity;
+            e.g. ‘bright at lower resistance’ ORA =2 marks
+
+            Idea of non-linear relationship;
+
+
+
+                                                                                   = 0 (axis/axes not
+                                                             labelled)
+
+
+
+
+                                                                                = 2 (first two marking
+                                                             points)
+
+
+
+
+                                                                                   = 3 marks
+
+                                                             If diagram and text contradict, use list principle
+
+                                                             REJECT Negative values of resistance or light
+                                                             intensity in sketch graph for 1 mark
+
+
+                                                                                                                  Total 3 Marks
+ Question
+                                     Answer                                                Notes                       Marks
+ number
+11 (a) (i)     Reference to a (magnetic) field / flux / field lines;    MUST refer to relative motion between coil /        2
+               Which changes in the coil / cuts the coil ORA ;         wire and (magnetic) field – references to
+                                                                       moving magnet insufficient (and repeat of
+                                                                       stem)
+
+                                                                       ‘wire cuts (magnetic) field’ = 2 marks
+
+         (ii) Faster/more energetic movement (shaking);                ACCEPT More turns on the coil (not bigger            1
+                                                                       coil);
+                                                                       ACCEPT Stronger magnet / magnetic field (not
+                                                                       bigger magnet);
+
+                                                                       REJECT ‘more coils’ / ‘more loops’
+                                                                       REJECT ‘add another magnet’
+
+   (b)   (i)   C (there is a current in the circuit)                                                                       1
+
+         (ii) LED wastes less energy / produces less heat (than                                                            2
+              a filament lamp); ORA
+              Useful energy output ÷ total energy input is larger
+              for the LED / useful output is closer to total
+              (energy) input; ORA
+
+
+
+                                                                                                                       Total 6 Marks
+ Question
+                                     Answer                                       Notes                        Marks
+ number
+12 (a) (i) light;                                                                                                   2
+        (ii) kinetic;
+
+    (b)   (i)   Power = energy ÷ time                        power = energy ÷ time                                 1
+                                                             energy = power x time
+                                                             time = energy ÷ power
+
+                                                             ONLY ACCEPT standard letters (P, E, t)
+          (ii) Substitution into correct equation;           Correct final value gets all three marks              3
+               Rearrangement;                                irrespective of working.
+               Calculation;
+               e.g.                                          Substitution and rearrangement in either order.
+               78 = energy ÷ 10
+               78 x 10                                       Rearrangement may be shown in (b)(i)
+               780 (J)
+
+
+    (c)         Useful energy calculated;                                                                           2
+                Correct substitution in formula;
+                e.g.
+                200 – 176 OR 24 (J)                          Second line of working scores 2 (since the use
+                24 ÷ 200 (x 100 = 12%)                       of 24 implies first line has been correctly
+                                                             carried out)
+
+                ALTERNATIVE METHOD
+
+                energy wasted = 176 ÷ 200 OR 88(%);
+                useful energy transfer = 100 – 88 = (12%);   Second line of working scores 2 (since the use
+                                                             of 88 implies first line has been correctly
+                                                             carried out)
+
+
+                                                                                                               Total 8 Marks
+ Question
+                                      Answer                                          Notes                         Marks
+  number
+13 (a)          A (chemical Æ electrical Æ kinetic)                                                                     1
+
+   (b)   (i)    KE = ½ x m x v2 ;                                                                                       1
+
+         (ii)   substitution into correct equation;              correct answer = 2 marks                               2
+                Calculation;
+                e.g. ½ x 600 x 282 ;
+                240000 (J);                                      ACCEPT 235200 (J);
+
+   (c)   (i)    gpe = mass x g x height;                         ACCEPT GPE = mgh                                       1
+                                                                 ACCEPT gravitational field strength/acceleration
+                                                                 due to gravity for g
+
+         (ii)   substitution into correct equation;              correct answer = 2 marks                               2
+                Calculation;
+                e.g. 600 x 10 x 1000                             ALLOW 5 880 000 (from g = 9.8)
+                6 000 000 (J) or 6000 k(J) or 6 M(J)
+
+         (iii) EITHER                                                                                                   2
+
+                Calculation of energy supplied (by fuel cells)
+                 24 kW x 180 s OR 4 320 000 (J);
+
+                Comparison with energy required
+                4 320 000 < 6 000 000;                           ALLOW ECF if 6 000 000 not seen
+
+                OR
+
+                Calculation of power required
+                 6 000 000 J ÷ 180 s OR 33.3 kW;                 ALLOW ECF if 6 000 000 not seen
+
+                Comparision with fuel cells
+                33.3 kW > 24 kW;
+ Question
+                                  Answer                                  Notes                         Marks
+  number
+13 (c) (iv) use of P= I x V for one cell ;                                                                  2
+            e.g. 30 x 0.6 OR 18(W)
+
+             calculation;                            First Marking Point can be credited if ‘18’ or
+             e.g 24 000 ÷ 18 = 1333 (> 1300)         ’30 x 0.6’ seen in calculation
+             OR
+             1300 x 18 = 23400 (< 24000)
+
+
+             ALTERNATIVE
+
+             Using E= IVt for one cell;
+             e.g. 30 x 0.6 x180 OR 3240(J)
+
+             calculation;
+             e.g. 4 320 000 ÷ 3240 = 1333 (> 1300)
+             OR
+             1300 x 3240 = 4 212 000 (< 4 320 000)
+
+
+
+
+                                                                                                      Total 11 Marks
+ Question
+                                     Answer                                                Notes                     Marks
+ number
+14 (a)         Substitution into correct equation;                      correct answer = 2 marks                          2
+               Calculation;
+               e.g. 10 000 x 10 = p2 x 270
+               p2 = 370 (kPa)                                           ACCEPT 370.37….. (kPa)
+
+   (b)         pressure decreases;                                                                                        3
+
+               Any two from:
+               molecules slow down;                                     ACCEPT less kinetic energy / less momentum
+               less frequent collisions with walls / don’t collide as   IGNORE collisions with each other
+               much with walls;
+               less hard /less force (on same area);                    ACCEPT smaller momentum change (in
+                                                                        collisions)
+
+   (c)   (i)   Pressure decreases;                                                                                        2
+
+               One of
+               Fewer molecules (bombarding container);
+               Less force from the molecules;
+
+         (ii) Gas leaves (the liquid)/Expands/Foams the cream;          ACCEPT Cools;                                     1
+
+                                                                                                                     Total 8 Marks
+ Question
+                                       Answer                                                 Notes                   Marks
+  number
+15 (a) (i)      Terminal (velocity);                                                                                       1
+
+
+
+         (ii)                                                              IGNORE descriptions of reaching terminal        3
+               upward force = downward force / forces balanced            velocity
+               / no resultant force / resultant force = 0;
+               reference to F = ma / reference to (Newton’s) 1st
+               or 2nd Law;
+               no acceleration / acceleration = 0;
+         (iii) faster speed / higher velocity / fell more quickly;                                                         2
+
+                Any one of –
+                smaller (surface) area;
+                Initially less resistive force / air resistance / drag;   NOT ACCEPT ‘no air resistance’
+                different time (to reach terminal velocity);
+                less deceleration (before reaching terminal               IGNORE upthrust
+                velocity);
+
+
+   (b)          (Stopping distance) increased / further / longer;         IGNORE references to ‘longer time’               2
+
+                Suitable reason, e.g.                                     must be comparative, e.g. less / slower /
+                Since less braking force / air resistance / drag /        longer
+                takes longer to decelerate / reduced deceleration /
+                smaller resultant force;
+
+
+
+                                                                                                                      Total 8 Marks
+ Question
+                                        Answer                                            Notes                      Marks
+ number
+16 (a)           Any two of                                                                                              2
+                 braking force;
+                 air resistance / drag;                              ACCEPT Headwind/wind resistance in this case
+                 (road or tyre) friction;
+
+     (b)   (i)   force = mass x acceleration;                        ACCEPT mass = force ÷ acceleration                  1
+                                                                     ACCEPT acceleration = force ÷ mass
+                                                                     ACCEPT standard symbols, F = m x a
+
+           (ii) Substitution in correct equation;                    correct answer = 2 marks                            2
+                Calculation;
+                e.g. 1400 x 5.5 = 7700 (N) or 7.7 k(N)
+
+     (c)         Attempt at area under the graph (e.g. ½ x base x    correct answer = 3 marks                            3
+                 height);
+                 ½ x 4 x 22;                                         first mark implied in correct substitution
+                 Correct answer 44 (m);
+
+                 OR
+
+                 distance = (average) speed x time;
+                 11 x 4;                                             first mark implied in correct substitution
+                 correct answer 44 (m)
+     (d)   (i)   (graph is a) curve(d line) /gradient changes /                                                          1
+                 slope changes / (graph is) not a straight line /
+                 graph levels off;
+
+         (ii) Any two of                                             IGNORE references to terminal velocity              2
+              Increase in air resistance / drag / wind resistance;   IGNORE ‘more weight in the car’
+              Increase in road resistance / (tyre) friction;         IGNORE ‘driver changed gear’
+              Decrease in resultant force;                           IGNORE ‘driver turned corner’
+              Road becomes steeper / goes uphill;
+Total 11 Marks
+
+                                                                                                            PAPER TOTAL: 120 MARKS
+Further copies of this publication are available from
+Edexcel Publications, Adamsway, Mansfield, Notts, NG18 4FN
+
+
+Telephone 01623 467467
+Fax 01623 450481
+Email publication.orders@edexcel.com
+Order Code xxxxxxxx Summer 2012
+
+
+
+For more information on Edexcel qualifications, please visit our website
+www.edexcel.com
+
+
+
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

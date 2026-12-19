@@ -1,0 +1,298 @@
+Mark Scheme (Results)
+
+January 2012
+
+
+
+International GCSE Physics (4PH0)
+Paper 2P
+Edexcel and BTEC Qualifications
+Edexcel and BTEC qualifications come from Pearson, the world’s leading
+learning company. We provide a wide range of qualifications including
+academic, vocational, occupational and specific programmes for employers.
+For further information, please call our GCE line on 0844 576 0025, our
+GCSE team on 0844 576 0027, or visit our qualifications website at
+www.edexcel.com. For information about our BTEC qualifications, please call
+0844 576 0026, or visit our website at www.btec.co.uk.
+
+If you have any subject specific questions about this specification that
+require the help of a subject specialist, you may find our Ask The Expert
+email service helpful.
+
+Ask The Expert can be accessed online at the following link:
+
+http://www.edexcel.com/Aboutus/contact-us/
+
+
+Alternatively, you can speak directly to a subject specialist at Pearson about
+Edexcel qualifications on our dedicated Science telephone line: 0844 576
+0037
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We
+believe in every kind of learning, for all kinds of people, wherever they are
+in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an
+international reputation for raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+January 2012
+Publications Code UG030780
+All the material in this publication is copyright
+© Pearson Education Ltd 2012
+INTERNATIONAL GCSE PHYSICS 4PH0 2P – JANUARY 2012
+
+Question
+                                Answer                                 Notes       Marks
+ number
+1 (a) (i)   D                                                                          1
+
+        (ii) C                                                                         1
+
+  (b)       f = 1/T (NO MARK)                       Bald 0.2 (Hz) scores 2 marks       2
+            f= 1/5;
+            0.2 (Hz);
+Question
+                                   Answer                                             Notes                       Marks
+ number
+2 (a)         something to measure length;                        If more than two responses given, each
+              e.g. (metre) rule(r), tape measure, trundle/click   incorrect response negates a correct response       1
+              wheel, pedometer, step counter                      Ignore ticker-tape, ticker-timer, video
+              something to measure time;                                                                              1
+              e.g. stopwatch, stopclock, timer
+
+  (b)         Correct plotting (ignoring 0,0);                                                                        3
+              Line joins (10,14) to origin;                       Allow ecf on plotting
+              Smooth curve (by eye) to right of (10,14)           Ignore any kink at (10,14)
+
+
+  (c)         26 (m)                                              Ecf from graph in (b)                               1
+                                                                  Allow ± 0.5 (half a small square)
+
+  (d)   (i)   slowed down                                         Reject: accelerates and slows down                  1
+
+
+        (ii) graph becomes less steep / levels off                Allow description based on figures from graph       1
+Question
+                                    Answer                                                Notes                       Marks
+ number
+3 (a)         electrons;                                                                                                  2
+              negative;
+
+  (b)   (i)   (droplets) repel each other / repulsive force / like   Ignore: attraction of paint to object                2
+              charges repel;                                         Ignore: references to paint sticking
+              (droplets) spread out / finer spray;
+
+        (ii) Any two from                                                                                                 2
+             (object) attracts droplets /paint OR opposite           Ignore: references to paint sticking
+             charges attract;
+             paint reaches back of object / obscured places (at
+             same time);
+             less paint wasted;
+
+  (c)         risk of spark / shock /damage;                         Accept: lightning, fire, explosion,                  2
+                                                                     Reject: risks from current electricity
+
+              related risk reduction;                                risk reduction method needs to apply to stated
+              e.g. earth connection, appropriate use of              risk
+              insulation                                             Accept: earthed, earthing, grounding, rubber
+                                                                     gloves
+                                                                     Reject: “rubber earth strip (under cars)”
+Question
+                                     Answer                                              Notes                         Marks
+ number
+4 (a)          Any three of                                                                                                3
+               evaporation as liquidÆ gas/vapour;                   Accept: water/sweat Æ gas/vapour
+
+               higher (kinetic) energy/faster particles/molecules   Accept: particles leaving take heat with them
+               leave/ evaporate;
+
+               reducing (average) energy of particles left /heat    Accept: lower energy particles remain
+               remaining;
+
+               reducing temperature;
+
+  (b)   (i)    (still covered in) sweat /evaporation mentioned;     Ignore: conduction, convection and radiation           2
+                                                                    losses
+               not generating as much 'new' heat;                   Ignore: reference to shiny sheet
+
+        (ii)                                                        Ignore: conduction losses                              2
+               Either
+               barrier to reduce particle movement;                 Accept: barrier to air currents / air is trapped
+               reducing convection / evaporation;
+               OR
+               (shiny) surface reflects/poor absorber;
+               reducing radiation /IR losses;
+  Question
+                                        Answer                                           Notes                         Marks
+  number
+5  (a)             A method involving a suitable measurement or      Allow assumption that bench is horizontal and         2
+                   comparison;                                       /or stand is vertical
+                   An appropriate check for horizontality;
+                   e.g.:
+                                                                     Allow alternative methods and checks that
+                   measure height between ruler and bench in         would work
+                   several places;
+                   height readings consistent;
+                   OR
+                   set a marker level with pivot;
+                   same height as end of ruler;
+                   OR
+                   place spirit level on ruler;
+                   bubble should be central;
+                   OR
+                   measure angle between stand and ruler;
+                   check for right angle
+
+    (b)      (i)   moment = force x (perpendicular) distance (from   or equivalent                                         1
+                   pivot)
+
+          (ii)     2 x 60 / 2 x 0.6;                                                                                       3
+                   120 / 1.2;
+                   N cm / N m;
+
+    (c)      (i)   mass / weight of ruler;                                                                                 2
+
+                   weight acts downwards /increases (clockwise)      Allow: idea that forcemeter also supports ruler
+                   moment;
+
+          (ii)     off scale on the forcemeter                                                                             1
+    Question
+                                    Answer                                              Notes                       Marks
+    number
+5    (d)       Explanation including:                              Accept similar points made using mathematical        3
+                                                                   symbols
+               clockwise and anticlockwise moments equal;          e.g.
+               (and fish are) closer to A;                              taking moments – FA x = FB y
+                                                                        reworking – FA = (y/x)FB
+                                                                        y > x (so FA > FB)
+               so to get same moment for smaller distance (force
+               must be larger);                                    i.e idea that force and distance are inversely
+                                                                   proportional
+ Question
+                                     Answer                                                Notes                      Marks
+ number
+6 (a) (i)      B turbine                                                                                                  1
+
+        (ii)   C generator                                                                                                1
+
+  (b)   (i)    power = voltage x current                                Allow: equivalent arrangements                    1
+                                                                        Allow: P=IV etc
+                                                                        Reject use of units for quantities
+
+        (ii)   Correct equation (any arrangement);                                                                        3
+               e.g.: power in = power out / VINIIN = VOUTIOUT / IIN
+               /IOUT= VOUT/VIN
+               Correct substitution;                                    Accept: 5/23 and correct conversion to
+               e.g.: VOUT/VIN = 115/25 (or 4.6)   OR IOUT /IIN=         volts
+               25/115 (or 0.22)
+               Correct deduction based on working:                      Bald ‘output current smaller’ = 0 mark
+               e.g. output current is smaller                           Bald ‘output current 4.6 times smaller’ = 3
+                                                                        marks
+
+        (iii) (lower current leads to) less (resistive) energy /heat/                                                     1
+              power losses
+ Question
+                                   Answer                  Notes   Marks
+ number
+6 (c)       ANY FOUR FROM                                              4
+            Radioactive / emits radiation;
+            High activity;
+            Long half live / need for long term storage;
+            Danger / harm to people /environment;
+            Expensive to contain / dispose of;
+            Need for security /shielding / burial;
+            Social aspect eg. location of storage;
+Question
+                                Answer                                      Notes       Marks
+ number
+7 (a)      any four from –                                                                  4
+           (at lower temp)
+           particles move at lower speed / lower kinetic
+           energy;
+           on average;
+           so hit sides less often / with less energy;     Accept: momentum arguments
+           reducing force / pressure;
+           tension in rubber;
+           pulls balloon material into smaller size;
+Question
+                                 Answer                                              Notes                        Marks
+ number
+7 (b)      Any three explanations of faulty method, with a        CREDIT any explanation OR improvement, up       max 6
+           workable improvement.                                  to three of each, wherever seen
+           Note that the fault needs to be properly identified,   i.e. the “Fault” and “Improvement” marks do
+           not just “the method is faulty / inadequate”, or the   not have to form a matching pair.
+           method numbered with a comment that “Step 2 is
+           wrong”
+
+           Fault #1
+           'different time in freezer' does not give range of
+           temps / always cools to same temp;
+           Improvement #1                                         Allow answers that mention high and/or low
+           Way to get range of temp ;                             temperatures
+           e.g use water bath(s), use freezer(s) set to
+           different temps
+
+           Fault #2                                               Needs to be more than: can’t + statement from
+           Difficult /hard to 'measure temp of balloon with       stimulus
+           thermometer' OR this doesn’t measure temp of
+           gas inside;
+           Improvement #2                                         Ignore reference to room temperature
+           Measure temperature of surroundings ;
+           e.g. inside of freezer, water bath or air
+
+           Fault #3
+           Measuring / plotting ‘size' is imprecise /too vague;
+           Improvement #3
+           measure / plot a more precise quantity;                Not temperature
+           e.g. volume / length / diameter / circumference
+Fault #4
+'measure size next to ruler' is an inaccurate       Allow mention of parallax
+method / difficult to measure (with a ruler) /
+comment on shape ;
+Improvement #4
+Sensible method to measure (a relevant quantity);
+e.g. measure volume by displacing water,
+measure circumference using tape/string, use set
+squares with ruler
+
+Fault #5                                            NOT “time in freezer”
+repeating does not make it a fair test;
+Improvement #5
+control a named variable that does;
+e.g. starting volume of balloon
+
+Fault #6
+balloon may warm up between leaving the freezer
+and being measured;
+Improvement #5
+method of minimising this;
+e.g. idea of measuring quickly, having whole
+experiment at the measured temperature
+
+
+
+                                                                                PAPER TOTAL: 60 MARKS
+Further copies of this publication are available from
+Edexcel Publications, Adamsway, Mansfield, Notts, NG18 4FN
+
+
+Telephone 01623 467467
+Fax 01623 450481
+Email publication.orders@edexcel.com
+Order Code xxxxxxxx January 2012
+
+
+
+For more information on Edexcel qualifications, please visit
+www.edexcel.com/quals
+
+
+
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

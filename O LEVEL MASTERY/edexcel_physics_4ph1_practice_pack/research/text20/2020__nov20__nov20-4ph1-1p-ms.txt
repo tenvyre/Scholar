@@ -1,0 +1,522 @@
+Mark Scheme (Results)
+
+
+November 2020
+
+Pearson Edexcel International GCSE
+In Physcis (4PH1) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the
+details on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all kinds of
+people, wherever they are in the world. We’ve been involved in education for over 150 years,
+and by working across 70 countries, in 100 languages, we have built an international reputation
+for our commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+Autumn 2020
+Publications Code 4PH1_1P_2011_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2020
+General Marking Guidance
+
+
+
+            •   All    candidates        must     receive     the      same
+                treatment. Examiners must mark the first candidate in
+                exactly the same way as they mark the last.
+            •   Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme
+                not according to their perception of where the grade
+                boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award
+                zero marks if the candidate’s response is not worthy of
+                credit according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded
+                and exemplification may be limited.
+            •   When examiners are in doubt regarding the application
+                of the mark scheme to a candidate’s response, the team
+                leader must be consulted.
+            •   Crossed out work should be marked UNLESS the
+                candidate has replaced it with an alternative response.
+ Question
+                                  Answer                                  Notes                  Marks
+ number
+1 (a)       one mark for each correct line drawn;;;            allow line for reflection           3
+                                                               drawn to first or second
+                                                               example diagram
+
+                                                               allow two lines drawn from
+                                                               reflection to first and
+                                                               second diagrams only
+
+                                                               reject mark if two lines
+                                                               drawn from either TIR or
+                                                               refraction
+
+
+
+
+  (b)       any two from:                                      allow higher level common           2
+                                                               properties e.g. diffraction,
+                                                               interference etc.
+            (all waves) reflect;
+            (all waves) refract;
+            idea that (all waves) transfer energy (without     allow ‘information’ for
+            transferring matter);                              energy
+            (all waves) have amplitude/wavelength/frequency;
+
+
+
+
+                                                                Total for Question 1 = 5 marks
+ Question
+                                   Answer                                         Notes                 Marks
+ number
+2 (a)       any attempt at gradient/reference to correct              check graph for evidence of         3
+            formula;                                                  working
+            substitution of values from graph;
+            evaluation;                                               ignore minus sign
+
+            e.g.
+            acceleration = change in velocity/time taken
+            acceleration = (-)45 / 39
+            acceleration = (-)1.2 (m/s2)                              allow 1.1-1.2 (m/s2)
+
+
+   (b)      any attempt at or reference to an area;                   allow alternative method            3
+                                                                      using v2 = u2 + 2as with answer
+                                                                      from (a)
+            correct attempt = ½ × 45 × 39;                            allow ECF of incorrect velocity
+                                                                      or time reading if also used in
+                                                                      (a)
+            correct evaluation;
+
+            e.g.
+            distance travelled = area under graph
+            distance = 1/2 × 45 × 39
+            distance = 880 (m)                                        allow 878, 877.5 (m)
+
+
+   (c)      line showing decreasing velocity from same initial                                            2
+            velocity as existing line;
+            line drawn is less steep than existing line throughout;
+
+
+
+
+                                                                       Total for Question 2 = 8 marks
+ Question
+                                Answer                                   Notes                    Marks
+ number
+3 (a)       any four correctly linked stages in star’s    limit to 2 marks max. if incorrect        4
+            evolution:                                    stages given e.g. red supergiant,
+                                                          supernova, neutron star, black hole
+                                                          allow cloud of dust/gas for nebula
+                                                          allow main stage for main sequence
+            MP1.    nebula to protostar;
+            MP2.    protostar to main sequence;
+            MP3.    main sequence to red giant;
+            MP4.    red giant to white dwarf;
+            MP5.    white dwarf to black dwarf;
+                                                          allow 1 marking point if stage
+                                                          missing e.g. nebula to main
+                                                          sequence gets either MP1 or MP2
+                                                          since protostar is missing
+
+
+   (b)      stars use fusion, reactor uses fission;       both needed                               3
+
+            fusion detail e.g.;
+                • (fusion is the) joining of nuclei       condone atoms for nuclei
+                • involves light nuclei e.g. hydrogen
+
+            fission detail e.g.;
+                 • (fission is the) splitting of nuclei   condone atoms for nuclei
+                 • involves heavy nuclei e.g.
+                     uranium/plutonium
+
+
+
+                                                                 Total for Question 3 = 7 marks
+ Question
+                                      Answer                                    Notes                 Marks
+ number
+4 (a) (i)      idea that extension is (directly) proportional to   condone ‘mass’ for force             2
+               force or load;
+               up to limit of proportionality;                     allow up to elastic limit
+
+        (ii)   line is not straight / eq;                          allow line is curved                 2
+               so, force and extension cannot be (directly)
+               proportional;
+
+
+  (b)          mechanical;                                                                              3
+               elastic;                                            allow elastic potential
+               kinetic / gravitational;                            allow gravitational potential
+
+
+  (c)          drag force drawn horizontally left;                 judge by eye                         4
+                                                                   allow air resistance, friction
+               drag force = thrust force;                          judge by eye
+                                                                   ignore force labels
+               weight force drawn vertically downwards;            judge by eye
+                                                                   allow gravitational force
+                                                                   ignore gravity
+               weight force = lift force;                          judge by eye
+                                                                   ignore force labels
+
+
+
+                                                                    Total for Question 4 = 11 marks
+ Question
+                                          Answer                                  Notes               Marks
+ number
+5 (a)                                                                  allow higher level potential     4
+                                                                       divider type circuits
+              symbols for cell, variable resistor, ammeter and         condone symbols for more
+              voltmeter all correct;                                   than one cell or battery
+              cell and variable resistor in series with component X;
+              ammeter in series with component X;
+              voltmeter in parallel with component X only;             allow voltmeter in parallel
+                                                                       with component X and
+                                                                       ammeter
+              e.g.
+
+
+
+
+  (b)   (i)   sensible linear scales;                                  must have voltage on             3
+                                                                       x-axis
+                                                                       e.g. occupy >50% of the
+                                                                       grid and not multiples of 3
+                                                                       etc.
+              axes labelled with units;
+        all points plotted correctly within ½ a small square;
+
+        e.g.
+
+
+
+
+(ii)    smooth curve with increasing gradient that passes        allow if within ½ a small       1
+        through all data points;                                 square of each data point
+
+
+(iii)   diode / light emitting diode;                            allow LED                       1
+
+
+
+
+                                                                Total for Question 5 = 9 marks
+ Question
+                                     Answer                                 Notes                  Marks
+ number
+6 (a)       use of voltage = current × resistance;             seen or implied                       5
+            substitution and rearrangement of formula;         allow current in mA or A
+            evaluation of total circuit resistance;
+            subtraction of thermistor resistance;              allow ECF from POT error
+            correct evaluation of fixed resistor resistance;
+
+            e.g.                                               accept, for full marks, answers
+                                                               that calculate voltage of
+                                                               thermistor to find voltage of
+                                                               resistor
+            voltage = current × resistance                     voltage = current × resistance
+            Rtotal = 6.0 / 6.8 (mA)                            Vthermistor = 6.8 (mA) × 490 (=
+                                                               3.332) V
+            Rtotal = 882 (Ω)                                   Vfixed = (6.0 – 3.332 =) 2.668 V
+            Rfixed = 882 – 490                                 Rfixed = 2.668 / 6.8 × 10-3
+            Rfixed = 392(.35…) (Ω)                             Rfixed = 392(.35…) (Ω)
+
+
+  (b)       resistance of thermistor increases;                                                      3
+            current through circuit decreases;
+            (so) voltage (across fixed resistor) decreases;    dependent on scoring one of
+                                                               previous two marking points
+                                                               allow 2 max. as ECF for correct
+                                                               description with incorrect Rtherm
+                                                               change
+
+                                                               allow correct potential divider
+                                                               argument for full marks
+
+
+
+                                                                  Total for Question 6 = 8 marks
+ Question
+                                     Answer                                       Notes                    Marks
+ number
+7 (a)           substitution into v2 = u2 + 2as;                   allow answers in terms of                 3
+                                                                   conservation of energy for full marks
+                rearrangement;
+                evaluation;
+
+                e.g.
+                02 = u2 + (2 × -1.8 × 92 000)                      ignore units
+                                                                   condone poor handling of minus
+                                                                   signs
+                u = √3.6 × 92000
+                (initial speed =) 580 (m/s)                        allow 575.(499…) (m/s)
+                                                                   answer of 331 200 gains 2 marks
+                                                                   POT error on distance will give 18.2
+                                                                   (m/s) for 2 marks
+
+
+  (b)   (i)     particles collide with walls;                      ignore collisions between particles       3
+                (collisions result in) force on walls;             allow momentum arguments
+                force over area gives pressure;                    allow p = F / A
+
+        (ii)    substitution into p1/T1 = p2/T2;                   allow pressure in kPa or Pa               3
+                rearrangement;
+                evaluation;
+
+                e.g.
+                8.2/1200 = p2/1600
+                p2= (1600 × 8.2/1200)
+                (p2 =) 11 (kPa)                                    allow 10.9… (kPa)
+
+        (iii)   any three from:                                                                              3
+                particles have more kinetic energy;                allow particles move faster/eq.
+                particles collide with walls more frequently;
+                idea that particles collide with walls with more
+                force / ‘harder’;
+                (average) force increases;
+
+        (iv)    any three from:                                                                              3
+                MP1. idea that higher pressure means higher        allow Tvashtar particles have higher
+                      speed;                                       speed / RA
+                MP2. Tvashtar particles have more (initial) KE;
+                MP3. particles from both chambers experience
+                      the same deceleration;
+                MP4. (higher speed with same deceleration)         allow Tvashtar particles take longer
+                      takes longer to reach 0 m/s;                 to reach max. height / RA
+                MP5. relevant quantitative argument based on
+                      motion formulae;
+                MP6. Tvashtar particles have more GPE (at
+                      max. height);
+
+
+
+
+                                                                         Total for Question 7 = 15 marks
+ Question
+                                        Answer                                    Notes                 Marks
+  number
+8 (a)    (i)     sin(c) = 1/n;                                        allow rearrangements and/or         1
+                                                                      words for symbols
+
+         (ii)    substitution;                                                                            3
+                 rearrangement;
+                 correct evaluation to 5 s.f.;
+
+                 e.g.
+                 sin(88.500) = 1/n
+                 n = 1/sin(88.500)
+                 n = 1.0003
+                                                                      answer of 1.00034… scores 2
+                                                                      marks
+
+
+   (b)   (i)     straight line drawn passing into atmosphere above                                        2
+                 normal line;
+                 line bends towards normal;                           DOP
+                                                                      accept any bend towards
+                                                                      normal however small
+
+         (ii)    angle of incidence is zero;                          allow idea that ray ‘hits’          2
+                                                                      atmosphere at 90°, ray is
+                                                                      travelling along the normal
+                 angle of refraction must be zero also;               allow angle of refraction is
+                                                                      equal to angle of incidence
+
+         (iii)   any two from:                                                                            2
+                  • reference to speed = frequency × wavelength;
+                  • frequency is constant;
+                  • speed decreases (so wavelength must
+                      decrease);
+
+         (iv)    any one from:
+                  • idea that rays of light from different parts of
+                      the Sun refract by different amounts;
+                  • amount of refraction very large (when Sun is                                          1
+                      close to the horizon);
+
+
+
+                                                                      Total for Question 8 = 11 marks
+ Question
+                                        Answer                                 Notes                  Marks
+  number
+9 (a)           (turning handle makes) coil turn / rotate;         reject if suggested that coil        3
+                                                                   rotation is due to motor
+                                                                   effect
+                coil cuts through;                                 ignore ‘interacts with’
+                magnetic field (of the permanent magnets);
+
+
+   (b)   (i)    speed = frequency × wavelength;                    allow standard symbols and           1
+                                                                   rearrangements
+                                                                   allow v, c, s for speed
+                                                                   allow λ for wavelength
+
+         (ii)   substitution;                                      ignore units until evaluation        3
+                rearrangement;
+                evaluation;
+                                                                   1 mark may be awarded in the
+                                                                   absence of any others for
+                                                                   correctly converting MHz to
+                                                                   Hz
+                                                                   POT error scores 2 marks
+                                                                   max.
+                e.g.
+                3.0 × 108 = 93 (× 106) × wavelength
+                wavelength = 3.0 × 108 / 93 (× 106)
+                (wavelength =) 3.2 (m)                             allow 3.2258…(m)
+
+
+   (c)   (i)    any four from:                                                                          4
+                MP1. loudspeaker (coil) has a current / magnetic
+                      field;
+                MP2. interaction between magnetic fields;          allow ‘interferes’ for interacts
+                MP3. causes a force to be exerted on speaker
+                      (cone);
+                MP4. a.c. changes direction;
+                MP5. force on speaker (cone) changes direction;
+                MP6. causes speaker (cone) to vibrate;
+
+         (ii)   any one from:                                      ignore references to adding          1
+                                                                   iron core
+                increase strength of magnet;                       ignore ‘increase size of
+                                                                   magnet’
+                use a larger current;                              allow larger voltage (across
+                                                                   coil)
+                use more turns of wire on loudspeaker coil;        allow ‘more coils of wire’
+
+
+
+
+                                                                   Total for Question 9 = 12 marks
+  Question
+                                   Answer                                      Notes                    Marks
+  number
+10 (a) (i)      different number of neutrons;                 reject if number of protons is given as     2
+                                                              different
+                technetium-99 has 1 more neutron;             DOP
+                                                              condone technetium-99 has 99
+                                                              neutrons and technetium-98 has 98
+                                                              neutrons
+
+         (ii)   43;                                                                                       2
+                -1;
+
+
+   (b)          any four max. from:                           allow ‘reading’ for count rate              5
+                 MP1. use of GM tube + counter/GM             allow Geiger counter;
+                        tube/photographic film;
+                 MP2. measure count (rate) without source /
+                        find background count;
+                 MP3. measure count (rate) with source;
+                 MP4. (subtraction to) find corrected count
+                        (rate);
+                 MP5. repeat readings to obtain mean;
+                 MP6. idea that paper / aluminium does not
+                        affect count / reading;
+                 MP7. idea that lead reduces count rate       allow lead blocks (all) radiation
+                        significantly;
+
+                PLUS
+
+                any safety precaution from:
+                 MP8. idea of keeping distance from source;   e.g. tongs/moving away from source
+                 MP9. minimise exposure time;
+                 MP10. use of shielding;                      e.g. keeping source in lead-lined box,
+                                                              use of lead apron / gloves, working in
+                                                              a different room from source
+
+
+   (c)          use of one data point;                                                                    4
+                evaluation of distance2 × count rate;
+                second data point and second evaluation of
+                distance2 × count rate;
+                conclusion reached consistent with the two    reject idea that evaluations are
+                evaluations;                                  inconsistent unless there is a
+                                                              significant difference between them
+                                                              e.g. due to ECF
+                                                              (1,100) gives constant = 100
+                e.g.                                          (2,25) gives constant = 100
+                (1,100) gives 12 × 100 = 100                  (3,11) gives constant = 99
+                (4,6) gives 16 × 6 = 96                       (4,6) gives constant = 96
+                96 is approximately equal to 100 so           (5,4) gives constant = 100
+                relationship is verified
+
+
+
+                                                                   Total for Question 10 = 13 marks
+  Question
+                                       Answer                                     Notes                Marks
+  number
+11 (a) (i)       any one from:                                                                           1
+                 satellite orbits a planet/Earth, planet orbits a   both aspects of the comparison
+                 star/Sun;                                          required
+                 orbital radius/time period of planet is greater    allow RA
+                 than satellite;                                    allow planet’s orbit is larger
+
+         (ii)    any one from:                                                                           1
+                 both orbit a planet/Earth;
+                 both have same shape of orbit;                     allow circular or elliptical
+
+
+   (b)   (i)     substitution into v = 2π × r / T;                  ignore units                         4
+                 conversion of 24 hours into seconds;               allow 86 400 seen anywhere
+                 rearrangement and evaluation of orbital radius;
+                 evaluation of height;
+
+                 e.g.
+                 3.1 = 2 × π × r / [24 × (60 × 60)]
+                 T = (24 × 60 × 60 =) 86 400 (s)
+                 r = 42628 (km)
+                 (height = 42628 – 6400 =) 36 000 (km)              allow 36228.05996 (km)
+
+         (ii)    any three from:                                                                        3
+                  MP1. speed of waves constant;
+                  MP2. if source moving away, wavefronts spread     allow RA for source
+                       out / wavelength increases;                  approaching
+                  MP3. speed = frequency × wavelength;
+                  MP4. (higher wavelength and constant speed of     allow RA for source
+                       waves) gives lower frequency;                approaching
+
+         (iii)   idea that there is no (relative) motion between    allow distance to satellite from     2
+                 point on Earth’s surface and satellite;            Earth does not change
+                 (therefore) no wavelength/frequency change;        DOP
+
+
+
+
+                                                                    Total for Question 11 = 11 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

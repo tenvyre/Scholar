@@ -1,0 +1,657 @@
+Mark Scheme (Results)
+
+November 2023
+
+
+Pearson Edexcel International GCSE
+In Biology (4BI1) Paper 2B
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find out
+more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+November 2023
+Question Paper Log Number P73492RRA
+Publications Code 4BI1_2B_MS_2311
+All the material in this publication is copyright
+© Pearson Education Ltd 2023
+General Marking Guidance
+
+
+
+               All candidates must receive the same treatment. Examiners must
+                mark the first candidate in exactly the same way as they mark the
+                last.
+               Mark schemes should be applied positively. Candidates must be
+                rewarded for what they have shown they can do rather than
+                penalised for omissions.
+               Examiners should mark according to the mark scheme not
+                according to their perception of where the grade boundaries may
+                lie.
+               There is no ceiling on achievement. All marks on the mark scheme
+                should be used appropriately.
+               All the marks on the mark scheme are designed to be awarded.
+                Examiners should always award full marks if deserved, i.e. if the
+                answer matches the mark scheme. Examiners should also be
+                prepared to award zero marks if the candidate’s response is not
+                worthy of credit according to the mark scheme.
+               Where some judgement is required, mark schemes will provide the
+                principles by which marks will be awarded and exemplification may
+                be limited.
+               When examiners are in doubt regarding the application of the mark
+                scheme to a candidate’s response, the team leader must be
+                consulted.
+               Crossed out work should be marked UNLESS the candidate has
+                replaced it with an alternative response.
+Question Answer                                                  Additional          Mark
+Number                                                           guidance
+1(a)      An explanation that makes reference to the                                   2
+         following points:
+
+                    burning of / combustion of / eq (1)          Ignore cars
+                                                                  release carbon
+                    (more) petrol / fuel / diesel / eq (1)       dioxide
+
+
+
+
+Question    Answer                                               Additional          Mark
+Number                                                           guidance
+1(b)         An explanation that makes reference to two                                2
+            of the following points:
+
+                   carbon dioxide is a greenhouse gas /         Accept it is a
+                    causes a greenhouse effect / eq (1)          greenhouse
+                                                                 gas
+
+
+                   traps (IR) radiation / prevents escape of    Accept
+                    (IR) radiation / traps heat / eq (1)         absorbs heat
+                                                                 Ignore traps
+                                                                 light
+                   causes global warming / causes increase
+                    in temperature / eq (1)
+
+
+
+Question    Answer                                              Additional guidance   Mark
+Number
+1(c)         An explanation that makes reference to                                     2
+            the following points:
+
+                   carbon dioxide is a reactant / raw          Accept carbon
+                    material / is needed for photosynthesis /   dioxide is used in
+                    eq (1)                                      photosynthesis /
+                                                                required by
+                                                                photosynthesis
+                                                                Accept equation
+
+                   carbon dioxide can be a limiting factor /
+                    eq (1)
+Question Answer                                          Additional         Mark
+Number                                                   guidance
+1(d)      An explanation that makes reference to two                          2
+         of the following points:
+
+             (carbon sink) absorbs more CO2 (than it
+              releases) / eq (1)
+
+             respiration releases carbon dioxide / eq
+              (1)
+
+
+             deforestation releases carbon dioxide by   Accept fewer
+              decomposition / decay / combustion / eq    trees /
+              (1)                                        deforestation
+                                                         results in less
+                                                         photosynthesis /
+                                                         less carbon
+                                                         dioxide absorbed
+Question Answer                                         Additional guidance        Mark
+Number
+1(e)      A description that makes reference to                                     3
+         three of the following points:
+
+                place leaves in test tubes / eq with
+
+                 hydrogen-carbonate indicator (1)
+
+
+
+                leaf in light and leaf in dark / eq    Accept change
+                                                        distance of lamp / place
+                 (1)                                    in bright light and dark
+                                                        room / other correct
+                                                        method
+
+                in light, indicator turns purple /     Accept stays orange in
+                                                        dim light
+                 dark red / eq / in dark turns yellow
+
+                 / eq (1)
+
+                same size leaf / species leaf /        Accept use pond weed
+                                                        Accept control for same
+                 same age of leaf / same time /
+
+                 same temperature / same volume
+
+                 of indicator / same concentration
+
+                 of indicator / eq (1)
+Question    Answer                              additional guidance               Mark
+Number
+1(f)         2 stomata in area of 0.4mm ×                                          3
+            0.4mm                                Allow full marks for correct
+            = 0.04 cm × 0.04 cm                  answer no working
+            2 in 0.0016cm2
+
+            therefore density = 2 ÷ 0.0016
+            stomata per cm2                      If not correct answer, look
+                                                 for:
+            total number in 150 cm2
+                                                 Accept 1875 (or other
+            = 150 × (2÷ 0.0016)                  versions e.g. 18750) for 2
+                                                 marks
+            =150 × 1250
+                                                 Accept 93750 (or other
+            = 187500 stomata (3)                 versions e.g. 9.375) for 2
+                                                 marks
+
+            OR                                                 OR
+
+            150 / 0.0016 = 93750                 Accept ÷ ‘16’ (e.g. 0.0016 or
+                                                 16) for 1 mark
+            93750 x 2 = 187500
+                                                              AND
+
+                                                 Accept x 150 or 150 divided
+                                                 by another number for 1 mark
+
+
+
+Question Answer                                                                   Mark
+Number
+1(g)     An explanation that makes reference to the following points:              2
+
+                 water loss / transpiration / evaporation / diffusion (through
+
+                  stomata) / (set up) transpiration stream / eq (1)
+
+
+
+                 draws water up from roots / up stem / up xylem / into leaf /
+
+                  creates a (water potential) gradient / eq (1)
+
+
+                                                                        Total 16 marks
+Question   Answer                                                              Mark
+Number
+2(a)       An answer that makes reference to:                                    1
+
+              (biological) catalyst / substance that speeds up reactions /
+               protein that speeds up reactions / eq (1)
+
+
+
+Question   Answer                                                             Mark
+Number
+2(b)       An answer that makes reference to:                                    1
+
+                  increased surface area / so more catalase exposed to
+                   the H2O2 / speeds up reaction / eq (1)
+
+
+
+
+Question   Answer                                   Additional guidance       Mark
+Number
+2(c)(i)    An answer that makes reference to:                                    1
+
+                  volume of gas (released in 5     Ignore amount
+                   minutes) / eq (1)
+
+
+
+Question   Answer                                                             Mark
+Number
+2(c)(ii)   An answer that refers to two of the following:                        2
+
+                  concentration of peroxide / eq (1)
+
+                  temperature (1)
+
+                  volume of (pH) buffer / eq (1)
+
+
+
+Question   Answer                    additional guidance                      Mark
+Number
+2(d)(i)    2.4- 0.8                                                              2
+                                     allow full marks for correct answer no
+           = 1.6 ÷ 0.8 × 100         working
+
+           = 200% (2)                Accept 1 mark for 1.6 OR (2.4 –
+                                     0.8)
+Question Answer                                        Additional guidance      Mark
+Number
+2(d)(ii)  An explanation that makes reference to                                     2
+         two of the following points:
+
+                substrate / H2O2 is being used up /   Accept peroxide has
+                                                       been broken down /
+                 reaction complete / concentration     converted to
+                                                       products
+                 of H2O2 decreases / eq (1)
+
+
+
+                so fewer enzyme substrate-            Accept fewer
+                                                       collisions between
+                 complexes / fewer collisions / eq     particles
+
+                 (1)
+
+
+
+                water formed dilutes H2O2 / eq (1)
+
+
+
+Question    Answer                                                            Mark
+Number
+2(d)(iii)    An explanation that makes reference to the following points:         3
+
+                    pH changes from optimum pH / enzymes have
+
+                     optimum pH / eq (1)
+
+                    pH denatures enzyme / alters the bonding / alters
+
+                     shape of active site / eq (1)
+
+                    substrate and enzyme no longer fit / ES complexes
+
+                     cannot form / substrate cannot bind / enzyme and
+
+                     substrate are no longer complementary / eq (1)
+
+
+
+                                                                         Total 12 marks
+Question    Answer                                                     Mark
+Number
+3(a)(i)     The only correct answer is                                   1
+
+              C (S)
+
+              A   is not the answer as P is not the Bowman’s capsule
+
+              B   is not the answer as R is not the Bowman’s capsule
+
+              D   is not the answer as T is not the Bowman’s capsule
+
+
+
+Question    Answer                                                     Mark
+Number
+3(a)(ii)    The only correct answer is                                   1
+
+              B (Q)
+
+              A   is not the answer as P is not the Loop of Henle
+
+              C   is not the answer as S is not the Loop of Henle
+
+              D   is not the answer as U is not the Loop of Henle
+
+
+
+Question    Answer                                                     Mark
+Number
+3(a)(iii)   The only correct answer is                                   1
+
+              A (P)
+
+              B   is not the answer as Q is not affected
+
+              C   is not the answer as S is not affected
+
+              D   is not the answer as T is not affected
+Question   Answer                                                Additional          Mark
+Number                                                           guidance
+3(b)(i)     An explanation that makes reference to three                               3
+           of the following points:
+
+                     glucose passes from glomerulus /           Accept glucose
+                                                                 passes out from
+                      glucose passes into renal / Bowman’s       R / passes into S
+
+                      capsule / eq (1)
+
+
+
+                     reabsorbed / absorbed back into blood
+
+                      / eq (1)
+
+
+
+                     by active transport / eq (1)
+
+
+
+                     (reabsorbed) in the proximal               Accept in T
+
+                      convoluted tubule / PCT / first
+
+                      convoluted tubule / eq (1)
+
+
+
+
+Question     Answer                                            Additional            Mark
+Number                                                         guidance
+3(b)(ii)      A description that makes reference to                                    2
+             two of the following points:
+
+                       add Benedict’s solution (and heat)     Accept Clinistix /
+                                                               eq
+                        / eq (1)                               Accept Fehling’s
+
+
+
+                       red / orange / yellow / green          Accept Clinistix go
+                                                               brown / eq
+                        colour show positive result / eq (1)
+Question     Answer                                                               Mark
+Number
+3(c)          A description that makes reference to the following points:            2
+
+                     less urine / lower volume / less water / eq (1)
+
+                     more concentrated / more urea / darker / eq (1)
+
+
+                                                                          Total 10 marks
+
+Question     Answer                                                               Mark
+Number
+4(a)          An answer that makes reference to:                                     1
+
+                     (a rare random) change to DNA / change to gene /
+                      change to genetic material / eq (1)
+
+
+
+Question   Answer                                                                 Mark
+Number
+4(b)        An explanation that makes reference to five of the following             5
+           points:
+
+                 transcription makes mRNA / eq (1)
+
+                 (mRNA will have) different codons / triplets / (base)
+                  sequence / order of bases / eq (1)
+
+
+
+                 different tRNA binds / different amino acids / different
+                  anticodon (on tRNA) / eq (1)
+
+                 different sequence of amino acids / order of amino acids /
+                  chain of amino acids (1)
+
+
+
+                 different protein / different polypeptide / different
+                  structure of protein / different shape of protein / different
+                  enzyme / different enzyme properties / eq (1)
+
+                 active site no longer fits substrate / ES complexes cannot
+                  form / eq (1)
+
+                 may have no effect as same amino acid used / similar
+                  amino acid used (1)
+Question      Answer                                     additional guidance            Mark
+Number
+4(c)(i)       132.6 + 43.2                                                                2
+                                                          allow full marks for
+              = 175.8÷2                                   correct answer no working
+
+              = 87.9 (× 108 ) (2)                         Accept 132.6 + 43.2 or
+                                                          175.8 for 1 mark
+
+                                                          Accept 88 for 2 marks
+
+
+
+
+Question     Answer                                                                     Mark
+Number
+4(c)(ii)     An answer that makes reference to:                                           1
+
+                       two divisions in meiosis / one division in mitosis / mitosis
+                        and meiosis have different numbers of divisions / eq (1)
+
+
+
+
+Question    Answer                                                                     Mark
+Number
+4(c)(iii)   An answer that makes reference to four of the following points:              4
+
+                     meiosis has higher mutation (in all strains) / mitosis has
+                      lower mutation / eq (1)
+
+                     high(est) difference (between mitosis and meiosis) in 5207
+                      (1)
+
+                     small(est) difference between (between mitosis and
+                      meiosis) in 5209 (1)
+
+                     low(est) mutation rates (for mitosis / meiosis) in 5209 (1)
+
+                     high(est) rate for mitosis in 5160 (1)
+
+                     high(est) rate for meiosis in 5207 (1)
+
+                     differences between repeats of each strain / eq (1)
+
+
+                                                                             Total 13 marks
+Question    Answer                                             Additional guidance      Mark
+Number
+5(a)(i)      An explanation that makes reference to                                           2
+            two of the following points:
+
+                      to make amino acids / eq (1)             Accept DNA / RNA /
+                                                                chlorophyll
+
+
+                      for protein (synthesis) / eq (1)         Accept correct
+                                                                named protein
+
+
+                      for growth / eq (1)                     Accept growth is
+                                                               slow without nitrates
+
+
+
+Question   Answer                                                                      Mark
+Number
+5(a)(ii)                                                                                  3
+
+                    V nitrogen fixation / nitrogen fixing / nitrogen fixing
+
+                     bacteria (1)
+
+                    X nitrification / nitrifying / nitrifying bacteria (1)
+
+                    Y denitrification / denitrifying / denitrifying bacteria (1)
+Question Answer                                             additional             Mark
+Number                                                      guidance
+5(b)(i)   An answer that makes reference to four                                     4
+         of the following points:
+
+          Descriptions
+
+             both increase / both have similar             Accept nitrate in
+              pattern up to 1970 / eq (1)                   river increases as
+                                                            well as nitrogen on
+                                                            field
+                                                            Accept positive
+                                                            correlation
+
+             river nitrate more stable than nitrogen       Accept nitrogen on
+              on fields / nitrogen on fields fluctuates     fields goes down (as
+              / nitrogen on fields is more variable /       well as up)
+              relationship is less clear from 1980 /
+              eq (1)
+
+
+          Explanations
+          Max 2
+
+             nitrate leaches into river / washed into
+              river / eq (1)
+
+             farmers add different amounts of              Accept changes in
+              nitrogen / fertiliser / nitrates to field /   rainfall
+              eq (1)
+
+             different crops are grown / eq (1)
+
+             river has other sources of nitrate / eq
+              (1)
+Question   Answer                                            Additional          Mark
+Number                                                       guidance
+5(b)(ii)    A description that makes reference to three                             3
+           of the following points:
+
+
+                 more algal growth / eutrophication /
+
+                  algal bloom / growth of plants / eq (1)
+
+
+
+                 (more) decomposers / bacteria /
+
+                  microorganisms / eq (1)
+
+
+
+                 more turbidity / cloudiness / increased
+
+                  organic waste / less light penetration /
+
+                  eq (1)
+
+
+
+                 less oxygen in river / anoxic / high BOD   Accept use of
+                                                             oxygen by
+                  / eq (1)                                   bacteria / eq
+
+
+
+                 fewer fish species / death of animals /
+
+                  death of organisms / lower biodiversity
+
+                  / fewer underwater plants / eq (1)
+
+
+                                                                          Total 12 marks
+Question   Answer                                                  additional            Mark
+Number                                                             guidance
+6(a)        A description that makes reference to two of                                    2
+           the following points:
+
+
+                    undifferentiated / unspecialised / can        Accept can
+                     differentiate / can become specialised        divide whilst
+                     cells / eq (1)                                remaining
+                                                                   undifferentiated
+                    and can become different cell types /         = 2 marks
+                     eq (1)
+
+
+                    can continue to divide / continue to
+                     multiply / can divide several times /
+                     eq (1)
+
+
+
+
+Question    Answer                                                Additional guidance Mark
+Number
+6(b)         An explanation that makes reference to                                         3
+            three of the following points:
+
+                   can make different (blood) cells / red        Accept any two
+                    cells and white cells / red cells and         types of blood cell,
+                    platelets / white cells and platelets (1)     e.g. phagocytes
+                                                                  and lymphocytes
+
+
+            Max two from:
+
+                   red blood cells to treat anaemia /            Accept to treat
+                    ensure oxygen transport around body /         sickle cell anaemia
+                    eq (1)                                        / thalassemia / eq
+
+
+                   white blood cells to kill infections / kill
+                    bacteria / remove viruses / improve
+                    immunity / increase antibodies / eq (1)
+
+                   platelets to treat blood clotting
+                    problems / eq (1)
+
+                   any one blood cell type to treat bone
+                    marrow cancer / treat leukaemia /
+                    treat lymphoma / treat myeloma /
+                    recover from chemotherapy / eq
+Question   Answer                                                                 Mark
+Number
+6(c)        An explanation that makes reference to two of the following             2
+           points:
+
+
+                 have same proteins / antigens / eq (1)
+
+                 genetically identical / same genes / eq (1)
+
+                 no rejection / immune response / no need for
+                  immunosuppressant drugs / cells are accepted by body /
+                  cells are compatible / cells have same blood group / eq (1)
+
+                 no transfer of other disease / infections / viruses (1)
+
+
+
+                                                                        Total   7 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

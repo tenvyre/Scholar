@@ -1,0 +1,1500 @@
+Mark Scheme November 2007
+
+
+
+IGCSE
+
+
+
+
+IGCSE Physics (4420)
+
+
+
+
+ Edexcel Limited. Registered in England and Wales No. 4496750
+ Registered Office: One90 High Holborn, London WC1V 7BH
+Edexcel is one of the leading examining and awarding bodies in the UK and
+throughout the world. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support
+they need to help them deliver their education and training programmes to learners.
+For further information please call our Customer Services on + 44 1204 770 696, or
+visit our website at www.edexcel-international.org.
+
+
+
+
+November 2007
+All the material in this publication is copyright
+© Edexcel Ltd 2007
+
+
+
+
+                                           2
+                Contents
+
+
+
+1.   Paper 1F              4
+
+2.   Paper 2H              16
+
+3.   Paper 3               29
+
+
+
+
+                3
+PHYSICS 4420, November 2007, MARK SCHEME
+
+Key
+
+/     indicates alternatives
+eq    allow for correct equivalent
+__    word underlined means no alternatives allowed
+
+Paper 1F
+
+Question   Question
+Number
+1          (a)
+           Acceptable Answers                         Reject          Mark
+           red     (1)
+           violet (1)
+
+           Notes
+           (red) at the top
+           at the bottom accept ‘purple’ or
+           ‘mauve’
+                                                                         (2)
+
+Question   Question
+Number
+1          (b)
+           Acceptable Answers                         Reject          Mark
+           (i) decreases (1)
+
+           (ii) increases (1)
+
+           (iii) stays the same (1)
+
+           Notes
+           allow any clear indication
+                                                                         (3)
+
+                                                               Total 5 marks
+
+
+
+
+                                        4
+Question   Question
+Number
+2          (a)
+           Acceptable Answers                         Reject              Mark
+           any two of
+           •      (electric) fire                     (electric) heater
+           •      (electric) toaster                  lamp
+           •      soldering iron                      TV
+           •      hair drier
+           •      etc.
+
+           Notes
+           accept any example which is clear and
+           correct
+                                                                            (2)
+
+
+Question   Question
+Number
+2          (b)
+           Acceptable Answers                         Reject              Mark
+           any two of
+               • earthing/earth wire/green and        ‘fuses’
+                  yellow wire
+               • insulation
+               • double insulation
+               • circuit breakers
+                                                                            (2)
+
+Question   Question
+Number
+2          (c)
+           Acceptable Answers                         Reject              Mark
+           any two of
+           •      (electric) shock
+           •      (electric) burn
+           •      water is a conductor
+           •      electricity passes through you to                         (2)
+                                         earth
+
+
+
+
+                                       5
+Question   Question
+Number
+2          (d)
+           Acceptable Answers                          Reject          Mark
+           any two of
+           •      (electric) shock
+           •      (electric) burn
+           •      metal/screwdriver is a conductor
+           •      electricity passes through you to
+                                         earth
+
+           Notes
+           credit should be given even if the same
+           point(s) has/have been credited in part                        (2)
+           (c)
+
+                                                                Total 8 marks
+
+Question   Question
+Number
+3          (a)
+           Acceptable Answers                          Reject          Mark
+           heat (1)
+           sound (1)
+
+           Notes
+           either order
+           accept ‘noise’ or ‘vibration’
+                                                                          (2)
+
+Question   Question
+Number
+3          (b)
+           Acceptable Answers                          Reject          Mark
+           useful
+
+           Notes
+           accept if meaning clear e.g. ‘functional’
+                                                                          (1)
+
+Question   Question
+Number
+3          (c)
+           Acceptable Answers                          Reject          Mark
+           (i) chemical (energy)            (1)
+
+           (ii) nuclear/atomic (energy) (1)
+
+           Notes
+           (ii) accept ‘fission’ (energy)
+                                                                          (2)
+
+
+
+
+                                            6
+Question   Question
+Number
+3          (d)
+           Acceptable Answers                           Reject          Mark
+           (i) bow (and arrow) / cross bow / catapult
+           / (stretched/wound up) spring / etc
+                   (1)
+
+           (ii) water behind a dam / counterweight /
+           drop hammer / pile driver / etc
+                          (1)
+
+           Notes                                                           (2)
+           (i) & (ii) accept any clear and correct
+           response
+
+                                                                 Total 7 marks
+
+Question   Question
+Number
+4          (a)
+           Acceptable Answers                           Reject          Mark
+           (i) 3 ½ / 3.50 / 3.5 / 3.30 hours            3.3
+                    (1)
+
+           Notes allow ‘210 minutes’ if correct unit
+           given
+
+           (ii) half an hour / ½ / 0.5 / 0.50 / 0.30
+           (1)
+
+           Notes allow ‘30 minutes’ if correct unit
+           given
+
+           (iii) 45 (kilometres)         (1)                               (5)
+
+           (iv) graph/line/slope         (1)
+                steeper/greater                 (1)
+
+
+
+
+                                        7
+Question   Question
+Number
+4          (b)
+           Acceptable Answers                                   Reject    Mark
+           (i) (average) speed = distance (moved) ÷ time
+           (taken)     (1)
+
+           Notes or any correctly transposed version
+                                                                ‘mps’
+           (ii) metres per second
+           (1)
+                                                                             (2)
+           Notes or m/s
+
+
+                                                                   Total 7 marks
+
+Question   Question
+Number
+5          (a)
+           Acceptable Answers                          Reject             Mark
+           (i) equally in all directions   (1)
+
+           (ii) equally in all directions (1)
+
+           Notes
+           (i) & (ii) allow any clear indication
+                                                                             (2)
+
+Question   Question
+Number
+5          (b)
+           Acceptable Answers                          Reject             Mark
+           pressure = force ÷ area
+
+           Notes or any correctly transposed                                 (1)
+           version
+
+Question   Question
+Number
+5          (c)
+           Acceptable Answers                          Reject             Mark
+           square metre / metre square /
+           accept any measure of area (1)
+
+           m2 (1)
+
+           pascal / any measure of pressure (1)
+
+           Pa                                    (1)
+                                                                             (4)
+
+
+
+
+                                           8
+Question   Question
+Number
+5          (d)
+           Acceptable Answers                                   Reject   Mark
+           area in contact with/ touching the floor
+           is less                               (1)
+           (same) force acts on this area       (1)
+
+           or force remains the same
+           or force due to weight (of student and chair)
+
+           (so) pressure (on floor) increase   (1)
+
+           or
+           force acting on each leg increases from w÷4 to w÷2
+           (and) area in contact with the floor is less
+           (so) pressure (on the floor) increases
+
+           Notes
+           underlined word must be used correctly in the
+           correct context to gain credit
+                                                                            (3)
+
+                                                                 Total 10 marks
+
+Question   Question
+Number
+6          (a)
+           Acceptable Answers                          Reject            Mark
+           (i) time (1)
+
+           (ii) isotopes (1)
+                                                                            (2)
+
+
+Question   Question
+Number
+6          (b)
+           Acceptable Answers                          Reject            Mark
+           (i) 50 (years) (1)
+
+           (ii) October 2057 (1) ecf
+
+           Notes both month and year required
+
+           (iii) Bq (1)
+
+           Notes must be correct in every detail
+                                                                            (3)
+
+
+
+
+                                        9
+Question   Question
+Number
+6          (c)
+           Acceptable Answers                   Reject                            Mark
+           tracers          (1)
+           specimens       (1)
+           radiotherapy (1) allow
+           ‘tracers’ if not previously
+           offered
+
+           Notes                                                                    (3)
+           must be in correct order
+
+                                                                         Total 8 marks
+
+Question   Question
+Number
+7          (a)
+           Acceptable Answers                              Reject                 Mark
+           (magnetic) field
+                                                                                    (1)
+
+Question   Question
+Number
+7          (b)
+           Acceptable Answers                            Reject                   Mark
+           (i) N at the left end and S at the right
+           end (1)
+                                                         any contradiction e.g.
+           (ii) near horizontal lines between the        lines crossing negates
+           faces (1)                                     this mark
+
+                                                         any contradiction
+                                                         negates this mark
+           at least three and at least one marked
+           with arrow from N to S        no ecf
+           (1)                                                                      (3)
+
+
+
+
+Question   Question
+Number
+7          (c)
+           Acceptable Answers                              Reject                 Mark
+           steel
+
+           Notes
+           accept any clear indication
+                                                                                    (1)
+
+                                                                         Total 5 marks
+
+
+
+
+                                         10
+Question   Question
+Number
+8
+           Acceptable Answers                            Reject            Mark
+           plastics (1)
+           friction (1)
+           electrons (1)
+           electrons (1)
+           attraction (1)
+                                                                              (5)
+                                                                    Total 5 marks
+
+Question   Question
+Number
+9          (a)
+           Acceptable Answers                            Reject            Mark
+           (directly) proportional
+                                                                              (1)
+
+Question   Question
+Number
+9          (b)
+           Acceptable Answers                            Reject            Mark
+           (i) tension / weight / gravitational force
+           (1)
+
+           (ii) 2.5 (N) (1)
+
+           (iii) 4.0 – 5.0 (1)                                                (3)
+
+
+Question   Question
+Number
+9          (c)
+           Acceptable Answers                              Reject          Mark
+           (i) A (1)
+
+           (ii) B (1)
+
+           (iii) large extension for small increase in                        (3)
+           force (1)
+
+                                                                    Total 7 marks
+
+
+
+
+                                        11
+Question   Question
+Number
+10         (a)
+           Acceptable Answers                         Reject          Mark
+           (i) decreases (1)
+
+           (ii) increases (1)
+
+           Notes
+           (ii) e.c.f                                                    (2)
+
+Question   Question
+Number
+10         (b)
+           Acceptable Answers                         Reject          Mark
+           (i) V = I x R (1)
+
+           (ii) Increases (1) not dop no ecf
+
+           (iii) R (almost) same (1)
+                 I bigger (1)
+
+           Notes
+           (iii) potential divider idea can score 2
+
+                                                                         (4)
+
+Question   Question
+Number
+10         (c)
+           Acceptable Answers                         Reject          Mark
+           voltmeter connected in parallel across
+           buzzer or R.                                                  (1)
+
+                                                               Total 7 marks
+
+Question   Question
+Number
+11         (a)
+           Acceptable Answers                         Reject          Mark
+           (i) number of cycles (or waves) in unit
+           time (1)
+
+           (ii) time for one cycle (period) (1)                          (2)
+
+
+
+
+                                        12
+Question   Question
+Number
+11         (b)
+           Acceptable Answers                             Reject                Mark
+           (i) 72 /60 = 1.2 (Hz) (1)
+           (ii) 1 / 1.2 = 0.833 (s) (1) ecf
+                                                                                  (2)
+
+Question   Question
+Number
+11         (c)
+           Acceptable Answers                                 Reject            Mark
+           (i) points plotted (2), curve (1) blobs (-1)
+
+           (ii) off the graph (1)
+                                                                                  (4)
+                                                                        Total 8 marks
+
+Question   Question
+Number
+12         (a)
+           Acceptable Answers                                          Reject   Mark
+           (i) proton number (1)
+
+           (ii) number of protons and neutrons (1)
+
+           (iii) same number of protons / different number of
+           neutrons (1)                                                           (3)
+
+
+Question   Question
+Number
+12         (b)
+           Acceptable Answers                               Reject              Mark
+           (i) 11 (1)
+
+           (ii) 12 (1)
+                                                                                  (3)
+           (iii) 11 (1)
+
+Question   Question
+Number
+12         (c)
+           Acceptable Answers                               Reject              Mark
+           gamma                                            gamma particle
+                                                                                  (1)
+
+
+
+
+                                         13
+Question   Question
+Number
+12         (d)
+           Acceptable Answers                         Reject            Mark
+           mutations, cancer, damage tissue, cells,
+           waste problems
+           allow deforming
+                                                                           (1)
+
+                                                                 Total 8 marks
+
+Question   Question
+Number
+13         (a)
+           Acceptable Answers                           Reject          Mark
+           not close-packed
+
+           Notes
+           regular arrangement
+                                                                           (1)
+
+Question   Question
+Number
+13         (b)
+           Acceptable Answers                           Reject          Mark
+           (i) particles leave (surface) (1)
+
+           (ii) move around freely (1)
+           far apart (1)                                                   (3)
+
+                                                                 Total 4 marks
+
+Question   Question
+Number
+14         (a)
+           Acceptable Answers                           Reject          Mark
+           shape of lines (1)
+           correct direction (1)
+           at least three lines (1) dop
+
+           Notes
+           on at least one line
+                                                                           (3)
+
+
+
+
+                                          14
+Question   Question
+Number
+14         (b)
+           Acceptable Answers                          Reject           Mark
+           (i) (soft) iron (1)
+
+           (ii) soft magnetic material
+           easy to magnetise
+           easy to demagnetise (2)
+
+           Notes
+                                                                           (3)
+
+                                                                Total 6 marks
+
+Question   Question
+Number
+15         (a)
+           Acceptable Answers                          Reject           Mark
+           (i) recall formula (1)
+           40 x (36/12)       (1)
+           = 120 (V)          (1)
+
+           (ii) a.c.                      (1)
+
+           Notes
+                                                                           (4)
+
+Question   Question
+Number
+15         (b)
+           Acceptable Answers                          Reject           Mark
+           D left U right
+
+           Notes
+                                                                           (1)
+
+                                                                 Total 5 marks
+                                                Total for the paper 100 marks
+
+
+
+
+                                         15
+Paper 2H
+Question   Question
+Number
+1          (a)
+           Acceptable Answers                            Reject          Mark
+           (directly) proportional
+                                                                            (1)
+
+Question   Question
+Number
+1          (b)
+           Acceptable Answers                            Reject          Mark
+           (i) tension / weight / gravitational force
+           (1)
+
+           (ii) 2.5 (N) (1)
+
+           (iii) 4.0 – 5.0 (1)                                              (3)
+
+
+Question   Question
+Number
+1          (c)
+           Acceptable Answers                            Reject          Mark
+           (i) A (1)
+
+           (ii) B (1)
+
+           (iii) large extension for small increase in
+           force (1)                                                        (3)
+
+                                                                  Total 7 marks
+
+
+Question   Question
+Number
+2          (a)
+           Acceptable Answers                            Reject          Mark
+           (i) decreases (1)
+
+           (ii) increases (1)
+
+           Notes
+           (ii) e.c.f                                                       (2)
+
+
+
+
+                                        16
+Question   Question
+Number
+2          (b)
+           Acceptable Answers                         Reject          Mark
+           (i) V = I x R (1)
+
+           (ii) Increases (1) not dop no ecf
+
+           (iii) R same (1)
+                 I bigger (1)
+
+           Notes
+           (iii) potential divider idea can score 2                      (4)
+
+
+Question   Question
+Number
+2          (c)
+           Acceptable Answers                         Reject          Mark
+           voltmeter connected in parallel across
+           buzzer or R
+                                                                         (1)
+
+                                                               Total 7 marks
+
+Question   Question
+Number
+3          (a)
+           Acceptable Answers                         Reject          Mark
+           (i) number of cycles (or waves) in unit
+           time (1)
+
+           (ii) time for one cycle (period) (1)                          (2)
+
+
+Question   Question
+Number
+3          (b)
+           Acceptable Answers                         Reject          Mark
+           (i) 72 /60 = 1.2 (Hz) (1)
+
+           (ii) 1 / 1.2 = 0.833 (s) (1)
+                                                                         (2)
+
+
+
+
+                                          17
+Question   Question
+Number
+3          (c)
+           Acceptable Answers                                 Reject            Mark
+           (i) points plotted (2), curve (1) blobs(-1)
+
+           (ii) off the graph (1)                                                 (4)
+
+                                                                        Total 8 marks
+
+Question   Question
+Number
+4          (a)
+           Acceptable Answers                                          Reject   Mark
+           (i) proton number (1)
+
+           (ii) number of protons and neutrons (1)
+
+           (iii) same number of protons different number of
+           neutrons (1)                                                           (3)
+
+
+Question   Question
+Number
+4          (b)
+           Acceptable Answers                            Reject                 Mark
+           (i) 11 (1)
+
+           (ii) 12 (1)
+
+           (iii) 11 (1)
+                                                                                  (3)
+
+Question   Question
+Number
+4          (c)
+           Acceptable Answers                            Reject                 Mark
+           gamma                                         Gamma particles
+                                                                                  (1)
+
+Question   Question
+Number
+4          (d)
+           Acceptable Answers                            Reject                 Mark
+           mutations, cancer, damage tissue, cells,
+           waste problems
+           allow deforming
+           Notes
+                                                                                  (1)
+
+                                                                        Total 8 marks
+
+
+
+
+                                       18
+Question   Question
+Number
+5          (a)
+           Acceptable Answers                  Reject          Mark
+           not close-packed
+
+           Notes
+           regular arrangement
+                                                                  (1)
+
+Question   Question
+Number
+5          (b)
+           Acceptable Answers                  Reject          Mark
+           (i) particles leave (surface) (1)
+
+           (ii) move around freely (1)
+           far apart (1)
+                                                                  (3)
+                                                        Total 4 marks
+
+Question   Question
+Number
+6          (a)
+           Acceptable Answers                  Reject          Mark
+           shape of lines (1)
+           correct direction (1)
+           at least three lines (1)
+
+           Notes
+           on at least one line
+                                                                  (3)
+
+Question   Question
+Number
+6          (b)
+           Acceptable Answers                  Reject          Mark
+           (i) (soft) iron (1)
+
+           (ii) soft magnetic material
+           easy to magnetise
+           easy to demagnetise (2)
+                                                                  (3)
+                                                        Total 6 marks
+
+
+
+
+                                         19
+Question   Question
+Number
+7          (a)
+           Acceptable Answers                               Reject            Mark
+           (i) recall formula (1)
+           40 x (36/12)       (1)
+           = 120 (V)          (1)
+
+           (ii) a.c.                      (1)
+                                                                                (4)
+
+Question   Question
+Number
+7          (b)
+           Acceptable Answers                               Reject            Mark
+           D left U right
+                                                                               (1)
+                                                                     Total 5 marks
+
+Question   Question
+Number
+8
+           Acceptable Answers                   Reject                        Mark
+           acceleration (1)
+           force        (1)
+           velocity    (1)                      deduct (1) for each ticked
+                                                after three until a minimum
+           Notes                                total of zero
+           accept any clear indication
+                                                                               (3)
+                                                                     Total 3 marks
+
+Question   Question
+Number
+9          (a)
+           Acceptable Answers                               Reject            Mark
+           voltage / potential difference / pd (1)
+           charge (1)
+           .                                                                    (2)
+
+Question   Question
+Number
+9          (b)
+           Acceptable Answers                               Reject            Mark
+           charge (1)
+           current (1)
+                                                                               (2)
+                                                                     Total 4 marks
+
+
+
+
+                                         20
+Question   Question
+Number
+10         (a)
+           Acceptable Answers                               Reject          Mark
+           (cathode ray) oscilloscope
+
+           Notes
+           or CRO
+                                                                               (1)
+
+Question   Question
+Number
+10         (b)
+           Acceptable Answers                               Reject          Mark
+           (i) twice the amplitude (1)
+
+           (ii) is quieter / has less energy (1)
+
+           Notes
+                                                                               (2)
+
+
+Question   Question
+Number
+10         (c)
+           Acceptable Answers                               Reject          Mark
+           the frequency (of the vibration of the source)
+                                                                               (1)
+                                                                     Total 4 marks
+
+Question   Question
+Number
+11         (a)
+           Acceptable Answers                               Reject          Mark
+           any two of
+           • establish/reliable technology
+           • (still) large reserves of coal
+           • coal available in many parts of the word
+           • the process(es) (mining/ transportation/
+               generation) employ(s) large numbers of
+               people
+
+           Notes
+           these are just examples
+           accept any clear and correct advantage(s)
+           other than cost
+
+           n.b. two points may be combined to give a (2)
+           mark answer                                                         (2)
+
+
+
+
+                                         21
+Question   Question
+Number
+11         (b)
+           Acceptable Answers                                   Reject            Mark
+           any two of
+           • uses a non-renewable (energy) resource
+           • uses a resource which might be put to a
+               better purpose (in the future)
+           • results in (atmospheric) pollution
+           • causes acid rain
+           • (may) enhance greenhouse effect
+           • (may) cause global warming
+           • results in large quantities of (solid) waste
+           •    (some) waste is (slightly) radioactive
+
+           Notes
+           these are just examples
+           accept any clear and correct
+           disadvantage(s) other than cost
+
+           n.b. two points may be combined to give a (2)
+           mark answer
+                                                                                    (2)
+
+                                                                          Total 4 marks
+
+Question   Question
+Number
+12         (a)
+           Acceptable Answers                                            Reject   Mark
+           (i) weight down(wards) (1) ‘or’ (force of) gravity
+           down(wards)
+
+           (water) resistance / drag / friction up(ward) (1) ‘or’
+           in opposite direction (to the movement / motion)
+
+           Notes - both force and direction for each either order
+
+           (ii) (water) resistance / drag / friction increases (1)
+           as speed/velocity increases (1) (depends on previous
+           so do not credit unless first mark gained)                               (4)
+
+
+
+
+                                       22
+Question   Question
+Number
+12         (b)
+           Acceptable Answers                                 Reject            Mark
+           1.25 (2) ‘or’ F = ma (1) ‘or’ (a) = 15 ÷ 12 (1)
+
+           m/s2 or ms-2 (1)
+                                                                                  (3)
+
+Question   Question
+Number
+12         (c)
+           Acceptable Answers                                 Reject            Mark
+           (i) down(wards) (1) at a steady speed (1)
+           ‘or’ no acceleration / deceleration (2)
+           ‘or’ constant velocity (2)
+
+           (ii) zero/0(N) (1)
+                                                                                  (3)
+                                                                       Total 10 marks
+
+Question   Question
+Number
+13         (a)
+           Acceptable Answers                         Reject                    Mark
+           1.5 (V)                                    do not credit just ‘9 ÷
+                                                      6’
+                                                                                  (1)
+
+Question   Question
+Number
+13         (b)
+           Acceptable Answers                                 Reject            Mark
+           charge / electrons / ions
+
+                                                                                  (1)
+
+Question   Question
+Number
+13         (c)
+           Acceptable Answers                                 Reject            Mark
+           19 440 (2) ‘or’ (energy =) 0.2 x 9 x 3 × 60 x 60
+           (1)
+
+           joules/J (1) note ’5.4 J’ is (2) 3240 J is (2)                         (3)
+           324 J is (2)
+
+
+
+
+                                        23
+Question   Question
+Number
+13         (d)
+           Acceptable Answers                                 Reject           Mark
+           flow/movement of (free) electrons (1)
+           from negative to positive (1) ‘or’ through
+           lattice of ions
+           / charged atoms                                                        (2)
+
+
+Question   Question
+Number
+13         (e)
+           Acceptable Answers                                 Reject           Mark
+           direct current
+                                                                                  (1)
+
+Question   Question
+Number
+13         (f)
+           Acceptable Answers                                 Reject           Mark
+           ANY TWO (1 each)
+
+           mains supply is alternating current (1) ‘or’
+           mains is a.c.
+
+           mains supply is at a (much) higher voltage /
+           230 V (1)                                                              (2)
+
+           supply from battery is limited/battery has to
+           be replaced/recharged
+                                                                       Total 10 marks
+
+Question   Question
+Number
+14         (a)
+           Acceptable Answers                        Reject                    Mark
+           Communication / endoscope /
+           decorative lighting / etc
+
+           Notes
+           accept any suitable use e.g. taking
+           light from a central unit (to various
+           outlets)
+                                                                                  (1)
+
+
+
+
+                                       24
+Question   Question
+Number
+14         (b)
+           Acceptable Answers                                      Reject        Mark
+           (i) perpendicular at point of incidence (1)
+
+           angle of incidence clearly shown as angle
+           between incident ray and normal (1)
+
+           Notes - angles of incidence and reflection must
+           look fairly equal depends on previous mark.
+
+           (ii) total internal reflection/ t.i.r. (1)
+
+           (iii) angle of incidence is greater than the critical
+           angle (1)
+
+           Notes - or angle i > angle c                                             (4)
+
+
+Question   Question
+Number
+14         (c)
+           Acceptable Answers                                   Reject           Mark
+           (i) sine critical angle = 1 ÷ refractive index (1)
+           ‘or’ the converse ‘or’ sin c = 1/n
+
+           (ii) 1.51 (3)
+           ‘or’ or 1.508…….. (2)
+           ‘or’ 1 ÷ 0.67 (1)
+           ‘or’ other value calculated but given
+           ‘correctly’ to two places of decimals (1)
+
+           (d) total internal reflection occurs (1)
+           angle of incidence = 45° (1)
+           so critical angle < 45° (1)
+                                                                                    (7)
+                                                                         Total 12 marks
+
+
+
+
+                                          25
+Question   Question
+Number
+15         (a)
+           Acceptable Answers                                Reject              Mark
+           (i) any three points (1) each
+                • high speed
+                • random/erratic
+                • frequent collisions (with each             just ‘collisions’
+                    other)
+                • translational
+
+           (ii) (very) large number/millions/billions of
+           them (1)
+           collide with/hit (1)
+           walls of the container (1)
+                                                                                   (6)
+
+Question   Question
+Number
+15         (b)
+           Acceptable Answers                                  Reject            Mark
+           (i) 100 (kPa) (2)
+           ‘or’ (pressure) = 500 x 1.2 ÷ 6 (1)
+
+           (ii) no change in temperature (1)
+           no leaks/no loss of mass /no loss of weight (1)
+                                                                                   (4)
+                                                                        Total 10 marks
+
+
+
+
+                                        26
+Question   Question
+Number
+16         (a)
+           Acceptable Answers                                Reject            Mark
+           (i) (nuclear) fission (1)
+
+           (ii) hit other uranium/ nuclei (1)
+           neutrons emitted which go on to hit other
+           nuclei and so on (1)
+           Notes - or words to that effect but must
+           convey the idea that the process goes on and
+           on also depends on the previous mark
+
+           (iii) kinetic energy (of the fission products)
+           (1)
+           ‘or’ kinetic energy of the (daughter) nuclei
+           and neutrons
+           Notes - allow ‘heat’ or ‘thermal energy’ or
+           ‘internal kinetic energy’
+
+           (iv) alpha particle has positive charge (1)
+                                                             any suggestion
+           is repelled (by the positively charged nucleus)   that the
+           (1)                                               neutron is           (7)
+                                                             attracted
+           (but) neutron has no charge (so it is not
+           repelled) (1)
+
+
+Question   Question
+Number
+16         (b)
+           Acceptable Answers                                 Reject           Mark
+           (i) any two of
+           • slows neutrons
+           • neutron(s) more likely to hit/split               ‘…. of U238’
+                nucleus/nuclei (of U235)
+           •     so the reactor works more efficiently
+
+           (ii) to control the speed/rate of the (fission)    just ‘they are
+           reaction (1)                                       moved in and
+                                                              out’
+           prevent overheating/reaction getting out of        just ‘control
+           control / meltdown (1)                             reaction’
+
+                                                                                  (4)
+                                                                       Total 11 marks
+
+
+
+
+                                        27
+Question   Question
+Number
+17         (a)
+           Acceptable Answers                                Reject          Mark
+           (i) kinetic energy = ½ x m x v2
+           ‘or’ correctly transposed version
+           ‘or’ in words but do not accept ‘…velocity
+           squared’ for ‘… speed squared’ (1)
+
+           (ii) 11 (m/s) (2)
+           or v2 = 26.62 ÷ 0.22
+           or v = √121 (1)
+                                                                                (3)
+
+Question   Question
+Number
+17         (b)
+           Acceptable Answers                                 Reject         Mark
+           (i) gravitational/potential energy = mgh (1)
+           ‘or’ in words
+
+           (ii) 6.05 (m) (2)
+           ‘or’ (max) height = 26.62 ÷ 4.4 (1)
+
+           (iii) any one of
+           • ball went straight up
+           • all the k.e. transferred as g.p.e.
+           • energy transfer 100% efficient
+           • no friction/(air) resistance/drag
+           • no energy transferred as heat
+            • no energy transferred as sound
+                                                                                (4)
+                                                                      Total 7 marks
+                                                          Total marks for paper 120
+
+
+
+
+                                       28
+Paper 03
+
+Question   Question
+Number
+1          (a)
+           Acceptable Answers                   Reject                         Mark
+           (i) 13 - 14 (1)
+           Notes Allow 11
+
+           (ii) 11 (1)
+
+           (iii) 39 - 40 (1)
+
+
+           (iv) vertically upwards (1)
+
+               same length (1)                                                    (5)
+
+
+Question   Question
+Number
+1          (b)
+           Acceptable Answers                   Reject                         Mark
+           (i) points plotted (2) blobs (-1)
+
+           curve (1)
+
+           (ii) 72 - 76 (1)
+                                                                                  (4)
+
+
+Question   Question
+Number
+1          (c)
+           Acceptable Answers                                 Reject           Mark
+               • steps equal length (1)
+
+               •   only three (or four) possible directions
+                   (1)
+
+               •   can not go backwards over previous                             (3)
+                   step (1)
+
+           Notes         ora
+
+
+                                                                       Total 12 marks
+
+
+
+
+                                         29
+Question   Question
+Number
+2          (a)
+           Acceptable Answers                          Reject        Mark
+           water (spillage) near electrical
+           connection                                                  (1)
+
+
+Question   Question
+Number
+2          (b)
+           Acceptable Answers                               Reject   Mark
+           (i) wavelengths not clearly defined,smudgy
+           etc (1)
+
+           (ii) measure several wavelengths (1)
+
+                 take average (1)                                      (3)
+
+Question   Question
+Number
+2          (c)
+           Acceptable Answers                             Reject     Mark
+           (i) 29 - 30 (mm) (1)
+
+           (ii) 17 - 18 mm (1)
+
+
+           (iii) continue one line (1)
+
+                 continue other line until they meet
+           (1)
+
+                 measure angle 26º - 28º (1)
+
+
+           Notes maximum of (2) if no lines shown                      (2)
+
+
+
+
+                                         30
+Question   Question
+Number
+2          (d)
+           Acceptable Answers                           Reject           Mark
+           (i) James (1)
+
+           (ii) wavelength decreases with increase in
+           change of direction (1) dop
+
+           (iii) yes or no (1)
+           reason (1) dop
+
+           Notes (ii) varies inversely
+                                                                            (4)
+                                                                 Total 13 marks
+Question   Question
+Number
+3          (a)
+           Acceptable Answers                           Reject           Mark
+           place rod in flame (1)
+
+           place rod in water (1)
+
+           note highest temperature of water / rise
+           in temperature/ compare temperature
+           readings (1)
+
+           repeat for another part of flame (1)
+                                                                            (4)
+
+Question   Question
+Number
+3          (b)
+           Acceptable Answers                           Reject           Mark
+           ANY FOUR
+
+           amount of water in beaker (1)
+
+           (initial) temperature of water (1)
+
+           time of rod in flame (1)
+
+           size of flame (1)
+
+           same (metal) rod (1)
+
+           Notes award if any seen in (a)
+                                                                            (4)
+
+
+
+
+                                         31
+Question   Question
+Number
+3          (c)
+           Acceptable Answers                            Reject            Mark
+           (i) lagging, stirrer, stopwatch, measuring
+           cylinder (1)
+
+           (ii) gloves, pliers, tongs (1)                                     (2)
+
+
+Question   Question
+Number
+3          (d)
+           Acceptable Answers                            Reject            Mark
+           54 – 28 (1)
+           = 26 (1)
+                                                                              (2)
+
+                                                                   Total 12 marks
+Question   Question
+Number
+4          (a)
+           Acceptable Answers                             Reject           Mark
+           (i) correct connection of :
+           power supply to form any complete circuit
+           (1)
+           ammeter in series (1)
+           variable resistor in series (1)
+           both rods connected (1)
+           using correct symbols
+
+           (ii) arrows from + of power supply (1)
+
+           arrows consistent throughout in circuit
+           containing both rods (1)
+
+           Notes ecf from first mark
+
+           (iii) attract because currents in same
+           direction (1)
+
+           or not attract because currents in opposite                        (7)
+           directions
+
+
+
+
+                                            32
+Question   Question
+Number
+4          (b)
+           Acceptable Answers                                      Reject     Mark
+           (i) 15 - 16 mm (1)
+
+           (ii) 3.4 – 3.5 A (1)
+
+           (iii) Less than 16 mm (1) or less than value in (i)
+
+
+           (iv) centre (of rod) (1)
+
+              of rod (1)
+
+              top rod remains horizontal
+             / same extension in both springs (1)
+
+
+
+                                                                                 (6)
+
+                                                                     Total 13 marks
+
+                                                            Total marks for paper 50
+
+
+
+
+                                        33
+Further copies of this publication are available from
+Edexcel UK Regional Offices at www.edexcel.org.uk/sfc/feschools/regional/
+or International Regional Offices at www.edexcel-international.org/sfc/academic/regional/
+
+For more information on Edexcel qualifications, please visit www.edexcel-international.org/quals
+Alternatively, you can contact Customer Services at www.edexcel.org.uk/ask or on + 44 1204 770 696
+
+Edexcel Limited. Registered in England and Wales no.4496750
+Registered Office: One90 High Holborn, London, WC1V 7BH
+

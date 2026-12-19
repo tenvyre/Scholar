@@ -1,0 +1,625 @@
+Mark Scheme (Results)
+
+
+Summer 2024
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page
+at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across
+70 countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2024
+Question Paper Log Number P75826A
+Publications Code 4PH1_1P_2406_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2024
+General Marking Guidance
+
+
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as they
+                mark the last.
+            •   Mark schemes should be applied positively. Candidates must
+                be rewarded for what they have shown they can do rather than
+                penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade boundaries
+                may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be awarded.
+                Examiners should always award full marks if deserved, i.e. if
+                the answer matches the mark scheme. Examiners should also
+                be prepared to award zero marks if the candidate’s response
+                is not worthy of credit according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of the
+                mark scheme to a candidate’s response, the team leader must
+                be consulted.
+            •   Crossed out work should be marked UNLESS the candidate has
+                replaced it with an alternative response.
+  Question
+                                           Answer                               Notes              Marks
+  number
+1  (a)    (i)     labelled diagram showing a moon in circular orbit    allow planet for Earth        2
+                  around Earth;                                        judge circular by eye
+                                                                       ignore attempts at 3D
+                                                                       drawing
+                  Earth approximately at the centre of the path;       allow planet for Earth
+
+          (ii)    gravitational (force);                               allow gravity                 1
+                                                                       ignore weight,
+                                                                       centripetal, centrifugal
+                                                                       reject gravitational
+                                                                       potential, gravitational
+                                                                       field strength
+
+          (iii)   satellite / space station;                           allow other suitable          1
+                                                                       object e.g. (rocket)
+                                                                       debris etc.
+                                                                       reject comet
+
+
+    (b)           planet’s orbit is circular/slightly elliptical but   clear comparison              1
+                  comet’s orbit is elliptical/oval;                    needed
+                                                                       allow comet orbit is
+                                                                       more elliptical
+
+                  OR                                                   ignore references to
+                                                                       period/length of orbits
+
+                  planet has constant speed but comet has variable     allow idea that planet
+                  speed;                                               has constant orbital
+                                                                       radius but comet has
+                                                                       variable orbital radius
+
+
+
+                                                                         Total for Question 1 = 5 marks
+ Question
+                                               Answer                                       Marks
+  number
+2 (a)       A (6 protons, 6 neutrons);                                                        1
+
+            B is not the answer because it is the same isotope
+            C is not the answer because it is a different element
+            D is not the answer because it is a different element
+
+
+   (b)      B (beta);                                                                         1
+
+            A is not the answer because alpha is a helium nucleus
+            C is not the answer because gamma is a high frequency EM wave
+            D is not the answer because it is not an electron
+
+
+   (c)      D (neutron);                                                                      1
+
+            A is not the answer because this would decrease the atomic number and
+            decrease the mass number
+            B is not the answer because this would increase the atomic number and
+            keep the mass number the same
+            C is not the answer because this would keep the atomic number and mass
+            number the same
+
+
+   (d)      A (90);                                                                           1
+
+            B is not the answer because this is a neutral atom
+            C is not the answer because it is a negatively charged ion
+            D is not the answer because it is a negatively charged ion
+
+
+   (e)      C (100 Bq);                                                                       1
+
+            A is not the answer because this is 4 half-lives
+            B is not the answer because this is 3 half-lives
+            D is not the answer because this is 1 half-life
+
+
+
+
+                                                                    Total for Question 2 = 5 marks
+ Question
+                                          Answer                                  Notes            Marks
+ number
+3 (a)           {skin / eye / tissue} burns;                          allow damage to surface        1
+                                                                      cells, skin damage
+                                                                      reject skin cancer, cell
+                                                                      mutation, sunburn
+
+
+  (b)    (i)    any two from:                                                                        2
+                    • both electromagnetic waves;                     allow EM waves
+                                                                      allow both part of EM
+                                                                      spectrum
+                    •   both transfer energy;                         allow both can be
+                                                                      reflected / refracted /
+                                                                      diffracted
+                    •   both transverse waves;
+                    •   both are non-ionising;
+                    •   both can travel through vacuum;
+                    •   both have same speed (in a vacuum);
+
+         (ii)       •   infrared has longer/higher wavelength;        allow RA                       2
+                    •   infrared has lower frequency;                 allow RA
+                                                                      condone infrared has lower
+                                                                      energy
+
+
+   (c)          substitution into speed = distance / time;                                           3
+                rearrangement;
+                evaluation;                                           -1 for POT error
+
+                e.g.
+                3.0 × 108 = 1.5 / time
+                time = 1.5 / 3.0 × 108
+                (time =) 5.0 × 10−9 (s)                               allow 5 × 10−9 (s),
+                                                                      0.000 000 005 (s)
+
+
+  (d)           black is a better/good absorber (of infrared          allow RA e.g. white is a       2
+                radiation);                                           poor absorber
+                                                                      allow white is a
+                                                                      better/good reflector (of
+                                                                      infrared radiation)
+                idea that more energy/heat transferred to black car   allow RA e.g. less
+                (in the same time);                                   energy/heat transferred to
+                                                                      white car
+                                                                      allow black car warms up
+                                                                      quicker
+
+                                                                      black car absorbs more
+                                                                      energy/heat scores 2
+                                                                      marks
+
+
+
+                                                                        Total for Question 3 = 10 marks
+ Question
+                                  Answer                                 Notes              Marks
+  number
+4 (a)       one mark for each correct row;;;;                   reject mark for row if         4
+                                                                more than one tick
+                                                                given
+
+
+
+
+   (b)      mass;                                               ignore size, weight            1
+
+
+   (c)      any four from:                                      allow RA for all marking       4
+                                                                points
+            MP1. red giant has greater brightness than white    allow absolute
+                 dwarf;                                         magnitude, luminosity,
+                                                                power for brightness
+                                                                allow red giant emits
+                                                                more light
+            MP2. (nuclear) fusion takes place in red giant      allow red giant has
+                 (core) but not in white dwarf (core);          more hydrogen
+            MP3. red giant is larger than white dwarf;          condone red giant has
+                                                                more mass than white
+                                                                dwarf
+            MP4. red giant has lower (surface) temperature      allow red giant is cooler
+                 than white dwarf;
+            MP5. white dwarf is denser than a red giant;
+            MP6. white dwarf has a planetary nebula but a red
+                 giant does not;
+
+
+
+                                                                   Total for Question 4 = 9 marks
+  Question
+                                           Answer                                  Notes              Marks
+  number
+5  (a)            axes labelled “extension”/“elongation” and             ignore units                   3
+                  “load”/“force”/”weight”;                               allow “distance/length
+                                                                         stretched” for extension
+                                                                         ignore orientation of
+                                                                         axes
+                  straight line of positive gradient drawn throughout;   judge by eye
+                                                                         condone curve at end of
+                                                                         line if clear indication
+                                                                         that Hooke’s law does
+                                                                         not apply for that part of
+                                                                         the line e.g. “limit of
+                                                                         proportionality” marked
+                                                                         at end of straight section
+                                                                         ignore “elastic limit”
+                  line passes through origin;
+                                                                         allow full marks for axes
+                                                                         labelled “length” and
+                                                                         “load”/”force”/”weight”
+                                                                         if line intersects length
+                                                                         axis above zero
+
+
+    (b)   (i)     magnitude = 1.2 (N);                                                                  2
+                  direction = up(wards);                                 allow arrow pointing up
+                                                                         ignore unqualified
+                                                                         “north”
+
+          (ii)    substitution into F = m × a;                           allow ecf from (i)             3
+                  rearrangement;
+                  evaluation;                                            -1 for POT error
+
+                  e.g.
+                  1.2 = 0.20 × a
+                  a = 1.2 / 0.20
+                  (a =) 6.0 (m/s2)                                       allow 6 (m/s2)
+
+          (iii)   acceleration decreases (to zero);                      ignore decelerates             3
+                  with any two from:
+                      • spring extension decreases;                      allow spring becomes
+                                                                         less stretched
+                      •   force from spring / elastic force / upwards    ignore other irrelevant
+                          force decreases;                               forces e.g. upthrust, air
+                                                                         resistance etc.
+                      •   weight (of object) stays the same;
+                      •   resultant force decreases (to zero);           allow forces are
+                                                                         balanced if clear that
+                                                                         this only applies when
+                                                                         the mass is at its initial
+                                                                         resting position
+
+
+
+                                                                          Total for Question 5 = 11 marks
+    Question
+                                            Answer                                    Notes              Marks
+    number
+6     (a)             arrows drawn on at least two field lines pointing      condone if arrows are         1
+                      towards the south pole;                                not drawn on the
+                                                                             existing field lines
+                                                                             reject if any arrows
+                                                                             point away from the
+                                                                             south pole
+
+
+      (b)             B (nickel);                                                                          1
+
+                      A is incorrect because copper is not a magnetic
+                      material
+                      C is incorrect because plastic is not a magnetic
+                      material
+                      D is incorrect because zinc is not a magnetic
+                      material
+
+
+      (c)             field line spacing/density changes (with distance      allow field lines aren’t      2
+                      from south pole);                                      parallel
+                      further apart field lines shows weaker field           scores both marks
+                      strength;                                              allow RA
+                                                                             ignore references to
+                                                                             forces
+
+
+      (d)      (i)    idea that a north pole is induced on the side of the   allow if shown on             2
+                      iron nearest the bar magnet;                           diagram
+                      idea that opposite poles attract;                      allow north attracted to
+                                                                             south
+                                                                             ignore references to
+                                                                             charge
+
+               (ii)   iron is a soft magnetic material;                      ignore iron is a soft         2
+                                                                             magnet
+                      iron loses its magnetism (when it is removed from      ignore iron is a
+                      the magnetic field);                                   temporary magnet
+                                                                             allow iron is (easily)
+                                                                             demagnetised
+                                                                             allow iron is only
+                                                                             magnetic when it is in a
+                                                                             field
+
+
+
+                                                                              Total for Question 6 = 8 marks
+    Question
+                                           Answer                               Notes                  Marks
+    number
+7     (a)              idea that lamps can be controlled           allow some lights on whilst             2
+                       independently;                              others off / if one lamp blows
+                                                                   the others still work etc.
+                                                                   allow all lamps get full voltage
+                                                                   / 230V
+                       (because) circuit is a parallel circuit;    allow idea that lamps are on
+                                                                   (three) separate
+                                                                   paths/branches of the circuit
+
+
+      (b)      (i)     electron(s);                                allow ion(s), cation(s), anion(s)       1
+
+               (ii)    substitution into formula;                  ignore units                            3
+                       conversion from mA to A;                    allow if 0.022 or ÷1000 seen
+                                                                   anywhere in working
+                       evaluation to 2 or more s.f.;
+                                                                   condone a calculation of
+                                                                   current or voltage given to at
+                                                                   least 3 s.f. using a power of 5 W
+                                                                   for full marks
+                       e.g.
+                       power = 230 × 22(×10-3)
+                       power = 230 × 0.022
+                       power = 5.1 (W)                             allow 5.06 (W)
+
+               (iii)   substitution into P = E/t;                  allow ecf from (ii)                     3
+                                                                   allow use of E = V×I×t or other
+                                                                   valid methods
+                       rearrangement;
+                       evaluation;                                 -1 for POT error
+
+                       e.g.
+                       5 = E / 30                                  allow
+                                                                   E = 230 × 22(×10-3) × 30
+                       E = 5 × 30
+                       E = 150 (J)                                 allow 151.8, 152, 153
+
+
+      (c)      (i)     energy (transferred) per unit charge        allow V = E/Q only if all terms         1
+                       (passed);                                   defined
+                                                                   allow work done for energy
+                                                                   transferred
+                                                                   allow coulomb for unit charge
+
+               (ii)    any attempt to add any currents together;                                           2
+                       (current =) 39 (mA);
+                                                                   60, 65, 82 (mA) scores 1 mark
+
+
+
+
+                                                                         Total for Question 7 = 12 marks
+    Question
+                                     Answer                                   Notes            Marks
+    number
+8              any six from:                                                                      6
+
+               MP1. ray A is refracted and changes direction;      may be shown on
+                                                                   diagram by ray passing
+               MP2. ray B is refracted and changes direction;      through boundary
+                                                                   ignore reflected rays
+                                                                   allow 1 mark max. from
+                                                                   MP1 and MP2 if either
+                                                                   ray is refracted in the
+                                                                   wrong direction
+
+               MP3. correctly measured angle of incidence for      allow 34°-38° for ray A,
+                    either ray;                                    58°-62° for ray B
+
+               MP4. correctly calculated angle of refraction for   may be shown on
+                    either ray A or ray B;                         diagram
+                                                                   allow ecf from angles of
+                                                                   incidence
+                                                                   expect 24°-28° for A
+                                                                   and 39°-42° for B
+
+               MP5. water and air have different (optical)         condone air having a
+                    densities;                                     higher (optical) density
+                                                                   than water
+
+               MP6. light travels slower in water than air;        allow RA
+
+               MP7. TIR does not happen because water is more      ignore calculated values
+                    (optically) dense than air;                    of the critical angle as
+                                                                   not relevant
+
+
+
+
+                                                                      Total for Question 8 = 6 marks
+ Question
+                                  Answer                                 Notes              Marks
+  number
+9 (a)       80 (kPa);                                                                          1
+
+
+   (b)      any two from:                                                                      2
+             MP1. pressure (in aeroplane) increases;            allow idea that pressure
+                                                                outside bottle is greater
+                                                                than inside bottle
+            MP2. (resultant) force (inwards) on bottle;
+            MP3. idea that decreasing volume (in bottle)
+                 increases pressure (in bottle);
+
+
+   (c)      any three from:                                     allow particles / atoms        3
+                                                                for molecules
+            MP1. (direction of) movement of molecules is
+                 random;
+            MP2. molecules collide with the (bottle) surface;   allow equivalent words
+                                                                for collide e.g. bounce,
+                                                                hit etc.
+                                                                ignore ‘molecules
+                                                                collide’ (with each
+                                                                other)
+            MP3. exert a force (on the surface);
+            MP4. pressure is force on an area;                  allow if given in formula
+                                                                format
+
+
+
+
+                                                                   Total for Question 9 = 6 marks
+  Question
+                                      Answer                                   Notes                  Marks
+  number
+10 (a)            substitution into formula;                     ignore units                           2
+                  evaluation;                                    -1 for clear POT error in units of
+                                                                 mass
+
+                  e.g.
+                  weight = 250 (÷1000) × 10                      allow use of g = 9.8, 9.81
+                  (weight =) 2.5 (N)                             allow 2.45, 2.4525
+
+
+    (b)   (i)     independent variable = length (extending       allow L/l                              2
+                  beyond table);                                 condone length of wood(en strip)
+
+                  dependent variable = height;                   allow H/h
+
+          (ii)    any two from:                                                                         2
+                      • mass/weight of load;                     ignore “same load” on its own
+                      • position of load (on wooden strip);
+                      • thickness of wood(en strip);             allow “same wood(en strip)” in
+                      • material/type of wood(en strip);         the absence of either of these
+                                                                 marks
+
+          (iii)   any two from:                                                                         2
+                   MP1. use of (metre) rule;                     allow tape measure
+                                                                 condone metre stick
+                   MP2. fixed in place at end of wooden strip;
+                   MP3. 0 on rule placed at original height of   allow alternative valid methods
+                        wooden strip;                            e.g. distance measured up from
+                                                                 the ground with and without load
+                   MP4. method to ensure measurement is
+                        vertical e.g. using a plumb line, set
+                        square etc.;
+                   MP5. measure at eye level;                    ignore unqualified references to
+                                                                 parallax error
+(c)   (i)     correct measurement from diagram = 3.1 (cm);         allow between 3(.0) and 3.2 (cm)        2
+              use of scale factor gives 31 (cm);                   allow ×10 seen in working
+
+                                                                   answer between 30 and 32 (cm)
+                                                                   scores both marks
+
+      (ii)    suitable linear scale chosen (>50% of grid used);    allow use of false origin               2
+              plotting correct to nearest half square;             allow ecf from (i)
+                                                                   reject if non-linear scale used
+
+
+
+
+      (iii)   acceptable curve of best fit drawn for data          i.e. smooth curve with points           1
+              between 20cm and 120cm;                              distributed equally either side
+
+                                                                   all points should be at least 1
+                                                                   small square from curve unless
+                                                                   there is a plotting error in (ii) or
+                                                                   a measurement error in (i), in
+                                                                   which case apply ecf
+
+      (iv)    idea that proportionality requires a straight line   allow idea that relationship is not     2
+              (through the origin);                                linear / gradient is not constant
+                                                                   allow idea that h/L should be
+                                                                   constant
+              (graph does not show this so)                        DOP
+              conclusion/student is incorrect;
+                                                                   score 0 marks if any indication
+                                                                   that the response is proportional
+                                                                   or directly proportional
+
+
+
+                                                                        Total for Question 10 = 15 marks
+   Question
+                                           Answer                                  Notes               Marks
+   number
+11   (a)             conversion of hours into seconds;                    allow 3600 or 60×60            2
+                                                                          seen in working
+                     evaluation;
+
+                     e.g.
+                     1 hour = (60 × 60 =) 3600 (s)
+                     (charge = 1 × 3600 =) 3600 (C)
+
+
+     (b)      (i)    substitution OR rearrangement;                                                      3
+                     evaluation in seconds;
+                     conversion to minutes;                               mark independently and
+                                                                          apply ecf
+
+                     e.g.
+                     3.8 × 103 = 2.4 × t OR t = Q/I
+                     (t =) 1600 (s)                                       allow 1580, 1583…
+                     (t =) 26 (minutes)                                   allow 26-27 (minutes)
+
+              (ii)   idea that longer cable has more resistance;          ignore longer distance         2
+                     (so) charging current will be less AND time taken    both ideas needed for
+                     will increase;                                       the mark
+
+
+     (c)             any four from:                                                                      4
+                      MP1. determination of total charge needed for       27.8 (Ah) or 100 080 C
+                            the week;
+                      MP2. quantitative comparison to power bank          allow 27.8 is greater
+                            charge;                                       than 26.8
+                                                                          allow power bank is
+                                                                          1 Ah less than needed
+                                                                          allow ecf from MP1
+                      MP3. idea that power bank cannot recharge all       allow power bank is not
+                           devices (from completely flat);                suitable/enough
+                      MP4. idea that devices will not always be           allow idea that devices
+                           completely empty when recharged;               could be partially
+                                                                          charged
+                      MP5. idea that devices could be used less (which
+                           would make them last longer before
+                           recharging);
+                      MP6. idea that other charging facilities might be   allow idea that power
+                           available;                                     bank could be
+                                                                          recharged during trip
+
+
+
+                                                                          Total for Question 11 = 11 marks
+   Question
+                                    Answer                                 Notes               Marks
+   number
+12   (a)      appropriate attempt to draw tangent at 20s on the                                  4
+              graph;
+              acceleration = gradient;                            allow if seen explicitly
+                                                                  or from a clear attempt
+                                                                  to calculate a gradient
+              acceleration in the range 1.00-1.20 (m/s2);         scores 3 marks total
+              acceleration in the range 1.05-1.15 (m/s2);         scores 4 marks total
+
+
+     (b)      distance = area under line;                         seen explicitly or             5
+                                                                  implied by working
+              suitable method used;                               allow
+                                                                  • use of trapeziums
+                                                                  • rectangles and
+                                                                     triangles
+                                                                  • counting squares
+                                                                     estimation
+              distance in the range = 3200-4200 (m);              scores 3 marks total
+              distance in the range = 3500-4000 (m);              scores 4 marks total
+              distance in the range = 3700-3800 (m);              scores 5 marks total
+
+
+     (c)      speed/velocity is constant;                         allow terminal velocity        3
+
+              idea that driving force of car = air resistance;    allow forces are
+                                                                  balanced
+              resultant force is zero;                            allow acceleration is
+                                                                  zero
+
+
+
+                                                                  Total for Question 12 = 12 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

@@ -1,0 +1,437 @@
+Mark Scheme (FINAL)
+
+Summer 2018
+
+
+Pearson Edexcel International GCSE
+In Physics (4PH0) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest
+awarding body. We provide a wide range of qualifications including
+academic, vocational, occupational and specific programmes for employers.
+For further information visit our qualifications websites at www.edexcel.com
+or www.btec.co.uk. Alternatively, you can get in touch with us using the
+details on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been
+involved in education for over 150 years, and by working across 70 countries, in
+100 languages, we have built an international reputation for our commitment to
+high standards and raising achievement through innovation in education. Find out
+more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2018
+Publications Code 4PH0_2P_1806_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2018
+    General Marking Guidance
+
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than
+    penalised for omissions.
+   Examiners should mark according to the mark scheme not according
+    to their perception of where the grade boundaries may lie.
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may
+    be limited.
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be
+    consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+ Question
+                                Answer                                Notes            Marks
+ number
+1 a           A – acceleration;                                                            1
+
+              B is incorrect because energy has
+              magnitude only
+              C is incorrect because power has
+              magnitude only
+              D is incorrect because speed has
+              magnitude only
+
+   b          A – kg m/s;                                                                  1
+
+              B is incorrect because of the squaring of
+              metres
+              C is incorrect because this is the units for
+              mass  acceleration
+              D is incorrect because this is the units for
+              mass  velocity2
+
+   c   (i)    C – no resultant force acts on the train;                                    1
+
+              A is incorrect because if this were true the
+                train would accelerate downwards
+              B is incorrect because if this were true the
+                train would accelerate upwards
+              D is incorrect because there are 2 forces
+                acting, weight and reaction
+
+       (ii)   weight = mass  gravitational field            accept rearrangements         1
+              strength;                                      and standard symbols
+                                                             e.g.
+                                                             W=mg
+                                                             reject ‘gravity’ for g
+
+       (iii) conversion of grams to kilograms;               allow 0.15 seen               3
+                                                             anywhere in working
+              substitution;
+              evaluation;                                    -1 for POT error
+
+              e.g.
+              (mass =) 0.15 (kg)
+              (weight =) 0.15  10                           allow
+                                                             g = 9.8 (N/kg) or 9.81
+                                                             (N/kg)
+              (weight =) 1.5 (N)                             allow 1.47, 1.4715
+                                                             POT error e.g. 1500 (N)
+                                                             scores 2 marks
+
+
+                                                          Total for question 1 = 7 marks
+ Question
+                                  Answer                         Notes             Marks
+ number
+2 a     (i)     wavelength correctly measured from       allow                       2
+                diagram;                                 range of 6.9-7.2 (cm)
+                measurement multiplied by 200 to get     allow ECF from
+                1400 (cm);                               incorrect wavelength
+                                                         allow
+                                                         range of 1380-1440
+                                                         (cm)
+
+        (ii)    (wave) speed = frequency  wavelength;   allow standard              1
+                                                         symbols and
+                                                         rearrangements
+                                                         e.g. v = f  λ
+                                                         condone s, c for speed
+
+        (iii)   substitution;                            allow ECF from (a)(i)       2
+                evaluation;                              -1 for POT error (not
+                                                         changing cm to m)
+
+                e.g.
+                (speed =) 0.4  14
+                (speed = 5.6 =) 6 (m/s)                  allow 5.5-5.8 (m/s) if
+                                                         given to more than 1
+                                                         s.f.
+
+        (iv) any suitable example;                                                   1
+             e.g.
+                 a named electromagnetic wave
+                 electromagnetic wave                   allow em wave, EM
+                                                         wave
+                      wave on a string/rope             ignore wave on a
+                                                         slinky unless qualified
+                      ‘S’ wave                          ignore seismic wave
+                                                         unless qualified as
+                                                         secondary / S wave
+                      gravitational wave
+Question
+                                Answer                        Notes               Marks
+number
+  b    (i)    diffraction;                                                              1
+
+       (ii)   any three from:                         ignore comments                   3
+                                                      relating to changing
+                                                      wavelength /
+                                                      wavefronts
+                                                      ignore refraction,
+                                                      reflection etc.
+              MP1. idea of greater diffraction when   e.g.
+                   opening becomes narrower;            waves will spread
+                                                          out more
+              MP2. effect on boat when opening        e.g.
+                   becomes narrower;                    waves likely to
+                                                          reach boat
+                                                        water will not be
+                                                          calm
+                                                        boat will move (up
+                                                          and down)
+              MP3. idea of less diffraction when      e.g.
+                   opening becomes wider;               waves will not
+                                                          spread out as
+                                                          much
+                                                        no diffraction
+              MP4. effect on boat when opening        e.g.
+                   becomes wider;                       boat (still) does
+                                                          not move
+                                                        waves (still) don’t
+                                                          reach boat
+                                                        if wall removed
+                                                          there is no longer a
+                                                          barrier so boat will
+                                                          move
+
+
+                                                      Total for question 2 = 10 marks
+  Question
+                              Answer                            Notes              Marks
+  number
+3   a        one mark for each correct row;;;;          do not award each            4
+                                                        mark if two or more
+                                                        ticks in same row
+
+
+
+
+    b        only two columns/rows with headings of     ignore third                 3
+             ‘angle’ and ‘time’;                        column/row for
+                                                        numbering tests
+                                                        columns/rows can be
+                                                        in either order
+             correct units included in both headings;   reject if any units
+                                                        given with data values
+                                                        ignore abbreviations
+                                                        for units e.g. ‘deg’,
+                                                        ‘secs’
+                                                        units can be given in
+                                                        words or symbols and
+                                                        written in brackets,
+                                                        separated using / or
+                                                        written as e.g. ‘time in
+                                                        s’
+             data for angles given in
+             ascending/descending order and all data
+             given to same precision as in the paper;
+Question
+                            Answer                                 Notes           Marks
+ number
+c (i)    point circled at (30,0.50);                                                     1
+
+   (ii)    any one from:                                                                 1
+           MP1. ignore it (in calculations / drawing       allow exclude it,
+                 curve);                                   discard it
+           MP2. repeat it;                                 ignore ‘repeat the
+                                                           (whole) experiment’
+
+   (iii)   smooth curve passing within 1 square of all                                   1
+           points except for (30,0.50);
+
+   (iv)    any one from:                                                                 1
+           MP1. makes better use of the grid;
+           MP2. time would never be zero;
+           MP3. ramp would be flat / car would not
+                 move;
+           MP4. no results taken below 10°/ 0.50 s;        allow ‘no results at
+                                                           zero’
+
+                                                       Total for question 3 = 11 marks
+Question
+                               Answer                          Notes             Marks
+ number
+4 a                                                    allow all points if         3
+                                                       clearly labelled in
+                                                       diagram
+           coil of (insulated) wire;                   allow solenoid,
+                                                       wire wrapped round
+                                                       core
+           (soft) iron core;                           allow nickel
+                                                       allow magnetically soft
+                                                       core
+                                                       reject if magnet used
+                                                       as core
+           current in the wire;                        allow if coil connected
+                                                       in a circuit with a
+                                                       power source e.g. a
+                                                       cell
+
+
+  b        steel is a hard magnetic material OR iron                               3
+           is a soft magnetic material;
+           idea that steel remains magnetised;         allow RA for iron e.g.
+                                                       ‘iron loses its
+                                                       magnetism’
+                                                       allow idea that steel
+                                                       keeps its magnetism
+                                                       allow higher level
+                                                       answers in terms of
+                                                       domain alignment
+           there is attraction between steel and       allow RA for iron e.g.
+           electromagnet (core);                       ‘iron no longer
+                                                       attracted to
+                                                       electromagnet’
+                                                       reject if linked to
+                                                       charge, rather than
+                                                       magnetism
+
+
+                                                   Total for question 4 = 6 marks
+Question
+                             Answer                                Notes            Marks
+ number
+5 a (i)     bar chart / bar graph;                        condone histogram           1
+
+      (ii) data is categoric / ordered / not              ignore data is discrete     1
+           continuous / discontinuous;
+
+
+  b   (i)   particles in a solid:                                                     4
+              regular arrangement with particles          allow if clear from
+              closely packed;                             diagram
+
+
+
+
+              vibrate (in fixed position);
+
+            particles in a liquid:
+              irregular/random arrangement with           allow if clear from
+              particles closely packed;                   diagram e.g. no spaces
+                                                          big enough to add
+                                                          another particle
+
+
+
+
+              move {around / over each other /            ignore unqualified
+              more freely};                               ‘move freely’
+
+      (ii) any two from:                                                              2
+            MP1. particles gain (potential / kinetic)     allow particles move
+                 energy;                                  faster
+           MP2. particles break (intermolecular)          allow particles break
+                 bonds;                                   forces of attraction,
+                                                          particles escape from
+                                                          the liquid
+            MP3. particles spread out / move further      reject ‘particles
+                 apart;                                   expand’
+
+
+
+                                                        Total for question 5 = 8 marks
+Question
+                            Answer                               Notes             Marks
+ number
+6 a        there is space between the nuclei / most                                  1
+           of the atom is empty space;
+
+
+  b        alpha particles have a positive charge;      allow ‘alpha is              3
+                                                        positive’, ‘alpha is +2’
+           (gold) nucleus / nuclei has a positive       must see the word
+           charge;                                      ‘nucleus’ or ‘nuclei’
+           same (like) charges repel;                   ignore references to
+                                                        poles
+
+
+
+                                                      Total for question 6 = 4 marks
+Question
+                           Answer                                Notes             Marks
+ number
+7          any 6 from:                                   ignore comments             6
+                                                         relating to cost
+           any renewable resource
+             advantages
+                MP1. resource will not run out;
+                MP2. no polluting gases produced;        allow does not
+                                                         contribute to global
+                                                         warming
+
+           solar panels
+             advantages
+                MP3. can be put on existing
+                     buildings;
+             disadvantages
+                MP4. only generates electricity when     allow not generating
+                     it is sunny / eq;                   electricity at night
+                MP5. would require a large area of       allow large space
+                     panels;
+                MP6. idea of visual pollution;
+
+           wind turbines
+             advantages
+                MP7. only a small number of turbines
+                     would be required;
+                MP8. (coastal location means) likely
+                     to be windy most of the time;
+                MP9. could be located off shore;
+             disadvantages:
+                MP10. possible harm to birds;
+                MP11. idea of visual / noise
+                       pollution;
+                MP12. will not operate in heavy          allow not windy all the
+                       winds;                            time
+
+           geothermal
+             advantages
+               MP13. consistent/reliable power           allow not weather
+                     output;                             dependent
+
+               MP14. does not take up a lot of land
+                     space;
+             disadvantages
+                MP15. can only be built in               allow named area e.g.
+                      geologically active                Iceland, Hawaii etc.
+                      areas/owtte;
+
+
+                                                       Total for question 7 = 6 marks
+Question
+                           Answer                             Notes            Marks
+ number
+8 a (i)    (sum of) clockwise moment(s) =             allow no resultant         1
+           (sum of) anticlockwise moment(s) (in       moment
+           equilibrium);                              allow if written
+                                                      mathematically e.g.
+                                                      F1d1 = F2d2
+
+      (ii) moment = force  (perpendicular)                                      4
+           distance;
+           substitution showing one correct moment;
+           substitution into principle of moments;
+           final rearrangement and evaluation;
+
+           e.g.
+           moment = force  distance                  can be inferred from a
+                                                      force multiplied by a
+                                                      distance seen in
+                                                      working
+           620  1.4 OR F  2.0                       accept 868 seen in
+                                                      working
+           620  1.4 = F  2.0                        allow correct
+                                                      rearrangements of this
+           (F = 620  1.4 / 2.0 =) 430 (N)            allow 434 (N)
+
+                                                      1400, 1450, 1446,
+                                                      1447 scores 2 marks
+
+
+  b        (force X) decreases;                                                  3
+           with any two from:
+             (because) distance from (left hand)     allow distance
+               pivot decreases;                       increases if clearly
+                                                      referring to RH pivot
+              (therefore) clockwise moment (of
+               man’s weight) decreases;
+              anticlockwise moment (of force X)
+               decreases;
+              to maintain equilibrium;               allow moments
+                                                      balanced
+
+
+
+                                                    Total for question 8 = 8 marks
+

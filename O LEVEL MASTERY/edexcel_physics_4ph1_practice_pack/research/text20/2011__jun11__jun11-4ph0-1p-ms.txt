@@ -1,0 +1,590 @@
+Mark Scheme (Results)
+
+June 2011
+
+
+International GCSE
+Physics (4PH0) Paper 1P
+Science Double Award (4SC0) Paper 1P
+Edexcel is one of the leading examining and awarding bodies in the UK and
+throughout the world. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support
+they need to help them deliver their education and training programmes to learners.
+For further information, please call our GCE line on 0844 576 0025, our GCSE team
+on 0844 576 0027, or visit our website at www.edexcel.com.
+
+If you have any subject specific questions about the content of this Examiners’
+Report that require the help of a subject specialist, you may find our Ask The
+Expert email service helpful.
+
+Ask The Expert can be accessed online at the following link:
+http://www.edexcel.com/Aboutus/contact-us/
+
+Alternatively, you can contact our Science Advisor directly by sending an email to
+Science specialist on Sciencesubjectadvisor@EdexcelExperts.co.uk.
+You can also telephone 0844 576 0037 to speak to a member of our subject advisor
+team.
+
+(If you are calling from outside the UK please dial + 44 1204 770 696 and state that
+you would like to speak to the Science subject specialist).
+
+
+
+
+June 2011
+Publications Code UG028562
+All the material in this publication is copyright
+© Edexcel Ltd 2011
+General Marking Guidance
+
+
+  •    All candidates must receive the same treatment. Examiners must
+       mark the first candidate in exactly the same way as they mark the
+       last.
+
+  •    Mark schemes should be applied positively. Candidates must be
+       rewarded for what they have shown they can do rather than
+       penalised for omissions.
+
+  •    Examiners should mark according to the mark scheme not
+       according to their perception of where the grade boundaries may
+       lie.
+
+  •    There is no ceiling on achievement. All marks on the mark scheme
+       should be used appropriately.
+
+  •    All the marks on the mark scheme are designed to be awarded.
+       Examiners should always award full marks if deserved, i.e. if the
+       answer matches the mark scheme. Examiners should also be
+       prepared to award zero marks if the candidate’s response is not
+       worthy of credit according to the mark scheme.
+
+  •    Where some judgement is required, mark schemes will provide the
+       principles by which marks will be awarded and exemplification may
+       be limited.
+
+  •    When examiners are in doubt regarding the application of the mark
+       scheme to a candidate’s response, the team leader must be
+       consulted.
+
+  •    Crossed out work should be marked UNLESS the candidate has
+       replaced it with an alternative response.
+INTERNATIONAL GCSE PHYSICS 4PH0/1P – SUMMER 2011
+
+ecf   - error carried forward
+dop - dependent on previous
+ora   - or reverse argument
+owtte - or words to that effect
+
+ Question
+                                     Answer                                              Notes                         Marks
+ number
+1 (a) (i)       gravitational                                                                                              1
+
+
+         (ii)   elastic                                                                                                    1
+
+
+         (iii) kinetic                                                                                                     1
+
+   (b)   (i)    bounces lower / less / smaller / shorter / not as   ACCEPT: refs to diagram e.g. “loops / dotted           1
+                high (each bounce)                                  lines less tall”
+                                                                    ACCEPT: distance between bounces gets
+                                                                    smaller
+
+
+         (ii)   (transferred away to) thermal energy                ACCEPT: heat / sound                                  1
+                                                                    REJECT: other forms of energy e.g. light /
+                                                                    chemical ACCEPT: refs to where the energy
+                                                                    goes e.g. “to the air”, “to the ground”, “to the
+                                                                    surroundings”
+                                                                    IGNORE: friction
+
+
+
+
+                                                                                                                Total 5 Marks
+Question
+                                 Answer                           Notes   Marks
+ number
+2 (a)      A – visible (light)            REJECT: rainbow                     1
+                                          REJECT: ‘light’ alone
+
+           B – X-rays                     ACCEPT: X / X - radiation           1
+
+  (b)      C                                                                  1
+
+  (c)      B                                                                  1
+
+  (d)      B                                                                  1
+2 (e)   For first chosen region of the spectrum       e.g. microwaves -                                         4
+        corresponding hazard;                          heating of tissue / perceived risk of cancer
+        corresponding risk reduction;                  close oven door / hands-free cell phone /
+                                                      monitor
+        For second chosen region of the spectrum       exposure
+        corresponding hazard;                         e.g. infra red –
+        corresponding risk reduction;                  risk of skin burning / cell damage
+                                                       avoid hot places / reflective clothing / avoid
+        NB No mark for naming the type of radiation   exposure
+                                                       (to sun)
+                                                      e.g. visible light
+                                                       eye damage
+                                                       sun glasses / avoid exposure (to sun)
+                                                      e.g. ultraviolet –
+                                                       risk of {skin / eye} damage / blindness
+                                                       IGNORE: sunburn
+                                                       skin cream / sunglasses / avoid exposure (to
+                                                      sun)
+                                                      e.g. x-rays –
+                                                       risk of cancer / cell damage
+                                                       (lead) shielding / monitor exposure e.g. film
+                                                      badge /
+                                                       avoid exposure
+                                                      e.g. gamma -
+                                                       risk of cancer / cell damage
+                                                       (lead) shielding / monitor exposure e.g. film
+                                                      badge /
+                                                       avoid exposure
+
+
+
+
+                                                                                                        Total 9 Marks
+Question
+                                Answer                                                Notes               Marks
+ number
+3 (a)      16.5 ± 0.2;                                           ACCEPT: 2nd dp if in this range               1
+
+           cm;                                                   ACCEPT: centimetres / cms                     1
+                                                                 ACCEPT: 165 mm ± 2 for 2 marks
+                                                                 ACCEPT: 0.165 m ± 0.002 for 2 marks
+
+  (b)      Any two of:                                                                                         2
+           line up (end of) pencil with zero / any other scale   REJECT: line up with end of ruler
+           mark ;                                                IGNORE: put pencil on top of ruler
+           avoid parallax / look straight down / take reading    REJECT: use mm scale
+           at right                                              IGNORE: repeat readings / average
+            angles OWTTE ;
+           use 0.5 cm scale / other side of ruler ;
+
+
+                                                                                                       Total 4 Marks
+Question
+                                     Answer                                           Notes                        Marks
+ number
+4 (a)      Any two of:                                                                                                 2
+           current (in the coil) ;                                IGNORE: electrical to kinetic energy / induced
+                                                                  current
+           {in / produces} a magnetic field ;                     IGNORE: unqualified refs to LHR
+           (resultant) force / interaction of magnetic fields ;   IGNORE: refs to push / pull
+
+  (b)      Any two of:                                                                                                 2
+           increase current / more cells (in battery) ;           ACCEPT: stronger current / more (battery)
+                                                                  voltage
+           stronger magnet(s) ;                                   REJECT: ‘larger’ batteries
+                                                                  REJECT: ‘bigger’ magnet
+           more turns (on coil) ;                                 IGNORE: magnets closer together
+                                                                  REJECT: more coils
+
+  (c)      Any two of:                                                                                                2
+           coil / wire cuts through (magnetic) field ;            ACCEPT: coil moves / breaks field
+           induced voltage / current ;                            ACCEPT: ‘electromagnetic induction’
+                                                                  ACCEPT: generated / produced OWTTE
+           current in lamp / complete circuit ;                   IGNORE: “lights lamp”
+           correct refs to an energy transfer e.g. kinetic to
+           electrical (to
+            light) ;
+
+
+
+                                                                                                               Total 6 Marks
+Question
+                                  Answer                        Accept                   Reject             Marks
+ number
+5 (a) (i)    moment = force x distance                  Correct equivalent e.g.   m for moment                   1
+                                                        moment = F x d            equation “triangles”
+
+                                                        If (i) is blank, but
+                                                        correct equation
+                                                        written in (ii), then
+                                                        credit.
+
+        (ii) Substitution     4.2 х 0.25;               Correct answer gets                                      2
+             Calculation      1.05 (N m);               both marks
+                                                        ACCEPT: 1.1 (N m)
+
+
+  (b)       (Moment of ) weight of lid;                 Pull / force of gravity   Bald “gravity” for            2
+                                                                                  weight
+            Acts in same direction as closing force /   Acts downwards
+            anticlockwise;
+                                                        Reverse argument
+                                                        related to opening lid
+                                                        IGNORE: any reference
+                                                        to energy
+
+
+
+                                                                                                         Total 5 Marks
+Question
+                                    Answer                                            Notes       Marks
+ number
+6 (a)                                                              Three ticks – max 1 mark           2
+               statement                                    tick   Four or more ticks – no mark
+               the image in a plane mirror is virtual       9
+               light from the object passes through the
+               image in a plane mirror
+               light waves are longitudinal
+               the angle of incidence equals the angle of   9
+               reflection
+               the incident ray is at right angles to the
+               reflected ray
+
+  (b)   (i)                      normal                                                              2
+
+
+                                 mirror
+
+
+
+
+        (ii)                                                                                         1
+                                  ------
+
+                         r
+                                  --------
+Question
+                                 Answer                                             Notes                       Marks
+ number
+6 (c) (i)   First suitable line extended;                       Suitable lines include:
+            Second suitable line extended;                      sighting pin line                                    1
+                                                                line from object perpendicular to mirror             1
+                                                                candidates own sighting line from another
+            Image indicated correctly at crossing point of      position
+            suitable lines ;                                                                                        1
+                                                                Image may be indicated with any clear mark or
+            e.g.:                                               label
+
+
+
+
+                             Image here
+                     i
+
+
+      (ii) EITHER                                                                                                   2
+
+            Appropriate additional drawing;                     Any additional drawing should be
+             e.g. extend perpendicular / second sighting line   complementary to 6(c)(i) answer
+            check line passes through image;
+
+            OR
+
+            Measure distance(s) (to mirror);
+            Object distance = image distance;
+
+            OR
+
+            pin placed in image position;
+            method of no parallax named or described;
+
+
+                                                                                                            Total 10 marks
+ Question
+                                    Answer                                   Accept                 Reject          Marks
+ number
+7 (a)          B                                                                                                        1
+
+  (b)          Any two of                                            Electrical Æ thermal                               2
+               Energy transfer from supply / electrical energy;      /heat for 2 marks
+               Energy transfer to thermal energy (heat) / particle
+               vibration;                                            IGNORE: electricity
+               There is a current (in the heating element);
+               Heating effect of resistance /a resistor;
+
+  (c)   (i)    Power = current x voltage;                            Or equivalent, e.g.     equation “triangles”       1
+                                                                     Power = voltage x
+                                                                     current Voltage =
+                                                                     power ÷ current
+                                                                     Current = power ÷
+                                                                     voltage
+                                                                     P= I x V
+
+                                                                     If (i) is blank, but
+                                                                     correct equation
+                                                                     written in (ii), then
+                                                                     credit.
+
+        (ii)   Substitution       2000 / 230;                                                                           2
+               Calculation        8.7 (A);                           ACCEPT: 8.69 (A)
+
+
+        (iii) 13 A;                                                                                                     2
+              Only one above working current; dop                    OWTTE
+                                                                     ORA e.g the others
+                                                                     would blow
+
+
+                                                                                                                Total 8 marks
+ Question
+                               Answer                                  Accept                Reject   Marks
+ number
+8 (a) (i)    (average) speed = distance / time;           Or equivalent –                                 1
+                                                          distance = speed х time,
+                                                          time = distance ÷ speed,
+                                                          or correct symbols
+                                                          e.g. v = d / t
+
+                                                          If (i) is blank, but correct
+                                                          equation written in (ii), then
+                                                          credit.
+
+      (ii)   Substitution   9000 / 900;                   ACCEPT:                                         2
+             Calculation    10;                           e.g. 9/15 = 0.6 km/minute
+             Unit            m/s;                               9/0.25 = 36 km/hour                       1
+                                                                9000/15 = 600 m/min
+                                                                9/900 = 0.01 km/s
+                                                          i.e. any unit that is consistent
+                                                          with the number
+
+      (iii) Any two from:                                                                                 2
+            speed not constant ; OWTTE                    ACCEPT: this idea implied e.g
+            slow at (some) points / stations ;            slower (1) at stations (1)
+            fast at (other) points / between stations ;
+8 (b)   (i)    use of acceleration = change in velocity / time   Or equivalent –                        1
+               (taken)                                           Change in vel = accn х
+               OR                                                time
+               attempt at use of gradient ;                      Time = change in vel ÷
+                                                                 accn
+               Substitution   30 / 100 ;                                                                1
+               Calculation    0.3 (m/s2) ;                       Bald answer gets 3 marks               1
+
+        (ii)   Area under graph (clear evidence of attempt);     ACCEPT: trapezium                      3
+               (½ x 30 x 100) + (30 x 100) + (½ x 30 x           method
+               100);                                             ½ х (300 + 100) х 30
+               6000 (m);                                         ACCEPT: answers where
+                                                                 the unit is consistent with
+                                                                 the number.
+                                                                 Bald answer gets all three
+                                                                 marks
+
+                                                                                               Total 12 marks
+ Question
+                                     Answer                                                Notes                            Marks
+ number
+9 (a) (i)      (gravitational potential) energy = m x g x h;         ACCEPT: E = mass x gravity x height                        1
+                                                                     REJECT: E = W x h
+
+        (ii)   Substitution    18 x 10 x 5 ;                         If (i) is blank, but correct equation written in           2
+               Calculation     900 (J) ;                             (ii), then credit.
+                                                                     ACCEPT: 882 (J)
+
+        (iii) equal / the same / =                                   ACCEPT: equivalent                                         1
+                                                                     REJECT: proportional
+                                                                     IGNORE: 900 J
+
+  (b)          Up to five marks in all – up to two for each                                                                     5
+               mechanism
+
+               Conduction                                            IGNORE: conductor of electricity
+               air / gas is a poor conductor / insulator ;           ACCEPT: particles cannot transfer energy as
+               air molecules are (relatively) far apart ;            they don’t collide often
+               fibres are insulating ;
+
+               Convection
+               air / gas (between fibres) cannot move ;
+               thus no / reduced convection currents ;
+
+               Radiation                                             ACCEPT: emitter
+               aluminium foil / shiny surface is a poor radiator ;
+               thermal energy / heat/ / radiation is reflected
+               (back inside) ;
+               aluminium foil / shiny surface is poor absorber ;
+
+
+
+
+                                                                                                                        Total 9 marks
+ Question
+                                       Answer                                                Notes                        Marks
+  number
+10 (a) (i)       thermistor labelled correctly                         ACCEPT: ringed thermistor                              1
+
+         (ii)    correct voltmeter symbol ;                                                                                   2
+                 connected in parallel with thermistor ;               REJECT: connected in parallel with battery
+
+   (b)   (i)     voltage = current х resistance                        Or equivalent –                                        1
+                                                                       resistance = voltage ÷ current
+                                                                       V=IxR
+
+         (ii)    Substitution      12 = 0.002 х R;                     If (i) is blank, but correct equation written in       2
+                 Calculation       R = 12 / 0.002 = 6000 (Ω);          (ii), then credit.
+                                                                       12 = 2 x R = 6 (Ω) gets 1 mark
+                                                                       Bald answer 2 marks
+                                                                       6 kΩ gets 2 marks
+
+         (iii)   Suitable size chosen (>50% of grid used);                                                                    5
+                 Axes labelled with quantities and units (either way   ACCEPT: ° OR C
+                 around);
+                 Plotting to nearest half square (minus one for each
+                 plotting error);;                                     REJECT: joining the dots
+                 Curved line of best fit acceptable;                   Bar chart for 4 max
+
+
+         (iv) current increases with temperature ;                     ACCEPT: positive correlation                           2
+              non-linear relationship OWTTE ;
+
+         (v)     Any two of                                                                                                   2
+                 student is wrong ;                                    “student is correct” scores 0 marks
+                 because current increases with temp (for constant     Because it is an ntc thermistor for 1 mark
+                 voltage) ;                                            ACCEPT: relevant use of figures for resistance
+                 so resistance decrease with temp ;                    from graph/table
+
+
+                                                                                                                    Total 15 marks
+ Question
+                                  Answer                                           Notes                         Marks
+ number
+11 (a)      Mass of cylinder + unit = 325 ;                                                                          6
+            Mass of cylinder = 106 ;
+            Mass of liquid in cylinder = 219 ;                 ACCEPT: ecf on M1 and M2
+            Volume of liquid = 176 ;
+            Mass unit: g ;                                     ACCEPT: either unit used appropriately at least
+            Volume unit: cm3 / ml ;                            once
+
+   (b)      Any two from:                                                                                            2
+            equation;                                          ecf from 11(a)
+            correct substitution made or correct mass
+            indicated;                                         Correct and consistent alternative e.g. 1240
+            density = between 1.24 and 1.25;                   kg/m3
+            density unit (g/cm3 OR g/ml);                      1.24 kg/dm3
+
+   (c)      Any two from:                                                                                           2
+            more sensitive equipment ;                         ACCEPT: measure to more dp / use burette
+            check balance zero ;
+            calibrate any equipment ;
+            avoid parallax when reading measuring cylinder /
+            bottom of meniscus ;
+            use larger volume of liquid ;
+                                                               IGNORE: repeat experiment
+                                                               IGNORE: refs to “use more accurate…”
+
+
+                                                                                                         Total 10 marks
+ Question
+                                Answer                                               Notes                 Marks
+ number
+12                                                                                                             4
+        M1 pressure greater in the full cup / less in the half-
+           full cup ;
+        M2                                                        ACCEPT: F in place of W
+           reference to equation / p = W ÷ A / p = h х ρ х g
+        M3 ;                                                      IGNORE: amount of coffee different
+
+           {depth / mass / weight} of liquid / force different
+        M4 in each cup ;
+
+             density / g / area the same for each cup ;
+
+
+
+
+                                                                                                       Total 4 marks
+ Question
+                                     Answer                                                  Notes                        Marks
+ number
+13 (a) (i)     77                                                                                                              1
+
+         (ii) 115                                                                                                              1
+
+   (b)         (nuclei with) same number of protons / same atomic        ACCEPT: atoms / elements for nuclei                   2
+               number / same element ;                                   REJECT: molecules / substances for nuclei
+               different numbers of {neutrons / nucleons} /              IGNORE: electrons
+               different mass number;
+
+   (c)         192;                                                                                                            2
+               78;
+
+   (d)         alpha not penetrating enough (of the tumour) /            IGNORE: doesn’t penetrate skin                        3
+               ionises before reaching whole tumour ;
+                                                                         IGNORE: bald ‘weak’ or ‘strong’
+               gamma too penetrating / travels straight through
+               /too weakly ionising / OWTTE ;                            IGNORE: general properties of alpha, beta
+                                                                         and gamma
+               beta will penetrate the tumour but no further / stays
+               in tumour and doesn’t affect horse / ionises within
+               tumour (but no further) / OWTTE ;
+
+   (e)   (i)   C                                                                                                               1
+
+         (ii) activity decreases over time ;                             ACCEPT: calculation of period of activity             2
+              relate activity to situation e.g. C remains sufficiently   IGNORE: bald ‘weak’ or ‘strong’
+              active (over the treatment) / A and B not effective
+              over period of treatment / A and B would need
+              source to be replaced / D continues to be
+              radioactive / cause damage (after treatment) ;
+
+
+                                                                                                                     Total 12 marks
+ Question
+                                      Answer                                                Notes                      Marks
+  number
+14 (a)          two protons labelled ;                                  ACCEPT: a proton and a neutron for 1 mark          2
+                two neutrons labelled ;                                 ACCEPT: correct labels inside circles
+
+   (b)   (i)    Any two of:                                                                                                2
+                to avoid / reduce absorption / ionisation / loss of     ACCEPT: ideas of alpha particle absorption,
+                energy of                                               collision and range expressed in other words
+                 alpha particles ;
+                to avoid / reduce chance of collisions between air
+                molecules                                               IGNORE: speed of alpha particles
+                 and alpha particles ;
+                to allow sufficient range for alpha particles / would
+                stop in
+                 few cm of air / does not reach foil ;
+
+         (ii)   Any two of:                                                                                                2
+                electrostatic (force) ;                                 ACCEPT: electric (force)
+                repulsion ;                                             IGNORE: magnetic / poles
+                between like charges ;
+14 (b) (iii) Any five of:                                           ACCEPT: correct reverse arguments              5
+
+             Undeflected alpha particles show –
+             there are gaps between nuclei/atoms mostly
+             empty space;
+
+             Deflections show –
+             a repulsive force operates;
+             (if electrostatic force) then nuclei have same
+             charge as alpha particles (or both positive charge);
+             (only some) deflected so nuclei are a small target;
+
+             Large deflections show –
+             nuclei have enough mass for alphas to bounce
+             back;
+             mass of a nucleus is more than the mass of an
+             alpha particle;
+             high density related to mass and small size;
+
+
+                                                                                                        Total 11 marks
+                                                                                               PAPER TOTAL: 120 MARKS
+Further copies of this publication are available from
+International Regional Offices at www.edexcel.com/international
+
+
+
+For more information on Edexcel qualifications, please visit
+www.edexcel.com
+
+
+Alternatively, you can contact Customer Services at
+www.edexcel.com/ask or on + 44 1204 770 696
+
+
+
+
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

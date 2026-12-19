@@ -1,0 +1,546 @@
+Mark Scheme (Results)
+
+January 2016
+
+Pearson Edexcel International GCSE in
+Physics (4PHO) Paper 1P
+Science Double Award (4SC0) Paper 1P
+
+Pearson Edexcel Certificate in
+Physics (KPH0) Paper 1P
+Science (Double Award) (KSC0) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading
+learning company. We provide a wide range of qualifications including
+academic, vocational, occupational and specific programmes for employers.
+For further information, please visit our website at www.edexcel.com.
+
+Our website subject pages hold useful resources, support material and live
+feeds from our subject advisors giving you access to a portal of information.
+If you have any subject specific questions about this specification that
+require the help of a subject specialist, you may find our Ask The Expert
+email service helpful.
+
+www.edexcel.com/contactus
+
+
+
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We
+believe in every kind of learning, for all kinds of people, wherever they are
+in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an
+international reputation for our commitment to high standards and raising
+achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2016
+Publications Code UG043325
+All the material in this publication is copyright
+© Pearson Education Ltd 2016
+General Marking Guidance
+
+
+
+    All candidates must receive the same treatment. Examiners
+     must mark the first candidate in exactly the same way as they
+     mark the last.
+    Mark schemes should be applied positively. Candidates must be
+     rewarded for what they have shown they can do rather than
+     penalised for omissions.
+    Examiners should mark according to the mark scheme not
+     according to their perception of where the grade boundaries
+     may lie.
+    There is no ceiling on achievement. All marks on the mark
+     scheme should be used appropriately.
+    All the marks on the mark scheme are designed to be awarded.
+     Examiners should always award full marks if deserved, i.e. if
+     the answer matches the mark scheme. Examiners should also
+     be prepared to award zero marks if the candidate’s response is
+     not worthy of credit according to the mark scheme.
+    Where some judgement is required, mark schemes will provide
+     the principles by which marks will be awarded and
+     exemplification may be limited.
+    When examiners are in doubt regarding the application of the
+     mark scheme to a candidate’s response, the team leader must
+     be consulted.
+    Crossed out work should be marked UNLESS the candidate has
+     replaced it with an alternative response.
+Question
+                      Answer                             Notes               Marks
+ number
+1(a)     any two from                           ignore                         (2)
+
+         MP1.      (same) speed(in a vacuum);   refraction reflection
+         MP2.      transverse waves;            diffraction interference
+         MP3.      travel through vacuum/do     heat
+         not require a medium;                  produced by Sun effects
+         MP4.      em wave/spectrum;            on body
+         MP5.      carry information ;           do not accept
+         MP6.      transfer energy;             unqualified energy
+
+ (b)     infrared:                              ignore for IR                  (2)
+           skin burns;                          skin cancer/ cell mutation
+                                                /sunburn
+
+         ultraviolet:                           accept
+          damage to surface cells; OR           causes (skin) cancer for
+          blindness;                            UV
+                                                sunburn for UV
+                                                damage to eye for UV
+
+ (c)     red;                                                                  (1)
+
+
+                                                Total for Question 1 = 5 marks
+
+
+Question
+                         Answer                          Notes               Marks
+ number
+2 (a)    A   carbon;                                                           (1)
+
+ (b)     A   negatively charged electrons;                                     (1)
+
+ (c)     D   steel;                                                            (1)
+
+ (d)     C   2 N poles facing;                                                 (1)
+
+
+
+                                                Total for Question 2 = 4 marks
+Question
+                       Answer                                       Notes            Marks
+ number
+3 (a)    C the Solar System;                                                           (1)
+
+ (b)          small circle centred on Q;                                               (1)
+
+ (c)          correct shape;                               accept                      (2)
+                                                            ‘open’ ellipse /eq
+                                                            oval
+                                                            hyperbola
+
+              correct orbit, star is clearly not at the   it is not necessary that
+              centre of the orbit;                        perihelion < orbital
+                                                          radius of S
+
+ (d) (i)      Any one comparison from:                    Allow reverse arguments      (1)
+              MP1. smaller {orbital path/ distance        accept smaller orbital
+              travelled} for close planets;               radius
+              MP2. larger speed for close planets;
+                                                          ignore
+                                                          lack of gravity
+                                                          all refs to time
+
+       (ii)   C planet S makes more orbits than                                        (1)
+              P;
+ (e) (i)      250 (million km);                                                        (1)
+
+       (ii)   150 (million km);                                                        (1)
+
+
+                                                          Total for Question 3 = 8 marks
+Question
+                         Answer                                 Notes              Marks
+ number
+4 (a) (i) upward force label = lift/eq;                allow                         (3)
+                                                       upthrust
+                                                       (normal) reaction
+
+              downward arrow drawn same size as        judge by eye do not
+              up arrow;                                accept
+              downward force arrow labelled as         unqualified ‘gravity’
+              weight/eq;
+                                                       ignore
+                                                       horizontal forces/arrows
+
+      (ii)    any two from:                            allow                         (2)
+              MP1. speed remains (almost)              KE for speed
+              constant /does not reduce (as much);     RA
+              MP2. (because) friction reduced/eq;
+              MP3. (because of cushion of) air lifts   allow for MP3
+              the car;                                 (because) the car does
+                                                       not touch the track
+                                                       Ignore
+                                                       idea that air pushes
+                                                       glider
+                                                       idea that speed increases
+                                                       unqualified ‘travels
+                                                       further’
+
+  (b) (i)     (average) speed = distance ;             accept                        (1)
+                                  time                 standard abbreviations
+                                                       rearrangements
+
+      (ii)    substitution;                            ignore the POT until          (2)
+              evaluation;                              evaluation
+              e.g.
+              8.3/0.314
+              26 (cm/s)                                26.4 (cm/s)
+
+      (iii)   314 (ms) ;                               Allow                         (1)
+                                                       0.314 s
+                                                       Accept answer in
+                                                       standard form, number
+                                                       and unit required
+                                                       Allow this mark if the
+                                                       working shows that time
+                                                       has been calculated by
+                                                       8.3/26 (=0.319 or 0.32)
+
+                                                       Total for Question 4 = 9 marks
+Question
+                         Answer                              Notes            Marks
+ number
+5 (a) (i) MP1. series circuit containing lamp       correct symbols only        (3)
+          and some form of power supply;            condone
+                                                    cell for battery
+               MP2. ammeter in series (with
+               lamp/battery);
+
+               MP3. voltmeter in parallel across
+               lamp;
+
+       (ii)    V=I.R;                               accept                      (1)
+                                                    in words rearrangements
+                                                    NOT the ‘triangle’
+
+       (iii)   current reading from graph;                                      (3)
+               calculation;
+               unit;
+               e.g.
+               1.5 (A)
+               4
+               Ω /ohms                              do not accept V/A for Ω
+
+       (iv)    correct shape;                                                   (2)
+               correct end position/size;
+
+ (b)                                                                            (1)
+
+
+
+
+               D ;
+
+                                                   Total for Question 5 = 10 marks
+Question
+                            Answer                                 Notes              Marks
+ number
+6 (a)                                                                                   (1)
+
+
+
+
+ (b) (i)     normal drawn correctly;                     judge by eye                   (1)
+
+     (ii)    correct angle marked to their normal;       judge by eye                   (1)
+
+     (iii)   correct angle chosen within ± 3°;           27, no ECF from bi or bii     (1)
+
+     (iv)    sin i = n ;                                 accept                         (1)
+             sin r                                       rearrangements
+     (v)     substitution;                               allow ECF from biii            (2)
+             evaluation;
+             e.g.
+             sin 43 = n
+             sin 27
+             1.5
+ (c) (i)     Total Internal Reflection;                  accept TIR                     (1)
+
+     (ii)    MP1. light reflects (inside (surface) of    condone                        (3)
+             fibre);                                     light hits/bounces off the
+                                                         fibre wall
+             MP2. with angle i> critical angle;
+
+             MP3. (because) light travels slower
+             in glass;
+
+                                                        Total for Question 6 = 11 marks
+Question
+                                    Answer                       Notes        Marks
+ number
+7 (a)                                          positive       One mark          (3)
+                                               charge to      for each
+                                               alpha;
+                                               negative       correct line
+                                               charge to      Minus one
+                                               beta;          mark for two
+                                               electromagne   lines from
+                                               tic waves to   any one box
+                                               gamma;
+                                                              on the left
+ (b) (i)      in this order only:                                               (1)
+              gamma, beta, alpha;
+       (ii)   any two from:                                   allow             (2)
+              can damage cells;                               kill
+              can cause mutation;                             cells/tissues
+              can cause cancer;                               radiation
+                                                              burns
+                                                              radiation
+                                                              poisoning
+                                                              change
+                                                              genes
+ (c)                                                                            (3)
+
+
+
+
+              Each row correct for 1 mark;;;
+ (d)          any suitable device                             accept            (1)
+              e.g.                                            spelling
+              (thin window) GM tube;                          mistakes
+              cloud chamber;                                  Geiger
+              spark chamber;                                  counter
+              semiconductor detector;                         NB do not
+                                                              accept
+                                                              repeat of
+                                                              stem (film
+                                                              badge or
+                                                              photographic
+                                                              film)
+
+                                                Total for Question 7 = 10 marks
+Question
+                           Answer                          Notes               Marks
+ number
+8 (a)     any two from:                          ignore all references to        (2)
+          MP1. reverse the magnet (N into coil); • speed of movement
+
+          MP2. reverse the connections at the    • numbers of turns on
+          ammeter;                               the coil
+                                                 CARE that candidate
+          MP3. move the magnet out of coil;      does not conflate MP2
+                                                 and 3 to negate their
+                                                 answer
+                                                 allow for MP2 invert the
+                                                 coil
+  (b) (i) Y= magnet;                                                             (2)
+          Z = coil (of wire);
+
+     (ii)    (±)1.6 (V);                                                         (1)
+
+     (iii)   reading of time for 1 cycle ;          no mark for eqn as it is     (2)
+             evaluation;                            given
+             e.g.                                   time can be assumed if
+             0.04s                                  f= 1/0.04 seen
+             25 (Hz)                                allow for 1 mark
+                                                     50, 12.5 (Hz)
+     (iv)    C higher higher ;                                                   (1)
+
+     (v)     any one from                           ignore bigger magnet         (1)
+             stronger magnet;                       condone more coils
+             more turns on the coil;
+
+ (c) (i)     rearrangement of eqn;                                               (3)
+             substitution;
+             evaluation;
+             e.g.
+             work done (energy output) = power x
+             time                                   Accept 899 (W)
+             (=) 3.1 x 290
+             900 (W)
+     (ii)                                           accept                       (1)
+                                                    standard abbreviations
+                                                    rearrangements
+                                                    with factor of X 100
+     (iii)   substitution;                          ECF from ci                  (3)
+             rearrangement of eqn;
+             evaluation;
+             e.g.
+             input energy = output energy
+                             efficiency             allow
+             = 899 (W)                              900 for 899
+                  0.72
+             = 1200 (J)                             1245, 1250, 1300 (J)
+
+
+                                                   Total for Question 8 = 16 marks
+Question
+                        Answer                                Notes             Marks
+ number
+9 (a) (i) work done = force × distance moved;       accept                        (1)
+                                                    standard abbreviations
+                                                    rearrangements
+
+       (ii)   Substitution into correct equation;   allow a POT error for -1      (2)
+              evaluation;
+              e.g.
+              = 23 X 0.34
+              7.8 (J)                               7.82
+ (b)          determination of time for 1           ecf from (aii)                (3)
+              movement/eq;
+              substitution;                         allow:
+              evaluation;                           calculation of total work
+                                                    done /60
+              e.g.                                  allow 1 mark for correct
+              15 times in 60 s = 4 s                use of 15
+              = 7.8
+                 4                                  1.955, 2 (W)
+              2.0 (W)
+                                                    allow 1 mark only for
+                                                    7.82/60
+                                                    or 782/60
+
+                                                    Total for Question 9 = 6 marks
+Question
+                              Answer                              Notes             Marks
+ number
+10 (a) (i) Any three of                                                               (3)
+                                                        ignore moves freely
+             MP1. idea of (continuous) random
+             movement;
+             MP2. collisions / impact/eq with
+             (inside) fabric/walls;                     allow momentum or NIII
+             MP3. idea that force is produced (by       argument
+             bombarding molecules);
+             MP4. idea of pressure as force on an
+             area;
+
+     (ii)    any four from:                             allow                         (4)
+
+             MP1. pressure inside stays constant;       for MP1, pressure
+                                                        increases slightly,
+             MP2. pressure difference across the        for MP2 volume of air in
+             balloon fabric;                            can decreases,
+             MP3. (resultant) force acting down
+             on the
+             fabric;
+             MP4. balloon fabric becomes concave
+             / moves downwards;
+             MP5. (free end of) pointer moves up;       for MP5 end of pointer on
+                                                        the fabric moves down
+     (iii)   accept any two sensible suggestions                                      (2)
+             e.g.
+             longer stick/lever;
+             narrower (diameter of) can;
+             more stretchy material;
+             less taut material;
+
+ (b) (i)     either                                                                   (1)
+             it/the reading would decrease;
+
+             OR
+             (right end of) pointer goes down;
+
+             OR
+             left end of pointer goes up;
+     (ii)    more pressure inside the can ;             allow if seen in (i)          (2)
+
+             plus any one from:
+             particles inside can now move faster /
+             have more KE;
+             (hence) particles hit the balloon fabric   look for idea of time
+             more frequently;                           implied
+                                                         more often
+             (hence) particles hit the fabric harder;   allow momentum idea
+
+
+                                                    Total for Question 10 = 12 marks
+Question
+                         Answer                                Notes       Marks
+ number
+11 (a) (i) MP1. means of securing one end of                                 (3)
+           elastic band;
+
+             MP2. ruler;
+
+             MP3. weights;
+     (ii)    extension linked to dependent                                   (2)
+             force linked to independent
+             temperature linked to control
+
+
+
+
+             all three correct;;
+             any one correct;
+
+     (iii)   any two from:                                                   (2)
+             determine length without weights;
+             determine length with 12 N;              allow
+             subtraction to get extension;            find difference in
+                                                      lengths
+11 (b)(i)    any two suggestions from:-               ignore                 (2)
+             MP1. unloading and loading at same       repeat and average
+             intervals;
+             MP2. filling in the (large) gap in the   allow
+             unloading data;                           ‘go up in ones’
+             MP3. more readings (where curve is
+             most pronounced);
+             MP4. increase the range of loads;
+     (ii)    best fit curve;                                                 (1)
+11 (b)(iii)   4 points plotted correctly;;                                               (2)
+              -1 for each incorrect point
+
+
+
+
+       (iv)   best fit curve;                                                            (1)
+
+
+
+
+       (v)    a discussion to include any three points:                                  (3)
+
+              MP1. does not obey Hooke’s law;               MP1 should only be
+              MP2. because graph is not linear              awarded if there is an
+              throughout;                                   attempt at an
+              MP3. Hooke’s law requires extension           explanation
+              directly proportional to force;
+              MP4.     it does show elastic behavior;
+              MP5.     because it returns to its original
+              length;
+              MP6. data points quoted to support
+              other MP;
+
+                                                             Total for Question 11 = 16 marks
+Question
+                         Answer                                    Notes            Marks
+ number
+12 (a) (i) any three from:                              NOTE                          (3)
+                                                        cannot award MP4 unless
+             MP1.   air becomes hot;
+             MP2.   air expands;                        MP2 or MP3 has been
+             MP3.   air becomes less dense;             given
+             MP4.   air rises;
+                                                        reject for 1 mark( ie MAX
+                                                        mark = 2)
+                                                        air particles expand OR
+                                                        air particles become less
+                                                        dense
+     (ii)    clear inward arrow above the heat                                        (2)
+             absorbing materials;
+             clear up arrow inside the tower;
+     (iii)   convection (current);                                                    (1)
+
+ (b) (i)     thermal (energy);                          allow heat or solar or        (2)
+                                                        light
+             kinetic (energy);
+     (ii)    (hot) air turns turbines;                                                (2)
+             turbines turn the generator/magnets
+             inside a coil;
+ (c) (i)     during the day there is direct heating     allow RA                      (1)
+             from the sun/eq;
+     (ii)    any sensible suggestion                                                  (1)
+             e.g.
+             so that convection continues beyond
+             daylight hours;
+             to act as heat source for night time;
+     (iii)   any sensible suggestion                    Allow                         (1)
+             e.g.                                       photovoltaic cells
+             water tanks (to provide hot water at       solar panel
+             night);                                    (dull) black objects /
+             crops;                                     blocks painted black
+
+
+                                                      Total for Question 12 = 13 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London WC2R 0RL
+

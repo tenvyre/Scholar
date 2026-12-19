@@ -1,0 +1,610 @@
+Mark Scheme (Results)
+
+June 2014
+
+
+
+Pearson Edexcel International GCSE
+Physics (4PH0) Paper 1P
+Science Double Award (4SC0) Paper
+1P
+
+Pearson Edexcel Level 1/Level 2
+Certificate
+Physics (KPH0) Paper 1P
+Science (Double Award) (KSC0) Paper
+1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning
+company. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers. For further
+information, please visit our website at www.edexcel.com.
+
+Our website subject pages hold useful resources, support material and live feeds
+from our subject advisors giving you access to a portal of information. If you
+have any subject specific questions about this specification that require the help
+of a subject specialist, you may find our Ask The Expert email service helpful.
+
+www.edexcel.com/contactus
+
+
+
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We believe
+in every kind of learning, for all kinds of people, wherever they are in the world.
+We’ve been involved in education for over 150 years, and by working across 70
+countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+January 2014
+Publications Code UG039756
+
+All the material in this publication is copyright
+© Pearson Education Ltd 2014
+General Marking Guidance
+
+
+
+• All candidates must receive the same treatment. Examiners must
+        mark the first candidate in exactly the same way as they mark
+        the last.
+• Mark schemes should be applied positively. Candidates must be
+      rewarded for what they have shown they can do rather than
+      penalised for omissions.
+• Examiners should mark according to the mark scheme not according
+      to their perception of where the grade boundaries may lie.
+• There is no ceiling on achievement. All marks on the mark scheme
+       should be used appropriately.
+• All the marks on the mark scheme are designed to be awarded.
+        Examiners should always award full marks if deserved, i.e. if
+        the answer matches the mark scheme. Examiners should also
+        be prepared to award zero marks if the candidate’s response is
+        not worthy of credit according to the mark scheme.
+• Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification
+    may be limited.
+• When examiners are in doubt regarding the application of the
+    mark scheme to a candidate’s response, the team leader must
+    be consulted.
+• Crossed out work should be marked UNLESS the candidate has
+     replaced it with an alternative response.
+ Question
+                                     Answer                                Notes                       Marks
+ number
+1 a      i    Any two from –                                                                           2
+              Radio;
+              Microwaves;
+              Infrared;
+              Visible;
+
+         ii   Microwaves;                                                                              2
+              Infrared;
+                                                                                                       1
+    b         D                Increasing wavelength
+                                                                                                       1
+    c    i    (wave) speed = frequency x wavelength
+                                                       Accept equivalent
+                                                       Accept recognised symbols
+         ii                                                                                            3
+              Substitution into correct equation;      mark unit and calc independently
+              Evaluation;
+              Unit;                                    Power Of Ten error = -1
+              Eg.                                      e.g. not converting kHz to Hz
+               (wave) speed = 200 000 x 1500
+              300 000 000
+              m/s                                      Accept
+                                                          • bald answer
+                                                          • answer in SF
+                                                          • alternative speed units with
+                                                             corresponding evaluation e.g.
+                                                             300 000 km/s
+                                                             1.08 x 1012 km/hour
+
+
+                                                                               (Total for Question 1 = 9 marks)
+ Question
+                                   Answer                                             Notes                       Marks
+ number
+2 a     i    B   kettle                                                                                           1
+
+        ii   A   food mixer                                                                                       1
+
+   b         any one from                                        Allow student speak with two distinct ideas on   1
+                MP1       total energy always has the same       energy
+                   value;                                        e.g.
+                MP2       energy cannot be created or            none is lost or gained
+                   destroyed;                                    none is lost just transferred
+                MP3       energy input = energy output ;
+
+   c    i    Both of:                                            allow energy used for energy input               1
+                MP1       . is 20% of the energy input ;         20% (or 80%) is not enough for the mark,         1
+                MP2       . (20%) is transferred usefully / as   ‘energy input’ or ‘energy used’ must be
+                   light;                                        mentioned
+             OR both of:                                         allow for 1 mark, a definition of efficiency
+                MP3       . 80% of the energy input ;            condone power for energy
+                MP4       . (80%) is wasted / transferred as
+                   heat;                                         independent marks
+                                                                  allow
+        ii    Sankey diagram giving –                            • output arrows in either direction              1
+             MP1. One input and ONLY two outputs;                • both output arrows in same direction           1
+             MP2. Roughly correct proportions;                   • 2 from                                         1
+             MP3. Two correct labels;                                   o input/electrical/total,
+             e.g.                                                       o useful/light,
+                                                                        o wasted/heat/thermal
+                                                                 ignore
+                                                                 % on labels
+                                                                 sound
+        there must not be a size difference between
+        input and outputs, even if the light is ~ 1/4 of
+        heat
+        i.e. 100 units in and 100 units out
+
+
+1,1,1
+
+
+
+                                     1,0,1
+
+
+
+
+                                             1,0,1
+
+                                   (Total for Question 2 = 8 marks)
+ Question
+                                   Answer                                 Notes                        Marks
+  number
+3   a   i    newtons / N;                             Reject n, Ns                                    1
+                                                     Allow Newtons
+        ii   any one of                                                                               1
+             scales                                  newtonmetre
+             weighing scale
+             electronic/electric balance
+             newtonmeter;
+   b                                                 Allow suitable alternatives                      3
+             MP1. Record outline of foot;
+                                                     dip foot into paint/ink and make footprint
+             MP2. Attempt at evaluation of area;
+                                                     find area of rectangle around foot
+             MP3. Detail of method of measurement;
+                                                     area of rectangle minus area of spaces around
+             e.g.                                    the foot
+             Draw round foot / feet                  use of ruler is insufficient for MP3
+             Count / estimate the squares
+             On squared / graph paper
+
+                                                                                                      1
+    c   i    Pressure = force / area;
+                                                                                                      1
+        ii   Substitution into correct equation;       ACCEPT                                         1
+             Evaluation;                             • rearranged equation
+             e.g. Pressure = 650                     • equation in recognised symbols
+                              270                    Ignore
+             2.4                                     triangle or units equation
+
+                                                     allow 2.41 or 2.4074 etc
+
+
+                                                                              (Total for Question 3 = 8 marks)
+ Question
+                                 Answer                                          Notes                       Marks
+  number
+4   a       (Atoms / nuclei with the) same number of          ALLOW relevant correct alternatives e.g.       1
+            protons;                                         • atomic number, proton number                  1
+            Different numbers of neutrons;                   • nucleon number, atomic mass
+                                                             ignore comments about electrons
+
+
+   bi       Electron;                                        ignore comments about properties of electrons   1
+                                                             e.g. speed
+                                                              ALLOW
+                                                             • e- or e+
+                                                             • positron
+
+
+    ii      any suitable detector                            ALLOW                                           1
+            e.g.                                             • phonetic/incorrect spelling
+            Geiger(-Muller) tube/detector/counter;
+            photographic film;
+            zinc sulfide;
+            gold leaf electroscope;
+
+
+
+                                                             IGNORE                                          1
+    iii     beta penetrates paper;                           • all details of experimental setup             1
+            beta absorbed/stopped by lead +/or aluminium ;   • beta goes through aluminium/eq
+                                                             DO NOT ALLOW
+                                                             • bounced back for absorbed
+                                                             • contradictions in answers e.g. re aluminium
+MP1. line goes through 0,1400 and (first half-life   ALLOW for MP2                                        1
+  plotted at) 15, 700;                               an ecf from incorrect first half-life to ‘correct’
+MP2. line goes through/second half-life plotted at   second half-life e.g. 800---400                      1
+  30, 350;
+MP3. a correctly curved line between 15 and 30       IGNORE                                               1
+  hours AND the line extends beyond 35 hours;        • a slight upcurve at 35 to 40 hours
+                                                     • Bar charts
+i.e.
+
+                                                     •   Since this is a sketch then allow
+                                                         tolerance of +/- 1 square on the points
+Question
+                                Answer                                               Notes                  Marks
+number
+  d    i   any FOUR from:                                       allow as a numerical example                 1
+           MP1. there is a known proportion / composition /     ignore work out the proportion when rocks    1
+              activity when rocks formed;                       were formed                                  1
+                                                                                                             1
+           MP2. measure/determine the proportion of             ALLOW
+             uranium or the activity now;                       • Bq for activity
+                                                                • radioactivity for activity
+                                                                • amount for proportion
+                                                                IGNORE
+                                                                • measure half-life of uranium
+                                                                • they know its activity
+
+
+           MP3. compare activity now to original activity/eq;
+
+           MP4. (hence) determine the time / number of
+             half-lives elapsed;
+
+           MP5. (hence) calculate age from reference to         ALLOW colloquial expressions such as
+             half-life;                                         ‘see how long it took to decay this much’
+ii   MP1.                                                                                                       1
+     idea that it/half-life is too short                  comparative of some sort needed for MP1
+     OR                                                   allow not enough time
+     idea that decay occurs too quickly/rapidly;
+
+
+     PLUS
+                                                                                                                1
+     MP2. (hence)
+     U / isotope would (all) have decayed (long ago)      care that you do not award both alternatives
+     OR                                                   for MP2
+                                                          IGNORE
+     U activity would be too small (to distinguish from   granite decays
+     background / to measure);                            it decays
+
+
+
+                                                                                  (Total for Question 4 = 15 marks)
+ Question
+                                 Answer                                              Notes                            Marks
+ number
+5 a         any FIVE from:                                   allow:
+            MP1. Object has weight or there is a downward    gravity pulls it down                                    5
+               force (due to gravity on the object);
+
+            MP2. So it accelerates (downwards);              the speed/velocity increases
+
+            MP3. there is (a force of) drag (upwards or to    oil resistance / water resistance / air
+              oppose movement);                              resistance for drag
+                                                              oil friction / water friction / air friction for drag
+
+            MP4. drag increases as speed increases;          ‘drag increases as it accelerates’
+
+            MP5. eventually drag = weight ;                  forces are equal / forces are balanced
+
+            MP6. (hence) resultant force is zero;
+
+            MP7. (hence) object travels at constant speed;   accept ‘no acceleration’
+
+
+                                                             DO NOT ALLOW
+                                                             • (The drag) slows it down MP2
+                                                             • upthrust for drag MP3
+                                                             • resistance = acceleration for MP5
+                                                             • terminal velocity for constant speed for MP7
+    Measuring instruments                              Ignore
+    MP1. Timer / stop-clock/ light gate (and data      ticker-timer
+      logger);                                         measurement of mass
+    MP2. Ruler / scale;
+                                                       condone tape measure
+
+
+    Measurements made
+b   MP3. Take time for ball to pass between two        if the measurements are from top to bottom         5
+      points;                                          then only give MP3 or MP4 not both
+    MP4. determine the distance apart;
+    MP5. Repeat readings lower down;
+       OR
+    MP6. For a set time (e.g. for 1 s);
+    MP7. measure distance travelled (in this time);
+    MP8. Repeat readings lower down;
+       OR
+    MP9. measure velocity using light gate with data
+      logger;
+    MP10. at two different places;
+
+    Using measurements
+    MP11. Use speed = distance / time;                 allow velocity for speed
+    MP12. How results indicate terminal velocity
+       achieved;
+
+
+                                                                                  (Total for Question 5 = 10 marks)
+ Question
+                                   Answer                                  Notes                    Marks
+  number
+6   a   i    Power = current x voltage;                Accept                                       1
+                                                       •     rearranged equation
+                                                       •     equation in recognised symbols
+
+
+        ii   Substitution and rearrangement;           Accept                                       1
+             Evaluation;                               • 9 (A)
+             eg                                        • 8.695…..(A) ETC                            1
+             I = 2000 / 230                            NOT
+             8.7 (A)                                   • 8.6 incorrect truncation
+                                                       • 9.0 incorrect rounding
+
+
+       iii   D         13 A                                                                         1
+
+   b         Series – single switch to control both;   Allow                                        1
+             Parallel – independent control;           idea of one element failing (and the other
+                                                       continuing)
+                                                       ignore comments about voltages or currents
+                                                       there is no mark for getting the 2 answers
+                                                       reversed
+c        i   ANY FOUR FROM –
+             MP1. earth connected to (metal) casing;                                                              4
+             MP2. If casing becomes live/ live wire touches
+               case;
+             MP3. Provides low resistance path (to earth);
+             MP4. (So) large/surge current in earth wire;
+             MP5. (hence) fuse breaks/melts/blows;
+             MP6. (so) circuit switches off or current stops or
+               supply cuts off;                                   Allow circuit breaker(RCCB)
+
+
+                                                                   DO NOT CREDIT: the electricity goes to the
+                                                                  ground/eq for MP3
+
+
+
+    ii       any two from                                                                                         1
+             MP1. It has a metal case;                                                                            1
+             MP2. Metals/the case conducts (electricity);
+             MP3. to prevent (user getting) a shock;
+
+                                                                                          (Total for question 6 = 12 marks)
+ Question
+                                  Answer                                                 Notes                         Marks
+ number
+7 a          Any FOUR from:                                                                                            4
+             MP1. Current in coil ;                             current in circuit is not enough
+             MP2. (Creates) magnetic field (around the wires    coil becomes an electromagnet
+                of the coil);
+             MP3. Interaction of (this) field with that of      allow field cutting as the interaction
+                (permanent) magnets;
+             MP4. There is a force on the wire(of coil);        idea of catapult field
+             MP5. Reference to left hand rule;
+             MP6. force up on one side and down on other        reference to moment/turning effect on the coil
+                side;
+
+
+   b    i    one of                                                                                                    1
+             • Reverse supply polarity (however described);
+             • reverse current direction (however described);
+             • swap magnets over(however described);
+
+                                                                                                                       1
+        ii   any one from:
+             • Reduce current (however described);
+             • Reduce voltage (however described);              Allow : less turns on coil
+             • increase resistance of circuit (however          Condone: fewer coils
+                described);
+             • weaker magnetic field (however described);
+
+
+
+
+                                                                                                 (Total for Question 7= 6 marks)
+ Question
+                                 Answer                                               Notes                      Marks
+ number
+8 a         (surface) area;                                                                                          1
+
+   b    i   Any one from:                                                                                            1
+            volume of water;                                     Ignore conditions of the room
+            timing period;
+
+                                                                                                                     1
+       ii   any TWO from:                                         allow                                              1
+            MP1. (this variable) would affect heat loss;          description of how the variable would affect
+            MP2. so wouldn’t know which factor/variable          heat loss
+               mattered ;
+            MP3. otherwise not fair test /results would not be
+               valid / results would not be reliable;
+
+                                                                                                                     1
+   c        ANY SUITABLE e.g.                                     allow
+            • care with hot water                                • gloves
+            • container not near edge of table/bench             • goggles
+            • do experiment while standing
+
+
+   d    i   31                                                                                                       2
+            40
+            28
+            25
+            ALL FOUR CORRECT = 2
+            -1 each mistake
+            Minimum score = 0
+                                                                                                                     1
+ii    MP1. temperature (difference);                      X and Y unimportant                                     1
+      MP2. (surface) area or time;                                                                                1
+      MP3. relevant units on both;
+
+iii   Any TWO from:                                       Accept sensible alternative workable
+      MP1. use water that is at the same starting temp;   method(s),                                              2
+      MP2. Pour in and wait until that temperature is     allow two different methods
+         reached before timing;
+      MP3. method to ensure small time gap between        e.g. do one at a time
+         pouring water and starting;                      use other people to help
+      MP4. put (same volumes into) containers in a
+         water bath;
+
+
+
+
+                                                                                     (Total for Question 8 = 12 marks)
+ Question
+                                Answer                                             Notes                       Marks
+ number
+9 a         Any FIVE from:                                     no mark for bald convection current
+            MP1. Energy (transferred) from the sun;                                                                  5
+            MP2. Air over the land is heated ;                 land heats up air
+            MP3. Warmer air over land expands;                 reject for 1 mark
+            MP4. Air becomes less dense;                          • particles expand and /or become less
+            MP5. Therefore rises (must have connection);             dense
+            MP6. Cooler air over sea becomes denser;
+            MP7. Cooler air over sea sinks;                    can only be awarded if MP3 or MP4 is given
+            MP8. Air (from over the sea) moves inland to
+               replace rising air;
+                                                               ignore                                                1
+                                                                  • heat rises
+
+
+   b        MP1. Example of a larger particle given:                                                                 1
+              e.g.                                                                                                   1
+               smoke particles
+               pollen
+            MP2. Idea that larger particles move with random
+              motion;
+            MP3. Idea of collisions with smaller (invisible)   Ignore
+              particles;                                          • air/water particles move with random
+                                                                     motion
+
+                                                                                        (Total for Question 9 = 8 marks)
+ Question
+                                       Answer                              Notes                        Marks
+ number
+10 a             a moon orbits a planet;               Ignore                                               1
+                 a planet orbits a star (/the Sun) ;     • comments about eccentricity, oval, plane         1
+                                                            of orbit, time of orbit etc
+
+   b             Substitution;                          Note value of π used may vary
+                 Evaluation;                            time values and corresponding approximate
+                 Unit (to match the value of v);       speeds are
+                 e.g.                                  27 days………….…. 89 600 km/days
+                 V = (2 x π x 385000) = 2 417 800      648 hours………….. 3 731 km/ hours
+                            27              27         38 880 mins………. 62     km/min                        1
+                                                       2 332 800 s………… 1.04 km/s                            1
+
+                 90 000                                allow answers which round to 89 600
+                 km/day                                Accept suitable matching units
+                                                                                                            1
+                           2
+    c   i        E=1/2 mv ;                            Accept
+                                                       •     rearranged equation
+                                                       •     equation in words
+
+        ii       substitution ;                         allow                                               3
+                 Mass converted to kg ;                sub of mass as 50 g
+                 47.(33…..) seen;                      1.496 or 1.5 seen gets 2 marks
+
+   d         i   44(J) ;                                                                                    1
+
+            ii                                                                                              1
+                 GPE = mgh;                             Accept
+                                                       •      rearranged equation
+                                                       •      equation using (all the) words
+                                                       Allow for ‘g’
+                                                       • gravitational field strength but NOT gravity
+    iii   Substitution and rearrangement;               POT error loses 1 mark                              2
+          Calculation ;                                e.g.
+             12                                         0.15 (m) gets 1 mark
+           0.05x 1.6
+
+          150 (m)
+
+e         any Two from:                                ignore
+          • Value of g lower(on the Moon)/RA;          • ‘no gravity’                                        2
+          • lack of air resistance (on the Moon)/RA;   allow
+          • Time of flight greater;                    • less gravity
+                                                       • drag for air resistance
+
+
+
+                                                                              (Total for Question 10 = 15 marks)
+ Question
+                                    Answer                                   Notes                       Marks
+  number
+11 a        91;                                                                                          1
+            56;                                                                                          1
+
+
+
+
+    b       Three FROM –                                                                                 3
+            MP1. Neutrons released;                     ignore comments about control rods
+            MP2. neutrons slowed by moderator;
+            MP3. Can be absorbed by other (U) nuclei;   collide or react for absorb
+            MP4. Causing further fissions;
+                                                        if MP3 or 4 or both not given then award 1
+                                                        mark for a description of a first absorption
+
+
+
+    c   i    Correct labels for –                                                                        1
+            Control rods;                                Accept                                          1
+            Shielding;                                  • lines with or without arrow heads (in either
+                                                           direction)
+                                                        • any part of control rod (black in diagram)     2
+                                                        • any part of external box for shielding
+ii   Two from:
+     MP1. Reactor material / waste is radioactive;
+     MP2. (radiation) ionises cells/ tissues / organs /
+       body or causes cancer;                             allow damages for ionises
+     MP3. radiation is very penetrating;
+
+                                                          NOT ALLOW bald ‘it is dangerous’
+                                                          do not award marks for ‘shielding prevents
+                                                          escape of radiation’/eq
+
+
+
+
+                                                                                 (Total for Question 11 = 9 marks)
+ Question
+                                   Answer                                              Notes                        Marks
+ number
+12 a         MP1. series circuit containing lamp and some          incorrect symbols or substantial gaps =-
+               form of power supply;                               1 ONCE                                          4
+                                                                   allow either symbol for lamp
+             MP2. ammeter in series with lamp;                     ignore other components e.g. switch
+             MP3. voltmeter in parallel across lamp;
+             MP4. variable resistor in series OR use of variable
+               power supply;
+
+
+
+
+    b   i    idea that gradient changes;                           look for a rate change expressed in student     1
+             e.g.                                                  terms
+              voltage increases more rapidly than the current      Accept
+                                                                   • line is curved
+                                                                   • not a straight line
+                                                                   • V is not proportional to I
+
+        ii
+             MP1. Lamp heats up;                                                                                   3
+             MP2. Greater chance of electron collisions;           do not award marks for a description of the
+             MP3. (hence) resistance increases;                    shape of the graph
+
+
+
+
+                                                                                           (Total for question 12 = 8 marks)
+

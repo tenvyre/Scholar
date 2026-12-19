@@ -1,0 +1,428 @@
+Mark Scheme (Results)
+
+
+November 2021
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH1) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details on
+our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress in
+their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across 70
+countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+November 2021
+Question Paper Log Number P67162RA
+Publications Code 4PH1_2P_2111_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2021
+General Marking Guidance
+
+         All candidates must receive the same treatment. Examiners must mark the
+          first candidate in exactly the same way as they mark the last.
+         Mark schemes should be applied positively. Candidates must be rewarded
+          for what they have shown they can do rather than penalised for omissions.
+         Examiners should mark according to the mark scheme not according to their
+          perception of where the grade boundaries may lie.
+         There is no ceiling on achievement. All marks on the mark scheme should be
+          used appropriately.
+         All the marks on the mark scheme are designed to be awarded. Examiners
+          should always award full marks if deserved, i.e. if the answer matches the
+          mark scheme. Examiners should also be prepared to award zero marks if
+          the candidate’s response is not worthy of credit according to the mark
+          scheme.
+         Where some judgement is required, mark schemes will provide the principles
+          by which marks will be awarded and exemplification may be limited.
+         When examiners are in doubt regarding the application of the mark scheme
+          to a candidate’s response, the team leader must be consulted.
+         Crossed out work should be marked UNLESS the candidate has replaced it
+          with an alternative response.
+ Question
+                                  Answer                                       Notes             Marks
+  number
+1 (a)                                                                                               2
+
+
+
+
+            1 mark for each correct tick;
+            -1 for each additional tick if more than two ticks seen
+            5 ticks scores zero
+
+   (b)      B (decreases, increases);                                                               1
+
+            A is incorrect because a red giant is more powerful
+            than a main sequence star
+            C is incorrect because a red giant is cooler and
+            more powerful than a main sequence star
+            D is incorrect because a red giant is cooler than a
+            main sequence star
+
+
+   (c)      the brightness/luminosity (of an object);                                               2
+            idea of a standard distance;                              allow 10 parsecs/32(.6)
+                                                                      light years
+                                                                      condone incorrect
+                                                                      distance
+
+
+                                                                                Total for Question 1 = 5 marks
+ Question
+                                      Answer                                    Notes                 Marks
+ number
+2 (a)            any two from:                                                                          2
+                    MP1. water is renewable/eq;                      allow “water is free”/eq
+                    MP2. no fuel / transportation cost;
+                    MP3. no air pollution / greenhouse gases;        allow named pollutant e.g.
+                                                                     CO2 etc.
+                    MP4. always available (vs wind/solar);           allow “reliable”
+                                                                     allow “respond quickly to
+                                                                     demand”
+
+  (b)    (i)     gravitational (potential energy);                                                      1
+
+         (ii)    C (electrically);                                                                      1
+
+                 A is incorrect because there is no temperature
+                 difference
+                 B is incorrect because there are no light or
+                 sound waves emitted
+                 D is incorrect because the transfer does not
+                 involve forces
+   (c)   (i)     rate of {energy transfer / doing work};             allow alternatives to rate         1
+                                                                     e.g. per second, per unit
+                                                                     time etc.
+
+         (ii)    evaluation of number of seconds in a day;           seen anywhere in working           3
+                 substitution into P = W ÷ t;
+                 evaluation;                                         -1 for POT error
+
+                 e.g.
+                 1 day = (24  60  60 =) 86 400 seconds
+                 (P =) 9.7  1014 ÷ 86 400
+                 (P =) 1.1  1010 (W)                                allow 1.1226… 1010 (W)
+                                                                     allow 6.7 x 1011 J/min or
+                                                                     4.04 x 1013 J/hr if given unit
+                                                                     changed.
+                                                                     2 marks max. if time unit          1
+                                                                     conversion attempted but
+                                                                     incorrect unit e.g. 6.7 x
+                                                                     1011 (J/min) or 4.04 x 1013
+                                                                     (J/hr)
+         (iii)   D (22 500 000 000 J/s);
+                 A is incorrect because joules is not the unit for
+                 power and mega has not been dealt with
+                 correctly
+                 B is incorrect because mega has not been dealt
+                 with correctly
+                 C is incorrect because joules is not the unit for
+                 power
+
+         (iv)    any one from:                                       ignore idea of efficiency          1
+                    idea that electricity demand varies;
+                    idea that water level in reservoir varies;
+                    idea that water may not be available as
+                     readily at certain times of the year;
+
+
+                                                                                    Total for Question 2 = 10 marks
+  Question
+                                       Answer                                      Notes                Marks
+  number
+3  (a)                                                               award either or both marks if        2
+                                                                     clear from diagram
+                 (some) bonds (between particles) are broken or      accept idea of reduction in
+                 weakened;                                           intermolecular forces
+
+                 particles begin to move around or slide over each   reject MP2 if there is a
+                 other;                                              reference to the speed of
+                                                                     particles or KE changing
+                                                                     during melting
+
+
+   (b)   (i)     any two from:                                                                            2
+                  MP1. energy is transferred to air/particles (by    accept molecules for particles
+                        heating);
+                  MP2. idea that particles move faster;              accept particles gain KE
+                  MP3. temperature (in K) is (directly)
+                        proportional to KE of particles;
+
+         (ii)    particles hit (flask) walls more frequently;                                             2
+                 particles hit (flask) walls with more force /
+                 harder;
+
+         (iii)   136 (kPa);                                          allow answers in the range           1
+                                                                     135-137 (kPa)
+
+         (iv)    substitution;                                       allow ecf from (b)(iii)              3
+                 rearrangement;                                      e.g. 86 (kPa) for (iii) gives 79
+                                                                     (kPa) for (iv)
+                                                                     substitution and
+                 evaluation;                                         rearrangement in either order
+
+                 e.g.
+                 136 / 400 = p2 / 230
+                 (p2 =) (136 x 230) / 400
+                 (p2 =) 78 (kPa)                                     allow 78.2…
+
+                                                                     accept extrapolation back to
+                                                                     T = 230 for 2 marks
+                                                                     accept value between 79 and
+                                                                     77 by this method
+
+                                                                     accept calculation using graph
+                                                                     (i.e. extrapolation
+                                                                     numerically/algebraically)
+                                                                     back to 230 for 2 marks
+                                                                     accept value between 79 and
+                                                                     77 by this method
+
+                                                                                   Total for question 3 = 10 marks
+ Question
+                                       Answer                                    Notes              Marks
+ number
+4 (a) (i)      mass number = 3;                                                                       2
+               atomic number = 1;
+
+        (ii)   idea that a (further) neutron is required (for further                                 2
+               fission reactions);
+               (but) no neutrons produced (in the fission process);
+
+
+  (b)          fission is the splitting of a nucleus;                   allow “breaking down”,        2
+                                                                        “dividing” for splitting
+               fusion is the joining of two nuclei;                     allow “fusing”,
+                                                                        “combining” for joining
+
+
+
+                                                                                   Total for Question 4 = 6 marks
+ Question
+                                         Answer                                 Notes             Marks
+  number
+5 (a)    (i)     position of the mass hanger;                          allow distance of mass       1
+                                                                       hanger/eq
+                                                                       reject unqualified
+                                                                       “distance”
+         (ii)    any two from:                                         ignore “same                 2
+                                                                       equipment”
+                     MP1.        weight or mass of metre rule
+                     MP2.        weight or mass of mass hanger;
+                     MP3.        positions of newton meter(s);
+
+         (iii)   any one from:                                                                      1
+                      take repeats and find mean;
+                      extend the range of the results;
+                      measure more intermediate positions;
+                      repeat to {identify/remove} anomalies;
+                      plot a graph to spot anomalies;
+
+
+   (b)   (i)     all data plotted to within half a small square;                                    1
+
+         (ii)    straight line passing through all points;             allow straight line          1
+                                                                       with points evenly
+                                                                       distributed either side
+                                                                       if plotting error in (i)
+
+         (iii)   any four from:                                                                     4
+                  MP1. as position of mass hanger increases, reading
+                       on newton meter A decreases;
+                  MP2. as position of mass hanger increases, reading   accept “as A
+                       on newton meter B increases;                    decreases, B
+                                                                       increases” for MP1 &
+                                                                       MP2
+                 MP3. relationship(s) are linear;                      ignore references to
+                                                                       proportionality
+                 MP4. idea that newton meter readings are the same
+                      when the position is 50cm;
+                 MP5. idea that the sum of the newton meter
+                      readings is constant;
+
+   (c)           any three from:                                                                    3
+                  MP1. idea that clockwise moment equals anti-         allow idea that
+                       clockwise moment;                               moments must
+                                                                       balance
+                 MP2. distance of mass hanger from newton meter B      allow distance from
+                      decreases;                                       newton meter A
+                                                                       increases
+                 MP3. (therefore) anti-clockwise moment of mass
+                      hanger weight (about B) decreases;
+                 MP4. clockwise moment (of newton meter A
+                      reading) decreases (thereby decreasing
+                      reading);
+
+
+
+                                                                               Total for Question 5 = 13 marks
+ Question
+                                       Answer                                  Notes               Marks
+  number
+6 (a)    (i)     (soft) iron;                                                                        1
+
+         (ii)    pass a current in the coil / eq;                    condone reference to            1
+                                                                     ‘electricity’
+
+
+   (b)   (i)     Np/Ns = Vp/Vs;                                      allow any correct               1
+                                                                     rearrangement
+                                                                     allow “i(nput) and
+                                                                     o(utput)” or “1 and 2” for
+                                                                     “p(rimary) and
+                                                                     s(econdary)”
+                                                                     allow correct word
+                                                                     equation
+
+                                                                     ignore ‘P’ for ‘N’
+                                                                     condone ‘T’, ’t’ or ‘n’ for
+                                                                     ‘N’
+                                                                     condone ‘coils’ for ‘turns’
+
+         (ii)    substitution;                                                                       3
+                 rearrangement;
+                 evaluation to 2s.f. or more;
+
+                 e.g.
+                 1500/280 = 115/Vs
+                 (Vs =) 115  280 / 1500
+                 (Vs =) 21 (V)                                       allow 21.4666…(V)
+
+         (iii)   use of transformer power formula;                                                   3
+                 substitution OR rearrangement;                      allow use of 20, 21, 21.5
+                                                                     etc. for output voltage
+                 evaluation;                                         allow use of turns ratio
+                                                                     i.e. step-down voltage
+                                                                     means step-up current
+
+                 e.g.
+                 input power = output power OR VpIp = VsIs
+                 115  1.2 = 20  Is OR Is = VpIp/Vs
+                 (Is =) 6.9 (A)                                      allow 7 (A)
+                                                                     allow range of 6.4-6.9
+
+         (iv)    any two from:                                                                       2
+                  MP1. increase input voltage/current;
+                  MP2. decrease number of turns on secondary coil;   condone “decrease
+                                                                     number of secondary
+                                                                     coils”
+                  MP3. increase number of turns on primary coil;     condone “increase
+                                                                     number of primary coils”
+
+
+
+                                                                                 Total for Question 6 = 11 marks
+ Question
+                                  Answer                                 Notes              Marks
+ number
+7 (a)                                                           ignore statements             3
+                                                                relating to paint as a
+                                                                whole being attracted
+                                                                to the object
+
+            paint particles are positively charged;             allow idea of particles
+                                                                being given same
+                                                                charge
+                                                                condone particles being
+                                                                negatively charged
+
+            paint particles repel/like charges repel;           Allow idea that paint
+                                                                particles are attracted
+                                                                to the electrons in the
+                                                                (metal) object
+
+            producing a thin / even coat of paint;              allow idea that paint
+                                                                finish is improved
+                                                                allow idea that paint
+                                                                reaches parts that
+                                                                would otherwise be
+                                                                difficult
+
+   (b)      any three from:                                                                   3
+
+            MP1. object becomes charged when paint particles
+                 land on it;
+            MP2. (without earthing) further paint particles
+                 would be repelled by the object as they have
+                 the same charge;
+            MP3. earthing discharges object;                    allow ‘neutralises
+                                                                object’ or ‘object
+                                                                becomes neutral’
+            MP4. electrons transferred between Earth and
+                 object;
+            MP5. (earthing means) paint continues to reach
+                 object/ giving thicker coat/give even
+                 coverage;
+
+
+
+
+                                                                   Total for question 7 = 6 marks
+ Question
+                                        Answer                                    Notes            Marks
+  number
+8 (a)   (i)     microphone;                                                                              1
+
+         (ii)   measure number of squares for a number of complete       condone ‘find number            2
+                cycles / waves and find average number of squares for    of squares for one
+                one cycle;                                               cycle’
+                                                                         accept ‘period’ for
+                                                                         ‘cycle’
+                multiply number of squares for one cycle by the time
+                base / eq;
+                                                                         condone use of
+                                                                         ‘wavelength’ for
+                                                                         ‘period’ or ‘cycle’
+
+                                                                         ignore reference to T =
+                                                                         1/f
+
+   (b)   (i)    evaluation of time period of wave;                       reject if candidate             4
+                                                                         uses y-axis
+                substitution into f = 1 ÷ T;
+                evaluation of frequency;
+                conclusion consistent with frequency value;              allow ecf if frequency
+                                                                         is incorrect
+
+                e.g.
+                time period = 4  10-5 s
+                f = 1 ÷ 4  10-5
+                f = 25 000 (Hz)
+                (therefore) sound cannot be heard (since frequency is    conclusion must be
+                greater than 20 000 Hz)                                  consistent with
+                                                                         candidate’s frequency
+                                                                         value to be awarded
+                                                                         the mark
+
+         (ii)   wave has amplitude of 4 squares;                                                         2
+                wave has time period of 4 squares;
+
+                e.g.
+
+
+
+
+                                                                        Total for Question 8 = 9 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

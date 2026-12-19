@@ -1,0 +1,460 @@
+Mark Scheme (final)
+
+Summer 2019
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH1) Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit
+our qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively, you
+can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all kinds
+of people, wherever they are in the world. We’ve been involved in education for over 150
+years, and by working across 70 countries, in 100 languages, we have built an international
+reputation for our commitment to high standards and raising achievement through
+innovation in education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+Summer 2019
+Publications Code 4PH1_2PR_msc_20190822
+All the material in this publication is copyright
+© Pearson Education Ltd 2019
+General Marking Guidance
+
+        All   candidates      must     receive     the     same
+         treatment. Examiners must mark the first candidate in
+         exactly the same way as they mark the last.
+
+        Mark schemes should be applied positively. Candidates
+         must be rewarded for what they have shown they can do
+         rather than penalised for omissions.
+
+        Examiners should mark according to the mark scheme
+         not according to their perception of where the grade
+         boundaries may lie.
+
+        There is no ceiling on achievement. All marks on the
+         mark scheme should be used appropriately.
+
+        All the marks on the mark scheme are designed to be
+         awarded. Examiners should always award full marks if
+         deserved, i.e. if the answer matches the mark
+         scheme. Examiners should also be prepared to award
+         zero marks if the candidate’s response is not worthy of
+         credit according to the mark scheme.
+
+        Where some judgement is required, mark schemes will
+         provide the principles by which marks will be awarded
+         and exemplification may be limited.
+
+        When examiners are in doubt regarding the application
+         of the mark scheme to a candidate’s response, the team
+         leader must be consulted.
+
+        Crossed out work should be marked UNLESS the
+         candidate has replaced it with an alternative response.
+ Question
+                                         Answer                                 Notes             Marks
+ number
+1 (a)   (i)      (crude) oil / coal / (natural) gas;                   allow petrol / diesel /       1
+                                                                       gasoline / kerosene
+
+         (ii)    B – (furnace and boiler);                                                           1
+
+                 A is incorrect because this transfers energy between thermal stores
+                 C is incorrect because this transfers energy electrically from a kinetic store
+                 D is incorrect because this transfers energy from a thermal to a kinetic store
+
+         (iii)   C – (generator);                                                                    1
+
+                 A is incorrect because this transfers energy between thermal stores
+                 B is incorrect because this transfers energy from a chemical to a thermal
+                 store
+                 D is incorrect because this transfers energy from a thermal to a kinetic store
+
+
+
+   (b)           any two advantages max. from:                                                       4
+                  MP1. solar is renewable;
+                  MP2. no fuel / transportation cost;                  allow “sunlight is
+                                                                       free”/eq
+                 MP3. no air pollution / greenhouse gases;             allow named pollutant
+                                                                       e.g. CO2 etc.
+
+                 any two disadvantages max. from:                      ignore comments
+                                                                       relating to setup cost
+                 MP4. idea that Sun does not shine all the time;       ignore “relies on the
+                                                                       weather”
+                 MP5. idea that output depends on geographical
+                      location;
+                 MP6. need for large open spaces;                      allow “takes up farm
+                                                                       land”/eq
+
+
+
+
+                                                                         Total for Question 1 = 7 marks
+ Question
+                                      Answer                                    Notes                 Marks
+ number
+2 (a)           longitudinal;                                                                           1
+
+
+
+   (b)   (i)                                                       allow either mark if clear           2
+                                                                   from diagrams
+                particles arranged randomly;                       allow irregularly for
+                                                                   randomly mark can be given
+                                                                   for description of liquid, gas,
+                                                                   or both
+                particles further apart in gas than in liquid;     allow RA
+                                                                   ignore diagram for this mark
+                                                                   if gaps in liquid bigger than
+                                                                   one particle
+
+         (ii)   (sound travels by) vibrations;                     allow alternatives for               2
+                                                                   vibrations e.g. oscillations
+                                                                   allow “sound vibrates
+                                                                   particles”
+                idea that {vibrations / sound / waves / energy}    allow equivalents for
+                are passed on more effectively because particles   effectively e.g. faster, easily,
+                are closer together;                               efficiently etc.
+(c)   (i)     (wave) speed = frequency  wavelength;           allow correct use of symbols        1
+                                                               and rearrangements e.g.
+                                                               v=fλ
+                                                               condone s as symbol for
+                                                               speed
+
+      (ii)    substitution OR rearrangement;                                                       2
+              evaluation;
+
+              e.g.
+              340 = 1400 x λ OR λ = v / f
+              (λ =) 0.24 (m)                                   allow 0.243, 0.242857… etc.
+                                                               condone 0.242
+
+      (iii)   any five from:                                   allow use of frequency              5
+                                                               instead of pitch throughout
+              MP1. sound heard by student A is louder;         allow RA
+              MP2. sound heard by student A is constant
+                   pitch;
+              MP3. no change in sound heard by student A
+                   when speed of rotation is varied;
+              MP4. sound heard by student B varies in pitch;
+              MP5. sound heard by student B is high pitch
+                   when buzzer is moving towards them
+                   AND low pitch when moving away from
+                   them;
+              MP6. change of pitch for student B is greater
+                   when speed of rotation is greater;
+              MP7. sound varies in loudness for student B;     allow RA i.e. constant
+                                                               loudness for student A
+
+
+
+                                                                 Total for Question 2 = 13 marks
+ Question
+                                     Answer                                  Notes            Marks
+ number
+3 (a)   (i)     C – the rod gains negatively charged electrons;                                  1
+
+                A is incorrect because electrons are not positively charged
+                B is incorrect because electrons are not positively charged
+                D is incorrect because this would make the rod positively charged
+
+         (ii)   a named demonstration;                                                           2
+                a relevant observation;
+
+                e.g.
+                put charged rod near hair
+                hair moves towards / is attracted to rod
+
+                put charged rod near (small) pieces of paper
+                pieces of paper move towards to the rod
+
+                put charged rod near stream of water
+                water bends towards the rod
+
+                put rod next to another charged rod
+                rod will move towards / away from other rod
+
+                use a gold leaf electroscope (GLE)
+                gold leaf deflects
+
+
+
+   (b)                                                              marking points may be        3
+                                                                    shown on a labelled
+                                                                    diagram
+                MP1. method to allow (rods) to swing freely;        e.g. suspend / balance
+                                                                    on watch glass
+                                                                    allow if another
+                                                                    charged insulator used
+                                                                    e.g. a balloon
+                MP2. idea that rods are brought close together;     allow if rod brought
+                                                                    near another charged
+                                                                    insulator
+                MP3. observation of attraction AND repulsion;       reject if method would
+                                                                    not give attraction and
+                                                                    repulsion e.g. holding
+                                                                    rod near stream of
+                                                                    water
+
+
+
+
+                                                                      Total for Question 3 = 6 marks
+    Question
+                                    Answer                                 Notes             Marks
+    number
+4              a description including any six from:                                            6
+
+               MP1. nebula collapses / forms protostar;           allow ‘contracts’
+
+               MP2. temperature / brightness of nebula /
+                    protostar increases;
+
+               MP3. (when temperature becomes hot enough)
+                    fusion starts and star becomes main
+                    sequence;
+
+               MP4. brightness / temperature of main              allow ‘size’ for mass
+                    sequence star depends on its mass;
+
+               MP5. (when hydrogen runs out) main sequence
+                    star becomes red giant;
+
+               MP6. red giants are brighter (than main
+                    sequence);
+
+               MP7. red giants (surfaces) are cooler (than most
+                    main sequence stars);
+
+               MP8. red giant becomes white dwarf;
+
+               MP9. white dwarfs are less bright (than red
+                    giant / main sequence stars);
+
+               MP10. white dwarfs are hotter (than red giant /
+                     most main sequence stars);
+
+
+
+
+                                                                    Total for Question 4 = 6 marks
+ Question
+                                    Answer                             Notes         Marks
+ number
+5 (a) (i)      290 (s);                                                                 1
+
+        (ii)   substitution into P = E/t;                  allow ecf from (a)(i)        3
+               evaluation;
+               a matching unit for power;                  a correct unit for
+                                                           power may score 1 if
+                                                           no other mark scored
+
+               e.g.
+               (P =) 39000/290                             allow 134.48…
+               (P =) 130
+               watts / W                                   allow J/s
+
+                                                           answers of 0.13 kW,
+                                                           0.13 kJ/s gain 3 marks
+                                                           answers of 0.13 W,
+                                                           0.13 J/s gain 2 marks
+
+  (b)          correct evaluation of temperature change;   allow 49 seen                4
+                                                           anywhere in working
+               substitution into ΔQ = m  c  Δθ;          allow ecf from
+                                                           incorrect temperature
+                                                           change value of 50, 69
+                                                           or 70 only
+               rearrangement;
+               evaluation;                                 -1 for POT error
+
+               e.g.
+               temperature change = 49 (°C)
+               39 000 = 0.45  c  49
+               (c =) 39 000 / (0.45  49)
+               (c =) 1800 (J/kg°C)                         allow 1770, 1769,
+                                                           1768.7…
+
+                                                           answer of 1.7687…
+                                                           gains 3 marks
+
+                                                           answer of 1733, 1256,
+                                                           1238
+                                                           gains 3 marks
+
+                                                           answer of 1.256…,
+                                                           1.733…, 1.238…
+                                                           gains 2 marks
+
+
+
+
+                                                             Total for Question 5 = 8 marks
+ Question
+                                      Answer                                     Notes             Marks
+ number
+6 (a)            step-down (transformer);                                                            1
+
+
+
+   (b)   (i)     idea of taking repeats (and removing anomalies);       allow repeating the          1
+                                                                        investigation or
+                                                                        individual readings
+
+         (ii)    only two columns or rows with headings of              columns can be in            3
+                 ‘number of turns’ and ‘(output) voltage’;              either order
+                                                                        allow use of standard
+                                                                        symbols e.g. n/N for
+                                                                        number of turns and V
+                                                                        for voltage
+                 correct units included only in voltage heading;        allow volts or V
+                                                                        reject if units given
+                                                                        with data values
+                                                                        ignore any units given
+                                                                        for number of turns
+                 all data correctly included in body of table to same
+                 precision as given in the paper;
+
+         (iii)   idea of increasing sensitivity of voltmeter e.g.                                    1
+                 ‘using a voltmeter that measures to more decimal
+                 places’;
+
+
+
+   (c)   (i)     500 turns reading circled;                                                          1
+
+         (ii)    straight line passing through all points except        allow straight line with     1
+                 reading at 500 turns;                                  points evenly
+                                                                        distributed either side
+
+         (iii)   simple pattern statement e.g. ‘as the number of                                     2
+                 turns increases, the output voltage increases’;
+                 further detail e.g. linear relationship;
+                                                                        allow “they are
+                                                                        proportional” for both
+                                                                        marks only if line
+                                                                        passes through origin
+(d)   pair of readings correctly read from the graph /                                4
+      results table;
+      substitution into correct transformer formula;
+      rearrangement;                                     allow if seen anywhere
+                                                         in calculation either in
+                                                         symbols or numbers
+      evaluation;
+                                                              N         V in V
+                                                             100         1.3
+                                                             200         2.5
+                                                             300         3.8
+      e.g.                                                   400         5.0
+      number of turns = 600, output voltage = 7.5 V          500         6.3
+      V1 / 7.5 = 1200 / 600                                  600         7.5
+      (V1 =) (1200  7.5) / 600
+      (V1 =) 15 (V)                                      allow range of 15–16
+                                                         (V)
+
+
+
+
+                                                         Total for Question 6 = 14 marks
+ Question
+                                        Answer                         Notes            Marks
+ number
+7 (a)   (i)     momentum = mass  velocity;                   allow rearrangements         1
+                                                              and standard symbols
+                                                              e.g. m = p / v
+                                                              reject m for
+                                                              momentum
+
+         (ii)   substitution;                                                              2
+                evaluation;                                   -1 if POT error
+
+                e.g.
+                (p =) 0.170  5.2
+                (p =) 0.88 (kgm/s)                            allow 0.884 (kgm/s)
+
+
+
+   (b)   (i)    momentum of black ball calculated;            ignore units                 4
+                conservation of momentum used correctly;      stated or implied from
+                                                              calculation
+                                                              allow ecf from (a)
+                final momentum of white ball calculated;      ignore units
+                evaluation of final velocity of white ball;
+
+                e.g.
+                pblack = 0.80 (kgm/s)                         allow 800 (gm/s)
+                0.88 = pwhite + 0.80
+                pwhite = 0.08 (kgm/s)                         allow 80 (gm/s)
+                vwhite = 0.47 (m/s)                           allow 0.5, 0.4705…
+                                                              0.49 for use of 0.884
+                                                              from a(ii)
+
+         (ii)   80 (N);                                                                    2
+                (to the) left;
+
+
+
+
+                                                               Total for Question 7 = 9 marks
+ Question
+                                        Answer                                 Notes              Marks
+ number
+8 (a)   (i)      work (done) = force  distance (moved in direction   accept correct symbols         1
+                 of force);                                           and rearrangements
+                                                                      e.g. W = F  s
+                                                                      allow d for distance
+
+         (ii)    substitution;                                        -1 for POT error               2
+                 evaluation;
+
+                 e.g.
+                 (W =) 4.2  0.145
+                 (W =) 0.61 (J)                                       allow 0.609 (J)
+
+                                                                      609 (J) gains 1 mark
+
+         (iii)   same answer as (ii);                                                                1
+
+         (iv)    kinetic energy (store) of molecules increases;       allow molecules move           2
+                                                                      faster / eq
+                 (temperature increases) because temperature is
+                 proportional to (mean) KE (of molecules);
+
+
+
+   (b)           any one from:                                                                       1
+                 MP1. idea that (more) energy would be                allow less work done
+                      transferred / lost to the surroundings (for     on air
+                      slow compressions);
+                 MP2. piston would have less KE (to transfer);
+                 MP3. less force on piston (so less work done on
+                      gas);
+
+
+
+
+                                                                         Total for Question 8 = 7 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

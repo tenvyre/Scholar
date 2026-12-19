@@ -1,0 +1,394 @@
+Mark Scheme (Results)
+
+January 2020
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH1)
+Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit
+our qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively,
+you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all kinds
+of people, wherever they are in the world. We’ve been involved in education for over 150
+years, and by working across 70 countries, in 100 languages, we have built an international
+reputation for our commitment to high standards and raising achievement through
+innovation in education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+January 2020
+Publications Code 4PH1_2PR_msc_20200305
+All the material in this publication is copyright
+© Pearson Education Ltd 2020
+    General Marking Guidance
+
+•   All candidates must receive the same treatment. Examiners must mark the
+    first candidate in exactly the same way as they mark the last.
+•   Mark schemes should be applied positively. Candidates must be rewarded
+    for what they have shown they can do rather than penalised for omissions.
+•   Examiners should mark according to the mark scheme not according to
+    their perception of where the grade boundaries may lie.
+•   There is no ceiling on achievement. All marks on the mark scheme should
+    be used appropriately.
+•   All the marks on the mark scheme are designed to be awarded. Examiners
+    should always award full marks if deserved, i.e. if the answer matches the
+    mark scheme. Examiners should also be prepared to award zero marks if
+    the candidate’s response is not worthy of credit according to the mark
+    scheme.
+•   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may be
+    limited.
+•   When examiners are in doubt regarding the application of the mark scheme
+    to a candidate’s response, the team leader must be consulted.
+•   Crossed out work should be marked UNLESS the candidate has replaced it
+    with an alternative response.
+ Question
+                                        Answer                                             Notes        Marks
+ number
+1 (a)                                                                         gamma use is given so          3
+                                                                              only judge other four
+                                                                              EM waves for marks
+
+
+
+
+            all four correct;;;                                               three or two correct
+                                                                              scores 2 marks
+                                                                              one correct
+                                                                              scores 1 mark
+
+
+   (b)      C (internal heating of tissue);                                                                  1
+
+            A is incorrect because this is a hazard of visible and ultraviolet radiation
+            B is incorrect because this is a hazard of x-ray and gamma radiation
+            D is incorrect because this is a hazard if infrared radiation
+
+
+   (c)      radio (waves);                                                                                   1
+
+
+
+
+                                                                            Total for Question 1 = 5 marks
+ Question
+                                      Answer                                       Notes             Marks
+ number
+2 (a)       centre of gravity;                                            accept centre of mass          1
+
+
+   (b)      moment = force × (perpendicular) distance;                    allow standard symbols         1
+                                                                          and rearrangements
+                                                                          e.g. M = F × d
+                                                                          allow d, s, x for
+                                                                          distance
+
+
+   (c)      substitution;                                                                                3
+            rearrangement;
+            evaluation;                                                   -1 for POT error
+                                                                          2 marks max. if
+                                                                          incorrect distance used
+                                                                          e.g. 0.42 m giving
+                                                                          answer of 219 (N)
+            e.g.
+            92 = Fs × 0.84
+            Fs = 92 / 0.84
+            (Fs =) 110 (N)                                                allow 109.5, 109.52…
+
+
+   (d)      idea that every force has an equal and opposite reaction;     however expressed              1
+                                                                          allow “action” for force
+
+
+   (e)      same value as (c);                                            allow ecf from (c)             2
+                                                                          expected answer is
+                                                                          110 (N)
+            down;
+
+
+
+
+                                                                        Total for Question 2 = 8 marks
+ Question
+                                      Answer                                  Notes            Marks
+ number
+3 (a)       momentum = mass × velocity;                               allow standard             1
+                                                                      symbols and
+                                                                      rearrangements e.g.
+                                                                      p=m×v
+                                                                      reject M, m for
+                                                                      momentum
+
+
+  (b)       substitution;                                                                        3
+            evaluation;
+            unit;
+
+
+            e.g.
+            p = 1.67 × 10-27 × 2200
+            (p =) 3.7 × 10-24                                         allow 3.6(74) × 10-24
+            kg m/s                                                    allow 3.7 × 10-21 g
+                                                                      m/s for 3 marks
+
+
+   (c)      (total) momentum before (collision) =                                                1
+            (total) momentum after (collision);
+
+
+  (d)       evaluation of momentum of U-235 before collision;                                    4
+            addition of neutron momentum;                             allow ecf from (b)
+            rearrangement to give velocity of U-236;                  seen or implied by
+                                                                      working
+            correct evaluation;
+                                                                      not adding neutron
+                                                                      momentum gives
+                                                                      9.95 m/s = 2 marks
+            e.g.
+            pU-235 = (3.99 × 10-25 × 10 =) 3.99 × 10-24
+            pU-236 = 3.99 × 10-24 + 3.7 × 10-24
+            vU-236 = momentum / mass = 7.664 × 10-24 / 4.01 × 10-25
+            (vU-236 =) 19 (m/s)                                       allow 19.1… (m/s)
+
+
+
+
+                                                                      Total for Question 3 = 9 marks
+  Question
+                                           Answer                              Notes              Marks
+  number
+4   (a)   (i)    substitution;                                        allow g = 9.8, 9.81              2
+                 evaluation;
+
+                 e.g.
+                 (GPE =) 1.8 × 10 × 0.95
+                 (GPE =) 17 (J)                                       allow 16.8, 16.7…,
+                                                                      17.1… (J)
+
+    (a)   (ii)   idea that KE (gained) is greater than GPE (lost);                                     2
+                 idea KE gained = GPE lost + work done;
+                 e.g. 17 + 4 = 21 OR 21 – 17 = 4
+
+
+    (b)   (i)    use of KE = ½ × mass × speed2;                       allow standard symbols           4
+                                                                      can be implied from
+                                                                      working
+                 substitution;
+                 rearrangement;
+                 evaluation;
+
+                 e.g.
+                 KE = ½ × m × v2
+                 21 = 0.5 × 1.8 × v2
+                 v = √(21/0.9)
+                 (v =) 4.8 (m/s)                                      allow 4.83, 4.83… (m/s)
+
+          (ii)   substitution into F = mv-mu / t;                     allow ecf from (b)(i)            2
+                 evaluation;
+                                                                      allow alternative
+                                                                      method using
+                                                                      a = (v-u)/t and F = ma
+                 e.g.
+                 F = (1.8 × 4.8) / 0.12
+                 (F =) 72 (N)                                         allow 72.5, 72.45… (N)
+
+
+
+
+                                                                     Total for Question 4 = 10 marks
+ Question
+                                     Answer                                     Notes                Marks
+ number
+5 (a) (i)                                                          allow candidate’s time axis            3
+                                                                   scale or clearly marked times
+               line starts at (0,-17) and rises to steady          line can be curved or straight
+               temperature of 0 °C (after 5 minutes);
+               6 minutes along time axis at temperature of 0 °C;   ignore start and end times as
+                                                                   long as duration is 6 minutes
+               line drawn showing increase in temperature from     line can be curved or straight
+               0 °C until 20 minutes on time axis;                 and can end at any
+                                                                   temperature
+
+
+
+
+        (ii)   any one from:                                       ignore using more insulation,          1
+                                                                   digital thermometer
+               • keep heater submerged;
+               • (check) voltage remains constant;
+               • idea of not removing lid;                         allow idea that lid is well
+                                                                   sealed
+               • stirring (once some ice has melted);
+               • repeat and average;                               allow repeat and remove
+                                                                   anomalies
+
+
+  (b)          dimensionally correct substitution into             allow mass in kg or g for this         3
+               ∆Q = m × c × ∆T;                                    mark
+               rearrangement;                                      seen or implied from working
+               evaluation;                                         -1 for POT error
+
+                                                                   final answer of 42 = 2 marks
+               e.g.
+               2500 = 0.048 × 880 × ∆T
+               ∆T = 2500 / (0.048 × 880)
+               (∆T =) 59 (°C)                                      allow 59.2, 59.18… (°C)
+                                                                   condone 59.1 (°C)
+
+
+
+
+                                                                         Total for Question 5 = 7 marks
+ Question
+                                                      Answer                            Notes                Marks
+ number
+6 (a) (i)       input voltage
+                                =
+                                     primary turns
+                                                      ;                      allow standard symbols and          1
+               output voltage       secondary turns
+                                                                             rearrangements
+                                                                             e.g. Vp / Vs = Np / Ns
+                                                                             allow T, n for turns
+                                                                             allow 1,2 in,out for p and s
+
+        (ii)   substitution;                                                 allow kV or V for voltages          3
+               rearrangement;
+               evaluation;                                                   -1 for POT error
+
+               e.g.
+               15/330 = 2600/Ns
+               Ns = 2600 × 330 / 15
+               Ns = 57 000                                                   allow 57 200
+
+
+  (b)          any four from:                                                credit ideas seen in diagram        4
+                MP1. step-up transformer increases voltage;                  allow RA
+
+                MP2. step-up transformer decreases current;                  allow RA
+                                                                             allow increasing the voltage
+                                                                             decreases the current
+
+                MP3. idea that Pin = Pout / VinIin=VoutIout (assuming 100%
+                     efficient);
+
+                MP4. idea that transmission current is reduced;
+
+                MP5. idea that energy losses are reduced;                    allow heating losses reduced
+
+                MP6. (because) current causes heating (in
+                     transmission cables);
+
+                MP7. idea that step-down transformer used to reduce
+                     voltage to safe level;
+
+
+
+                                                                                Total for Question 6 = 8 marks
+ Question
+                                           Answer                                      Notes              Marks
+ number
+7 (a)            opposite poles facing;                                                                        2
+                 held (very) close together;                                  reject if magnets
+                                                                              described as touching
+
+
+   (b)   (i)     arrow directed towards the centre of the circle in line      judge by eye                     1
+                 with the position of the proton;
+                                                                              condone arrow that
+                                                                              does not originate at
+                                                                              the position of the
+                                                                              proton
+
+         (ii)    correct diameter given to                                    6 (cm)                           2
+                 1 significant figure = 1 mark;
+                 correct diameter given to                                    5.8-6.1 (cm)
+                 2 or 3 significant figures = 2 marks;;
+
+         (iii)   use of radius;                                               allow ecf from (b)(ii)           3
+                 dimensionally correct substitution into v = 2 × π × r / T;
+                 evaluation;                                                  -1 for POT error
+                                                                              accept alternative
+                                                                              method using
+                                                                              v=π×d/T
+                 e.g.
+                 r = (6.0 / 2 =) 3.0 cm
+                 v = 2 × π × 0.030 / 8.7 × 10-6
+                 (v =) 22 000 (m/s)                                           allow
+                                                                              21 000-22 000 (m/s)
+
+
+
+                                                                              Total for Question 7 = 8 marks
+ Question
+                                          Answer                                       Notes             Marks
+ number
+8 (a) (i)       buzzer B travels twice the distance;                        ignore quoting distances          2
+                                                                            since given in question
+                in the same time (period) OR
+                (average) speed = distance/time taken;
+
+        (ii)    any three from:                                                                               3
+                MP1. frequency decreases;                                   allow for either / both
+                                                                            buzzer(s)
+                                                                            reject if one frequency
+                                                                            said to be increased
+                MP2. due to Doppler effect;
+                MP3. idea of increased wavelength;                          allow idea of waves behind
+                                                                            buzzers being more spread
+                                                                            out
+                                                                            reject if one wavelength
+                                                                            said to be decreased
+                MP4. idea that decrease in frequency of buzzer B is         allow frequency of buzzer
+                     twice that of buzzer A;                                B being lower than
+                                                                            frequency of buzzer A /
+                                                                            ORA
+
+
+  (b)           determination of number of squares for one period;                                            3
+                correct use of oscilloscope settings;                       seen anywhere in working
+                evaluation in standard form;
+                                                                            award 2 marks for answers
+                                                                            of 4 × 10-3, 16 × 10-3 (s)
+                e.g.
+                period = 4 squares
+                (period = 4) × 0.002
+                (period =) 8 × 10-3 (s)
+
+
+  (c)   (i)     10 (nm);                                                                                      1
+
+        (ii)    idea the speed of Q is double the speed of P;               allow greater speed               1
+
+        (iii)   20 (nm);                                                    allow ecf from (c)(i)             1
+
+        (iv)    any four from:                                                                                4
+                MP1. further / faster galaxy (Q) shows greater red shift;
+                MP2. further galaxy (Q) is travelling faster;
+                MP3. (which suggests) universe is expanding;
+                MP4. idea that at an earlier point in time;                 allow use of phrases such
+                                                                            as “originated” / eq.
+                MP5. the universe was a single point;
+
+
+
+
+                                                                            Total for Question 8 = 15 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

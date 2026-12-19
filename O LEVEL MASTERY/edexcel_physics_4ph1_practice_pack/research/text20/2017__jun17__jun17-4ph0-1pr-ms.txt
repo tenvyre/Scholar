@@ -1,0 +1,754 @@
+Mark Scheme (Results)
+
+Summer 2017
+
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH0) Paper 1PR
+
+Pearson Edexcel International GCSE
+in Science (Double Award) (4SC0) Paper 1PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit
+our qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively,
+you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been involved
+in education for over 150 years, and by working across 70 countries, in 100
+languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more
+about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2017
+Publications Code 4PH0_1PR_1706_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2017
+    General Marking Guidance
+
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than
+    penalised for omissions.
+   Examiners should mark according to the mark scheme not
+    according to their perception of where the grade boundaries may
+    lie.
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may
+    be limited.
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be
+    consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+Question
+                              Answer                              Notes           Marks
+ number
+1 (a) (i)   C – Holmes;                                                               1
+
+            The only correct answer is C
+
+            A is not correct because it’s a planet
+
+            B is not correct because it’s a galaxy
+
+            D is not correct because it’s a moon
+
+
+
+        (ii) B – Hoag’s Object;                                                       1
+
+            The only correct answer is B
+
+            A is not correct because it’s a planet
+
+            C is not correct because it’s a comet
+
+            D is not correct because it’s a moon
+
+
+
+  (b)       B – Milky Way;                                                            1
+
+            The only correct answer is B
+
+            A is not correct because it’s a different
+            galaxy
+
+            C is not correct because it’s a different
+            galaxy
+
+            D is not correct because it’s a different
+            galaxy
+
+
+
+
+                                                     Total for question 1 = 3 marks
+ Question
+                             Answer                                Notes                Marks
+ number
+2 (a)         clear recognition that stationary is       seen on graph or in              2
+              the horizontal sections;                   working
+                                                         e.g. use of 1.5 or 2
+              3.5 (minutes);                             allow 3½
+
+  (b)         A;                                                                          2
+              idea of line having smallest gradient;     allow ‘line is shallowest’ /
+                                                         ‘least steep’ etc.
+                                                         allow calculated speeds
+
+  (c)   (i)   (average) speed = distance (moved)         allow in standard symbols        1
+              / time (taken);                            or in words e.g.
+                                                         s = d/t OR v = s/t
+
+        (ii) substitution;                                                                3
+             evaluation;
+             matching unit;                              must match units used in
+                                                         calculation
+              e.g.
+              (speed =) 200 / 60
+              (speed =) 3.3                              allow 3, 3.33, 3.333 etc.
+                                                         condone 3.34
+              m/s
+                                                         200 metres per minute
+                                                         receives 3 marks
+                                                         12 km/h (condone kph)
+                                                         receives 3 marks
+                                                         200 m/s receives 2 marks
+
+                                                         allow any suitable unit of
+                                                         speed for 1 mark if no
+                                                         other mark scored
+
+  (d)         any 2 of:                                  ignore references to             2
+                                                         reaction time, thinking
+                                                         distance, stopping
+                                                         distance etc.
+              speed of car;
+              mass / weight of car;
+              road / weather conditions;                 road surface, rain, ice,
+                                                         snow etc.
+                                                         ignore fog, mist etc.
+              road slope / angle;
+              condition / type / age of tyres;
+              condition / age of brakes;
+              wind speed / direction;
+
+                                                     Total for question 2 = 10 marks
+Question
+                                 Answer                           Notes         Marks
+ number
+3   (a)          X drawn at the horizontal centre AND      allow any clear        1
+                 below the vertical centre (by eye);       symbol in place of
+                                                           the X
+                 i.e.
+                                                           X must be in the
+                                                           area marked by the
+                                                           dashed lines
+
+
+
+
+    (b)          A – the final speed of the card;                                 1
+
+                 The only correct answer is A
+
+                 B is not correct because it’s the
+                 independent variable
+
+                 C is not correct because it’s a control
+                 variable
+
+                 D is not correct because it’s a control
+                 variable
+
+
+    (c)    (i)   correct value;                                                   2
+                 given to 2 decimal places;                allow any value
+                                                           given to 2 d.p.
+
+                 e.g.
+                 3.3966...
+                 3.40                                      3.39 gains 1 mark
+                                                           only
+ (ii) suitable linear scale chosen (>50% of     ignore orientation      4
+      grid used);
+      axes labelled with quantities and unit;
+      plotting correct to nearest half square   ignore final point
+      (minus one for each plotting error);;     i.e. two plotting
+                                                errors = no marks
+                                                for plotting
+
+                                                           average
+                                                 height      final
+                                                 in cm     speed in
+                                                             m/s
+
+                                                  10.0       1.39
+
+                                                  20.0       1.97
+
+                                                  30.0       2.43
+
+                                                  40.0       2.45
+
+                                                  50.0       3.09
+
+                                                  60.0       3.40
+
+
+
+
+(iii)   (40.0,2.45) identified clearly;                                 1
+
+
+(iv)    line (curve) of best fit acceptable,    i.e. smooth curve       1
+        ignoring anomalous point;               within 1 small
+                                                square of each point
+                                                ignore parts of curve
+                                                outside plotted
+                                                points if
+                                                extrapolated
+
+(v)     idea that (average final) speed         allow RA                2
+        increases with height;                  ignore ‘positive
+                                                correlation’
+        idea that relationship is non-linear;   ignore references to
+                                                line being curved
+                                                allow
+                                                not proportional
+                                                allow idea of
+                                                gradient changing
+(d)   any two of:                                 ignore references to      2
+                                                  precision, human
+                                                  error, repeats
+       MP1. move scale closer to card / use a     allow ‘ruler’ for scale
+            ruler and place it nearer the light
+            gate;
+       MP2. measure height at eye level /
+            parallax;
+       MP3. drop using a clamp / eq;              allow idea of
+                                                  consistent release
+                                                  mechanism
+       MP4. make sure scale is vertical /
+            perpendicular to ground / use a
+            set square;
+       MP5. idea of accounting for zero error;    allow put light gate
+                                                  at zero
+
+
+                                        Total for question 3 = 14 marks
+ Question
+                                   Answer                             Notes          Marks
+ number
+4 (a)         1 mark for each correct line;;;;                 symbols do not            4
+                                                               need to have
+                    Name of                                    connecting wires
+                                       Circuit symbol          shown at each side
+                   component
+
+
+                  fixed resistor
+
+                                                               arrow can be any
+                  variable                                     direction but must
+                  resistor                                     be diagonal only
+
+                  cell                                         ignore ‘battery’
+
+
+                                                               allow filament lamp
+                  lamp                                         symbol
+
+
+                  fuse / circuit
+                  breaker
+
+
+  (b)   (i)   voltage = current x resistance;                  allow in standard         1
+                                                               symbols or in
+                                                               words e.g.
+                                                               V=IxR
+
+        (ii) substitution OR rearrangement;                    either seen               2
+             evaluation;
+
+              e.g.
+              R = V/I = 8.0/0.50
+              R = 16 (ohms)
+
+  (c)         axes labelled with resistance and                ignore units and          3
+              {light intensity / light / intensity /           orientation
+              brightness};                                     allow ‘dark’ and
+                                                               ‘light’ labels
+              resistance decreasing as light intensity         DOP
+              increases;
+              curve of decreasing gradient;                    DOP
+              e.g.
+
+
+
+
+                                                       Total for question 4 = 10 marks
+Question
+                             Answer                         Notes          Marks
+ number
+5 (a)      D;                                                                1
+
+           The only correct answer is D
+
+           A is not correct because it’s the
+           wavelength
+
+           B is not correct because it’s half the
+           wavelength
+
+           C is not correct because it’s twice the
+           amplitude
+
+
+  (b)      evidence of frequency being number of     explicit or implied     3
+           waves per unit time;                      by working
+           evaluation;
+           matching unit;                            must match units
+                                                     used in calculation
+
+           e.g.
+           (f =) 18/12
+           (f =) 1.5
+           Hz                                        allow hertz, s-1,
+                                                     (waves) per second
+
+                                                     allow any suitable
+                                                     unit of frequency
+                                                     for 1 mark if no
+                                                     other mark scored
+
+  (c)      any 1 of:                                                         1
+           named part of the EM spectrum;            allow ‘EM waves’
+           light;
+           (waves on a) rope / string;
+           (waves on a) slinky if appropriately
+           described;
+                                                     allow (secondary)
+                                                     seismic wave
+(d)                                                  allow suitably          3
+                                                     labelled diagrams
+      vibrations / oscillations / disturbance;
+      (are) parallel or perpendicular to direction
+      of energy transfer / wave
+      (travel/movement);
+      correct identification of both types;
+      e.g.
+
+
+
+
+      gets 3 marks
+
+
+                                            Total for question 5 = 8 marks
+ Question
+                                 Answer                             Notes              Marks
+ number
+6 (a)                                                        ignore arrows               3
+              MP1. any internal reflection at first
+                     surface;
+              MP2. approximately correct angle of
+                     reflection at first surface;
+              MP3. ray reflects from second surface and
+                     emerges parallel to incident ray (by
+                                                             gets MP1 only
+                     eye);
+
+
+
+
+                                                             gets MP1 and MP2
+
+
+
+
+                                                             gets MP1 and MP3
+
+  (b)   (i)   sin(c) = 1/n;                                  allow in standard           1
+                                                             symbols or in words
+
+        (ii) substitution;                                   can be in either            3
+             rearrangement;                                  order
+             evaluation;
+
+              e.g.
+              sin(24°) = 1/n
+              (n=) 1/sin(24°)
+              (n =) 2.5                                      (n =) 2.459, 2.46
+                                                             condone 2.45
+
+  (c)         any sensible use;                                                          1
+              e.g.
+                  optical fibres in {communication /        allow ‘broadband’ for
+                    sending information / decorative         communication
+                    lamps}
+                  endoscopes                                allow described use
+                                                             of endoscope
+                     safety reflector                       e.g. bicycle/car
+                                                             reflector, cat’s eye
+                     prism in {binoculars / telescope /
+                      camera / periscope / rangefinder}
+
+                                                      Total for question 6 = 8 marks
+Question
+                              Answer                             Notes               Marks
+ number
+7 (a)          D – kinetic to electrical;                                              1
+
+               The only correct answer is D
+
+               A is not correct because it’s the
+               wrong energy transfer
+
+               B is not correct because it’s the
+               wrong energy transfer
+
+               C is not correct because it’s the
+               wrong energy transfer
+
+
+  (b)          any 2 methods:                                                          2
+               hydroelectric;
+               photovoltaic (panels / cells);        allow solar (panels / cells /
+                                                     farm)
+               geothermal;
+               biomass;
+               tidal;
+               waves;
+
+  (c)   (i)    any 1 of:                                                               1
+               sound;                                ignore ‘noise’
+               thermal;                              allow ‘heat’
+
+        (ii)   Sankey diagram giving:                allow                             3
+               MP1. one input and more than one      output arrows in either
+                    output;                          direction
+                                                     output arrows in same
+                                                     direction
+               MP2. two correct labels;              2 from:
+                                                      input/kinetic/total
+                                                      useful/electrical
+                                                      wasted/heat/thermal/sound
+               MP3. roughly correct proportions;     judge by eye
+
+               e.g.
+
+
+
+
+                                                   Total for question 7 = 7 marks
+ Question
+                                Answer                              Notes             Marks
+ number
+8 (a)           faster;                                    must be in this order        4
+                expands;
+                decreases;
+                convection;
+
+   (b)   (i)    gravitational (potential) energy =         allow in standard            1
+                mass x g x height;                         symbols or in words
+                                                           e.g.
+                                                           GPE = m x g x h
+                                                           reject ‘gravity’ for g
+
+         (ii)   substitution;                              allow use of g=9.8 /         2
+                                                           9.81
+                evaluation;
+
+                e.g.
+                (GPE =) 50 x 10 x 80
+                (GPE =) 40 000 (joules)                    allow 40 kJ, 39 200,
+                                                           39 240 (J)
+
+         (iii) same answer as (b)(ii);                     allow 40 000 (J)             1
+
+
+                                                     Total for question 8 = 8 marks
+Question
+                               Answer                             Notes           Marks
+ number
+9 (a)                                                      ignore                   2
+                                                           starting position of
+                                                           arrows
+                                                           horizontal arrows
+              downward arrow labelled weight;              allow force of
+                                                           gravity
+                                                           ignore label on
+                                                           upward force
+              upward arrow of equal length to
+              downward arrow (by eye);
+
+  (b)   (i)   pressure difference = height x density x g   allow in standard        1
+                                                           symbols or in
+                                                           words e.g.
+                                                           p=hxρxg
+                                                           condone d for
+                                                           density
+
+        (ii) substitution;                                 allow use of g=9.8       2
+             answer seen in pascals / conversion to        allow ÷1000 seen
+             kPa;                                          anywhere
+                                                           1 mark max for RA
+              e.g.
+              (P =) 48 x 1030 x 10
+              (P =) 490 000 (Pa)                           allow 494 400,
+                                                           500 000 (Pa)
+
+  (c)   (i)   600 (kPa);                                   allow 594.4, 594,        1
+                                                           590 (kPa)
+                                                           ecf from (b)(ii)
+
+        (ii) substitution into p1V1 = p2V2;                ecf from (c)(i)          3
+             rearrangement;
+             evaluation;                                   -1 for POT error
+
+                                                           allow 2 marks max
+                                                           for use of 500
+                                                           (kPa) as final
+                                                           pressure, giving
+                                                           4.8 m3
+
+              e.g.
+              100 x 24 = 600 x V2
+              V2 = 100 x 24 / 600
+              (V2 =) 4.0 (m3)                              allow answers in
+                                                           range 4.0 - 4.1(m3)
+
+
+                                                  Total for question 9 = 9 marks
+ Question
+                                Answer                             Notes            Marks
+  number
+10 (a)         any suitable method, e.g.                     allow suitably clear     3
+                                                             diagrams
+               place plotting compass near magnet;           reject for one mark
+                                                             ‘charges’
+               note direction of compass;
+               move compass to different position (and       allow using
+               repeat);                                      multiple compasses
+
+               OR
+
+               place magnet under paper / plastic;
+               use of iron filings;                          allow steel dust,
+                                                             iron powder for
+                                                             iron filings
+               tap paper gently (to reveal shape);
+
+                                                             ignore direction of
+                                                             field lines
+                                                             throughout
+   (b)         MP1. field line connecting one pole to the    allow small gap          3
+                    other;                                   where field line
+                                                             joins magnet
+
+                                                             ignore field lines
+                                                             inside the magnet
+
+               MP2. at least two complete field lines, but   ignore field lines
+                    none touching / crossing;                that start outside
+                                                             the pole region
+
+               MP3. field line are more concentrated         judge by eye
+                    near the poles;
+
+   (c)   (i)   C – out of the page;                                                   1
+
+               The only correct answer is C
+
+               A is not correct because it’s the wrong
+               direction
+
+               B is not correct because it’s the wrong
+               direction
+
+               D is not correct because it’s the wrong
+               direction
+(ii)   (change that would reverse) direction of   e.g. swap the            2
+       (magnetic) field;                          magnets round
+       (change that would reverse) direction of   e.g. reverse the
+       current;                                   voltage
+
+(iii) force decreases;                                                     2
+      (because) magnetic field becomes non-       DOP
+      uniform / weaker;                           allow ‘field lines get
+                                                  further apart’
+
+
+                                       Total for question 10 = 11 marks
+ Question
+                            Answer                            Notes            Marks
+  number
+11 (a)                                                  marks are for how        3
+                                                        components are
+                                                        connected so
+                                                        ignore circuit
+                                                        symbols
+                                                        throughout
+            MP1. ammeter connected in series with
+                 filament lamp;
+            MP2. voltmeter connected in parallel with   allow voltmeter
+                 filament lamp;                         connected in
+                                                        parallel with lamp
+                                                        and ammeter
+            MP3. suitable method of varying the
+                 voltage (e.g. by using variable
+                 resistor or using variable power
+                 supply);
+
+   (b)      any 4 of:                                                            4
+            MP1. read ammeter / voltmeter OR
+                  record current / voltage;
+            MP2. current is measured for more than
+                  one voltage;
+            MP3. repeat readings and calculate
+                  average (mean);
+            MP4. plot graph;
+            MP5. suitable experimental precaution,
+                  e.g. check meters for zero error /
+                  switch off current between
+                  readings;
+
+
+                                             Total for question 11 = 7 marks
+ Question
+                                   Answer                             Notes          Marks
+  number
+12 (a) (i)       smoke (particles) in air (in smoke cell)                              1
+                 OR pollen (grains) on water
+                 OR dust (particles) in air;
+
+         (ii)    MP1. large (observed) particles move          allow named large       3
+                      randomly;                                particle e.g.
+                                                               smoke, pollen, dust
+                 MP2. (because) tiny / small particles are     allow named tiny
+                      hitting them;                            particle e.g. air,
+                                                               water
+                 MP3. tiny / small particles are not visible   allow invisible
+                      (by eye);
+
+   (b)           MP1. (particles) collide with walls (of       bombard, hit,           3
+                      container);                              impact upon
+                 MP2. idea that force is produced (by          allow Newton’s
+                      bombarding molecules);                   Laws / momentum
+                                                               argument
+                 MP3. pressure is force on an area;            allow p = F / A
+   (c)   (i)     pressure = force / area;                      allow in standard       1
+                                                               symbols or in
+                                                               words e.g.
+                                                               p=F/A
+
+         (ii)    substitution;                                                         3
+                 rearrangement;
+                 evaluation;                                   -1 for POT error
+
+                 e.g.
+                 193,000 = F / 0.013
+                 (F =) 193,000 x 0.013
+                 (F =) 2500 (N)                                allow 2510, 2509
+
+                                                               2.509 (N) gets 2
+                                                               marks
+                                                               2.509 kN gets 3
+                                                               marks
+
+         (iii)   area decreases;                               allow molecules for     3
+                                                               particles
+                 with any 2 of:                                throughout
+                   particles move faster / have more KE;
+                   particles hit (tyre) wall more
+                    frequently / with more force / harder;
+                   pressure increases (and force of           reject if incorrect
+                    vehicle weight stays the same);            reference to
+                                                               volume increasing
+
+
+                                                  Total for question 12 = 14 marks
+ Question
+                                 Answer                             Notes         Marks
+ number
+13 (a)          B – 143;                                                            1
+
+                The only correct answer is B
+
+                A is not correct because it’s the number
+                of protons
+
+                C is not correct because it’s the number
+                of nucleons
+
+                D is not correct because it’s the number
+                of nucleons + protons
+
+
+   (b)   (i)    1 mark for each correct label;;                                     2
+                e.g.
+                largest circle labelled as parent (nucleus)
+                either second largest circle labelled as
+                daughter (nucleus)
+
+         (ii)   MP1. more neutrons released (in fission); allow 2 / 3               3
+                                                           neutrons released
+                MP2. neutrons can be absorbed by other allow ‘collides’,
+                     (uranium) nuclei;                     ‘hits’, ‘enters’ for
+                                                           ‘absorbed’
+                MP3. causing further fissions / splitting; allow ‘process
+                                                           repeats’
+
+   (c)          absorb neutrons;                                                    2
+                to vary / control {rate of reaction /         allow slow down /
+                energy output};                               speed up reaction
+                                                              allow ‘prevent
+                                                              overheating’
+                                                              ignore ‘stop
+                                                              reaction’
+(d)   (i)   slow down neutrons;                       allow reduce             1
+                                                      (kinetic) energy of
+                                                      neutrons
+
+      (ii) any 2 of:                                                           2
+           graphite (ends) did not absorb neutrons;
+           more (uranium nuclei underwent) fission;   allow more
+                                                      ‘neutrons absorbed
+                                                      by (uranium)
+                                                      nuclei’
+            increased {rate of reaction / amount of   allow ‘caused a
+            energy produced / rate of fission};       large chain
+                                                      reaction’
+
+
+                                            Total for question 13 = 11 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

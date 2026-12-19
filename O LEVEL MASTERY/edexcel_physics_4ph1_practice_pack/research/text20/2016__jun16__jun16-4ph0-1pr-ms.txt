@@ -1,0 +1,745 @@
+Mark Scheme (Results)
+
+Summer 2016
+
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH0) Paper 1PR
+
+Pearson Edexcel International in Science
+Double Award (4SC0) Paper 1PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit our
+qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively, you can
+get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been involved
+in education for over 150 years, and by working across 70 countries, in 100
+languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more
+about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2016
+Publications Code 4PH0_1PR_1606_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2016
+General Marking Guidance
+
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than penalised
+    for omissions.
+   Examiners should mark according to the mark scheme not according
+    to their perception of where the grade boundaries may lie.
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may be
+    limited.
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+ Question
+                                 Answer                   Notes            Marks
+ number
+1 (a)                                                                        3
+
+
+
+
+                all 4 lines;;;
+                any 2 lines;;                     (dotted line is given)
+                any one line;
+
+   (b)   (i)    light dependent resistor / LDR;   allow                      1
+                                                   photo sensitive
+                                                      resistor
+                                                   light sensitive
+                                                      resistor
+
+                                                  allow recognisable
+                                                  spellings
+
+         (ii)   thermistor;                       allow recognisable         1
+                                                  spellings
+
+                                                  total marks = 5
+ Question
+                                 Answer                             Notes            Marks
+ number
+2 (a)           any suitable from:                           accept appropriate        4
+                e.g.                                         correct answers
+                 asteroid;
+                 meteor(ite);
+                 (artificial) satellite;
+                 a moon;
+                 comet;
+                 named planet;                              planets:
+                                                               Mercury
+                                                               Venus
+                                                               Mars
+                    dwarf planet e.g. Pluto;
+                    neutron star;
+                    white dwarf;
+
+                any two suitable from:
+                 (the) Universe;
+                 galaxy;
+                 solar system;
+                 star / Sun;                                ‘Sun and star’ is 1
+                                                             mark only
+                    named planet (1);                       planets should be gas
+                    named planet (2);                       giants:
+                                                                Jupiter
+                                                                Saturn
+                                                                Uranus
+                                                                Neptune
+
+
+
+                galaxy;
+
+  (b)   (i)     gravitational force / gravitational pull /                             1
+                (force of) gravity;
+
+        (ii)    B;                                                                     1
+
+        (iii)   single straight arrow directed towards       judge by eye              1
+                the Sun;
+
+        (iv)    B;                                                                     1
+
+                                                             total marks = 8
+Question
+                             Answer                                 Notes           Marks
+ number
+3 (a)      minimum of three straight arrows for            judge by eye               2
+           different particles (with different lengths);   arrows need not be
+                                                           attached to particles
+                                                           but it should be clear
+                                                           which particle they
+                                                           refer to
+           arrows in different directions;
+
+  (b)      any three from:                                 allow                      3
+            MP1. particles collide/impact/eq;              hit for collide
+            MP2. with sides/walls of container;
+            MP3. idea that force is produced;              allow particle changes
+                                                           momentum
+            MP4. idea of pressure as force on an           p = F/A
+                 area;
+
+
+  (c)      idea that pressure increases/eq;                                           1
+
+  (d)                                                                                 3
+
+
+                              Statement                        Tick (    )
+
+                the gas particles get bigger
+
+
+                the mass of gas particles stays the                
+                         same
+
+                the gas particles move faster                      
+
+
+                the average distance between gas                   
+                particles increases
+
+                 the temperature of the gas decreases
+
+
+
+
+           one mark for each correct;;;
+           if 4 ticks then max mark is 2
+           if 5 ticks then zero marks
+
+
+                                                           total marks = 9
+ Question
+                                 Answer                              Notes             Marks
+ number
+4 (a)   (i)      arrows in opposite directions and           allow                       1
+                 (roughly) parallel with the length of the    a line with a
+                 spring;                                         double head
+                                                              arrows to R & L
+
+                                                             ignore arrow length
+
+                                                             arrows need not be
+                                                             adjacent to the spring
+
+                                                             judge by eye
+
+
+         (ii)    any suitable example;                       ignore waves in a           1
+                 e.g.                                        slinky
+                 sound
+                 ultrasound
+                 ‘p’ wave
+
+   (b)   (i)     suitable horizontal line (labelled W);      judge by eye but            1
+                 e.g.                                        should start and finish
+                 from peak to peak                           at suitable points
+                 from trough to trough
+                 from midpoint to corresponding
+                 midpoint
+                 between any adjacent points in phase
+
+         (ii)    2.5 (cm)                                    do not allow                1
+                                                             5/2
+                                                             allow 2 ½
+
+         (iii)   substitution into f=1/T;                    no mark for equation        3
+                                                             as it is given on page
+                                                             2
+                 evaluation;                                 -1 for POT error
+                                                             ignore answers given
+                                                             as fractions
+                 unit;
+
+                 e.g.
+                 f=1/15                                      allow
+                 0.067                                       0.07, 0.0667
+                 Hz                                          s-1
+                                                             condone incorrect
+                                                             truncation e.g. 0.06,
+                                                             0.066, 0.0666
+(iv)   (ring oscillates) perpendicular / at right                             2
+       angles};
+       to the direction the wave travels/eq;        allow direction of
+                                                    energy transfer
+
+                                                    reject 2nd mark if
+                                                    reference to
+                                                    longitudinal wave e.g.
+                                                    ‘ring moves parallel to
+                                                    the direction of the
+                                                    wave’
+
+(v)    any suitable example;                        allow wave on a rope      1
+       e.g.
+       a named EM wave
+       EM wave
+       ‘s’ wave
+
+                                                    total marks = 10
+ Question
+                                Answer                          Notes             Marks
+ number
+5 (a) (i)      geothermal / geothermic;                 allow nuclear               1
+
+        (ii)   any suitable resource or method;         ignore nuclear              1
+               e.g.
+                 wind (turbine)
+                 hydro-electric                        ignore unqualified
+                                                        ‘water’
+                   waves
+                   tidal
+                   solar (panels)                      allow photovoltaic
+                                                        cells, (sun)light
+                   biofuels/biomass                    allow wood
+
+  (b)          any four from:                           allow ‘mechanical           4
+                                                        energy’ for KE
+                                                        throughout
+
+               MP1. thermal energy is transferred       allow ‘heat’ for
+                    from hot rock to cold water OR      thermal energy
+                    water heats up;
+               MP2. water molecules gain KE (as they    allow water turned
+                    are heated);                        into steam
+               MP3. steam gains KE as it is heated by
+                    the rock;
+               MP4. GPE of steam increases as it
+                    gains height;
+               MP5. turbine gains KE from hot
+                    water/steam;
+               MP6. generator (coils) transfer KE       allow turbine transfers
+                    (from turbine) into electrical      KE to electrical energy
+                    energy;
+               MP7. electrical energy is transferred
+                    from pump into GPE/KE of water;
+
+
+                                                        total marks = 6
+ Question
+                                                                   Answer           Notes             Marks
+ number
+6 (a)   (i)      pressure difference = ρ × g x h                            accept in words or          1
+                                                                            rearranged form
+                                                                            allow ‘d’ for density
+                                                                            do not accept ‘gravity’
+                                                                            must be ‘g’ or
+                                                                            gravitational field
+                                                                            strength
+
+         (ii)    both are curves;                                                                       2
+                 lowest curve travels further than top
+                 curve (if extrapolated);
+
+
+
+
+         (iii)   MP1. water at bottom has greater                           allow idea that there       2
+                      pressure / pressure increases                         is more weight above
+                      with depth;                                           a point, the lower the
+                                                                            point is
+
+                 MP2. (therefore) force on water at the                     allow water leaves
+                      bottom is greatest;                                   lower holes with
+                                                                            greater speed
+
+   (b)   (i)     water level is constant in each vessel;                    ignore lines drawn in       1
+                                                                            gaps between vessels
+                      This image cannot currently be display ed.
+
+
+
+
+         (ii)    any two from:                                                                          2
+                  MP1. vessels are connected;                               allow water flows to
+                                                                            other vessels
+                 MP2. same density / type of liquid in
+                      all;
+                 MP3. air pressure is the same for all;
+                 MP4. pressure only depends on the                          allow pressure does
+                      depth;                                                not depend on
+                                                                            (surface) area
+
+                                                                            total marks = 8
+ Question
+                                  Answer                    Notes         Marks
+ number
+7 (a)           any three from:                                             3
+                paper / pen / pencil;                allow cork board
+                protractor;
+                ruler / straight edge;
+                light source (& power supply);       ignore unqualified
+                                                     ‘light’
+                (optical) pins;                      allow needles
+
+
+  (b)   (i)     line drawn at P at 90 to the flat   judge by eye           1
+                surface;
+
+        (ii)    41();                               tolerance +/- 3       2
+                21();                               no ECF
+
+
+
+        (iii)   change of medium / eq;               allow change of        2
+                                                     refractive index /
+                                                     (optical) density
+                change in speed / wavelength;        ignore changes
+                                                     direction
+
+                                                     reject second mark
+                                                     if contradiction
+                                                     seen
+(c)   (i)     label on both axes;                         ignore orientation     4
+                                                          ignore any units
+              scale on both axes;                         linear scale using
+                                                          ≥50% of the grid
+              plotting;;                                  tolerance is +/- 0.5
+                                                          square
+                                                          -1 for each error
+
+
+
+
+      (ii)    straight line of best fit (towards zero);   points should be       1
+                                                          evenly distributed
+                                                          about the line
+
+      (iii)   n = sin i ÷ sin r                           accept sine for sin    1
+
+
+
+      (iv)    correct use of data from graph or table                            2
+              seen;
+              value in range 1.54-1.60;
+
+                                                          total marks = 16
+ Question
+                                 Answer                          Notes            Marks
+ number
+8 (a) (i)       P = I x V;                               accept standard            1
+                                                         symbols or in words
+                                                         or rearranged
+
+        (ii)    substitution and rearrangement;                                     2
+                evaluation;
+
+                e.g.
+                (I =) 110/230
+                (I =) 0.48 (A)                           allow 0.5, 0.47826 (A)
+                                                         condone 0.47, 0.4782
+
+
+  (b)   (i)     any suitable suggestion;                 ignore references to       1
+                e.g.                                     cable
+                carries a high(er) current               overheating/melting
+                has low(er) resistance
+
+
+        (ii)    L or live;                                                          1
+
+        (iii)   any suitable suggestion;                                            1
+                e.g.
+                double insulated
+                does not have a metal case / has a       case is not a
+                plastic case                             conductor / is an
+                                                         insulator
+
+  (c)           substitution into a suitable equation;   no mark for the            3
+                                                         equation as given in
+                                                         the paper
+                time in correct units;                   allow if x60 / 3300
+                                                         seen anywhere in
+                                                         working
+                evaluation;
+
+                e.g.
+                (E = I x V x t )
+                (E =) 0.17 x 230 x 55…………1 mark
+                (E =) 0.17 x 230 x 55 x 60…2 marks
+                (E =) 130 000 (J)……………………3 marks         129 030 (J)
+                                                         allow 131 835 for use
+                OR                                       of V = 235V
+
+                (E = P x t)
+                (E =) 40 x 55…………………1 mark
+                (E =) 40 x 55 x 60……………2 marks
+                (E =) 130 000 (J)…………………3 marks          132 000(J)
+
+                                                         total marks = 9
+ Question
+                               Answer                              Notes            Marks
+ number
+9 (a)   (i)     number of protons = 1;                                                2
+                number of neutrons = 2;
+
+        (ii)    any three of the following                ignore descriptions of      3
+                comparisons:                              applications of types
+                MP1. beta particle is negatively          of radiation
+                     charged and alpha is positively
+                     charged;
+                MP2. beta particle has lower/less mass    allow ‘beta is lighter’
+                     ORA;                                 ORA
+                MP3. beta particle has 1 charge but
+                     alpha has 2 charges;
+                MP4. beta particle is an electron but
+                     alpha is 2p + 2n /eq;
+                MP5. beta is less ionising;
+                MP6. beta has higher speed;
+                MP7. beta particles have larger range;
+                MP8. beta has higher penetrating          allow beta can pass
+                     ability;                             through paper but
+                                                          alpha will be stopped
+
+
+        (iii)   any sensible suggestion;                  ignore tritium is too       1
+                e.g.                                      small
+                 alpha is 4 nucleons, tritium has
+                   (only) 3 / eq
+                 tritium has only 1p, 2p are in alpha
+                 tritium has not got enough mass /
+                   mass number too low
+                 tritium has not got enough nucleons
+                 tritium has not got enough p /
+                   atomic number too low
+                 tritium has not got enough p+n
+
+  (b)           any two from:                             ignore:                     2
+                MP1. energy explanation;                   beta particles have
+                     e.g. beta particles have given up       low ionisation
+                     all their KE on impact                  /OWTTE
+                MP2. absorption explanation;               no gas can escape
+                     e.g. beta particles have hit (and
+                     been absorbed by) phosphor
+                MP3. penetration explanation;
+                     e.g. beta cannot penetrate (thick)
+                     glass / tube
+                MP4. range explanation;
+                     e.g. signs are further away than
+                     the range of beta
+ Question
+                                   Answer                          Notes            Marks
+ number
+9 (c)   (i)     time taken;                                allow                      2
+                                                           how long it takes
+                                                           reject ‘half the time’
+                and either of
+
+                     for (radio)activity to halve;        allow count rate for
+                                                           activity
+                     for half of (radioactive) nuclei /   reject:
+                      atoms / isotope to decay;              particles
+                                                             molecules
+                                                             substance
+                                                             ‘break down’
+                                                             ‘reactivity’
+                                                             a nucleus / an atom
+                                                             halve in mass
+                                                             to completely/fully
+                                                              decay
+
+
+         (ii)   working seen/appropriate line(s) on                                   2
+                graph seen;
+                13.5 years;                                tolerance ± 0.5 years
+
+
+   (d)              MP1. correct judgment re claim;                                   2
+
+                    MP2. (because) EITHER
+                         correct statement re time (at     allow range of 21-22
+                         which the activity is 400);       years
+
+                         OR
+
+                         activity (at 20 years);           allow range of 410 to
+                                                           440
+
+
+                e.g.
+                the manufacturer is correct because
+                the time would be 21.5 years (to reach
+                an activity of 400)
+
+                OR
+
+                the manufacturer is correct because
+                the activity is 420 (counts per minute)
+                (at 20 years)
+
+
+                                                           total marks = 14
+Question
+                            Answer                               Notes            Marks
+ number
+10         any six from:                                 allow ‘heat’ for           6
+                                                         thermal energy
+                                                         throughout
+           discussion of conduction
+           MP1. metal spike conducts the thermal         metal is a good
+                energy;                                  conductor (of thermal
+                                                         energy)
+           MP2. thermal energy is conducted into         allow potato is heated
+                middle of/inside the potato;             / cooked from the
+                                                         inside
+           discussion of convection
+           MP3. convection (current) occurs;
+           MP4. due to density of air decreasing / air
+                expanding;
+           MP5. potato receives hotter air near the
+                top;
+           discussion of radiation
+           MP6. thermal energy is radiated/emitted       ignore references to
+                from the black surface;                  absorption at walls
+           MP7. potato absorbs thermal energy from       allow potato is heated
+                all sides;                               / cooked from the
+                                                         outside
+           general
+           MP8. electrical energy is transferred into
+                thermal energy in the heating
+                element;
+
+                                                         total marks = 6
+ Question
+                                Answer                          Notes             Marks
+  number
+11 (a)          9100 (N)                                                            1
+
+
+   (b)   (i)    F = m x a;                             accept standard              1
+                                                       symbols or in words or
+                                                       rearranged
+
+         (ii)   substitution and rearrangement;                                     2
+                evaluation;                            -1 for POT error
+
+                e.g.
+                (a =) 400/910                          allow
+                (a =) 0.44                             0.4, 0.43956044
+
+                                                       0.43 gains 1 mark only
+
+
+   (c)          any three from:                        ignore references to         3
+                                                       the initial acceleration
+
+                                                       award 1 mark for
+                                                       mention of terminal
+                                                       velocity if no other
+                                                       mark awarded
+                MP1. speed increases;
+                MP2. so drag {starts to act /          allow air resistance /
+                     increases};                       friction increases
+                MP3. downward forces increase;         allow unbalanced force
+                                                       decreases
+                MP4. (hence) acceleration decreases;
+
+
+   (d)          acceleration increases;                                             2
+
+                with any one from:
+                    weight decreases / downward
+                      force reduces;
+                    unbalanced force increases;
+                    mass decreases;
+
+
+                                                       total marks = 9
+  Question
+                                  Answer                             Notes              Marks
+  number
+12 (a)   (i)      94;                                                                     1
+
+          (ii)    any two sensible suggestions:             ignore references to          2
+                  e.g.                                      keeping it a fair test
+                   to make results (more) reliable;
+                   to produce an average reading;
+                   to identify anomalous results;
+                   because there may have been a
+                     temperature change;
+                   because there may have been
+                     friction in the syringe;
+
+    (b)   (i)     any sensible suggestion:                  allow RA                      1
+                  e.g.
+                   reduced scale gives fuller use of
+                     the grid;
+                   because the lowest value of p or V      ignore there are no
+                     is 50/eq;                              values below 40
+                   because p or V cannot be zero;
+
+          (ii)    idea of straight line having an even      no mark for a bald            2
+                  distribution of points about the line;    ‘it’s the curve’ or ‘it’s
+                                                            the line’
+                  all points seem to be on the curve;       allow points are very
+                                                            close to the curve
+
+          (iii)   any sensible suggestion;                                                1
+                  e.g.
+                   keep the temperature constant
+                   ensure no air gets into/out of the
+                     syringe/eq
+                   keep apparatus exactly the same
+                   wait for same time after
+                     adding/removing loads to take the
+                     volume reading
+
+
+          (iv)    any two from:                             ignore references to          2
+                                                            parallax error /
+                                                            accuracy
+                  MP1. increase sensitivity/resolution of   allow take readings
+                       instruments;                         with greater
+                                                            precision/eq
+                  MP2. take reading(s) to fill in the
+                       middle of the graph/eq;
+                  MP3. take reading(s) to extend the
+                       range of the graph;
+(c)   MP1. one correct value of p x V          allow calculation of a   3
+           calculated;                         pressure ratio
+
+      MP2. second correct value of p x V       allow calculation of a
+           calculated;                         volume ratio
+
+      MP3. statement of agreement with         e.g.
+           Boyle’s Law (within bounds of        pV is a constant
+           experimental error);                 p α 1/V
+                                                p is inversely
+                                                   proportional to V
+
+                  Average
+                                 Space for
+      Pressure    volume
+                                calculations
+       in kPa      in cm3
+
+        100         50             5000
+
+         90         55.5           4995
+
+         84         60             5040
+
+         55         92             5060
+
+         60         84             5040
+
+         50         101            5050
+
+
+
+                                               total marks = 12
+ Question
+                             Answer                           Notes          Marks
+  number
+13  (a)     any four from:                            allow ‘AB’ for rod       4
+                                                      throughout
+
+            MP1.   there is a current in the rod;     allow current in the
+                                                      rail
+            MP2.   (therefore) magnetic field
+                   around rod;
+            MP3.   magnetic fields interact /         ignore references to
+                   overlap;                           cutting field lines
+            MP4.   producing a force (on the rod);
+            MP5.   catapult effect / motor effect /
+                   LH rule;
+            MP6.   rod moves to the right / towards   accept the rod moves
+                   the power supply;                  sideways / left
+
+
+    (b)     any four from:                            allow any marking        4
+                                                      point if clear from
+                                                      diagram
+            MP1. alternating current changes
+                 direction (continuously);
+            MP2. current in coil produces             allow changing
+                 alternating magnetic field/eq;       magnetic field
+            MP3. (producing) force on the
+                 coil/cone;
+            MP4. reversing direction of current
+                 reverses direction of the force;
+            MP5. hence coil/cone vibrates;            allow coil / cone
+                                                      moves in and out /
+                                                      backwards and
+                                                      forwards
+            MP6. cone vibrates air particles;
+
+
+                                                      total marks = 8
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London WC2R 0RL
+

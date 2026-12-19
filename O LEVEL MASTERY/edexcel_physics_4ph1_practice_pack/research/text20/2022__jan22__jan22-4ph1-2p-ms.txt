@@ -1,0 +1,468 @@
+Mark Scheme (Results)
+
+
+January 2022
+
+
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH1) Paper 2P
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2022
+Question Paper Log Number P70707A
+Publications Code 4PH1_2P_2201_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2022
+General Marking Guidance
+
+
+
+         All candidates must receive the same treatment. Examiners
+          must mark the first candidate in exactly the same way as
+          they mark the last.
+         Mark schemes should be applied positively. Candidates
+          must be rewarded for what they have shown they can do
+          rather than penalised for omissions.
+         Examiners should mark according to the mark scheme not
+          according to their perception of where the grade
+          boundaries may lie.
+         There is no ceiling on achievement. All marks on the mark
+          scheme should be used appropriately.
+         All the marks on the mark scheme are designed to be
+          awarded. Examiners should always award full marks if
+          deserved,   i.e.   if   the   answer   matches   the   mark
+          scheme. Examiners should also be prepared to award zero
+          marks if the candidate’s response is not worthy of credit
+          according to the mark scheme.
+         Where some judgement is required, mark schemes will
+          provide the principles by which marks will be awarded and
+          exemplification may be limited.
+         When examiners are in doubt regarding the application of
+          the mark scheme to a candidate’s response, the team leader
+          must be consulted.
+         Crossed out work should be marked UNLESS the candidate
+          has replaced it with an alternative response.
+ Question
+                                      Answer                                    Notes              Marks
+ number
+1 (a)           A;                                                                                   1
+                 B cannot be correct as it measures distance
+                 C cannot be correct as it measures temperature
+                 D cannot be correct as it measures voltage
+
+  (b)   (i)     momentum = mass × velocity;                            accept standard               1
+                                                                       symbols e.g. p for
+                                                                       momentum
+
+                                                                       reject m or M for
+                                                                       momentum
+
+        (ii)    72 × 13 = 936;                                                                       1
+
+
+        (iii)   substitution into given equation;                                                    2
+                                                                       accept use of p of 900,
+                correct evaluation;                                    936 or 940
+
+                correct answer: 3200 (N)
+
+                e.g. force = change in momentum ÷ time taken
+                           = 936 ÷ 0.29 = 3200 (N)
+                                                                       expect values of 3103,
+                                                                       3228 and 3241
+
+                                                                                                     1
+        (iv)    A cannot be correct as increasing the force does not
+                protect the driver
+                C cannot be correct as they would both increase
+                the force on the person
+                D cannot be correct as the airbag decreases the
+                momentum
+
+
+                                                                            Total for question 1: 6 marks
+ Question
+                               Answer                            Notes              Marks
+ number
+2 (a)       idea of regular pattern/tightly packed;      allow diagram                3
+
+            particles vibrating;                         condone molecules or
+                                                         atoms for particles
+            (about) fixed positions / eq;
+
+                                                         ignore reference to
+                                                         force
+
+
+
+
+   (b)      increases continuously from -40 to 44 oC ;                                3
+
+            remains constant (at 44 oC);
+
+            increases continuously from 44 to 80 oC;     ECF incorrect plateau
+
+                                                         responses with no
+                                                         period of time at 44
+                                                         score max 1 mark
+
+                                                         accept any gradient,
+                                                         straight lines or curves
+                                                         for the increasing
+                                                         temperature parts
+
+                                                         ignore any numbers on
+                                                         the time axis
+
+                                                         ignore second plateau
+                                                         after 44 if drawn
+
+
+                                                                 Total for question 2: 6 marks
+ Question
+                                   Answer                                   Notes              Marks
+  number
+3 (a)       D;                                                                                   1
+            A cannot be correct as this is a description of
+            fission
+            B cannot be correct as this is a description of
+            gamma decay
+            C cannot be correct as this is a description of beta
+            decay
+   (b)      (nuclei are) positively charged;                       reject idea of charged        2
+                                                                   atoms
+            like charges repel;
+
+   (c)      high temperature;                                                                    2
+            high pressure;
+                                                                   ‘high temperature and
+                                                                   pressure’ scores 2
+                                                                   marks
+
+
+
+                                                                      Total for question 3: 5 marks
+ Question
+                                    Answer                                     Notes             Marks
+ number
+4 (a)       Any FIVE from:                                             marks may be                5
+                                                                       awarded from a
+                                                                       suitable labelled
+                                                                       diagram
+            MP1: ruler;                                                condone tape
+                                                                       measure or metre
+                                                                       stick
+            MP2: idea of measuring mag field at different
+            distances;
+
+            MP3: idea of repeat and average;
+
+            MP4: distance is independent variable;
+
+            MP5: mag field strength is dependent variable;
+
+            MP6: current is a control variable;                        condone voltage
+                                                                       accept idea of
+                                                                       ammeter use to
+                                                                       monitor current
+            MP7: reference to suitable second control variable
+            e.g. coil (spacing or turns), the rest of the apparatus;
+
+
+  (b)       any pair of readings from the graph;                                                   4
+
+            correct substitution into formula and constant found;
+
+            different pair of readings used correctly to find a
+            constant;
+
+            statement that the results do not agree with the           DOP
+            conclusion;
+
+                                                                       allow idea that the
+                                                                       constants are the
+                                                                       same so that the
+                                                                       results agree with the
+                                                                       conclusion
+            e.g.
+            when distance = 10 cm ,
+            magnetic field strength = 17
+            17 × 103 = 17000
+
+
+            when distance = 50 cm ,magnetic field strength = 4
+            4 × 503 = 500000
+
+            constants are different so results disagree with
+            conclusion
+
+
+                                                                          Total for question 4: 9 marks
+ Question
+                                   Answer                                  Notes              Marks
+ number
+5 (a)       GPE = mass × gravitational field strength × height;   Accept g for                   1
+                                                                  gravitational field
+                                                                  strength
+                                                                  allow standard symbols
+                                                                  e.g. m for mass, h for
+                                                                  height
+                                                                  reject ‘gravity’ for g
+
+
+   (b)      substitution;                                         allow use of 9.8, 9.81
+                                                                                                 3
+            conversion of mass to kg and height to m;
+
+            correct evaluation to at least 2 sf;                  0.0406 (J) to 3sf
+
+            e.g.
+            GPE = 0.014 × 10 × 0.29
+                 = 0.041 (J)
+                                                                  reject responses that do
+                                                                  not use ‘g’
+
+                                                                  reject incorrect physics
+                                                                  i.e. 14/29 = 0.48...
+                                                                  which with a POT error
+                                                                  gives 0.048
+
+                                                                  correct substitution
+                                                                  with POT error scores 2
+                                                                  marks
+
+   (c)      recall of KE= 1/2 mv2;                                                               3
+            substitution and rearrangement to v2 as subject;
+            evaluation;
+
+            correct answer: 2.7 (m/s)
+
+            e.g.                                                  treat answer of 8.53.. ×
+            KE= 1/2 mv2                                           10n as a POT error, 1
+            5.1 × 10-2 = ½ × 0.014 × v2                           mark penalty
+            v2 = 2 × 5.1 × 10-2 ÷ 0.014 = 7.2857….
+            v = 2.6992….
+            v = 2.7 (m/s)
+   (d)      idea of conservation of energy;                       accept idea that               2
+                                                                  without friction KE
+                                                                  (lost) = GPE (gained)
+
+            idea that KE lost = GPE gained + WD;                  i.e. idea that KE lost is
+                                                                  greater than GPE gained
+
+                                                                  condone ‘friction
+                                                                  reduces KE as wasted
+                                                                  heat’
+
+                                                                       Total for question 5: 9 marks
+ Question
+                                           Answer                               Notes              Marks
+  number
+6 (a)            reference to a coil or solenoid;                      all marks can be scored       4
+                                                                       by a labelled
+                                                                       diagram(s)
+                 reference to a core;
+
+                 reference to a current;
+
+                 reference to a named magnetic material; i.e. (soft)   allow reference to
+                 iron or steel                                         ‘material that
+                                                                       magnetises and
+                                                                       demagnetises easily‘
+
+   (b)   (i)     period given as 4 squares;                                                          3
+
+                 correct use of x scale;
+                                                                       ECF candidate’s reading
+                 subsequent correct evaluation of period;              of period in squares
+                 correct answer: 0.002 (s)                              -1 for POT error
+                                                                       Accept 2(.0) ms
+                 e.g. period is 4 squares
+                 period = 4 x (0.50 ÷ 1000)
+                 = 2(.0) × 10-3 (s)
+
+
+         (ii)    substitution into given equation;                     allow ECF from (i)            2
+                                                                       -1 for POT error from
+                 evaluation;                                           candidate’s answer
+                 correct answer: 500 Hz                                from (i)
+
+                 e.g.
+                 frequency = 1/0.002
+                 frequency = 500 (Hz)
+
+         (iii)   statement of at least one frequency boundary of       condone 25 Hz for lower       2
+                 human hearing;                                        boundary
+
+                 valid comparison of answer to (ii) with relevant
+                 frequency boundary;
+
+
+
+         (iv)    (trace) goes both positive and negative/eq;                                         2
+                 frequently/continuously/eq;
+
+         (v)     symbol with two clear terminals and (sine) wave;                                    1
+
+
+
+
+                                                                         Total for question 6: 12 marks
+ Question
+                                   Answer                          Notes              Marks
+ number
+7 (a)       any FOUR from:                                accept RA where clear         4
+            Advantages:
+            MP1: can respond to changes in demand;
+
+            MP2: larger output for installation;
+
+            MP3: less space required (for same output);
+
+            MP4: not weather dependent;                   accept idea of
+                                                          continuity
+
+
+            Disadvantages:
+            MP5: may require a mountainous region;
+
+            MP6: may require a large dam;                 accept idea of flooding
+                                                          large areas
+            MP7: installations are permanent;
+
+                                                          ignore cost of
+                                                          installation
+                                                          ignore maintenance
+                                                          ignore global warming
+                                                          /greenhouse effect
+  (b)       any THREE from:                                                             3
+
+             MP1. reduction in GPE store of water;
+
+             MP2. mechanical work done on turbine;        accept GPE of water
+                                                          converted to KE
+             MP3. increase in KE store of turbine;
+                                                          accept KE of water
+             MP4. mechanical work done on generator;      converted to KE of
+                                                          turbine
+
+             MP5. increase in KE store of generator;      accept KE of turbine
+                                                          converted to KE of
+                                                          generator
+
+             MP6. idea of electrical work done on grid;   accept KE of generator
+                                                          converted to electrical
+                                                          energy
+
+
+
+                                                               Total for question 7: 7 marks
+    Question
+                                      Answer                              Notes            Marks
+    number
+8    (a)     (i)    substitution into given equation;                                        3
+                    rearrangement;
+                    correct evaluation of wavelength change;        -1 POT error
+                                                                   condone 1 sf
+
+
+                    correct answer: 8.1 × 10-8 (m)                 8.06 × 10-8 to 3sf
+
+                    e.g. (change in wavelength/6.2 × 10 -7)=
+                    (3.9 × 10⁴/3.0 × 105)
+                    change in wavelength = 6.2 × 10-7 ×
+                    (3.9 × 10⁴/3.0 × 105)
+                    change in wavelength = 8.1 × 10-8 (m)
+
+             (ii)   candidate’s answer to (i) + 6.2 × 10-7 (m);    ECF wavelength            1
+                                                                   change
+                    e.g. 8.1 x 10-8 + 6.2 × 10-7 = 7.0 × 10-7(m)   condone 1sf
+
+
+     (b)            Any THREE from:                                                          3
+                    MP1: the further the galaxy is from Earth,     condone “star” for
+                    the greater the red-shift;                     “galaxy”
+
+                    MP2: the greater the red-shift, the faster
+                    the galaxy is moving away;
+
+                    MP3: speed of galaxies increases with
+                    increased distance;
+
+                    MP4: the speed and distance are directly
+                    proportional;
+
+                    MP5: relationship between speed and            allow “galaxies
+                    distance implies expansion;                    moving apart from
+                                                                   each other”
+
+                    MP6: expansion implies there was a single      condone RA for MP6
+                    point in the past;
+
+
+                                                                       Total for question 8: 7 marks
+ Question
+                                        Answer                                 Notes              Marks
+ number
+9 (a)           goggles/safety spectacles/tongs/gloves/hair tied back                               1
+
+
+
+
+  (b)   (i)     substitution of ‘water’ data into given equation;                                   2
+                correct energy gain of water to more than 1sf;
+
+                e.g. energy gain by water = 0.138 × 4200 × 5            -1 POT error
+                                          = 2898 (J)
+
+        (ii)    evidence that the energy loss by nail=energy gain by    e.g.                        3
+                water;                                                   3000 = 0.048 x 450 x
+                                                                        temp change
+                rearrangement to find temperature change of nail;
+
+                correct evaluation of temperature change for nail;
+                                                                        allow correctly
+                correct answer: 1300 (oC) (using 2898) or 1400 (oC)     rounded 1388.8… for
+                (using 3000)                                            3 marks
+                e.g.
+                      2898 = 0.0048 × 450 × T
+                      T = 2898 ÷ (0.0048 × 450)
+                      T = 1342 (oC)
+
+
+        (iii)   {heat / energy} lost to surroundings (by water)         accept {heat /               1
+                                                                        energy} lost by nail
+                                                                        during transfer from
+                                                                        flame to water
+                                                                           Total for question 9: 7 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

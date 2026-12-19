@@ -1,0 +1,553 @@
+Mark Scheme (Results)
+
+
+November 2020
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 1PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the
+details on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all kinds of
+people, wherever they are in the world. We’ve been involved in education for over 150 years,
+and by working across 70 countries, in 100 languages, we have built an international reputation
+for our commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+Autumn 2020
+Publications Code 4PH1_1PR_2011_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2020
+General Marking Guidance
+
+
+
+            •   All    candidates        must     receive     the      same
+                treatment. Examiners must mark the first candidate in
+                exactly the same way as they mark the last.
+            •   Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme
+                not according to their perception of where the grade
+                boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award
+                zero marks if the candidate’s response is not worthy of
+                credit according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded
+                and exemplification may be limited.
+            •   When examiners are in doubt regarding the application
+                of the mark scheme to a candidate’s response, the team
+                leader must be consulted.
+            •   Crossed out work should be marked UNLESS the
+                candidate has replaced it with an alternative response.
+ Question
+                                      Answer                                      Notes                  Marks
+ number
+1 (a)           Universe;                                                                                  3
+
+                galaxy                                                allow named galaxy e.g. Milky
+                                                                      Way
+                Solar System;
+
+
+  (b)    (i)    A;                                                                                         1
+
+                B is incorrect because it is further from the Sun and speed decreases with distance
+                C is incorrect because it is further from the Sun and speed decreases with distance
+                D is incorrect because it is further from the Sun and speed decreases with distance
+
+         (ii)   gravity;                                              allow gravitational force,           1
+                                                                      gravitational pull
+                                                                      reject gravitational potential,
+                                                                      gravitational field strength, g
+
+
+   (c)          one mark for each correct line;;                      -1 for each additional line          2
+
+
+
+
+                                                                        Total for Question 1 = 7 marks
+  Question
+                                     Answer                                        Notes                Marks
+  number
+2   (a)      all three correct ticks = 3 marks;;;                      -1 for 4 ticks                     3
+             two correct ticks = 2 marks;;                             -2 for 5 ticks
+             one correct tick = 1 mark;                                0 marks if all ticked
+
+
+
+
+    (b)      neutron / n / neutrons;                                                                      1
+
+
+    (c)      B (a helium nucleus);                                                                        1
+
+             A is incorrect because this describes gamma radiation
+             C is incorrect because this describes beta radiation
+             D is incorrect because this describes neutron radiation
+
+
+    (d)      beta (minus);                                             accept β, β-                       1
+                                                                       reject beta plus
+
+
+
+
+                                                                       Total for Question 2 = 6 marks
+ Question
+                                       Answer                         Notes                 Marks
+ number
+3 (a) (i)       (average) speed = distance / time;        allow standard symbols and          1
+                                                          rearrangements e.g.
+                                                          v = s/t
+                                                          allow s for speed and d for
+                                                          distance
+
+        (ii)    substitution;                                                                 2
+                evaluation;
+
+                e.g.
+                (speed =) 1860 / 5.6
+                (speed =) 330(m/s)                        allow 332.14…(m/s)
+
+        (iii)   light travels faster than sound;          allow idea that they travel at      2
+                                                          different speeds but not that
+                                                          sound travels faster
+                he sees explosion before hearing it;
+                                                          Allow RA
+
+  (b)           vibrations (of particles) are parallel;   allow oscillations for              2
+                                                          vibrations
+                to direction the wave travels;            DOP
+                                                          allow direction of energy
+                                                          transfer
+
+  (c)   (i)     kinetic energy = ½ × mass × speed2;       allow standard symbols and          1
+                                                          rearrangements e.g.
+                                                          KE = ½ × m × v2
+
+        (ii)    substitution;                                                                 2
+                evaluation;                               -1 for POT error
+
+                e.g.
+                (KE =) 0.5 × 1.25 × 107 × 192002
+                (KE =) 2.30 × 1015 (J)                    allow 2.304 × 1015 (J)
+
+
+
+
+                                                          Total for Question 3 = 10 marks
+  Question
+                                       Answer                                       Notes                Marks
+  number
+4   (a)          A (blue-white);                                                                           1
+
+                 B is incorrect because orange stars are cooler than blue-white stars
+                 C is incorrect because red stars are cooler than blue-white stars
+                 D is incorrect because yellow stars are cooler than blue-white stars
+
+
+    (b)          any two from:                                                                             2
+                 gas collapses / gas particles attract each other;      condone ‘dust’ for ‘gas’
+
+                 temperature (of the gas) increases;                    allow particles increase in KE
+
+                 fusion starts/eq;
+
+
+    (c)          two (small) nuclei;                                                                       3
+                 join together (to produce a large nucleus);
+                 releasing energy;                                      allow gamma radiation
+
+
+    (d)   (i)    C (mass);                                                                                 1
+
+                 A is incorrect because colour is determined by the surface temperature
+                 B is incorrect because distance determines its apparent brightness
+                 D is incorrect because temperature determines the spectral class
+
+          (ii)   any three from:                                                                           3
+                 MP1. Rigel will become a red supergiant;
+                 MP2. then contracts rapidly;
+                 MP3. (explodes as a supernova) leaving a neutron
+                       star;
+                 MP4. (or) black hole;
+
+
+
+
+                                                                       Total for Question 4 = 10 marks
+ Question
+                                          Answer                      Notes                 Marks
+  number
+5 (a)            wires have a higher current / voltage;   allow idea that if one breaks       1
+                                                          the rest will keep working /
+                                                          some can be on but not
+                                                          others / eq
+
+
+   (b)   (i)     power = current × voltage;               allow standard symbols and          1
+                                                          rearrangements e.g.
+                                                          P=I×V
+                                                          reject C for current, W for
+                                                          power
+
+         (ii)    substitution;                                                                3
+                 rearrangement;                           in either order
+                 evaluation;                              -1 for POT error
+
+                 e.g.
+                 2800 = current × 230
+                 (current =) 2800 / 230
+                 (current =) 12 (A)                       allow 12.17…(A)
+
+         (iii)   (current = 12 / 48 =) 0.25 (A)           allow ecf from (ii)                 1
+
+
+
+
+                                                           Total for Question 5 = 6 marks
+  Question
+                                    Answer                                     Notes                Marks
+  number
+6   (a)      using a balance;                                      ignore weighing scales /           2
+                                                                   scales
+             suitable method to subtract mass of container;        e.g.
+                                                                        • measure mass of
+                                                                           similar empty
+                                                                           container and
+                                                                           subtract
+                                                                        • place another
+                                                                           container on balance
+                                                                           and press zero then
+                                                                           pour liquid into this
+                                                                           container
+
+
+    (b)      any two from:                                         ignore idea of ‘repeat and         2
+                                                                   average’
+              MP1. measuring cylinder placed on horizontal         condone ‘flat surface’
+                   surface;
+              MP2. reading taken from bottom of meniscus/eq;
+              MP3. reading taken at eye level (to avoid
+                   parallax);
+              MP4. wait for all liquid to run down the sides of
+                   the measuring cylinder;
+              MP5. ensure measuring cylinder is empty before
+                   use;
+
+
+    (c)      use of density formula;                                                                  3
+             evaluation of density of liquid;
+             liquid is sunflower oil;
+
+             e.g.
+             density = 150 / 163
+             density = 0.92 (g/cm3)
+             closest to sunflower oil => liquid is sunflower oil   unsupported correct
+                                                                   conclusion scores 1 mark only
+
+
+
+                                                                   Total for Question 6 = 7 marks
+    Question
+                                             Answer                                       Notes            Marks
+    number
+7               any six from:                                                       allow RA                 6
+                                                                                    throughout
+                MP1. cat X loses more energy by conduction / convection than
+                cat Y;
+
+                MP2. cat Y loses more energy by radiation than cat X;
+
+                MP3. fur traps air;
+
+                MP4. larger surface area increases conduction (losses);
+
+                MP5. air is a (good) insulator/ poor conductor;
+
+                MP6. fur is a (good) insulator / poor conductor;
+
+                MP7. trapped air cannot move around;
+
+                MP8. trapped air reduces convection;
+
+               . MP9. black surfaces are better emitters / emit radiation faster;   ignore black
+                                                                                    surfaces being
+                                                                                    better absorbers
+
+
+
+
+                                                                          Total for Question 7 = 6 marks
+  Question
+                                            Answer                                       Notes              Marks
+  number
+8    (a)             take repeats and find the mean;                       allow ‘average’ for ‘mean’         1
+
+
+     (b)             any two from:                                         ignore ‘same motor’                2
+                     MP1. mass (being lifted);                             condone weight
+                     MP2. height (lifted) / distance;
+                     MP3. power supply / circuit being used;
+                     MP4. temperature (of motor);
+
+     (c)             conversion of cm to m;                                                                   2
+                     substitution into GPE = mass × g × height;
+
+                     e.g.
+                     50 cm = 0.5 m                                         allow 0.5 seen anywhere
+                     GPE = 1 × 10 × 0.5 (= 5 J)                            allow use of g = 9.8(1) (m/s2)
+
+
+     (d)     (i)     efficiency formula seen;                                                                 3
+                     substitution;
+                     evaluation;                                           ignore s.f.
+
+                     e.g.
+                     efficiency = useful energy output / total energy
+                     input
+                     efficiency = 5 / 12.7 (×100%)
+                     efficiency = 39.4 (%)                                 allow 39, 39.37…
+                                                                           reject unsupported incorrect
+                                                                           answer
+
+             (ii)    suitable linear scale chosen (>50% of grid used);     ignore orientation                 3
+                     axes labelled with quantities and unit;
+                     all plotting correct to nearest half square;          ignore plotting at 10V
+
+             (iii)   acceptable curve of best fit drawn up to a voltage    i.e. curved line with even         2
+                     of 6V;                                                distribution of points either
+                                                                           side
+                     straight horizontal line of best fit drawn from 6V    by eye
+                     onwards;
+
+             (iv)    correctly read voltage from graph consistent with     allow range 5.4V – 6.6V            1
+                     candidate’s curve of best fit;
+                                                                           allow ecf from (iii)
+
+
+
+
+                                                                          Total for Question 8 = 14 marks
+ Question
+                                       Answer                                   Notes                 Marks
+ number
+9 (a)            correct voltmeter symbol;                                                              2
+                 voltmeter connected in parallel with resistor;
+
+
+   (b)           light dependent resistor;                          allow LDR                           1
+
+
+   (c)   (i)     9(.0) (V);                                                                             1
+
+         (ii)    substitution OR rearrangement;                     allow ecf from (i)                  2
+                 evaluation;
+
+                 e.g.
+                 9.0 = current × 4500
+                 OR current = voltage / resistance
+                 (current =) 0.0020 (A)                             allow 0.002 (A)
+
+         (iii)   substitution OR rearrangement;                     allow ecf from (ii)                 3
+                 evaluation in Ω;
+                 conversion to kΩ;
+
+                 e.g.
+                 3.0 = 0.0020 × resistance
+                 OR resistance = voltage / current
+                 (resistance =) 1500 (Ω)
+                 (resistance =) 1.5 (kΩ)
+
+
+   (d)           lamp should be connected in parallel with                                              3
+                 component X / LDR;
+                 resistance of component X increases when it gets
+                 dark;
+                 voltage across component X increases / becomes
+                 greater than 10V when it gets dark;
+
+
+
+                                                                    Total for Question 9 = 12 marks
+  Question
+                                         Answer                                        Notes                 Marks
+  number
+10 (a)                                                                     all marks may be awarded            3
+                                                                           from a labelled diagram
+                   method to show shape;
+                     e.g.
+                     use compass(es)
+                     use of iron filings/powder
+
+                   use of plotting compass to show direction;
+
+                   a further method detail;
+                      e.g.
+                      mark card/move compass/multiple compasses
+                      idea of another line or lines added
+                      sprinkle (iron filings)
+                      tap card (to distribute iron filings)
+
+
+    (b)      (i)   any four from:                                                                              4
+                   MP1. idea that core gains a magnetic field;
+                   MP2. idea of a changing magnetic field;                 allow higher level ideas in
+                   MP3. idea that field lines cut by wire;                 terms of flux and flux linkage
+                   MP4. voltage induced (across coil);
+                   MP5. (causing a) current in the wire;
+
+          (ii)     any one from:                                                                               1
+                   MP1. idea that dynamo-wheel friction makes
+                          bicycle harder to pedal;
+                   MP2. idea that lights would vary in brightness;         allow current / brightness of
+                                                                           lamps depends on how fast
+                                                                           bicycle is moving
+                   MP3.   lights will be off when bicycle is stationary;
+
+
+
+
+                                                                           Total for Question 10 = 8 marks
+  Question
+                                   Answer                                       Notes                 Marks
+  number
+11 (a)       value of braking distance correctly read from graph;   allow 77-79 m                       4
+             substitution into v2 = u2 + 2as;                       allow ecf incorrect distance
+             rearrangement;
+             evaluation;
+
+             e.g.
+             braking distance = 78 m
+             0 = 352 + (2 × a × 78)
+             (a =) (-) 352 / (2 × 78)
+             (a =) (-) 7.9 (m/s2)                                   allow 7.75… - 7.95…(m/s2)
+
+
+    (b)      any five from:                                                                             5
+             MP1. thinking distance OR braking distance
+                     increases as (initial) speed increases;
+             MP2. braking distance increases by a greater           e.g. gradient of braking
+                     amount than thinking distance for the same     distance graph larger than
+                     increase in (initial) speed;                   gradient for thinking distance
+             MP3. thinking distance is (directly) proportional
+                     to (initial) speed;
+             MP4. braking distance has a non-linear
+                     relationship with (initial) speed;
+             MP5. idea that braking distance is proportional to     e.g. when initial speed
+                     (initial) speed squared;                       doubles, the braking distance
+                                                                    is four times greater / eq.
+             MP6.   suitable use of data to justify thinking        e.g. reading off thinking
+                    distance relationship;                          distance for two values of
+                                                                    initial speed and showing
+                                                                    they increase by the same
+                                                                    factor
+             MP7.   suitable use of data to justify braking         e.g. reading off braking
+                    distance relationship;                          distance for two values of
+                                                                    initial speed and showing
+                                                                    they do not increase by the
+                                                                    same factor
+
+
+
+                                                                    Total for Question 11 = 9 marks
+   Question
+                                           Answer                                        Notes                Marks
+   number
+12   (a)    (i)     47 (°);                                                                                     1
+
+            (ii)    sin(c) = 1 / n;                                                                             1
+
+            (iii)   substitution OR rearrangement;                           allow ecf from (i)                 2
+                    evaluation;
+
+                    e.g.
+                    sin(47) = 1/n OR n = 1/sin(c)
+                    (n =) 1.4                                                answer is 1.37 to 3sf
+                                                                             if (i) is given as 43° then
+                                                                             expected answer is 1.5 to 2sf
+                                                                             /1.47 to 3 sf
+
+
+     (b)            ray is refracting / angle of incidence is less than                                         3
+                    critical angle;
+                    critical angle for water is greater than for acetone;
+                    refractive index of water is less than for acetone;
+                                                                             award full marks for a correct
+                                                                             calculation of the refractive
+                                                                             index of water with correct
+                                                                             conclusion
+                                                                             e.g.
+                                                                             nwater = 1.33 < nacetone
+
+                                                                             Allow correct conclusion with
+                                                                             nwater = 0.75... for 1 mark
+                                                                             MAX
+
+                                                                             reject response with
+                                                                             otherwise incorrect
+                                                                             calculation of nwater
+
+
+                                                                            Total for Question 12 = 7 marks
+  Question
+                                          Answer                                   Notes                 Marks
+  number
+13 (a) (i)       358 (K);                                                                                  1
+
+         (ii)    idea that speed / KE increases;                                                           2
+                 mean speed / mean KE increases;                       allow average for mean
+
+         (iii)   number of molecules decreases;                        however expressed                   1
+
+
+   (b)           any four from:                                                                            4
+                  MP1. air in flask cools;
+                  MP2. molecules in flask slow down/kinetic
+                         energy of molecules reduces;
+                  MP3. pressure inside flask decreases (as
+                         temperature decreases);
+                  MP4. pressure outside flask greater than
+                         inside/eq;
+                  MP5. resultant force (from air) pushes egg down      allow ‘stretches egg’
+                         the neck of the flask;
+                  MP6. volume of air in flask decreases as the egg
+                         moves down;
+                  MP7. (so) pressure inside flask increases (as
+                         volume decreases);
+                  MP8. (eventually) pressure inside and outside        allow higher level arguments
+                         balance;                                      including weight of egg,
+                                                                       friction with neck, etc
+                  MP9.      (so) resultant force is now zero (so egg
+                            stops moving down);
+
+
+
+                                                                       Total for Question 13 = 8 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

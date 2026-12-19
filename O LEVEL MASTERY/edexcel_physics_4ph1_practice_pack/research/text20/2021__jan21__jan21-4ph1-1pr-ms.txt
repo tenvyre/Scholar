@@ -1,0 +1,485 @@
+Mark Scheme (Results)
+
+
+January 2021
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 1PR and Science (Double
+Award) (4SD0) Paper 1PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the
+details on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all kinds of
+people, wherever they are in the world. We’ve been involved in education for over 150 years,
+and by working across 70 countries, in 100 languages, we have built an international reputation
+for our commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+January 2021
+Publications Code 4PH1_1PR_2101_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2021
+General Marking Guidance
+
+
+
+            •   All    candidates        must     receive     the      same
+                treatment. Examiners must mark the first candidate in
+                exactly the same way as they mark the last.
+            •   Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme
+                not according to their perception of where the grade
+                boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award
+                zero marks if the candidate’s response is not worthy of
+                credit according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded
+                and exemplification may be limited.
+            •   When examiners are in doubt regarding the application
+                of the mark scheme to a candidate’s response, the team
+                leader must be consulted.
+            •   Crossed out work should be marked UNLESS the
+                candidate has replaced it with an alternative response.
+ Question
+                                      Answer              Notes              Marks
+ number
+1 (a)                                          -1 for each additional line        4
+
+
+
+
+  (b)   (i)    A - electrical;                                                    1
+
+
+        (ii)   B - light radiation;                                               1
+
+
+
+
+                                               (Total for Question 1 = 6 marks)
+ Question
+                                 Answer                                  Notes             Marks
+ number
+2 (a)                                                                                          3
+                 thermometer               part of spectrum
+
+
+                           P                  infrared;
+
+
+                           Q                     red
+
+
+                           R               green / yellow;      allow all valid colours/
+                                                                visible
+
+
+                           S                    violet
+
+
+                           T                 ultraviolet;
+
+
+
+  (b)       any reference to absorption;                         allow reference to            2
+                                                                reflection
+            black is the better/best/good absorber;              allow reference to
+                                                                ‘poor reflector’
+
+
+   (c)      infrared/IR;                                                                       1
+
+
+
+
+                                                            (Total for Question 2 = 6 marks)
+ Question
+                                    Answer                            Notes              Marks
+ number
+3 (a)       planet;                                                                         1
+
+
+
+
+   (b)      comet;                                           accept planet                  1
+
+
+
+
+   (c)      substitution into given formula;                                                3
+            conversion of 35 days into seconds;
+            evaluation;                                      allow full credit for
+                                                              2.6927937 × 1010 if unit
+                                                             changed to m/day.
+            e.g.
+            v = 2 × π × 1.5 × 1011/(35 × 24 × 60 × 60)
+            v = 310 000 m/s
+                                                              311665.93(7)8
+
+                                                             Answer for incorrect/no
+                                                             conversion of days→
+                                                             seconds 2.69etc x 1010
+                                                             scores 2
+
+                                                             -1 for POT error
+                                                         (Total for Question 3 = 5 marks)
+ Question
+                                        Answer                                   Notes            Marks
+ number
+4 (a)            idea that not doing so means impossible to tell what   allow idea of a ‘fair
+                 change caused the change in the dependent;             test’
+                                                                        ignore references to         1
+                                                                        accuracy, reliability
+
+
+
+  (b)    (i)     straight line;                                         condone linear               2
+                 (line) does not go through origin;
+
+         (ii)    given line extrapolated to x-axis;                     accept in range –320 to      2
+                                                                        -280 degrees C
+                 -300 °C;
+
+
+         (iii)   any THREE from:                                                                     3
+                   MP1 (increase in temperature) increases
+                 speed/KE;
+                   MP2 collisions between walls and particles more
+                 frequent/eq;
+                   MP3 idea collisions between walls and particles
+                 are harder;
+                   MP4 idea that force (between wall and particle) is
+                 increased;
+                   MP5 P=F/A so increased force means increased
+                 pressure for same area.
+
+
+   (c)   (i)     conversion of both temperatures to kelvin scale;                                    4
+                 substitution;
+                 rearrangement;
+                 evaluation;                                            -1 for POT error
+
+                 e.g.
+                 35°C and 340°C→ 308 and 613 K
+                 112 (kPa)/308 = P / 613
+                 P = 613 × 112 / 308
+                 P = 220 (kPa)                                          accept 222.909…
+                                                                        accept 1088 (kPa) for 2
+                                                                        marks (no conversion of
+                                                                        temperature)
+         (ii)    number of {particles/moles/mass/molecules} of gas      accept type of gas           1
+
+
+                                                                 (Total for Question 4 = 13 marks)
+ Question
+                                        Answer                                   Notes             Marks
+ number
+5 (a)           any attempt at finding the area/ “area = distance”                                    4
+                stated;
+                area of triangle = ½ x 4.3 x 0.2 (= 0.43 m);            accept area of
+                                                                        trapezium = ½ x 4.3 x
+                                                                        (0.2 + 0.4) for MP2 and
+                                                                        MP3.
+                area of rectangle = 4.3 x 0.2 (= 0.86 m);               count squares;
+                                                                        area of 1 square = 0.001
+                                                                        (m);
+                distance = 1.29 (m) ;                                   distance = 1.29 (m)
+
+
+   (b)    (i)   idea that acceleration = gradient;                                                    3
+                gradient = (-)4.3 / 0.05;
+                acceleration = (-) 86 (m/s2);                           -1 for POT error
+
+
+
+
+   (ii)         (resultant) force = mass x acceleration / F = ma                                      1
+
+
+  (iii)         substitution;                                                                         2
+                evaluation;                                             allow ECF from (i)
+
+                eg
+                F = 0.13 x 86                                           ignore sign
+                F = 11 (N)                                              11.18, 11.2
+
+
+   (c)          increases time of collision;                                                          3
+                any reference to shallower gradient on graph;
+                so acceleration will be smaller (in magnitude);
+
+
+                                                                  (Total for Question 5 = 13 marks)
+ Question
+                                   Answer                        Notes            Marks
+  number
+6 (a)       17 (degrees);                               Allow in range 15-19          1
+                                                        degrees
+
+
+
+
+   (b)      refractive index = sin(i) / sin (r);        accept n or η for             1
+                                                        refractive index
+                                                        accept any valid
+                                                        rearrangement
+
+
+   (c)      substitution;                               allow ecf from (a)            3
+            evaluation of either sine correctly;
+            evaluation;
+
+            e.g.
+            refractive index = sin(29)/sin(17)
+            refractive index = 0.484…/0.292…            0.48480962/0.292371705
+            refractive index = 1.7                      1.6581961
+
+
+                                                   (Total for Question 6 = 5 marks)
+  Question
+                                           Answer                                     Notes            Marks
+  number
+7    (a) (i)      as pressure increases, volume decreases;                     ORA                       2
+                  pattern statement relating to gradient;
+                   e.g. ‘at a decreasing rate’
+                                                                               ‘inversely
+                                                                               proportional’ scores
+                                                                               2 marks.
+          (ii)    pressure = depth × gravitational field strength × density;   allow recognised          1
+                                                                               symbols
+                                                                               e.g. P or p for
+                                                                               pressure
+                                                                               d or h for depth
+                                                                               ρ for density
+                                                                               reject d for density,
+                                                                               reject gravity for g
+
+          (iii)   substitution;                                                                          2
+                  evaluation;
+
+                  e.g.
+                  pressure = 0.22 × 10 × 1080                                  Accept use of
+                  pressure = 2 400 (Pa)                                        g=9.8(1) (N/kg)
+                                                                               2376 (Pa)
+                                                                               -1 for POT error
+                                                                               provided g is used
+          (iv)    103 000 (Pa)                                                 accept 103 400 (Pa)       1
+                                                                               allow ECF
+
+
+          (v)     substitution into given formula;                             allow ECF from (iv)       3
+                  rearrangement;                                               e.g. 98624 gives
+                                                                               0.086 (cm3)
+                  evaluation;
+
+                  e.g
+                  p1 × V1 = p2 × V2                                            0.082368932
+                  101 000 × 0.084 = 103 000 x V2
+                  V2 = 0.082 (cm3)                                             -1 for POT error
+
+
+    (b)           vertical arrow upwards labelled upthrust;                                              3
+                  vertical arrow downwards labelled weight;                    ignore drag
+                  upthrust > weight;                                           reject this mark if
+                                                                               there are more than
+                                                                               two arrows
+
+
+                                                                 (Total for Question 7 = 12 marks)
+ Question
+                                   Answer                                    Notes             Marks
+ number
+8 (a)       at least four lines leaving/entering poles;             accept part loops              3
+                                                                    ignore field lines that
+                                                                    cross
+            at least one loop ‘above’ and one loop ‘below’;
+            arrowheads on at least four lines which are self-
+            consistent;
+
+
+
+
+  (b)       idea of wire cutting field lines;                       allow higher order ideas       2
+                                                                    involving flux linkage
+            idea of an induced voltage;
+
+
+                                                                (Total for Question 8 = 5 marks)
+    Question
+                                   Answer                                   Notes             Marks
+    number
+9              Any FIVE from:                                                                     5
+                MP1 reference to Doppler effect;
+                MP2 wavefronts are emitted at constant
+                       frequency by buzzer;
+                MP3 wavefronts arrive at student (A) further
+                       apart than when they were emitted;
+                MP4 distance between wavefronts is the             Allow ‘wavelength
+                       wavelength;                                 increases’ if MP3 or MP4
+                                                                   not awarded
+                MP5   speed = frequency × wavelength;
+                MP6   speed of waves is constant;
+                MP7   as speed is constant and wavelength has
+                      increased, frequency must decrease;
+                MP8   decrease in frequency is experienced as a
+                      decrease in pitch;
+
+
+
+
+                                                               (Total for Question 9 = 5 marks)
+  Question
+                                    Answer                                  Notes           Marks
+  number
+10 (a)       236 – (97 + 135);                                     answer of 4 scores 2          2
+             x = 4;
+
+
+
+
+    (b)      (fission) releases neutrons;                                                        3
+             neutrons can be captured by other uranium nuclei;
+             (these nuclei) then undergo fission;
+
+
+    (c)      evidence of halving of 72 (kBq);                                                    3
+             evidence of four half-lives required;
+             e.g. count rate after 4 half-lives is 4.5 (kBq)
+             evidence that four half-lives is equivalent to 60
+             million years;
+
+
+    (d)      Any FIVE from:                                                                      5
+              MP1 Idea of strong containers;
+              MP2 idea that containers can’t rust;                 accept idea of a
+                                                                   location that prevents
+                                                                   rust
+             MP3   idea that rust-proof containers
+                expensive/difficult to manufacture;
+             MP4 reference to security of waste site;              accept low earthquake
+                                                                   risk
+             MP5     reference to dilution in sea water;
+             MP6     reference to leakage into water table;
+
+
+
+
+                                                            (Total for Question 10 = 13 marks)
+  Question
+                                    Answer                                   Notes               Marks
+  number
+11 (a) (i)       work done = force × distance (travelled);        allow accepted symbols            1
+
+
+         (ii)    substitution;                                                                      2
+                 evaluation;
+                 e.g
+                 work done = 0.89 × 26
+                 work done = 23.1(4 J)
+
+         (iii)   evidence of recall of formula GPE = mgh;                                           3
+                 substitution;                                     allow g = 9.8(1) (N/kg)
+                 evaluation;
+                 e.g.
+                 GPE = mgh
+                 GPE = 1.3 × 10 × 0.11
+                 GPE = 1.4(3 J)
+                                                                  -1 for POT error providing
+                                                                  use of g seen
+         (iv)    any TWO from:                                                                      2
+                 any reference to friction/air resistance;
+                 energy transferred to the surroundings (by        allow ‘heat/thermal energy
+                 mechanical work);                                transferred to air/ramp by
+                                                                  friction for 2 marks
+                 block not necessarily at constant speed;
+
+
+   (b)           any TWO from:                                                                      4
+                 lower force required;
+                 to prevent block from slipping down required     allow ‘to overcome friction’
+                 / to move block;
+                                                                   allow ‘easier to move
+                                                                  block’ for 2 marks
+                 any TWO from:
+                 longer distance required (with a lower force);
+                 more inefficient;                                Allow idea of more work
+                                                                  required (for same increase
+                                                                  in GPE)
+                 greater proportion of energy transferred to
+                 the surroundings;
+
+
+
+
+                                                               (Total for Question 11 = 12 marks)
+  Question
+                                        Answer                                        Notes             Marks
+  number
+12 (a)    (i)     correct symbol for resistor;                                                            4
+                  correct symbol for cell;
+                  correct symbol for ammeter;
+                  circuit is complete series circuit;                    reject extra components
+                                                                         allow ECF for
+                                                                         missing/incorrect symbols
+
+
+
+
+          (ii)    voltmeter symbol is correct and in parallel with                                        2
+                  any component;
+                  voltmeter is in parallel with variable resistor;
+
+
+    (b)           any FOUR from:                                                                          4
+                  stretchy resistor increases in resistance (when
+                  mass increased);
+                  total resistance increases;
+                  I = V/R;                                               reject V=IR or I=V/R with
+                                                                         assumption of constant
+                                                                         current
+                  current in circuit less;
+                  voltage across fixed resistor decreases;
+                  so voltage across stretchy resistor increases;
+                  as total voltage is constant/voltage of cell
+                  constant;
+
+    (c)   (i)     voltage;                                                allow ‘V’                       1
+
+
+
+          (ii)    suitable linear scale chosen (>50% of grid used);      ignore orientation               3
+                  axes labelled with quantities and unit;
+                  all plotting correct to nearest half square;
+
+
+
+
+          (iii)   correct best fit line judged by eye;                                                    1
+
+                                                                   (Total for Question 12 = 15 marks)
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

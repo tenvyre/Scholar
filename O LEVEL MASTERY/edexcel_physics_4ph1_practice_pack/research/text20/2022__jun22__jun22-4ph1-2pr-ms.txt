@@ -1,0 +1,401 @@
+Mark Scheme (Results)
+
+
+
+
+Summer 2022
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH1) Paper 2PR
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2022
+Question Paper Log Number P70954A
+Publications Code 4PH1_2PR_2206_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2022
+General Marking Guidance
+
+
+
+
+               All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+               Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+               Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+               There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+               All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+               Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+               When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+               Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+ Question
+                                     Answer                                 Notes              Marks
+ number
+1 (a)       1 mark for each correct line;;;;                                                        4
+
+
+                                                                   reject any box from the
+                                                                   left with 2 lines
+
+
+
+
+  (b)       (a measure of) brightness;                             allow power,                     2
+                                                                   luminosity, intensity
+            (of a star) at a {standard / fixed / same} distance;   allow correct distance
+                                                                   e.g. 10 parsecs/32(.6)
+                                                                   light years
+
+
+
+                                                                   Total for Question 1 = 6 marks
+ Question
+                               Answer                                    Notes                    Marks
+  number
+2 (a)       any five from:                               a fully labelled diagram can score all     5
+                                                         the marks
+            MP1. outlines a viable method;               e.g.
+                                                          measuring time for a known
+                                                             distance
+                                                          measuring wavelength for a known
+                                                             frequency
+
+            MP2. realistic values suggested for          e.g.
+                 experiment to work;                      at least 1m for microphones/sound
+                                                             sensors and oscilloscope/data
+                                                             logger method
+                                                          at least 100m for seeing and
+                                                             hearing a clap method
+                                                          at least 50m for wall and echo
+                                                             method
+                                                          wavelength measured at least
+                                                             10cm
+
+            MP3. suitable measuring instrument named;    e.g. stop clock, stopwatch, ruler,
+                                                         tape measure, oscilloscope, trundle
+                                                         wheel, timer
+
+            MP4. further detail of setup;                 e.g.
+                                                          start timing when see a clap and
+                                                             stop when hear it
+                                                          clap by wall and time how long for
+                                                             clap to come back
+                                                          moving a microphone until
+                                                             waveforms line up on oscilloscope
+                                                          for echo method, idea time and
+                                                             distance is “there and back”
+
+            MP5. idea of repeats AND average;            allow repeats AND identifying
+                                                         anomalies
+
+            MP6. Correct formula for described method;    e.g.
+                                                          speed = distance / time
+                                                          speed = frequency × wavelength
+(b)   (i)    period represented by 4 squares;                                               3
+             correct use of x-scale;            allow ECF from wrong number of
+                                                squares if clear in working
+             correct evaluation;                -1 POT error
+                                                answer of 0.01, 0.04 (s) scores 2
+                                                marks
+             e.g.
+             period = 4 squares
+             period = 4 × 5.0 (×10-3)
+             period = 20 ms = 2.0 × 10-2 (s)    allow 0.02 (s)
+
+      (ii)   substitution into given formula;   allow ECF from (i)                          2
+             correct evaluation;
+
+             e.g.
+             frequency = 1 / 0.02
+             frequency = 50 (Hz)
+
+
+
+
+                                                          Total for Question 2 = 10 marks
+ Question
+                                          Answer                                        Notes               Marks
+ number
+3 (a)           neutral particle has same number of protons and              ignore neutral particle has         2
+                electrons;                                                   no charge
+                positive particle has more protons than electrons;           allow positive particle has
+                                                                             lost electrons
+                                                                             reject positive particle has
+                                                                             gained protons
+
+
+  (b)           (sulfur particles are) attracted to negative                 accept correct use of “like         2
+                plate/repelled by positive plate;                            charges repel” or “unlike
+                                                                             charges attract”
+                (sulfur) particles experiences a (resultant) force (to the
+                right);
+
+
+   (c)   (i)    D – (into the page);                                                                             1
+
+                A is incorrect because the force, direction of travel and
+                magnetic field must be at right angles to each other
+                B is incorrect because the force, direction of travel and
+                magnetic field must be at right angles to each other
+                C is incorrect because this would result in a force in
+                the opposite direction to that shown
+
+         (ii)   substitution into given formula;                                                                 3
+                rearrangement;
+                evaluation;                                                  -1 for POT error
+
+                e.g.
+                2.9 × 108 = (2 × π × 1.1(× 103)) ÷ orbital period
+                orbital period = (2 × π × 1.1(× 103)) ÷ 2.9 × 108
+                (orbital period =) 2.4 × 10-5 (s)                            allow 2.383… × 10-5 (s)
+
+
+
+
+                                                                                Total for Question 3 = 8 marks
+ Question
+                                      Answer                               Notes               Marks
+  number
+4 (a)           temperature difference calculated;               e.g. 84 seen                    3
+                                                                 or 100 - 16 seen
+                substitution into given formula;                 allow ecf for incorrect
+                                                                 temperature difference
+                correct evaluation;                              158 000 (J) scores 2 marks
+                                                                 only
+
+                e.g.
+                ∆T = 100 – 16 = 84 (°C)
+                energy supplied = 0.45 × 4200 × 84
+                (energy supplied =) 160 000 (J)                  allow 159 000, 158 760 (J)
+
+
+   (b)   (i)    (7.4 – 3.0) = 4.4 (minutes);                     allow 4 minutes and 24          1
+                                                                 seconds, 4 and 4/10
+                                                                 minutes
+
+         (ii)   conversion of time into seconds;                 allow ECF from (i)              3
+                substitution into P = W/t OR rearrangement;      allow ECF from (i)
+                                                                 allow substitution in
+                                                                 minutes
+                correct evaluation;
+                                                                 9700, 9680 (J) scores 2
+                                                                 marks
+                e.g.
+                time = 264 (s)
+                2200 = W / 264 OR W = P × t
+                energy supplied = 580 000 (J)                    allow 581 000, 580 800 (J)
+
+
+   (c)          idea of all water being the same temperature;    allow idea of distributing      1
+                                                                 thermal/heat (energy)
+                                                                 evenly throughout water
+
+
+   (d)                                                           allow marks if seen on          4
+                                                                 diagrams
+                                                                 allow particles for
+                                                                 molecules
+                arrangement
+                idea that liquid has molecules that are close    ignore random/irregular
+                together;                                        arrangement for liquid
+                idea that gas has (widely) spaced molecules;     and gas
+
+                motion
+                idea that liquid has molecules that move/slide
+                past each other;
+                idea that gas has molecules that move
+                {faster/freely/randomly/straight lines};
+
+
+
+                                                                    Total for Question 4 = 12 marks
+ Question
+                                         Answer                                Notes              Marks
+  number
+5 (a)           step-up transformer increases voltage OR step-                                      4
+                down transformer decreases voltage;
+
+                step-up transformer reduces current;
+
+                (lower current means) lower heating/energy
+                losses;
+
+                (town) requires low voltage {for safety / to reduce
+                chance of electrocution / so appliances operate
+                correctly};
+
+
+   (b)   (i)    Np/Ns = Vp/Vs;                                        allow any correct             1
+                                                                      rearrangement or word
+                                                                      formula
+                                                                      allow n, T for turns
+                                                                      allow 1, in for p
+                                                                      allow 2, out for s
+
+         (ii)   substitution;                                                                       3
+                rearrangement;
+                evaluation;                                           -1 for POT error
+
+                e.g.
+                3300/Ns = 15/340
+                Ns = (3300 × 340) ÷ 15
+                (Ns =) 75 000                                         allow 74 800
+
+
+   (c)   (i)    thermal (store);                                      condone heat                  1
+
+         (ii)   any three from:                                                                     3
+                 MP1. field lines cut by core;
+                 MP2. idea of an induced voltage;
+                 MP3. conductors have free electron(s);
+                 MP4. idea that there is a force on the
+                      electron(s);
+                 MP5. idea that the movement of electrons is the
+                      current;
+
+
+
+                                                                       Total for Question 5 = 12 marks
+Question
+                                        Answer                                Notes               Marks
+number
+6 (a) (i)        angle of incidence;                               ignore incident ray                  1
+
+         (ii)    recognising 67 (degrees) as anomalous;            allow 1 mark if anomalous            2
+                                                                   result included
+                                                                   e.g. 37, 37.3… (degrees)
+                 evaluation of a mean;
+
+                 e.g.
+                 mean angle = (22 + 23) / 2 = 23 (degrees)         allow 22, 22.5 (degrees)
+
+         (iii)   n calculated for multiple angles;                                                      2
+                 mean value obtained for n;
+
+                 OR
+
+                 idea of graph plotted of sin(i) against sin(r);
+                 n found from gradient of (sin(i)-sin(r)) graph;
+
+
+   (b)   (i)     substitution into n = sin(i) ÷ sin(r) ;                                                2
+                 evaluation;                                       1.3 scores 1 mark only
+
+                 e.g.
+                 refractive index = sin(82) ÷ sin(47)
+                 (refractive index =) 1.4                          allow 1.35…
+
+         (ii)    sin(c) = 1/n;                                     allow any correct                    1
+                                                                   rearrangement
+
+         (iii)   substitution and rearrangement;                                                        2
+                 evaluation;
+
+                 e.g.
+                 c = sin-1(1/1.7) = sin-1(0.588…)
+                 (critical angle =) 36 (degrees)                   allow 36.03… (degrees)
+
+
+   (c)           light undergoes TIR;                                                                   2
+                 (because) angle (of incidence) is greater than
+                 critical angle;
+
+
+
+                                                                      Total for Question 6 = 12 marks
+ Question
+                               Answer                                   Notes                Marks
+ number
+7 (a)       idea that extension increases as force          ignore positive correlation        2
+            increases;
+            idea of a linear relationship;
+                                                            allow “force is proportional
+                                                            to extension” for 2 marks
+
+                                                            if no other marks scored
+                                                            then mention of Hooke’s law
+                                                            scores 1 mark
+
+
+  (b)       substitution into moment = force × distance;    ignore units                       2
+            evaluation of moment to at least 3s.f.;
+                                                            1 mark max. for reverse
+                                                            calculation e.g. calculating
+                                                            the force or the distance
+            e.g.
+            moment = 480 × (0.)84
+            moment = 403 (Nm)                               allow 403.2 (Nm)
+
+
+   (c)      idea of principle of moments;                   implied by substitution or         4
+                                                            written in words
+            moment of push force = F × 3.2;                 seen anywhere in calculation
+            rearrangement;
+            evaluation;                                     -1 for POT error
+                                                            allow use of 400 Nm, giving
+                                                            125 N
+                                                            allow use of 403 Nm, giving
+                                                            125.9…, 126 (N)
+            e.g.
+            403.2 = F × 3.2                                 clockwise moment = anti-
+                                                            clockwise moment
+            F = 403.2 / 3.2
+            (F =) 130 (N)                                   allow 126 (N)
+
+
+  (d)                                                       ignore idea of spring losing       2
+                                                            elasticity / stop stretching
+            idea of spring exceeding/reaching elastic       allow limit of proportionality
+            limit;                                          for elastic limit
+            idea of permanent deformation / not returning   ignore spring breaking
+            to original shape / permanent stretching;
+
+
+
+                                                                  Total for Question 7 = 10 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

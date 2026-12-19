@@ -1,0 +1,1789 @@
+Mark Schemes Summer 2009
+
+
+
+IGCSE
+
+
+
+
+IGCSE Physics (4420)
+
+
+
+
+ Edexcel Limited. Registered in England and Wales No. 4496750
+ Registered Office: One90 High Holborn, London WC1V 7BH
+
+                                                                i
+Edexcel is one of the leading examining and awarding bodies in the UK and
+throughout the world. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support
+they need to help them deliver their education and training programmes to learners.
+For further information please call our Customer Services on + 44 1204 770 696, or
+visit our website at www.edexcel.com.
+
+
+
+
+Summer 2009
+Publications Code UG021476
+All the material in this publication is copyright
+© Edexcel Ltd 2009
+
+
+
+
+                                           ii
+                           Contents
+
+
+1.   4420-1F Mark Scheme              1
+
+2.   4420-2H Mark Scheme              18
+
+3.   4420-03 Mark Scheme              38
+
+
+
+
+                           iii
+    Physics 4420-1F Mark Scheme
+
+    Abbreviations used in mark schemes:
+    OWTTE - or words to that effect
+    dop    - depending on previous
+    ecf    - error carried forward
+    ora    - or reverse argument
+    sfs    - start from scratch
+    UP     - unit penalty
+
+    Question    Acceptable Answers              Extra Information   Mark
+    Number
+    1 (a)       250 (metres)                                        1
+
+
+    Question    Acceptable Answers              Extra Information   Mark
+    Number
+    1 (b)       6 (minutes)                                         1
+                Six
+
+
+    Question    Acceptable Answers              Extra Information   Mark
+    Number
+    1 (c)       C B A                           correct order       1
+                                                essential
+
+
+    Question    Acceptable Answers              Extra Information   Mark
+    Number
+    1 (d)       5 (minutes)                                         1
+                five (minutes)
+
+
+    Question    Acceptable Answers              Extra Information   Mark
+    Number
+    1 (e)       17 (minutes)                                        1
+
+
+
+
+                                          -1-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                     Extra Information   Mark
+    Number
+    2 (a)        flat                                                       1
+
+
+
+    Question     Acceptable Answers                    Extra Information    Mark
+    Number
+    2 (b)(i)     reflection                            accept minor         1
+                                                       misspellings but
+                                                       not anything
+                                                       which could be
+                                                       refraction
+
+    2 (b)(ii)    a=g                                   accept g = a         1
+
+    2 (b)(iii)   normal                                do not credit        1
+                                                       ‘horizontal’ or
+                                                       ‘perpendicular’
+
+
+
+
+    Question     Acceptable Answers               Extra Information         Mark
+    Number
+    2 (c)(i)     virtual (image)                                            1
+
+    2 (c)(ii)    rays/light (only) seem/appear to c or real rays/light      1
+                 from behind the mirror             do(es) not come from
+                 dop                                behind the mirror
+
+                                                  or cannot be seen on a
+                                                  screen
+
+                                                  or cannot touch the
+                                                  person behind mirror
+
+
+
+
+                                           -2-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                        Extra Information     Mark
+    Number
+    3 (a)(i)     only the blade                                                  1
+
+
+    Question     Acceptable Answers                        Extra Information     Mark
+    Number
+    3 (a)(ii)    (danger of) electric shock                accept                1
+                                                           ‘electrocution’
+                                                           ‘(severe) burn’
+
+    3 (b)(i)     kettle/soldering iron/(electric) fire                           1
+                 etc.                                      do not credit
+                                                           television
+                 accept any of a large variety of
+                 answers                                   do not credit lamp
+                 in which the heat is the useful output    unless specified as
+                 but not, for example ‘(electric) drill’   an incandescent
+                                                           lamp (bulb)
+
+    3 (c)(i)     through the wire                          do not credit any     1
+                                                           suggestion that the
+                 ignore reference to cap                   glass
+                                                           is part of the path
+
+    3 (c)(ii)    electrical                                correct order         1
+                                                           essential
+                 heat/thermal / internal                                         1
+
+    Question     Acceptable Answers                        Extra Information     Mark
+    Number
+    3 (c)(iii)   increase                                                        1
+
+
+    Question     Acceptable Answers                        Extra Information     Mark
+    Number
+    3 (c)(iv)    any two                                                         2
+                                                           or if the
+                     •   if the current is too big         circuit/wires/cable
+                                                           is overloaded
+                     •   fuse wire will melt/circuit
+                         breaks
+                                                           do not credit
+                     •   (so) appliance/wiring             prevents electric
+                         protected from overheating        shock
+                                                           do not credit just
+                     •   fire risk reduced/removed         ‘safer’/ ‘less
+                                                           dangerous’
+
+
+
+
+                                              -3-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                                     Extra Information       Mark
+    Number
+    4 (a)(i)     wavelength                                                                     1
+
+    4 (a)(ii)    yellow ... blue                                        either order            1
+
+
+    Question     Acceptable Answers                                     Extra Information       Mark
+    Number
+    4 (b)(i)     frequency                                              allow for (1) if both   1
+                                                                        correct
+                 wavelength                                             but order reversed      1
+
+
+    Question     Acceptable Answers                                     Extra Information       Mark
+    Number
+    4 (b)(ii)    infra-red /i.r. .... ultraviolet /u.v.                 either order            1
+
+    4 (b)(iii)   speed                                                                          1
+                 velocity
+
+
+    Question     Acceptable Answers                             Extra Information               Mark
+    Number
+    4 (b)(iv)    food/medical equipment                         accept any appropriate          1
+                                                                example
+                                                                e.g. prawns/forceps
+
+
+                 germs/bacteria/microrganisms                                                   1
+                                                                accept any appropriate
+                                                                example
+                                                                e.g. streptococcus
+
+
+
+
+                                                          -4-
+4420 IGCSE Physics Summer 2009
+    Question   Acceptable Answers                 Extra Information                       Mark
+    Number
+    5 (a)           (A)           =B+C+D          accept lower case and any order         1
+
+
+    Question   Acceptable Answers                                   Extra Information     Mark
+    Number
+    5 (b)      electrical                                                                 1
+
+    5 (c)      heat/thermal/internal                                                      1
+
+
+    Question   Acceptable Answers             Extra Information                           Mark
+    Number
+    5 (d)      (efficiency = ) B (× 100 %)    or (efficiency =) B ÷ A (× 100 %)           1
+                               A
+                                              or (efficiency =)    B  . (× 100 %)
+               or any correct definition of                       B+C+D
+               efficiency
+                                              or (efficiency = ) useful output (× 100%)
+                                                                  ÷ (total) input
+
+                                              or (efficiency = ) useful energy (×
+                                              100%)
+                                                                  ÷ kinetic energy
+
+
+
+
+                                                 -5-
+4420 IGCSE Physics Summer 2009
+    Question    Acceptable Answers                             Extra Information          Mark
+    Number
+    6 (a)(i)    (in) parallel                                                             1
+
+    6 (a)(ii)   otherwise they could not be   or otherwise they would either all be off   1
+                switched (on and off)         or
+                independently                    all on
+                dop
+                                              do not credit unless part (a)(i) correct
+
+    Question    Acceptable Answers            Extra Information                           Mark
+    Number
+    6 (b)       mA                            credit any unambiguous method used          1
+                                              to identify the correct response
+
+    Question    Acceptable Answers                             Extra Information          Mark
+    Number
+    6 (c)(i)    current                                                                   1
+
+
+    Question    Acceptable Answers                             Extra Information          Mark
+    Number
+    6 (c)(ii)   cell                                                                      1
+                battery
+                rectified mains
+
+    6 (d)       alternating current           accept minor misspellings but do not        1
+                                              credit
+                                              ‘alternative current’
+
+
+
+
+                                              -6-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                       Extra Information   Mark
+    Number
+    7 (a)(i)     electron(s)                                                  1
+
+    7 (a)(ii)    neutron(s)                                                   1
+
+    7 (a)(iii)   electron(s)                                                  1
+
+    7 (a)(iv)    neutron(s)    proton(s)     either order but both required 1
+
+
+    Question     Acceptable Answers                       Extra Information   Mark
+    Number
+    7 (b)(i)     (the) nucleus                            accept ‘the centre’ 1
+
+
+    Question     Acceptable Answers              Extra Information            Mark
+    Number
+    7 (b)(ii)    Geiger-Muller counter           deduct (1) each, up to (2)   1
+                                                 marks, for additional
+                 photographic film               boxes ticked                 1
+
+
+
+
+                                           -7-
+4420 IGCSE Physics Summer 2009
+    Question    Acceptable Answers                          Extra Information   Mark
+    Number
+    8 (a)(i)    N       S                                                       1
+
+    8 (a)(ii)   attraction between unlike poles                                 1
+                dop
+
+
+
+    Question    Acceptable Answers                          Extra Information   Mark
+    Number
+    8 (b)(i)    steel                                                           1
+
+    8 (b)(ii)   magnetically hard materials do not easily                       1
+                lose their magnetism       ora
+
+                so effects will last longer                                     1
+
+
+
+
+                                                  -8-
+4420 IGCSE Physics Summer 2009
+    Question   Acceptable Answers                   Extra Information        Mark
+    Number
+    9 (a)      moment                                                        1
+
+               moment                                                        1
+
+               equilibrium                                                   1
+
+    Question   Acceptable Answers         Extra Information                  Mark
+    Number
+    9 (b)      to the left                towards end X                      1
+                                          / away from the pivot/the
+                                          girl/(end) Y
+
+               to the left                                                   1
+                                          towards end X/ the pivot/the boy
+                                          / away from (end) Y
+
+
+
+
+                                    -9-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers             Reject                          Mark
+    Number
+    10 (a)                                      two lines going from one          3
+                                                object or
+                                                two lines going to one graph.
+
+
+
+
+                 or
+
+
+
+
+    Question     Acceptable Answers                                             Mark
+    Number                                               ct
+    10 (b)(i)    force           extension                distance                1
+                 weight           x                       elasticity
+                 load            strain                   length
+                 mass                                     stretch
+                 F
+                 stress
+                           either order
+
+                 directly dop                                                     1
+
+
+
+    Question     Acceptable Answers                       reject                Mark
+    Number
+    10 (b)(ii)   (graph) D                                spring                  1
+                 just the straight line                   metal wire
+
+
+
+
+                                             -10-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers             Extra             Ignore         Mark
+    Number                                      Information
+    11 (a)(i)    move hand further up and       owtte                              1
+                 down
+                 or Increase (size of)
+                 vibration
+                 or increase A
+
+
+    11 (a)(ii)   change or reduce frequency                       moves the        2
+                 (1)                                              chair closer
+
+                                                scores both marks uses rope of
+                 increase frequency/                              different
+                 decrease period                                  length
+
+                 hand (up and down)
+                 faster/more often
+
+
+
+
+    Question     Acceptable Answers              Extra Information               Mark
+    Number
+    11 (b)       Use of v = f × λ                                                   1
+
+                 1.5 x 0.8                                                          1
+
+                 = 1.2 (m/s)                     nwn                                1
+
+
+
+
+    Question     Acceptable Answers                  Reject                      Mark
+    Number
+    11 (c)(i)                                                                       1
+                                A
+                                                     A
+                 A
+
+                 seen anywhere along spring
+
+                 A
+
+                 and
+                 with at least one labelled
+
+
+
+
+                                              -11-
+4420 IGCSE Physics Summer 2009
+    11 (c)(ii)                          unlabelled   1
+                         B
+
+                 B
+
+
+                 dop
+
+
+
+
+                                 -12-
+4420 IGCSE Physics Summer 2009
+    Question   Acceptable Answers                   Extra Information     Mark
+    Number
+    12 (a)     expands                                                      1
+               less                                                         1
+
+               reduces no ecf                                               1
+
+               convection                                                   1
+
+                                                                            1
+               conduction ecf                       either order            1
+               radiation ecf
+
+
+
+    Question   Acceptable Answers                   Extra Information     Mark
+    Number
+    12 (b)     Use of W = m × g and/or 3 500 x 10                           1
+               = 35 000 (N)                         nwn                     1
+
+                                                    allow use of 9.8 or
+                                                    9.81
+                                                    (34 300 or 34335)
+
+
+
+
+                                      -13-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                Extra Information              Mark
+    Number
+    13 (a)(i)    Becquerel(s)                                                       1
+                 Bequerel(s)
+                 Becuerel(s)
+                 Becqerel(s)
+                 Beckerel(s)
+
+    Question     Acceptable Answers                           Extra Information   Mark
+    Number
+    13 (a)(ii)   2 half lives / 2 divisions by 2                                    2
+                 2 500 (Bq)                                   nwn
+
+                                                              2 500 scores both
+                                                              marks
+
+    Question     Acceptable Answers                              Ignore           Mark
+    Number
+    13 (b)(i)    same                                            electrons          2
+                 number of protons                               particle
+                 atomic number                                   molecule
+                 element                                         atom
+
+                 different
+                 number of neutrons
+                 nucleons
+                 mass number
+                 nucleon number
+                 dop
+
+    Question     Acceptable Answers                           Extra Information   Mark
+    Number
+    13 (b)(ii)   background (radiation)                                             1
+                 background (activity)
+                 background (radioactivity)
+
+
+    Question     Acceptable Answers                     Reject                    Mark
+    Number
+    13 (c)       tracer/leak detector                   nuclear energy              2
+                 dating                                 nuclear weapons
+
+                 smoke detector/fire alarm
+
+                 thickness or quality
+                 control/gauging
+
+                 crack detection
+                 sterilising/destroy bacteria
+                                       ANY TWO
+
+
+
+
+                                              -14-
+4420 IGCSE Physics Summer 2009
+    Question    Acceptable Answers               Extra Information             Mark
+    Number
+    14 (a)      6/20 = 24/N                      or any transposed form          1
+
+                N = 80                           nwn                             1
+
+
+
+    Question   Acceptable Answers           Reject           Ignore             Mark
+    Number
+    14 (b)     reverse input and output                      reverse current     1
+               OWTTE
+
+    14 (c)     output too high/ output      high current                         1
+               dangerous/240 V
+
+
+    14 (d)     reduce current/reduce                         reduces             1
+               power loss/reduce energy                      resistance more
+               loss/reduce heat loss                         efficient
+
+
+
+
+                                          -15-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                         Extra Information   Mark
+    Number
+    15 (a)(i)    opposite/unlike charges (attract)          + and – (attract)    1
+
+
+
+    Question     Acceptable Answers                         Extra Information   Mark
+    Number
+    15 (a)(ii)   now positively charged/                    ignore ‘neutral’     1
+                 like charges repel
+
+
+
+    Question     Acceptable Answers                         Extra Information   Mark
+    Number
+    15 (b)       charges on metal can move all over/                             1
+                 whole frame is charged/
+                 back is negative
+
+    15 (c)       give them a positive charge/                                    1
+                 cover them up
+
+    15 (d)       photocopier/fingerprinting                 Reject :             2
+                 (inkjet) printer                           prevent
+                 removing pollution from chimneys           explosions on
+                 sticking balloons to walls/any classroom   aircraft
+                 demonstration
+                 safe use of sparks
+
+
+
+
+                                           -16-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                  Ignore                  Mark
+    Number
+    16 (a)(i)    vibrate owtte                                                 1
+
+
+
+    16 (a)(ii)   randomly                                                      1
+                 slide over each other
+                 move around
+                 move freely
+
+
+    16 (b)       not close-packed                    reference to movement     1
+                 widely spaced                       or density
+                 not touching
+
+
+
+    Question     Acceptable Answers             Extra Information            Mark
+    Number
+    16 (c)       evaporation                                                   1
+                 boiling
+
+
+
+                                                           PAPER TOTAL 100 MARKS
+
+
+
+
+                                         -17-
+4420 IGCSE Physics Summer 2009
+    Physics 4420-2H Mark Scheme
+
+
+    Question    Acceptable Answers             Reject                          Mark
+    Number
+    1 (a)                                      two lines going from one          3
+                                               object or
+                                               two lines going to one graph.
+
+
+
+
+                or
+
+
+
+
+    Question    Acceptable Answers                                             Mark
+    Number                                              ct
+    1 (b)(i)    force           extension                distance                1
+                weight           x                       elasticity
+                load            strain                   length
+                mass                                     stretch
+                F
+                stress
+                          either order
+
+                directly dop                                                     1
+
+
+
+
+    Question    Acceptable Answers                       reject                Mark
+    Number
+    1 (b)(ii)   (graph) D                                spring                  1
+                just the straight line                   metal wire
+
+
+
+
+                                            -18-
+4420 IGCSE Physics Summer 2009
+    Question    Acceptable Answers             Extra             Ignore         Mark
+    Number                                     Information
+    2 (a)(i)    move hand further up and       owtte                              1
+                down
+                or Increase (size of)
+                vibration
+                or increase A
+
+
+    2 (a)(ii)   change or reduce frequency                       moves the        2
+                (1)                                              chair closer
+
+                                               scores both marks uses rope of
+                increase frequency/                              different
+                decrease period                                  length
+
+                hand (up and down)
+                faster/more often
+
+
+
+
+    Question    Acceptable Answers              Extra Information               Mark
+    Number
+    2 (b)       Use of v = f × λ                                                   1
+
+                1.5 x 0.8                                                          1
+
+                = 1.2 (m/s)                     nwn                                1
+
+
+
+
+    Question    Acceptable Answers                  Reject                      Mark
+    Number
+    2 (c)(i)                                                                       1
+                               A
+                                                    A
+                A
+
+                seen anywhere along spring
+
+                A
+
+                and
+                with at least one labelled
+
+
+
+
+                                             -19-
+4420 IGCSE Physics Summer 2009
+    2 (c)(ii)                           unlabelled   1
+                         B
+
+                B
+
+
+                dop
+
+
+
+
+                                 -20-
+4420 IGCSE Physics Summer 2009
+    Question   Acceptable Answers                   Extra Information     Mark
+    Number
+    3 (a)      expands                                                      1
+               less                                                         1
+
+               reduces no ecf                                               1
+
+               convection                                                   1
+
+                                                                            1
+               conduction ecf                       either order            1
+               radiation ecf
+
+
+
+    Question   Acceptable Answers                   Extra Information     Mark
+    Number
+    3 (b)      Use of W = m × g and/or 3 500 x 10                           1
+               = 35 000 (N)                         nwn                     1
+
+                                                    allow use of 9.8 or
+                                                    9.81
+                                                    (34 300 or 34335)
+
+
+
+
+                                      -21-
+4420 IGCSE Physics Summer 2009
+    Question    Acceptable Answers                Extra Information                Mark
+    Number
+    4 (a)(i)    Becquerel(s)                                                         1
+                Bequerel(s)
+                Becuerel(s)
+                Becqerel(s)
+                Beckerel(s)
+
+    Question    Acceptable Answers                           Extra Information     Mark
+    Number
+    4 (a)(ii)   2 half lives / 2 divisions by 2                                      2
+                2 500 (Bq)                                   nwn
+
+                                                             2 500 scores both
+                                                             marks
+
+    Question    Acceptable Answers                             Ignore              Mark
+    Number
+    4 (b)(i)    same                                           electrons             2
+                number of protons                              particle
+                atomic number                                  molecule
+                element                                        atom
+
+                different
+                number of neutrons
+                nucleons
+                mass number
+                nucleon number
+                dop
+
+    Question    Acceptable Answers                             Extra Information   Mark
+    Number
+    4 (b)(ii)   background (radiation)                                               1
+                background (activity)
+                background (radioactivity)
+
+
+    Question    Acceptable Answers                    Reject                       Mark
+    Number
+    4 (c)       tracer/leak detector                  nuclear energy                 2
+                dating                                nuclear weapons
+
+                smoke detector/fire alarm
+
+                thickness or quality
+                control/gauging
+
+                crack detection
+                sterilising/destroy bacteria
+                                      ANY TWO
+
+
+
+
+                                             -22-
+4420 IGCSE Physics Summer 2009
+    Question    Acceptable Answers               Extra Information             Mark
+    Number
+    5 (a)       6/20 = 24/N                      or any transposed form          1
+
+                N = 80                           nwn                             1
+
+
+
+    Question   Acceptable Answers           Reject           Ignore             Mark
+    Number
+    5 (b)      reverse input and output                      reverse current     1
+               OWTTE
+
+    5 (c)      output too high/ output      high current                         1
+               dangerous/240 V
+
+
+    5 (d)      reduce current/reduce                         reduces             1
+               power loss/reduce energy                      resistance more
+               loss/reduce heat loss                         efficient
+
+
+
+
+                                          -23-
+4420 IGCSE Physics Summer 2009
+    Question    Acceptable Answers                    Extra Information       Mark
+    Number
+    6 (a)(i)    opposite/unlike charges (attract)     + and – (attract)         1
+
+
+
+    Question    Acceptable Answers                    Extra Information       Mark
+    Number
+    6 (a)(ii)   now positively charged/               ignore ‘neutral’          1
+                like charges repel
+
+
+
+    Question    Acceptable Answers                    Extra Information       Mark
+    Number
+    6 (b)       charges on metal can move all over/                             1
+                whole frame is charged/
+                back is negative
+
+    6 (c)       give them a positive charge/                                    1
+                cover them up
+
+    6 (d)       photocopier/fingerprinting            Reject :                  2
+                (inkjet) printer                      prevent explosions on
+                removing pollution from chimneys      aircraft
+                sticking balloons to walls/any
+                classroom demonstration
+                safe use of sparks
+
+
+
+
+                                          -24-
+4420 IGCSE Physics Summer 2009
+    Question    Acceptable Answers             Ignore                  Mark
+    Number
+    7 (a)(i)    vibrate owtte                                            1
+
+
+
+    7 (a)(ii)   randomly                                                 1
+                slide over each other
+                move around
+                move freely
+
+
+    7 (b)       not close-packed               reference to movement     1
+                widely spaced                  or density
+                not touching
+
+
+
+    Question    Acceptable Answers             Extra Information       Mark
+    Number
+    7 (c)       evaporation                                              1
+                boiling
+
+
+
+
+                                        -25-
+4420 IGCSE Physics Summer 2009
+    Question   Acceptable Answers                 Extra            Reject        Mark
+    Number                                        Information
+    8 (a)      has                                                                 1
+               size/magnitude/(quantitative)                           unit
+               value/ quantity /amount            either order
+               and
+               direction
+
+
+
+    Question    Acceptable Answers                Extra Information              Mark
+    Number
+    8 (b)       (unbalanced force =) X-Y                                           1
+
+                or in words
+
+                e.g. forward force – backward
+                force
+
+                forward force - drag
+
+
+
+    Question    Acceptable Answers                Extra Information
+    Number                                                                       Mark
+    8 (c)       acceleration is a vector                                           2
+                or
+                acceleration is not a scalar
+                                                  acceleration and any one
+                                                  other from the list are
+                                                  vectors/not scalars scores 1
+
+
+
+
+                                           -26-
+4420 IGCSE Physics Summer 2009
+    Question   Acceptable Answers             Reject                    Mark
+    Number
+    9 (a)      uniform                        continuous                  1
+               constant                       linear
+               uniformed                      strong
+               regular                        equal
+                                              even
+                                              balanced
+                                              attractive
+                                              the same
+                                              polar
+
+
+
+    Question   Acceptable Answers             Extra Information         Mark
+    Number
+    9 (b)      north/N ..... south/S          correct order essential     1
+
+
+
+    Question   Acceptable Answers             Reject                    Mark
+    Number
+    9 (c)      charged                        positive                    1
+               positive or negative           negative
+
+               parallel/along owtte           towards                     1
+
+
+
+
+                                       -27-
+4420 IGCSE Physics Summer 2009
+    Question      Acceptable Answers                 Extra Information             Mark
+    Number
+    10 (a)(i)     pressure (difference)              or any correctly transposed    1
+                  = density × g × height             version
+
+                  (g may be referred to as           accept d for density
+                  ‘gravity’ but not
+                  ‘acceleration’)
+
+                  p = hρg
+
+
+    10 (a)(ii)    1025 × 10 × any height             1025 x 10 x 135 = 1 383 750    1
+                                                     or
+                                                     1025 x 10 x 15 = 153 750
+                                                     or
+                                                     1025 x 10 x 150 = 1 537 500
+
+                  1025 x 10 x (135-15)               nwn                            1
+                  = 1 230 000                        1 205 400 or 1 206 630
+
+                  pascal(s)/Pa                       allow N/m2                     1
+
+                  or 1230 kilopascal(s)/kPa
+
+
+    Question      Acceptable Answers             Reject                            Mark
+    Number
+    10 (a)(iii)   in all directions              downwards                          1
+                  all around
+
+
+
+    Question      Acceptable Answers                 Extra Information             Mark
+    Number
+    10 (b)        air/atmosphere                                                    1
+                  /gas(es)/named gas                 ignore ideas of collisions
+
+                                                                                    1
+                  either weight of ......
+                  or
+                  ...... above us dop
+
+
+
+
+                                              -28-
+4420 IGCSE Physics Summer 2009
+    Question    Acceptable Answers        Reject                       Mark
+    Number
+    11 (a)      variable resistance       resistance                     1
+                variable resistor         resistor
+                rheostat                  thermistor
+
+
+    11 (b)      rate .....                                               1
+
+                charge or any named
+                charged particle
+
+    11 (c)      coulomb(s)                C                              1
+
+                amp(ere)(s)               A                              1
+
+                sec(ond)(s)               s                              1
+                                          ignore quantity e.g charge
+    11 (d)(i)   electrons                                                1
+
+
+    11(d)(ii)   negatively charged                                       1
+                or
+                attracted to positive
+                or
+                repelled from negative
+
+
+
+
+                                         -29-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                   Extra Information             Mark
+    Number
+    12 (a)(i)    acceleration = change in velocity    or any correctly transposed   1
+                                   time (taken)       version
+                                                      allow ‘speed’ instead of
+                 a = (v – u) /t                       ‘velocity’
+
+
+    12 (a)(ii)   correct pair of readings from the                                      1
+                 graph
+                 e.g. 45 m/s and 30 minutes
+
+                 45/1800 = 0.025                      45/30 = 1.5    45/0.5 = 90        1
+                 nwn                                  nwn            nwn
+                                                                                        1
+                 m/s2                                 m/s/min        m/s/h
+
+
+
+    Question     Acceptable Answers                    Ignore                       Mark
+    Number
+    12 (b)       50 m/s       scores 2 marks           terminal velocity                2
+
+                 or
+
+                 constant      velocity
+                 steady        speed
+                 uniform       motion                                                   1
+                 or
+                 not accelerating
+
+                 scores only 1 mark
+
+
+    12 (c)       km or kilometre                                                        1
+
+
+
+
+                                               -30-
+4420 IGCSE Physics Summer 2009
+    Question      Acceptable Answers                   Ignore                  Mark
+    Number
+    13 (a)(i)     weight/gravity is greater than       upthrust                 1
+                  friction/drag
+                   ora
+                  or
+                  downward force greater than
+                  upward force
+                  ora
+    13 (a)(ii)    air resistance                       upthrust                 1
+                  air friction                         wind
+                  drag
+
+
+    13 (a)(iii)   increases                                                     1
+                  (gets) bigger
+                  (gets) larger
+                  builds up
+
+
+
+    Question      Acceptable Answers               Reject               Mark
+    Number
+    13 (a)(iv)    terminal velocity                                     1
+                  terminal speed
+
+
+    Question      Acceptable Answers               Extra Information    Mark
+    Number
+    13 (b)(i)     (kinetic energy) = ½ mass ×      or (KE) = ½ m v2     1
+                  speed 2
+                                                   or any correctly
+                                                   transposed version
+
+
+    13 (b)(ii)    32.4 = ½ × 0.80 × v2             v2 = 81 or v = √81   1
+                                                   scores 1st mark
+                                                                        1
+                  v=9    nwn
+                                                                        1
+                  m/s or    metres/second
+
+
+
+
+                                            -31-
+4420 IGCSE Physics Summer 2009
+    Question   Acceptable Answers    Extra Information                  Mark
+    Number
+    14 (a)     Use of p1V1 = p2V2                                        1
+
+               250 × 450
+                 200                                                     1
+
+               = 560 (kPa)           562.5 scores 2                      1
+
+
+    14 (b)     no change in          or the gas does not get any         1
+               temperature           hotter/cooler
+
+                                                                         1
+               mass stays constant   or no gas escapes (from the gas-
+                                     holder)
+
+                                     answers in either order
+
+
+    Question   Acceptable Answers    Reject                             Mark
+    Number
+    14 (c)     kilopascal(s)          kN/m2                              1
+               1000 pascals          pascal
+
+                                     ignore pressure
+
+
+               any recognisable
+               spelling
+
+
+
+
+                                     -32-
+4420 IGCSE Physics Summer 2009
+    Question      Acceptable Answers                       Extra Information       Mark
+    Number
+    15 (a)(i)     (GPE =)                                                            1
+                  mass × acceleration due to gravity ×     or any correctly
+                  height                                   transposed version
+
+                  mass × gravitational field strength ×
+                  height
+
+                  mass × gravity × height
+
+                  weight x height
+
+                  gravitational force (on mass) x height
+
+                  mgh
+
+    15 (a)(ii)    400 × 10 × 8                                                       1
+
+                  = 32 000 (J) nwn                         scores both marks         1
+
+    15 (a)(iii)   32 000 (J)                               or candidate’s answer     1
+                                                           for (a)(ii)
+
+
+
+    Question      Acceptable Answers                  Extra Information            Mark
+    Number
+    15 (b)(i)     either (1)                          or(2)
+                  short stopping time                 short stopping distance        1
+
+                  large deceleration                  large amount of energy         1
+                  or large negative acceleration      transferred
+
+
+                  force =                             work done = force x            1
+                  mass x deceleration/acceleration    distance
+                  or F = m x a                        W=Fxd
+                  or F is proportional to a
+
+
+
+                                                      no mix and match (1) and
+                                                      (2)
+
+
+    15(b)(ii)     up(wards)                                                          1
+
+
+
+
+                                             -33-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers          Extra Information   Mark
+    Number
+    16 (a)       -273                        do not credit 273     1
+
+                 0/zero
+
+
+
+    Question     Acceptable Answers          Extra Information   Mark
+    Number
+    16 (b)(i)    increases                                         1
+                 faster
+                 speeds up
+
+
+    16 (b)(ii)   increases                                         1
+
+
+
+
+    Question     Acceptable Answers          Ignore              Mark
+    Number
+    16 (c)       (average) (kinetic          pressure doubles      1
+                 energy)doubles
+
+
+
+
+                                      -34-
+4420 IGCSE Physics Summer 2009
+    Question   Acceptable Answers                    Reject                         Mark
+    Number
+    17 (a)     magnetic field                        field                            1
+               electromagnetic field                 electric field
+                                                     magnetic force
+
+    Question   Acceptable Answers                     Extra Information             Mark
+    Number
+    17 (b)     (Fleming’s) left hand (rule)           Reject ‘left hand grip          1
+                                                      rule’
+               thumb - motion/movement/force                                          1
+               first finger - (magnetic) field        may be given either in
+               second finger – current                writing or on a diagram but
+                                                      do not credit if there is a
+                                                      contradiction
+               field from north/N to south/S                                          1
+               or left to right                       may be given either in
+               and                                    writing or on a diagram but
+               current from positive/+ to             do not credit if there is a
+               negative/-                             contradiction
+               or downwards
+
+
+
+    Question   Acceptable Answers                    Extra Information              Mark
+    Number
+    17 (c)     any one                                                                1
+                   • increase the
+                      current or voltage
+
+                   •   use a stronger/more           not : bigger magnet
+                       powerful magnet
+
+                   •   move magnets closer
+                       together
+
+                   •   longer length of wire in
+                       the field
+
+                   •   reduce the
+                       resistance/use a thicker
+                       wire
+
+
+    Question   Acceptable Answers                    Extra Information              Mark
+    Number
+    17 (d)     (loud)speaker                                                          1
+               headphones
+
+
+
+
+                                              -35-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                 Extra Information                  Mark
+    Number
+    18 (a)       path continues along the           arrow not essential but a            1
+                 surface as a horizontal line to    contradictory arrow cancels
+                 the right                          the mark
+
+    18 (b)       either                             or                                   1
+
+                 for refraction to take place       if the angle of incidence is
+                 the angle of incidence must        greater than the critical angle
+                 be smaller than or equal to        (total internal) reflection will
+                 the critical angle                 occur
+
+                 or angle of incidence for
+                 which angle of refraction is 90
+                 degrees.
+
+    18 (c)       sine of =            1      .      or sin c = 1                         1
+                 critical angle   refractive                   n
+                 index
+                                                    or any correctly transposed
+                                                    version
+
+    Question     Acceptable Answers             Extra Information                      Mark
+    Number
+    18 (d)(i)    it will be (totally            allow minor misspellings but do not      1
+                 internally)reflected           credit
+                 (towards the sea- bed)         any word which could just as well
+                                                be
+                                                refracted
+    18 (d)(ii)   total internal reflection      all three words essential                1
+
+                                                allow minor misspellings but do not
+                                                credit
+                                                any word which could just as well
+                                                be
+                                                refraction
+
+    Question     Acceptable Answers                      Extra Information             Mark
+    Number
+    18 (e)       continued in a straight line and        angle of incidence = angle      1
+                 reflected at the inside face of the     of reflection
+                 optical fibre                           as judged by eye
+
+
+                 two, three or four reflections                                          1
+                 seen in total
+                                                         further arrows not
+                                                         essential but a
+                                                         contradictory arrow loses a
+                                                         mark
+
+
+
+
+                                             -36-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers             Extra Information       Mark
+    Number
+    19 (a)                                      if more than one            1
+                                                arrow links a feature
+                                                or an observation
+                                                box do not credit
+                                                either arrow                1
+
+
+
+                                                                            1
+
+
+
+
+    Question     Acceptable Answers             Extra Information   Mark
+    Number
+    19 (b)       4                              must be correct         1
+                     He                         in every detail
+                 2
+
+
+
+    Question     Acceptable Answers             Extra Information   Mark
+    Number
+    19 (c)(i)    14            0                must be correct         1
+                         N +    e               in every detail
+                     7         -1
+
+
+    19 (c)(ii)   beta/β (radiation)                                     1
+
+                 electrons are emitted                                  1
+
+                 independent marks
+
+
+
+
+                                                   PAPER TOTAL 120 MARKS
+
+
+
+
+                                         -37-
+4420 IGCSE Physics Summer 2009
+    Physics 4420-03 Mark Scheme
+
+
+    Question    Acceptable Answers                         Extra Information   Mark
+    Number
+    1 (a)(i)    1.12 (seconds)                                                 1
+                1.12
+                1.12 s
+
+
+    Question    Acceptable Answers                         Extra Information   Mark
+    Number
+    1 (a)(ii)   1. getting less with time
+                reaction time gets quicker each time
+                getting less left to right
+                They are all the same within the range
+                0.22 to 0.15
+
+                Reject they are all the same               1
+
+                2. starting and stopping at will
+                not having to react as he is the one
+                starting the process
+                It is not a reaction to something
+                happening
+                only tests how quickly he can move his
+                finger                                     1                   2
+
+                Reject watch has a time lag
+
+
+    Question    Acceptable Answers             Extra Information               Mark
+    Number
+    1 (b)       12.5                                                           1
+
+                30 –12.5                       Correct subtraction from 30     1
+
+
+                = 17.5                                                         1
+
+                Correct final answer with
+                no working gets three
+                marks
+
+
+
+
+                                            -38-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                          Extra Information   Mark
+    Number
+    1 (c)(i)     7/seven                                                         1
+
+
+    Question     Acceptable Answers                          Extra Information   Mark
+    Number
+    1 (c)(ii)    7 x 0.02                                                        1
+                 = 0.14 (s)                                                      1
+
+                 8 x 0.02 scores 0/2
+                 7 x 0.2 scores 0/2
+
+
+    Question     Acceptable Answers                          Extra Information   Mark
+    Number
+    1 (c)(iii)   dots getting further apart
+                 gaps getting bigger( and bigger)
+                 dots at start closer than dots at end                           1
+
+
+
+    Question     Acceptable Answers                          Extra Information   Mark
+    Number
+    1 (c)(iv)    0.19 s ecf                                                      1
+
+                 Allow tolerance of ± 0.005 s
+
+                 Allow correct time (0.19) if distance not
+                 written down.
+                 No credit for wrong time if distance not
+                 written down
+
+
+
+
+                                             -39-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                          Extra Information   Mark
+    Number
+    2 (a)(i)     87                                          reject 86.73        1
+                 87 g
+                 87 grams/grammes
+                 0087
+
+
+    Question     Acceptable Answers                          Extra Information   Mark
+    Number
+    2 (a)(ii)    • wrong units/ balance shows mass           ANY TWO             2
+                   (not force)
+
+                 • difficult to exert same force each time
+
+                 • balance needs constant not
+                   momentary force/force changes as
+                   key is pressed
+
+
+    Question     Acceptable Answers                          Extra Information   Mark
+    Number
+    2 (b)(i)     1.6 (May be on diagram)                                         1
+                 1.6 x 1.6 = 2.56/ 2.6                                           1
+
+
+
+    Question     Acceptable Answers                          Extra Information   Mark
+    Number
+    2 (b)(ii)    0.73 /2.56 ecf for area                                         1
+                 = 0.28/0.281/0.285/0.29                                         1
+                 2 or 3 s.f.                                                     1
+
+
+
+    Question     Acceptable Answers                          Extra Information   Mark
+    Number
+    2 (b)(iii)   Link to sf in raw data                                          1
+
+                 Ignore answer in terms of dp
+                 ignore description of rounding
+
+                 0.29 is 3sf does not score
+
+                 Allow same number of figures as force
+                 (because 0.73 is the least accurate
+                 item of data)
+
+                 Have same margin of accuracy as data
+
+
+
+
+                                              -40-
+4420 IGCSE Physics Summer 2009
+    Question    Acceptable Answers                          Extra Information     Mark
+    Number
+    3 (a)       3.6                                                               1
+
+
+    Question    Acceptable Answers                          Extra Information     Mark
+    Number
+    3 (b)(i)    27                                          Working not           1
+                                                            required for mark
+
+    Question    Acceptable Answers                          Extra Information     Mark
+    Number
+    3 (b)(ii)   one reading/There is an anomalous           Ignore distance       1
+                result/ 52                                  changed               1
+                taken for 2 minutes/ more than a minute     Ignore another
+                DOP                                         source was
+                                                            present
+
+    Question    Acceptable Answers                          Extra Information     Mark
+    Number
+    3 (c)(i)    6 / 0 to 6 (cm)                                                   1
+
+
+    Question    Acceptable Answers                          Extra Information     Mark
+    Number
+    3 (c)(ii)   1. Find background count                    ANY FIVE              5
+                2. Place detector close to/touching
+                   source
+                3. Record counts (in one minute) /
+                   measure count rate/ measure
+                   counts per minute                        Reject if candidate
+                4. Repeat for other distances               claims real count
+                5. Note distance when/until count rate      can become zero
+                   is about background count/ 27
+
+                6. Deduct background count from
+                   readings
+                7. Reference to valid safety
+                   aspect
+
+                      Failure to refer to background will
+                      score points 2, 3, 4 and 7 only
+
+
+    Question    Acceptable Answers                          Extra Information     Mark
+    Number
+    3 (d)(i)    Using tweezers to handle the                                      1
+                radioactive source
+
+
+
+    Question    Acceptable Answers                          Extra Information     Mark
+    Number
+
+
+
+
+                                               -41-
+4420 IGCSE Physics Summer 2009
+    3 (d)(ii)      •   In darkroom could not locate      Any two points   2
+                       source/light makes no difference
+                       (to decay rate)
+                   •   Fans make no difference
+                   •   Alpha particles only travel short
+                       distance in air.
+                       No need for lead screen.
+
+                Reject answer about tweezers
+
+
+
+
+                                          -42-
+4420 IGCSE Physics Summer 2009
+    Question    Acceptable Answers                   Extra Information         Mark
+    Number
+    4 (a)       ammeter/cell/rheostat (any           Allow any symbol that     1
+                missing 0/2)                         could represent a power
+                working series circuit               source                    1
+                                                     Allow switch
+                                                     Any resistor or lamp or
+                                                     LED loses second mark
+
+    Question    Acceptable Answers                         Extra Information   Mark
+    Number
+    4 (b)(i)    rule                                                           1
+                ruler
+                metre rule
+                metre ruler
+                metre stick
+                measuring tape
+
+    Question    Acceptable Answers                         Extra Information   Mark
+    Number
+    4 (b)(ii)   Measure or set L and measure I                                 1
+                move slider and note L and I                                   1
+                further repeats                                                1
+
+                Note that to gain three marks the
+                values for both length and current must
+                be recorded more than twice
+
+                Examples
+
+                Measure length and Increase L by 1 cm
+                each time and record I for each
+                distance (3 marks)
+
+                Move slider several times noting L and I
+                (3 marks)
+
+                Measure L and I, record I for different
+                lengths (2 marks)
+
+                Take reading of I at 0 cm move 1cm at
+                a time reading I each time (3 marks)
+
+
+    Question    Acceptable Answers                         Extra Information   Mark
+    Number
+    4 (c)        .15                                                           1
+                0.15
+                0.150
+
+
+
+
+                                             -43-
+4420 IGCSE Physics Summer 2009
+    Question     Acceptable Answers                                Extra Information   Mark
+    Number
+    4 (d)(i)     column headings                                                       1
+                 units                                                                 1
+                 readings in order                                                     1
+
+                 First Mark Amps/I/A/Current and
+                 Distance/ length/ L
+                 second mark both units seen once
+                 somewhere
+                 Third mark readings ascending or
+                 descending but loses mark if one or
+                 more wrong
+
+
+    Question     Acceptable Answers                                Extra Information   Mark
+    Number
+    4 (d)(ii)    plots within ±1 mm                                2 marks –1 each
+                 no blobs >1mm                                     wrong
+
+
+                 label both axes with units                        1                   3
+
+    Question     Acceptable Answers                                Extra Information   Mark
+    Number
+    4 (d)(iii)   circle (the candidates) 6, 0.14                                       1
+
+    Question     Acceptable Answers                                Extra Information   Mark
+    Number
+    4 (d)(iv)    curve                                                                 1
+
+                 Dot to dot with or without benefit of ruler 0/1
+                 Curve taking in 6, 0.14 0/1
+
+    Question     Acceptable Answers                                Extra Information   Mark
+    Number
+    4 (d)(v)     measured L from wrong end                         Reference to        1
+                                                                   inaccurate
+                                                                   measurements do
+                                                                   not score
+
+
+
+
+                                                    -44-
+4420 IGCSE Physics Summer 2009
+    Question   Acceptable Answers                        Extra Information   Mark
+    Number
+    4 (e)      high current/overheat/higher percentage                       1
+               uncertainty
+
+               examples
+               Current too high for this ammeter
+               Ammeter scale too small
+               Reading would be more than 0.5A
+               Result too large to plot on the graph
+
+
+
+                                                              PAPER TOTAL 50 MARKS
+
+
+
+
+                                          -45-
+4420 IGCSE Physics Summer 2009
+Further copies of this publication are available from
+Edexcel Publications, Adamsway, Mansfield, Notts, NG18 4FN
+Telephone 01623 467467
+Fax 01623 450481
+Email publications@linneydirect.com
+
+Order Code UG021476
+For more information on Edexcel qualifications, please visit www.edexcel.com/quals
+
+Edexcel Limited. Registered in England and Wales no.4496750
+Registered Office: One90 High Holborn, London, WC1V 7BH
+

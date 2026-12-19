@@ -1,0 +1,417 @@
+Mark Scheme (Results)
+
+
+Summer 2024
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2024
+Question Paper Log Number P73430A
+Publications Code 4PH1_2PR_2406_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2024
+General Marking Guidance
+
+
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+            •   Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+            •   Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+ Question
+                                    Answer                                   Notes              Marks
+ number
+1 (a)       y-axis: one from                                        ignore brightness             2
+               • luminosity;
+               • absolute magnitude;                                allow magnitude
+                                                                    absolute
+               • power;
+            x-axis: one from
+                • temperature;
+                • colour;
+                • spectral class;
+                                                                    1 mark if both labels
+                                                                    correct but on the
+                                                                    wrong axes
+
+
+  (b)       main sequence;                                                                        1
+
+
+   (c)      B;                                                                                    1
+
+            A is incorrect because it is a red giant
+            C is incorrect because it is a hot main sequence star
+            D is incorrect because it is a cool main sequence
+            star
+
+
+  (d)       C;                                                                                    1
+
+            A is incorrect because red giants are cooler than
+            the Sun
+            B is incorrect because white dwarf stars are fainter
+            than the Sun
+            D is incorrect because this star is both cooler and
+            fainter than the Sun
+
+
+
+                                                                      Total for Question 1 = 5 marks
+ Question
+                                   Answer                     Notes              Marks
+ number
+2 (a)       one mark for each correct row;;;                                       3
+
+
+
+
+  (b)       control rods absorb neutron(s);          ignore controls rate of       2
+                                                     reaction
+                                                     condone stops
+                                                     neutron(s)
+            moderator reduces speed of neutron(s);   allow reduces kinetic
+                                                     energy of neutron(s)
+                                                     ignore controls speed
+
+
+
+                                                      Total for Question 2 = 5 marks
+ Question
+                                    Answer                                      Notes               Marks
+  number
+3 (a)       liquid arrangement:                                        ignore if particles don’t        4
+                                                                       fill entire box
+            attempt to draw most particles in contact with each        reject if gap large
+            other;                                                     enough to draw another
+                                                                       particle
+            random arrangement;
+
+            solid arrangement:                                         ignore if particles don’t
+                                                                       fill entire box
+            attempt to draw particles in contact with each other;      reject if gap large
+                                                                       enough to draw another
+                                                                       particle
+            regular arrangement;
+
+
+   (b)      line drawn decreasing from any high temperature to any     allow straight lines and         3
+            low temperature;                                           curves
+            single constant temperature stage drawn in the middle      DOP
+            of the cooling (to show freezing);                         ignore constant
+                                                                       temperature at the end
+                                                                       of the process
+            temperature axis labelled with suitable values e.g. line   all three temperatures
+            starts at 80, flat stage at 30 and line ends at 20;        required
+                                                                       ignore scale
+
+
+
+                                                                       Total for Question 3 = 7 marks
+ Question
+                                  Answer                                 Notes              Marks
+  number
+4 (a)       at least one transformer drawn in the space         drawing must be clearly       3
+            between power station and school;                   recognisable as a
+                                                                transformer (e.g. two
+                                                                coils) or correctly
+                                                                labelled
+            second similar object drawn in the space between    ignore pylons and
+            power station and school;                           transmission lines
+            transformer/object nearest power station labelled   allow if transformers
+            “step-up” and transformer/object nearest school     drawn accurately i.e.
+            labelled “step-down”;                               more turns on
+                                                                secondary coil for step-
+                                                                up etc.
+
+
+   (b)      (because) current causes wires/cables to heat up;   link between current          3
+                                                                and heating must be
+                                                                clear
+            idea of low/decreased/less current;
+            reduces energy loss (to the surroundings);          allow reduces energy
+                                                                dissipated/wasted
+                                                                ignore heat loss
+
+
+
+                                                                 Total for Question 4 = 6 marks
+ Question
+                                   Answer                                   Notes              Marks
+  number
+5 (a)       both forces are the same size/magnitude/equal;         ignore same force             2
+            forces are in opposite directions;                     allow one (force) is left
+                                                                   and the other (force) is
+                                                                   right
+                                                                   “forces are equal and
+                                                                   opposite” / “every
+                                                                   action has an equal and
+                                                                   opposite reaction”
+                                                                   scores 1 mark if no
+                                                                   other marks awarded
+
+
+   (b)      substitution into p = m × v;                                                         2
+            evaluation;                                            -1 for POT error from
+                                                                   incorrectly converting
+                                                                   kg to g
+
+            e.g.
+            (momentum =) 0.018 × 4.9
+            (momentum =) 0.088 (kg m/s)                            allow 0.09, 0.0882 (kg
+                                                                   m/s)
+
+
+   (c)      use of conservation of momentum;                       seen explicitly or            4
+                                                                   implied from working
+            setting up equation to be solved;                      allow ecf from (b)
+            rearrangement;
+            evaluation to 2 or more significant figures;           ignore 0.6 as given in
+                                                                   question
+                                                                   answer of 0.095… scores
+                                                                   3 marks
+            e.g.
+            momentum is conserved
+            0.088 = 0.018 × −3.5 + 0.265 × v
+            v = [0.088 + 0.063]/0.265
+            v = 0.57 (m/s)                                         allow any answer
+                                                                   rounding to 0.57
+
+
+   (d)      use of KE = ½ × m × v2;                                seen explicitly or            4
+                                                                   implied from working
+            evaluation of KE before collision;                     allow 0.2, 0.22, 0.216,
+                                                                   0.216… (J)
+            evaluation of KE after collision;                      allow 0.15-0.16 (J) OR
+                                                                   0.110 AND 0.043 seen in
+                                                                   working
+            comparison with correct conclusion that collision is   DOP
+            not elastic/inelastic;                                 allow ecf from KE
+                                                                   calculations
+
+
+
+                                                                   Total for Question 5 = 12 marks
+ Question
+                                 Answer                               Notes                Marks
+  number
+6 (a)       any one advantage for solar:                  ignore renewable                   4
+                • produces no noise;
+                • available in all locations;
+                • no greenhouse/polluting/harmful gases
+                   produced;
+
+            any one disadvantage for solar:               ignore statements relating
+                                                          to cost
+               •   dependent on amount of sun(light);     allow doesn’t work at night,
+                                                          depends on the weather
+               •   requires large area of panels;         allow takes up lots of space,
+                                                          idea that it takes away land
+                                                          for farming/agriculture etc.
+
+            any one advantage for geothermal:             ignore renewable
+                • can be used all day;                    allow it is reliable, does not
+                                                          depend on the weather
+               •   requires small amount of space;
+               •   produces very little/no noise;
+
+            any one disadvantage for geothermal:          ignore statements relating
+                                                          to cost
+               •   not available in all locations;
+               •   releases some                          allow other named gases
+                   greenhouse/polluting/harmful gases;    e.g. ammonia etc.
+               •   possible pollution of ground water;
+(b)   (i)     two columns/rows with headings of “distance” and       ignore additional column for       3
+              “voltage”;                                             experiment number
+              units included correctly in both column headings;      reject if units included with
+                                                                     data in the body of the table
+              all data recorded correctly to the same number of
+              decimal places as originally presented;
+
+              e.g.
+
+
+
+
+      (ii)    any one of:                                                                               1
+                  • power/luminosity (of lamp);                      condone same lamp
+                  • (amount of) background light;                    ignore amount of light, light
+                  • brightness of lamp;                              intensity, brightness, same
+                  • light intensity of lamp;                         solar cell etc.
+
+      (iii)   any two from:                                                                             2
+                MP1. idea that lamp / solar cell is not 100%
+                     efficient;
+                MP2. not all light produced by lamp is received by   allow light spreads out in all
+                     solar cell;                                     directions
+                MP3. energy losses {in connecting wires / to         allow energy
+                     surroundings / as heat};                        wasted/dissipated for
+                                                                     energy losses
+
+
+
+                                                                      Total for Question 6 = 10 marks
+  Question
+                                       Answer                                 Notes              Marks
+  number
+7  (a)           idea that time (between hits) is too short /        ignore thinking               1
+                 reaction/thinking time is an issue;                 distance, human error
+
+
+   (b)   (i)     11.18 circled;                                                                    1
+
+
+         (ii)    idea that student miscounted the number of block    ignore “reaction time”,       1
+                 hits;                                               human error
+                                                                     allow idea that timer
+                                                                     was started late /
+                                                                     stopped early
+                                                                     allow idea that distance
+                                                                     to wall is different
+
+         (iii)   evaluation of a mean value;                         allow even if anomaly         3
+                                                                     included
+                 evaluation of a mean value excluding anomaly;       allow ecf from (i)
+                 final answer correctly given to 2 decimal places;   independent mark
+
+                 e.g.                                                11.642 scores 1 mark
+                                                                     11.64 scores 2 marks
+                 mean = 11.642 (s)
+                 mean = 11.7575 (s)
+                 mean = 11.76 (s)                                    11.75 scores 2 marks
+
+         (iv)    substitution into given formula;                    allow ecf from (iii)          3
+                                                                     condone lack of ×2 and
+                                                                     ÷20
+                 evidence of doubling distance OR dividing time by
+                 20;
+                 evaluation;
+                                                                     8.5 (m/s) scores 1 mark
+                                                                     17, 170 (m/s) scores 2
+                                                                     marks
+                 e.g.
+                 speed = (2×) 100 / 11.76(÷20)
+                 distance = 200m OR time = 0.59s
+                 speed = (200 / 0.59) = 340 (m/s)                    allow 340.2…, 340.1…
+                                                                     (m/s)
+
+
+
+                                                                       Total for Question 7 = 9 marks
+Question number                               Answer                                     Notes                  Marks
+8    (a)    (i)    idea that proton and plate have opposite charges;            allow proton is positive          1
+                                                                                ignore different charges
+
+            (ii)   substitution into a = (v-u)/t;                                                                 3
+                   rearrangement;
+                   evaluation to 2 s.f. or more;
+                                                                                award full marks for
+                                                                                using given time to
+                                                                                calculate either
+                                                                                acceleration or speed to
+                                                                                4 s.f. or more
+                   e.g.
+                   1.90 × 1011 = 1.38 × 105 / t
+                   t = 1.38 × 105 / 1.90 × 1011
+                   t = 7.26… × 10-7 (s)                                         allow 0.000 000 73,
+                                                                                7.3 × 10-7 (s)
+                                                                                condone 0.000 000 72,
+                                                                                7.2 × 10-7 (s)
+
+
+     (b)    (i)    into the page / eq;                                                                            1
+                                                                                allow
+
+            (ii)   any two from:                                                                                  2
+                   idea that force increases;
+                   acceleration increases;                                      ignore (proton) speed
+                                                                                increases
+                   proton moves in tighter circle / hits detector further to    allow hits detector
+                   the left;                                                    closer to hole
+                                                                                allow path of proton is
+                                                                                shorter
+                                                                                allow if seen on
+                                                                                diagram
+
+
+
+                                                                               Total for Question 8 = 7 marks
+    Question
+                                     Answer                                    Notes              Marks
+    number
+9    (a)       microphone;                                                                          1
+
+
+     (b)       any roughly sine-shaped wave drawn on the screen;      allow triangle wave           5
+               amplitude of trace = 2 squares;
+               substitution into f = 1 / T;                           e.g. 250 = 1/T
+                                                                      or T = 1/250
+               evaluation of time period = 0.004 (s);
+               trace drawn on oscilloscope has period of 4 squares;   automatically scores
+                                                                      last three marking
+                                                                      points
+               e.g.
+
+
+
+
+     (c)       single use of data from graph to show that             constant should be            3
+               frequency × wavelength = constant;                     between 320 and 360
+                                                                      depending on data used
+               second use of data from graph to show that
+               frequency × wavelength = constant;
+
+               clear comparison of constants to show they are
+               (approximately) equal AND conclusion that the
+               relationship is inversely proportional;
+
+
+
+                                                                       Total for Question 9 = 9 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

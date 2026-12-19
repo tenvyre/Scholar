@@ -1,0 +1,580 @@
+Mark Scheme (Results)
+
+November 2023
+
+
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 1P and Science Double
+Award (4SD0) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page
+at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across
+70 countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+November 2023
+Question Paper Log Number P73427A
+Publications Code 4PH1_1P_MS_2311
+All the material in this publication is copyright
+© Pearson Education Ltd 2023
+General Marking Guidance
+
+
+               All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as they
+                mark the last.
+               Mark schemes should be applied positively. Candidates must
+                be rewarded for what they have shown they can do rather than
+                penalised for omissions.
+               Examiners should mark according to the mark scheme not
+                according to their perception of where the grade boundaries
+                may lie.
+               There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+               All the marks on the mark scheme are designed to be awarded.
+                Examiners should always award full marks if deserved, i.e. if
+                the answer matches the mark scheme. Examiners should also
+                be prepared to award zero marks if the candidate’s response
+                is not worthy of credit according to the mark scheme.
+               Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+               When examiners are in doubt regarding the application of the
+                mark scheme to a candidate’s response, the team leader must
+                be consulted.
+               Crossed out work should be marked UNLESS the candidate has
+                replaced it with an alternative response.
+    Question
+                                     Answer                                     Notes              Marks
+    number
+1     (a)      D (universe);                                                                         1
+
+               A is incorrect because the Milky way is the name of a galaxy
+               B is incorrect because a nebula contains dust and gas
+               C is incorrect because a solar system contains stars and planets
+
+
+      (b)      D (newton per kilogram);                                                              1
+
+               A is incorrect because this is the unit of mass
+               B is incorrect because this is the unit of force
+               C is incorrect because this is the unit of the product of force and mass
+
+
+      (c)      C (the Moon has less mass than the Earth);                                            1
+
+               A is incorrect because distance from the Sun has no effect on the
+               gravitational field strength of the Moon/Earth
+               B is incorrect because an atmosphere does not affect gravitational field
+               strength
+               D is incorrect because a greater density would give a larger gravitational
+               field strength
+
+
+      (d)                                                              marks may be awarded          2
+                                                                       from a suitably labelled
+                                                                       diagram
+               moon orbits Earth/a planet and comet orbits             allow comet's orbit is
+               Sun/star;                                               'bigger'/takes more time
+               moon’s orbit is (almost) circular/slightly elliptical   allow oval for elliptical
+               and comet’s orbit is (very) elliptical;                 allow speed of moon is
+                                                                       (almost) constant but
+                                                                       speed of comet varies
+
+
+
+                                                                        Total for Question 1 = 5 marks
+    Question
+                                    Answer                  Notes              Marks
+    number
+2              one mark for each correct row;;;;   reject if more than one       4
+                                                   letter given in a row
+
+
+
+
+                                                      Total for Question 2 = 4 marks
+ Question
+                                     Answer                                    Notes                Marks
+  number
+3 (a)    (i)    wavelength in range 12 – 13 (cm) = 1 mark;                                            2
+                wavelength = 12.5 (cm) = 2 marks;;
+
+         (ii)   substitution;                                       ecf value from (i)                3
+                                                                    ignore units for this mark
+                conversion of ‘G’ to 109 or 1 billion;
+                evaluation that would round to 3 × 108 given to 2   allow answer in range
+                or more s.f.;                                       2.8-3.1 × 108 (m/s)
+
+                e.g.
+                speed = 2.35 × 12.5
+                speed = 2.35 × 109 × 12.5(× 10−2)
+                speed = 2.9…× 108 (m/s)                             POT error scores 2 max.
+
+
+   (b)          internal heating of {tissue/organs/body};           ignore references to skin         1
+                                                                    ignore references to
+                                                                    burning, cell damage,
+                                                                    mutation, cancer etc.
+
+
+
+                                                                          Total for Question 3 = 6 marks
+    Question
+                                              Answer                            Notes              Marks
+    number
+4     (a)                                                                                            1
+                      B(          );
+
+                      A is incorrect because it is an LED
+                      C is incorrect because it is a motor
+                      D is incorrect because it is an LDR
+
+
+      (b)             one mark for each correctly ticked statement;;                                 2
+                                                                       if 3 or more ticks, then
+                                                                       −1 for each incorrectly
+                                                                       ticked row
+
+
+
+
+      (c)      (i)    normal line drawn correctly at mirror surface;   ignore tangent lines          1
+                                                                       does not need to be
+                                                                       labelled but should be
+                                                                       drawn at 90° by eye
+                                                                       where the ray meets
+                                                                       the mirror
+
+               (ii)   ray drawn reflecting;                            reject if ray passes into     2
+                                                                       the mirror
+                      angle of reflection correct;                     DOP
+                                                                       judge by eye
+                                                                       allow ecf from (c)(i)
+                      e.g.
+(d)   (i)    substitution into E = I × V × t;                allow if 1.5 V used for       3
+                                                             voltage
+                                                             ignore unit for time
+                                                             allow substitution into
+                                                             P=VI and P=E/t
+             rearrangement;
+             evaluation;
+                                                             26.6…, 8.8…, 0.44…
+                                                             = 2 marks
+             e.g.
+             120 = current × (3×)1.5 × 3.0(×60)
+             current = 120 / 4.5 × 180
+             (current =) 0.15 (A)                            allow 0.148…(A)
+
+      (ii)   idea that current in wire produces a magnetic   ignore wire becomes           1
+             field;                                          magnetic
+
+
+
+                                                             Total for Question 4 = 10 marks
+    Question
+                                               Answer                                  Notes              Marks
+    number
+5     (a)              idea that there is a risk of burning from apparatus;   allow prevents burns          3
+                                                                              allow metal conducts
+                                                                              heat (well) / metal gets
+                                                                              hot
+                       wood is an insulator;                                  allow wood does not
+                                                                              conduct heat / wood is
+                                                                              a poor conductor
+                       wood will not get (as) hot;
+
+
+      (b)                                                                     allow ions for atoms
+                       idea that atoms in metal have vibrations;              allow (free/delocalised)      3
+                                                                              electrons in metal move
+                                                                              around
+                       idea that vibrations increase in speed/amplitude       allow (free/delocalised)
+                       (when metal is heated);                                electrons move faster
+                                                                              (when metal is heated)
+                       idea that vibrations are passed (along the metal)      allow (free/delocalised)
+                       between particles;                                     electrons collide with
+                                                                              other electrons/atoms
+                                                                              (along the metal)
+
+
+      (c)      (i)     idea that metal is a discrete / categoric variable;    allow not continuous,         1
+                                                                              discontinuous variable
+
+               (ii)    repeat the measurements;                               allow repeat the              2
+                                                                              experiment
+                       calculate a mean / identify anomalies;                 allow average for mean
+
+               (iii)   copper/aluminium/brass are better conductors;          ignore student is wrong       2
+                                                                              allow {iron / it} is not
+                                                                              the best conductor
+                       (because) time taken (for tack to fall) is shorter /   allow (because) time
+                       quicker;                                               taken (for tack to fall)
+                                                                              is longer / slower
+
+
+
+                                                                              Total for Question 5 = 11 marks
+    Question
+                                             Answer                       Notes              Marks
+    number
+6     (a)    (i)     idea of acceleration = gradient;            allow use of                  3
+                                                                 acceleration formula
+                                                                 a = (v−u)/t
+                     correct substitution;                       allow any pairs of
+                                                                 values that lie on line
+                     evaluation;                                 allow answers that
+                                                                 round to 1.2 (m/s2)
+
+                     e.g.
+                     acceleration = gradient
+                     acceleration = 3.0 (-0) / 2.5 (-0)
+                     acceleration = 1.2 (m/s2)
+
+
+             (ii)    any reference to area;                                                    1
+
+             (iii)                                               allow alternative             3
+                                                                 method using v2=u2+2as
+                                                                 with ecf from (i) e.g.
+                     any attempt at area of triangle;            3.02 = (0.02 +) 2×1.2×s
+                     correct area attempted;                     s = 9.0 / 2.4
+                     evaluation;
+
+                     e.g.
+                     distance = area of triangle
+                     distance = ½ × 3.0 × 2.5
+                     distance = 3.8 (m)                          allow 3.7, 3.75 (m)
+
+
+      (b)            evaluation of either (15/52) or (60/102);   allow 0.6 or 3/5 seen in      3
+                                                                 working
+                                                                 ignore constants
+                                                                 calculated using data
+                                                                 from graph
+                     evaluation of second constant;
+                     comparison of the two values to conclude
+                     suggestion supported;
+
+
+
+                                                                 Total for Question 6 = 10 marks
+ Question
+                                      Answer                                      Notes                 Marks
+  number
+7 (a)    (i)     proton;                                            allow hydrogen (nucleus/atom),        1
+                                                                    hydrogen 1
+
+         (ii)    protons increase {by 1 / to 7};                    ignore references to atomic           2
+                                                                    number
+                 neutrons decrease {by 1 / to 7};                   ignore references to nucleon/mass
+                                                                    number
+
+
+   (b)   (i)     linear scales that take up ≥ 50% of the grid for   ignore orientation of axes            3
+                 both axes;                                         allow use of false origins
+                 labelled axes with units;                          allow no units on percentage axis
+                 all points plotted correctly within ½ small
+                 square;
+
+
+
+
+         (ii)    smooth curve within ½ small square of each                                               1
+                 point;
+                 e.g.
+
+
+
+
+         (iii)   indication on graph from 36% to curve;             ecf curve from (ii)                   2
+                 (age =) 8400 (years);                              allow 8200-8600 (years)
+                                                                    allow within a small square of
+                                                                    candidate’s curve
+                                                                    answer in allowed range scores
+                                                                    both marks
+(c)   (i)    idea that tree contains more carbon-                                                      1
+             14/radioactive atoms than it would do normally
+             / eq;
+
+      (ii)   samples will appear younger;                     allow idea that age of wood is less      2
+                                                              than it should be e.g. an
+                                                              underestimate
+             with any one from:
+              idea that trees absorb more carbon-14 (from    allow more carbon-14 in the wood
+                the atmosphere);
+              more radioactive than ‘normal’/before 1950;    allow more contaminated than
+                                                              ‘normal’/before 1950
+
+
+
+                                                                     Total for Question 7 = 12 marks
+ Question
+                                       Answer                                Notes              Marks
+ number
+8 (a)          arrow pointing inwards, in direction from star to    reject if contradicting       1
+               centre of galaxy;                                    arrows drawn
+
+
+  (b)   (i)    any evidence of distance = (average) speed × time;                                 2
+               correct evaluation given to at least 2s.f.;
+
+               e.g.
+               (distance =) 3.0 (× 108) × 3.2 (× 107)
+               (distance =) 9.6 × 1015                              allow 9.5 × 1015
+
+        (ii)   substitution into given formula;                     ignore units                  3
+               rearrangement;
+               evaluation and presentation in standard form;
+                                                                    correct answer not in
+                                                                    standard form = 2 marks
+                                                                    e.g.
+                                                                    8 300 000 000 000 000 (s)
+
+                                                                    POT error in standard
+                                                                    form = 2 marks e.g.
+                                                                    8.3 × 10n (s)
+
+                                                                    POT error not in
+                                                                    standard form = 1 mark
+                                                                    e.g. 830, 828, 0.83,
+                                                                    0.828 (s) etc.
+               e.g.
+               220 000 = 2 × π × (29 000 × 1016)/T
+               T = 2 × π × (29 000 × 1016)/220 000
+               (T =) 8.3 × 1015 (s)                                 allow 8.28… × 1015 (s)
+                                                                    allow 7.9(5) × 1015 (s)
+                                                                    (from use of 9.6 × 1015
+                                                                    for the light year)
+
+
+
+                                                                       Total for Question 8 = 6 marks
+    Question
+                                           Answer                             Notes              Marks
+    number
+9     (a)    (i)     uranium / U;                                    allow plutonium / Pu or       1
+                                                                     any named isotopes of
+                                                                     either
+                                                                     e.g. U-235, Pu-239
+
+             (ii)    neutron absorbed by (parent) nucleus;                                         4
+                     nucleus splits;
+                     releasing (daughter) nuclei / neutrons;         allow named daughter
+                                                                     nuclei e.g. krypton,
+                                                                     barium etc.
+                     fission process repeats;                        reject if reference to
+                                                                     daughter nuclei
+                                                                     splitting
+                                                                     allow idea that chain
+                                                                     reaction occurs
+
+
+      (b)    (i)     coil(s) rotate;                                 allow magnet(s) rotate        3
+                     coil(s) cut magnetic field of magnet(s);        ignore magnetic fields
+                                                                     interacting
+                     voltage is induced / eq;                        allow current induced
+
+             (ii)    any one of:                                     ignore references to          1
+                                                                     transformers
+                       reduce the strength of the magnetic field;   allow weaker magnets
+                                                                     allow remove some
+                                                                     magnets
+                       fewer coils;                                 allow less turns on
+                                                                     coil(s)
+                       rotate slower / reduce speed;
+                       reduce the flow/speed/pressure of steam;
+                       reduce rate of fission / reactor output;     allow lower/insert
+                                                                     control rods
+
+             (iii)   a.c. changes direction continuously / eq;                                     2
+                     d.c. has one direction;
+
+
+
+
+                                                                     Total for Question 9 = 11 marks
+  Question
+                                        Answer                                 Notes             Marks
+  number
+10 (a)    (i)    voltage = current × resistance;                     allow standard symbols         1
+                                                                     and rearrangements
+                                                                     e.g. I = V / R
+                                                                     condone ‘i’ for current
+                                                                     ignore ‘c’ or ‘C’ for
+                                                                     current
+
+          (ii)   substitution;                                       ignore units                   3
+                 rearrangement;
+                 evaluation;                                         −1 for POT error
+
+                 e.g.
+                 5.8 = current × 13(× 103)
+                 (current =) 5.8 / 13(× 103)
+                 (current =) 4.5 × 10−4 (A)                          allow 4.46…×10−4 (A)
+                                                                     allow 0.0004, 0.00045,
+                                                                     0.000446… (A)
+                                                                     condone 0.00044 (A)
+
+
+    (b)   (i)    correct ammeter symbol in series with 13 kΩ                                        1
+                 resistor;
+
+          (ii)   13 kΩ resistor:                                                                    5
+                   voltage remains the same;
+
+                   so current stays the same;                       allow current is (still)
+                                                                     0.000446… (A)
+
+                 battery:
+                   total voltage remains the same;                  allow current flows in
+                                                                     200 Ω resistor /
+                                                                     additional path
+                   (circuit) resistance is reduced;                 allow (total) resistance
+                                                                     = 197(Ω)
+                                                                     allow current through
+                                                                     battery is sum of 2
+                                                                     currents
+                   (therefore) current through battery increases;   allow (new) current =
+                                                                     0.0294…(A)
+
+
+
+                                                                     Total for Question 10 = 10 marks
+  Question
+                                    Answer                                     Notes                Marks
+  number
+11 (a)    (i)    pressure (difference) = height (of liquid)       allow standard symbols and          1
+                                           × density × g          rearrangements e.g. h = p / (ρ
+                                                                  × g)
+                                                                  allow d, depth for height
+                                                                  allow rho for density
+                                                                  allow g.f.s for gravitational
+                                                                  field strength
+                                                                  ignore gravity for g
+
+          (ii)   pressure due to liquid = 117 − 12 or 105 seen;                                       4
+                 substitution;                                    ignore units
+                                                                  allow ecf from use of incorrect
+                                                                  pressure
+                                                                  allow use of g = 9.8, 9.81
+                 rearrangement;
+                 evaluation;                                      −1 for POT error unless due to
+                                                                  omission of g
+
+                                                                  0.000772…, 0.000787…, 0.96…,
+                                                                  0.948…, 0.87…, 0.860… (m)
+                                                                  = 3 marks
+                                                                  0.00096…, 0.000948…,
+                                                                  0.00087…, 0.000860… (m)
+                                                                  = 2 marks
+                 e.g.
+                 liquid pressure = 105 kPa
+                 105 (000) = h × 1.36 × 104 × 10
+                 h = 105 (000) / (1.36 × 105)
+                 (height =) 0.772 (m)                             allow 0.8, 0.77, 0.772…, 0.79,
+                                                                  0.787… (m)
+
+
+    (b)   (i)    speed/KE of particles increases;                 ignore particles gain energy        3
+                 idea that particles collide with wall(s) more    ignore if no evidence of
+                 frequently;                                      walls/sides of container
+                 idea that particles collide with wall(s) with    ignore if no evidence of
+                 more force/harder;                               walls/sides of container
+
+          (ii)   conversion of both temperatures into kelvin;                                         4
+                 substitution into given equation;                allow ecf from incorrect
+                                                                  conversion
+                 rearrangement;
+                 evaluation;
+                                                                  20 kPa, 19.8 kPa scores 3 (no
+                                                                  kelvin conversion)
+                 e.g.
+                 T1 = 296 K and T2 = 311 K
+                 12/296 = p2 / 311
+                 p2 = 311 × 12/296
+                 p2 = 13 (kPa)                                    allow 12.6…(kPa)
+
+
+
+
+                                                                       Total for Question 11 = 12 marks
+  Question
+                                       Answer                                       Notes                Marks
+  number
+12 (a)           any five from:                                                                             5
+                  MP1. chemical energy (store of student);
+                  MP2. transferred mechanically;                      allow idea this is due to a lift
+                                                                      force exerted by student
+                  MP3. (to) gravitational energy (store of marble);
+                  MP4. transferred mechanically;                      must be a clear second
+                                                                      reference
+                                                                      allow idea this is due to
+                                                                      marble’s weight
+                  MP5. (to) kinetic energy (store of marble);
+                  MP6. idea that thermal energy (store of marble)     allow heat for thermal
+                       increases;
+                  MP7. idea that thermal energy (store) of marble     allow heat for thermal
+                       run / surroundings increases;
+                  MP8. energy transferred to surroundings by          allow transferred/lost as sound
+                       radiation;
+
+
+    (b)   (i)    let marble roll across table for a known distance;   allow measure distance                3
+                                                                      travelled across table
+                 measure time taken;                                  reject if linked to measuring
+                                                                      time between A and B
+                 use speed = distance / time;
+
+                 OR
+
+                 use of light gate;
+                 connected to datalogger;                             allow use of device with two
+                                                                      integrated light gates
+                 positioned so that (centre of) marble cuts
+                 beam(s);
+
+          (ii)   substitution into GPE formula;                       ignore units                          5
+                                                                      allow use of g = 9.8, 9.81
+                 evaluation of GPE;                                   only penalise not converting g
+                                                                      to kg once
+                 substitution into KE formula;                        ignore units
+                 evaluation of KE;                                    only penalise not converting g
+                                                                      to kg once
+                 subtraction to find energy lost;                     allow ecf from incorrect GPE
+                                                                      and/or KE
+
+                                                                      10, 10.0, 9.96…, 9.7… (J) etc.
+                                                                      scores 4 marks
+                 e.g.
+                 GPE = 0.0055 × 10 × 0.21
+                 GPE = 0.01155 (J)                                    allow 0.0113…
+                 KE = 0.5 × 0.0055 × 0.762
+                 KE = 0.0015884 (J)
+                 energy lost = (0.01155 ― 0.0015884 =)                allow 0.00996…, 0.0097… (J)
+                                   0.010 (J)
+
+
+
+                                                                         Total for Question 12 = 13 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

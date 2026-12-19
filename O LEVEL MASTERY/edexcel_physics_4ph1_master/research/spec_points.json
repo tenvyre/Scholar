@@ -1,0 +1,1172 @@
+[
+  {
+    "code": "1.1",
+    "topic": "1 Forces and motion",
+    "subtopic": "(a) Units",
+    "text": "use the following units: kilogram (kg), metre (m), metre/second (m/s), metre/second² (m/s²), newton (N), second (s) and newton/kilogram (N/kg)"
+  },
+  {
+    "code": "1.2P",
+    "topic": "1 Forces and motion",
+    "subtopic": "(a) Units",
+    "text": "use the following units: newton metre (Nm) and kilogram metre/second (kg m/s)"
+  },
+  {
+    "code": "1.3",
+    "topic": "1 Forces and motion",
+    "subtopic": "(b) Movement and position",
+    "text": "plot and explain distance−time graphs"
+  },
+  {
+    "code": "1.4",
+    "topic": "1 Forces and motion",
+    "subtopic": "(b) Movement and position",
+    "text": "know and use the relationship between average speed, distance moved and time taken: average speed = distance moved ÷ time taken"
+  },
+  {
+    "code": "1.5",
+    "topic": "1 Forces and motion",
+    "subtopic": "(b) Movement and position",
+    "text": "practical: investigate the motion of everyday objects such as toy cars or tennis balls"
+  },
+  {
+    "code": "1.6",
+    "topic": "1 Forces and motion",
+    "subtopic": "(b) Movement and position",
+    "text": "know and use the relationship between acceleration, change in velocity and time taken: acceleration = change in velocity ÷ time taken, a = (v − u) ÷ t"
+  },
+  {
+    "code": "1.7",
+    "topic": "1 Forces and motion",
+    "subtopic": "(b) Movement and position",
+    "text": "plot and explain velocity−time graphs"
+  },
+  {
+    "code": "1.8",
+    "topic": "1 Forces and motion",
+    "subtopic": "(b) Movement and position",
+    "text": "determine acceleration from the gradient of a velocity−time graph"
+  },
+  {
+    "code": "1.9",
+    "topic": "1 Forces and motion",
+    "subtopic": "(b) Movement and position",
+    "text": "determine the distance travelled from the area between a velocity−time graph and the time axis"
+  },
+  {
+    "code": "1.10",
+    "topic": "1 Forces and motion",
+    "subtopic": "(b) Movement and position",
+    "text": "use the relationship between final speed, initial speed, acceleration and distance moved: v² = u² + 2as"
+  },
+  {
+    "code": "1.11",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "describe the effects of forces between bodies such as changes in speed, shape or direction"
+  },
+  {
+    "code": "1.12",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "identify different types of force such as gravitational or electrostatic"
+  },
+  {
+    "code": "1.13",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "understand how vector quantities differ from scalar quantities"
+  },
+  {
+    "code": "1.14",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "understand that force is a vector quantity"
+  },
+  {
+    "code": "1.15",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "calculate the resultant force of forces that act along a line"
+  },
+  {
+    "code": "1.16",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "know that friction is a force that opposes motion"
+  },
+  {
+    "code": "1.17",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "know and use the relationship between unbalanced force, mass and acceleration: force = mass × acceleration, F = ma"
+  },
+  {
+    "code": "1.18",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "know and use the relationship between weight, mass and gravitational field strength: weight = mass × gravitational field strength, W = mg"
+  },
+  {
+    "code": "1.19",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "know that the stopping distance of a vehicle is made up of the sum of the thinking distance and the braking distance"
+  },
+  {
+    "code": "1.20",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "describe the factors affecting vehicle stopping distance, including speed, mass, road condition and reaction time"
+  },
+  {
+    "code": "1.21",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "describe the forces acting on falling objects (and explain why falling objects reach a terminal velocity)"
+  },
+  {
+    "code": "1.22",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "practical: investigate how extension varies with applied force for helical springs, metal wires and rubber bands"
+  },
+  {
+    "code": "1.23",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "know that the initial linear region of a force-extension graph is associated with Hooke’s law"
+  },
+  {
+    "code": "1.24",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "describe elastic behaviour as the ability of a material to recover its original shape after the forces causing deformation have been removed"
+  },
+  {
+    "code": "1.25P",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "know and use the relationship between momentum, mass and velocity: momentum = mass × velocity, p = mv"
+  },
+  {
+    "code": "1.26P",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "use the idea of momentum to explain safety features"
+  },
+  {
+    "code": "1.27P",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "use the conservation of momentum to calculate the mass, velocity or momentum of objects"
+  },
+  {
+    "code": "1.28P",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "use the relationship between force, change in momentum and time taken: force = change in momentum ÷ time taken, F = (mv − mu) ÷ t"
+  },
+  {
+    "code": "1.29P",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "demonstrate an understanding of Newton’s third law"
+  },
+  {
+    "code": "1.30P",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "know and use the relationship between the moment of a force and its perpendicular distance from the pivot: moment = force × perpendicular distance from the pivot"
+  },
+  {
+    "code": "1.31P",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "know that the weight of a body acts through its centre of gravity"
+  },
+  {
+    "code": "1.32P",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "use the principle of moments for a simple system of parallel forces acting in one plane"
+  },
+  {
+    "code": "1.33P",
+    "topic": "1 Forces and motion",
+    "subtopic": "(c) Forces, movement, shape and momentum",
+    "text": "understand how the upward forces on a light beam, supported at its ends, vary with the position of a heavy object placed on the beam"
+  },
+  {
+    "code": "2.1",
+    "topic": "2 Electricity",
+    "subtopic": "(a) Units",
+    "text": "use the following units: ampere (A), coulomb (C), joule (J), ohm (Ω), second (s), volt (V) and watt (W)"
+  },
+  {
+    "code": "2.2",
+    "topic": "2 Electricity",
+    "subtopic": "(b) Mains electricity",
+    "text": "understand how the use of insulation, double insulation, earthing, fuses and circuit breakers protects the device or user in a range of domestic appliances"
+  },
+  {
+    "code": "2.3",
+    "topic": "2 Electricity",
+    "subtopic": "(b) Mains electricity",
+    "text": "understand why a current in a resistor results in the electrical transfer of energy and an increase in temperature, and how this can be used in a variety of domestic contexts"
+  },
+  {
+    "code": "2.4",
+    "topic": "2 Electricity",
+    "subtopic": "(b) Mains electricity",
+    "text": "know and use the relationship between power, current and voltage: power = current × voltage, P = IV, and apply the relationship to the selection of appropriate fuses"
+  },
+  {
+    "code": "2.5",
+    "topic": "2 Electricity",
+    "subtopic": "(b) Mains electricity",
+    "text": "use the relationship between energy transferred, current, voltage and time: energy transferred = current × voltage × time, E = IVt"
+  },
+  {
+    "code": "2.6",
+    "topic": "2 Electricity",
+    "subtopic": "(b) Mains electricity",
+    "text": "know the difference between mains electricity being alternating current (a.c.) and direct current (d.c.) being supplied by a cell or battery"
+  },
+  {
+    "code": "2.7",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "explain why a series or parallel circuit is more appropriate for particular applications, including domestic lighting"
+  },
+  {
+    "code": "2.8",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "understand how the current in a series circuit depends on the applied voltage and the number and nature of other components"
+  },
+  {
+    "code": "2.9",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "describe how current varies with voltage in wires, resistors, metal filament lamps and diodes, and how to investigate this experimentally"
+  },
+  {
+    "code": "2.10",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "describe the qualitative effect of changing resistance on the current in a circuit"
+  },
+  {
+    "code": "2.11",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "describe the qualitative variation of resistance of light-dependent resistors (LDRs) with illumination and thermistors with temperature"
+  },
+  {
+    "code": "2.12",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "know that lamps and LEDs can be used to indicate the presence of a current in a circuit"
+  },
+  {
+    "code": "2.13",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "know and use the relationship between voltage, current and resistance: voltage = current × resistance, V = IR"
+  },
+  {
+    "code": "2.14",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "know that current is the rate of flow of charge"
+  },
+  {
+    "code": "2.15",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "know and use the relationship between charge, current and time: charge = current × time, Q = It"
+  },
+  {
+    "code": "2.16",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "know that electric current in solid metallic conductors is a flow of negatively charged electrons"
+  },
+  {
+    "code": "2.17",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "understand why current is conserved at a junction in a circuit"
+  },
+  {
+    "code": "2.18",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "know that the voltage across two components connected in parallel is the same"
+  },
+  {
+    "code": "2.19",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "calculate the currents, voltages and resistances of two resistive components connected in a series circuit"
+  },
+  {
+    "code": "2.20",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "know that: • voltage is the energy transferred per unit charge passed • the volt is a joule per coulomb"
+  },
+  {
+    "code": "2.21",
+    "topic": "2 Electricity",
+    "subtopic": "(c) Energy and voltage in circuits",
+    "text": "know and use the relationship between energy transferred, charge and voltage: energy transferred = charge × voltage, E = QV"
+  },
+  {
+    "code": "2.22P",
+    "topic": "2 Electricity",
+    "subtopic": "(d) Electric charge",
+    "text": "identify common materials that are electrical conductors or insulators, including metals and plastics"
+  },
+  {
+    "code": "2.23P",
+    "topic": "2 Electricity",
+    "subtopic": "(d) Electric charge",
+    "text": "practical: investigate how insulating materials can be charged by friction"
+  },
+  {
+    "code": "2.24P",
+    "topic": "2 Electricity",
+    "subtopic": "(d) Electric charge",
+    "text": "explain how positive and negative electrostatic charges are produced on materials by the loss and gain of electrons"
+  },
+  {
+    "code": "2.25P",
+    "topic": "2 Electricity",
+    "subtopic": "(d) Electric charge",
+    "text": "know that there are forces of attraction between unlike charges and forces of repulsion between like charges"
+  },
+  {
+    "code": "2.26P",
+    "topic": "2 Electricity",
+    "subtopic": "(d) Electric charge",
+    "text": "explain electrostatic phenomena in terms of the movement of electrons"
+  },
+  {
+    "code": "2.27P",
+    "topic": "2 Electricity",
+    "subtopic": "(d) Electric charge",
+    "text": "explain the potential dangers of electrostatic charges, e.g. when fuelling aircraft and tankers"
+  },
+  {
+    "code": "2.28P",
+    "topic": "2 Electricity",
+    "subtopic": "(d) Electric charge",
+    "text": "explain some uses of electrostatic charges, e.g. in photocopiers and inkjet printers"
+  },
+  {
+    "code": "3.1",
+    "topic": "3 Waves",
+    "subtopic": "(a) Units",
+    "text": "use the following units: degree (°), hertz (Hz), metre (m), metre/second (m/s) and second (s)"
+  },
+  {
+    "code": "3.2",
+    "topic": "3 Waves",
+    "subtopic": "(b) Properties of waves",
+    "text": "explain the difference between longitudinal and transverse waves"
+  },
+  {
+    "code": "3.3",
+    "topic": "3 Waves",
+    "subtopic": "(b) Properties of waves",
+    "text": "know the definitions of amplitude, wavefront, frequency, wavelength and period of a wave"
+  },
+  {
+    "code": "3.4",
+    "topic": "3 Waves",
+    "subtopic": "(b) Properties of waves",
+    "text": "know that waves transfer energy and information without transferring matter"
+  },
+  {
+    "code": "3.5",
+    "topic": "3 Waves",
+    "subtopic": "(b) Properties of waves",
+    "text": "know and use the relationship between the speed, frequency and wavelength of a wave: wave speed = frequency × wavelength, v = fλ"
+  },
+  {
+    "code": "3.6",
+    "topic": "3 Waves",
+    "subtopic": "(b) Properties of waves",
+    "text": "use the relationship between frequency and time period: time period = 1 ÷ frequency, T = 1/f"
+  },
+  {
+    "code": "3.7",
+    "topic": "3 Waves",
+    "subtopic": "(b) Properties of waves",
+    "text": "use the above relationships in different contexts, including sound waves and electromagnetic waves"
+  },
+  {
+    "code": "3.8",
+    "topic": "3 Waves",
+    "subtopic": "(b) Properties of waves",
+    "text": "explain why there is a change in the observed frequency and wavelength of a wave when its source is moving relative to an observer and that this is known as the Doppler effect"
+  },
+  {
+    "code": "3.9",
+    "topic": "3 Waves",
+    "subtopic": "(b) Properties of waves",
+    "text": "explain that all waves can be reflected and refracted"
+  },
+  {
+    "code": "3.10",
+    "topic": "3 Waves",
+    "subtopic": "(c) The electromagnetic spectrum",
+    "text": "know that light is part of a continuous electromagnetic spectrum that includes radio, microwave, infrared, visible, ultraviolet, x-ray and gamma ray radiations, and that all these waves travel at the same speed in free space"
+  },
+  {
+    "code": "3.11",
+    "topic": "3 Waves",
+    "subtopic": "(c) The electromagnetic spectrum",
+    "text": "know the order of the electromagnetic spectrum in terms of decreasing wavelength and increasing frequency, including the colours of the visible spectrum"
+  },
+  {
+    "code": "3.12",
+    "topic": "3 Waves",
+    "subtopic": "(c) The electromagnetic spectrum",
+    "text": "explain some of the uses of electromagnetic radiations, including: • radio waves: broadcasting and communications • microwaves: cooking and satellite transmissions • infrared: heaters and night vision equipment • visible light: optical fibres and photography • ultraviolet: fluorescent lamps • x-rays: observing the internal structure of objects and materials, including for medical applications • gamma rays: sterilising food and medical equipment"
+  },
+  {
+    "code": "3.13",
+    "topic": "3 Waves",
+    "subtopic": "(c) The electromagnetic spectrum",
+    "text": "explain the detrimental effects of excessive exposure of the human body to electromagnetic waves, including: • microwaves: internal heating of body tissue • infrared: skin burns • ultraviolet: damage to surface cells and blindness • gamma rays: cancer, mutation and describe simple protective measures against the risks"
+  },
+  {
+    "code": "3.14",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "know that light waves are transverse waves and that they can be reflected and refracted"
+  },
+  {
+    "code": "3.15",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "use the law of reflection (the angle of incidence equals the angle of reflection)"
+  },
+  {
+    "code": "3.16",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "draw ray diagrams to illustrate reflection and refraction"
+  },
+  {
+    "code": "3.17",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "practical: investigate the refraction of light, using rectangular blocks, semi-circular blocks and triangular prisms"
+  },
+  {
+    "code": "3.18",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "know and use the relationship between refractive index, angle of incidence and angle of refraction: n = sin i ÷ sin r"
+  },
+  {
+    "code": "3.19",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "practical: investigate the refractive index of glass, using a glass block"
+  },
+  {
+    "code": "3.20",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "describe the role of total internal reflection in transmitting information along optical fibres and in prisms"
+  },
+  {
+    "code": "3.21",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "explain the meaning of critical angle c"
+  },
+  {
+    "code": "3.22",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "know and use the relationship between critical angle and refractive index: sin c = 1 ÷ n"
+  },
+  {
+    "code": "3.23",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "know that sound waves are longitudinal waves that can be reflected and refracted"
+  },
+  {
+    "code": "3.24P",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "know that the frequency range for human hearing is 20–20 000 Hz"
+  },
+  {
+    "code": "3.25P",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "practical: investigate the speed of sound in air"
+  },
+  {
+    "code": "3.26P",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "understand how an oscilloscope and microphone can be used to display a sound wave"
+  },
+  {
+    "code": "3.27P",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "practical: investigate the frequency of a sound wave using an oscilloscope"
+  },
+  {
+    "code": "3.28P",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "understand how the pitch of a sound relates to the frequency of vibration of the source"
+  },
+  {
+    "code": "3.29P",
+    "topic": "3 Waves",
+    "subtopic": "(d) Light and sound",
+    "text": "understand how the loudness of a sound relates to the amplitude of vibration of the source"
+  },
+  {
+    "code": "4.1",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(a) Units",
+    "text": "use the following units: kilogram (kg), joule (J), metre (m), metre/second (m/s), metre/second² (m/s² ), newton (N), second (s) and watt (W)"
+  },
+  {
+    "code": "4.2",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(b) Energy transfers",
+    "text": "describe energy transfers involving energy stores: • energy stores: chemical, kinetic, gravitational, elastic, thermal, magnetic, electrostatic, nuclear • energy transfers: mechanically, electrically, by heating, by radiation (light and sound)"
+  },
+  {
+    "code": "4.3",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(b) Energy transfers",
+    "text": "use the principle of conservation of energy"
+  },
+  {
+    "code": "4.4",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(b) Energy transfers",
+    "text": "know and use the relationship between efficiency, useful energy output and total energy output: efficiency = (useful energy output ÷ total energy output) × 100%"
+  },
+  {
+    "code": "4.5",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(b) Energy transfers",
+    "text": "describe a variety of everyday and scientific devices and situations, explaining the transfer of the input energy in terms of the above relationship, including their representation by Sankey diagrams"
+  },
+  {
+    "code": "4.6",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(b) Energy transfers",
+    "text": "describe how thermal energy transfer may take place by conduction, convection and radiation"
+  },
+  {
+    "code": "4.7",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(b) Energy transfers",
+    "text": "explain the role of convection in everyday phenomena"
+  },
+  {
+    "code": "4.8",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(b) Energy transfers",
+    "text": "explain how emission and absorption of radiation are related to surface and temperature"
+  },
+  {
+    "code": "4.9",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(b) Energy transfers",
+    "text": "practical: investigate thermal energy transfer by conduction, convection and radiation"
+  },
+  {
+    "code": "4.10",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(b) Energy transfers",
+    "text": "explain ways of reducing unwanted energy transfer, such as insulation"
+  },
+  {
+    "code": "4.11",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(c) Work and power",
+    "text": "know and use the relationship between work done, force and distance moved in the direction of the force: work done = force × distance moved, W = Fd"
+  },
+  {
+    "code": "4.12",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(c) Work and power",
+    "text": "know that work done is equal to energy transferred"
+  },
+  {
+    "code": "4.13",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(c) Work and power",
+    "text": "know and use the relationship between gravitational potential energy, mass, gravitational field strength and height: gravitational potential energy = mass × gravitational field strength × height, GPE = mgh"
+  },
+  {
+    "code": "4.14",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(c) Work and power",
+    "text": "know and use the relationship: kinetic energy = ½ × mass × speed², KE = ½mv²"
+  },
+  {
+    "code": "4.15",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(c) Work and power",
+    "text": "understand how conservation of energy produces a link between gravitational potential energy, kinetic energy and work"
+  },
+  {
+    "code": "4.16",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(c) Work and power",
+    "text": "describe power as the rate of transfer of energy or the rate of doing work"
+  },
+  {
+    "code": "4.17",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(c) Work and power",
+    "text": "use the relationship between power, work done (energy transferred) and time taken: power = work done ÷ time taken, P = W ÷ t"
+  },
+  {
+    "code": "4.18P",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(d) Energy resources and electricity generation",
+    "text": "describe the energy transfers involved in generating electricity using: • wind • water • geothermal resources • solar heating systems • solar cells • fossil fuels • nuclear power"
+  },
+  {
+    "code": "4.19P",
+    "topic": "4 Energy resources and energy transfers",
+    "subtopic": "(d) Energy resources and electricity generation",
+    "text": "describe the advantages and disadvantages of methods of large-scale electricity production from various renewable and non-renewable resources"
+  },
+  {
+    "code": "5.1",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(a) Units",
+    "text": "use the following units: degree Celsius (°C), Kelvin (K), joule (J), kilogram (kg), kilogram/metre3 (kg/m³ ), metre (m), metre2 (m2 ), metre3 (m3 ), metre/second (m/s), metre/second² (m/s² ), newton (N) and pascal (Pa)"
+  },
+  {
+    "code": "5.2P",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(a) Units",
+    "text": "use the following unit: joules/kilogram degree Celsius (J/kg °C)"
+  },
+  {
+    "code": "5.3",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(b) Density and pressure",
+    "text": "know and use the relationship between density, mass and volume: density = mass ÷ volume, ρ = m ÷ V"
+  },
+  {
+    "code": "5.4",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(b) Density and pressure",
+    "text": "practical: investigate density using direct measurements of mass and volume"
+  },
+  {
+    "code": "5.5",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(b) Density and pressure",
+    "text": "know and use the relationship between pressure, force and area: pressure = force ÷ area, p = F ÷ A"
+  },
+  {
+    "code": "5.6",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(b) Density and pressure",
+    "text": "understand how the pressure at a point in a gas or liquid at rest acts equally in all directions"
+  },
+  {
+    "code": "5.7",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(b) Density and pressure",
+    "text": "know and use the relationship for pressure difference: pressure difference = height × density × gravitational field strength, Δp = hρg"
+  },
+  {
+    "code": "5.8P",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(c) Change of state",
+    "text": "explain why heating a system will change the energy stored within the system and raise its temperature or produce changes of state"
+  },
+  {
+    "code": "5.9P",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(c) Change of state",
+    "text": "describe the changes that occur when a solid melts to form a liquid, and when a liquid evaporates or boils to form a gas"
+  },
+  {
+    "code": "5.10P",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(c) Change of state",
+    "text": "describe the arrangement and motion of particles in solids, liquids and gases"
+  },
+  {
+    "code": "5.11P",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(c) Change of state",
+    "text": "practical: obtain a temperature–time graph to show the constant temperature during a change of state"
+  },
+  {
+    "code": "5.12P",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(c) Change of state",
+    "text": "know that specific heat capacity is the energy required to change the temperature of an object by one degree Celsius per kilogram of mass (J/kg °C)"
+  },
+  {
+    "code": "5.13P",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(c) Change of state",
+    "text": "use the equation: change in thermal energy = mass × specific heat capacity × change in temperature ΔQ = m × c × ΔT"
+  },
+  {
+    "code": "5.14P",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(c) Change of state",
+    "text": "practical: investigate the specific heat capacity of materials including water and some solids"
+  },
+  {
+    "code": "5.15",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(d) Ideal gas molecules",
+    "text": "explain how molecules in a gas have random motion and that they exert a force, and hence a pressure, on the walls of a container"
+  },
+  {
+    "code": "5.16",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(d) Ideal gas molecules",
+    "text": "understand why there is an absolute zero of temperature, which is –273 °C"
+  },
+  {
+    "code": "5.17",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(d) Ideal gas molecules",
+    "text": "describe the Kelvin scale of temperature and be able to convert between the Kelvin and Celsius scales"
+  },
+  {
+    "code": "5.18",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(d) Ideal gas molecules",
+    "text": "understand why an increase in temperature results in an increase in the average speed of gas molecules"
+  },
+  {
+    "code": "5.19",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(d) Ideal gas molecules",
+    "text": "know that the Kelvin temperature of a gas is proportional to the average kinetic energy of its molecules"
+  },
+  {
+    "code": "5.20",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(d) Ideal gas molecules",
+    "text": "explain, for a fixed amount of gas, the qualitative relationship between: • pressure and volume at constant temperature • pressure and Kelvin temperature at constant volume"
+  },
+  {
+    "code": "5.21",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(d) Ideal gas molecules",
+    "text": "use the relationship between the pressure and Kelvin temperature of a fixed mass of gas at constant volume: p₁ ÷ T₁ = p₂ ÷ T₂"
+  },
+  {
+    "code": "5.22",
+    "topic": "5 Solids, liquids and gases",
+    "subtopic": "(d) Ideal gas molecules",
+    "text": "use the relationship between the pressure and volume of a fixed mass of gas at constant temperature: p₁V₁ = p₂V₂"
+  },
+  {
+    "code": "6.1",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(a) Units",
+    "text": "use the following units: ampere (A), volt (V) and watt (W)"
+  },
+  {
+    "code": "6.2",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(b) Magnetism",
+    "text": "know that magnets repel and attract other magnets and attract magnetic substances"
+  },
+  {
+    "code": "6.3",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(b) Magnetism",
+    "text": "describe the properties of magnetically hard and soft materials"
+  },
+  {
+    "code": "6.4",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(b) Magnetism",
+    "text": "understand the term 'magnetic field line'"
+  },
+  {
+    "code": "6.5",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(b) Magnetism",
+    "text": "know that magnetism is induced in some materials when they are placed in a magnetic field"
+  },
+  {
+    "code": "6.6",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(b) Magnetism",
+    "text": "practical: investigate the magnetic field pattern for a permanent bar magnet and between two bar magnets"
+  },
+  {
+    "code": "6.7",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(b) Magnetism",
+    "text": "describe how to use two permanent magnets to produce a uniform magnetic field pattern"
+  },
+  {
+    "code": "6.8",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(c) Electromagnetism",
+    "text": "know that an electric current in a conductor produces a magnetic field around it"
+  },
+  {
+    "code": "6.9P",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(c) Electromagnetism",
+    "text": "describe the construction of electromagnets"
+  },
+  {
+    "code": "6.10P",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(c) Electromagnetism",
+    "text": "draw magnetic field patterns for a straight wire, a flat circular coil and a solenoid when each is carrying a current"
+  },
+  {
+    "code": "6.11P",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(c) Electromagnetism",
+    "text": "know that there is a force on a charged particle when it moves in a magnetic field as long as its motion is not parallel to the field"
+  },
+  {
+    "code": "6.12",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(c) Electromagnetism",
+    "text": "understand why a force is exerted on a current-carrying wire in a magnetic field and how this effect is applied in simple d.c. electric motors and loudspeakers"
+  },
+  {
+    "code": "6.13",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(c) Electromagnetism",
+    "text": "use the left-hand rule to predict the direction of the resulting force when a wire carries a current perpendicular to a magnetic field"
+  },
+  {
+    "code": "6.14",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(c) Electromagnetism",
+    "text": "describe how the force on a current-carrying conductor in a magnetic field changes with the magnitude and direction of the field and current"
+  },
+  {
+    "code": "6.15",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(d) Electromagnetic induction",
+    "text": "know that a voltage is induced in a conductor or a coil when it moves through a magnetic field or when a magnetic field changes through it and describe the factors that affect the size of the induced voltage"
+  },
+  {
+    "code": "6.16",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(d) Electromagnetic induction",
+    "text": "describe the generation of electricity by the rotation of a magnet within a coil of wire and of a coil of wire within a magnetic field, and describe the factors that affect the size of the induced voltage"
+  },
+  {
+    "code": "6.17P",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(d) Electromagnetic induction",
+    "text": "describe the structure of a transformer and understand that a transformer changes the size of an alternating voltage by having different numbers of turns on the input and output sides"
+  },
+  {
+    "code": "6.18P",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(d) Electromagnetic induction",
+    "text": "explain the use of step-up and step-down transformers in the large-scale generation and transmission of electrical energy"
+  },
+  {
+    "code": "6.19P",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(d) Electromagnetic induction",
+    "text": "know and use the relationship between input (primary) and output (secondary) voltages and the turns ratio for a transformer: Vp ÷ Vs = Np ÷ Ns"
+  },
+  {
+    "code": "6.20P",
+    "topic": "6 Magnetism and electromagnetism",
+    "subtopic": "(d) Electromagnetic induction",
+    "text": "know and use the relationship: input power = output power, VpIp = VsIs, for 100% efficiency"
+  },
+  {
+    "code": "7.1",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(a) Units",
+    "text": "use the following units: becquerel (Bq), centimetre (cm), hour (h), minute (min) and second (s)"
+  },
+  {
+    "code": "7.2",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "describe the structure of an atom in terms of protons, neutrons and electrons and use symbols such as 6 C to describe particular nuclei"
+  },
+  {
+    "code": "7.3",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "know the terms atomic (proton) number, mass (nucleon) number and isotope"
+  },
+  {
+    "code": "7.4",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "know that alpha (α) particles, beta (β− ) particles, and gamma (γ) rays are ionising radiations emitted from unstable nuclei in a random process"
+  },
+  {
+    "code": "7.5",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "describe the nature of alpha (α) particles, beta (β− ) particles and gamma (γ) rays, and recall that they may be distinguished in terms of penetrating power and ability to ionise"
+  },
+  {
+    "code": "7.6",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "practical: investigate the penetration powers of different types of radiation using either radioactive sources or simulations"
+  },
+  {
+    "code": "7.7",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "describe the effects on the atomic and mass numbers of a nucleus of the emission of each of the four main types of radiation (alpha, beta, gamma and neutron radiation)"
+  },
+  {
+    "code": "7.8",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "understand how to balance nuclear equations in terms of mass and charge"
+  },
+  {
+    "code": "7.9",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "know that photographic film or a Geiger−Müller detector can detect ionising radiations"
+  },
+  {
+    "code": "7.10",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "explain the sources of background (ionising) radiation from Earth and space"
+  },
+  {
+    "code": "7.11",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "know that the activity of a radioactive source decreases over a period of time and is measured in becquerels"
+  },
+  {
+    "code": "7.12",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "know the definition of the term 'half-life' and understand that it is different for different radioactive isotopes"
+  },
+  {
+    "code": "7.13",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "use the concept of the half-life to carry out simple calculations on activity, including graphical methods"
+  },
+  {
+    "code": "7.14",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "describe uses of radioactivity in industry and medicine"
+  },
+  {
+    "code": "7.15",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "describe the difference between contamination and irradiation"
+  },
+  {
+    "code": "7.16",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(b) Radioactivity",
+    "text": "describe the dangers of ionising radiations, including: • that radiation can cause mutations in living organisms • that radiation can damage cells and tissue • the problems arising from the disposal of radioactive waste and how the associated risks can be reduced"
+  },
+  {
+    "code": "7.17",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(c) Fission and fusion",
+    "text": "know that nuclear reactions, including fission, fusion and radioactive decay, can be a source of energy"
+  },
+  {
+    "code": "7.18",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(c) Fission and fusion",
+    "text": "understand how a nucleus of U-235 can be split (the process of fission) by collision with a neutron and that this process releases energy as kinetic energy of the fission products"
+  },
+  {
+    "code": "7.19",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(c) Fission and fusion",
+    "text": "know that the fission of U-235 produces two radioactive daughter nuclei and a small number of neutrons"
+  },
+  {
+    "code": "7.20",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(c) Fission and fusion",
+    "text": "describe how a chain reaction can be set up if the neutrons produced by one fission strike other U-235 nuclei"
+  },
+  {
+    "code": "7.21",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(c) Fission and fusion",
+    "text": "describe the role played by the control rods and moderator in the fission process"
+  },
+  {
+    "code": "7.22",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(c) Fission and fusion",
+    "text": "understand the role of shielding around a nuclear reactor"
+  },
+  {
+    "code": "7.23",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(c) Fission and fusion",
+    "text": "explain the difference between nuclear fusion and nuclear fission"
+  },
+  {
+    "code": "7.24",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(c) Fission and fusion",
+    "text": "describe nuclear fusion as the creation of larger nuclei resulting in a loss of mass from smaller nuclei, accompanied by a release of energy"
+  },
+  {
+    "code": "7.25",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(c) Fission and fusion",
+    "text": "know that fusion is the energy source for stars"
+  },
+  {
+    "code": "7.26",
+    "topic": "7 Radioactivity and particles",
+    "subtopic": "(c) Fission and fusion",
+    "text": "explain why nuclear fusion does not happen at low temperatures and pressures, due to electrostatic repulsion of protons"
+  },
+  {
+    "code": "8.1",
+    "topic": "8 Astrophysics",
+    "subtopic": "(a) Units",
+    "text": "use the following units: kilogram (kg), metre (m), metre/second (m/s), metre/second² (m/s² ), newton (N), second (s), newton/kilogram (N/kg)"
+  },
+  {
+    "code": "8.2",
+    "topic": "8 Astrophysics",
+    "subtopic": "(b) Motion in the universe",
+    "text": "know that: • the universe is a large collection of billions of galaxies • a galaxy is a large collection of billions of stars • our solar system is in the Milky Way galaxy"
+  },
+  {
+    "code": "8.3",
+    "topic": "8 Astrophysics",
+    "subtopic": "(b) Motion in the universe",
+    "text": "understand why gravitational field strength, g, varies and know that it is different on other planets and the Moon from that on the Earth"
+  },
+  {
+    "code": "8.4",
+    "topic": "8 Astrophysics",
+    "subtopic": "(b) Motion in the universe",
+    "text": "explain that gravitational force: • causes moons to orbit planets • causes the planets to orbit the Sun • causes artificial satellites to orbit the Earth • causes comets to orbit the Sun"
+  },
+  {
+    "code": "8.5",
+    "topic": "8 Astrophysics",
+    "subtopic": "(b) Motion in the universe",
+    "text": "describe the differences in the orbits of comets, moons and planets"
+  },
+  {
+    "code": "8.6",
+    "topic": "8 Astrophysics",
+    "subtopic": "(b) Motion in the universe",
+    "text": "use the relationship between orbital speed, orbital radius and time period: orbital speed = (2 × π × orbital radius) ÷ time period, v = 2πr ÷ T"
+  },
+  {
+    "code": "8.7",
+    "topic": "8 Astrophysics",
+    "subtopic": "(c) Stellar evolution",
+    "text": "understand how stars can be classified according to their colour"
+  },
+  {
+    "code": "8.8",
+    "topic": "8 Astrophysics",
+    "subtopic": "(c) Stellar evolution",
+    "text": "know that a star’s colour is related to its surface temperature"
+  },
+  {
+    "code": "8.9",
+    "topic": "8 Astrophysics",
+    "subtopic": "(c) Stellar evolution",
+    "text": "describe the evolution of stars of similar mass to the Sun through the following stages: • nebula • star (main sequence) • red giant • white dwarf"
+  },
+  {
+    "code": "8.10",
+    "topic": "8 Astrophysics",
+    "subtopic": "(c) Stellar evolution",
+    "text": "describe the evolution of stars with a mass larger than the Sun"
+  },
+  {
+    "code": "8.11P",
+    "topic": "8 Astrophysics",
+    "subtopic": "(c) Stellar evolution",
+    "text": "understand how the brightness of a star at a standard distance can be represented using absolute magnitude"
+  },
+  {
+    "code": "8.12P",
+    "topic": "8 Astrophysics",
+    "subtopic": "(c) Stellar evolution",
+    "text": "draw the main components of the Hertzsprung–Russell diagram (HR diagram)"
+  },
+  {
+    "code": "8.13P",
+    "topic": "8 Astrophysics",
+    "subtopic": "(d) Cosmology",
+    "text": "describe the past evolution of the universe and the main arguments in favour of the Big Bang theory"
+  },
+  {
+    "code": "8.14P",
+    "topic": "8 Astrophysics",
+    "subtopic": "(d) Cosmology",
+    "text": "describe evidence that supports the Big Bang theory (red-shift and cosmic microwave background - CMB - radiation)"
+  },
+  {
+    "code": "8.15P",
+    "topic": "8 Astrophysics",
+    "subtopic": "(d) Cosmology",
+    "text": "describe that if a wave source is moving relative to an observer, there will be a change in the observed frequency and wavelength"
+  },
+  {
+    "code": "8.16P",
+    "topic": "8 Astrophysics",
+    "subtopic": "(d) Cosmology",
+    "text": "use the equation relating change in wavelength, reference wavelength, velocity of a galaxy and the speed of light: Δλ ÷ λ₀ = v ÷ c"
+  },
+  {
+    "code": "8.17P",
+    "topic": "8 Astrophysics",
+    "subtopic": "(d) Cosmology",
+    "text": "describe the red-shift in light received from galaxies at different distances away from the Earth"
+  },
+  {
+    "code": "8.18P",
+    "topic": "8 Astrophysics",
+    "subtopic": "(d) Cosmology",
+    "text": "explain why the red-shift of galaxies provides evidence for the expansion of the universe"
+  }
+]

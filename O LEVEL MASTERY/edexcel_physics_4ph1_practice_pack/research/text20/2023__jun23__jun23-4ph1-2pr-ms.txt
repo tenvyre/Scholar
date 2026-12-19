@@ -1,0 +1,430 @@
+Mark Scheme (Results)
+
+Summer 2023
+
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page
+at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across
+70 countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2023
+Question Paper Log Number P71958RA
+Publications Code 4PH1_2PR_2306_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2023
+General Marking Guidance
+
+
+
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as they
+                mark the last.
+            •   Mark schemes should be applied positively. Candidates must
+                be rewarded for what they have shown they can do rather than
+                penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade boundaries
+                may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be awarded.
+                Examiners should always award full marks if deserved, i.e. if
+                the answer matches the mark scheme. Examiners should also
+                be prepared to award zero marks if the candidate’s response
+                is not worthy of credit according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of the
+                mark scheme to a candidate’s response, the team leader must
+                be consulted.
+            •   Crossed out work should be marked UNLESS the candidate has
+                replaced it with an alternative response.
+ Question
+                                       Answer                                Notes             Marks
+  number
+1 (a)                                                               ignore line drawn from       3
+                                                                    force as already given
+
+                                                                    3 marks if all correct
+                                                                    2 marks if 2 correct
+                                                                    1 mark for any 1 correct
+
+                                                                    ignore line if more than
+                                                                    one physical quantity or
+                                                                    unit are linked to each
+                                                                    other
+
+
+
+
+   (b)   (i)    idea that vectors have a direction but scalars do   allow idea that only         1
+                not;                                                vectors have a direction
+
+         (ii)   any correct scalar;                                 e.g. speed, distance,        1
+                                                                    length, mass, time,
+                                                                    temperature, energy,
+                                                                    power etc.
+
+
+
+                                                                     Total for Question 1 = 5 marks
+  Question
+                                 Answer                                    Notes                 Marks
+  number
+2   (a)      chemical (energy store);                                                                1
+
+
+   (b)                                                         ignore references to cost             4
+             any one advantage of natural gas from:
+             MP1. idea that electricity generated can change   allow idea that startup time is
+                  to meet demand;                              (very) short
+             MP2. idea that it is reliable;                    e.g. is always available, does
+                                                               not depend on weather
+
+             any one disadvantage of natural gas from:
+             MP3. non-renewable / gas will eventually run
+                  out;
+             MP4. burning gas produces CO2 / greenhouse        allow causes air pollution,
+                  gases;                                       contributes to global warming
+             MP5. dependency on other countries to supply
+                  gas;
+
+             any one advantage of wave power from:
+             MP6. idea that it is renewable;
+             MP7. produces no polluting gases;
+
+             any one disadvantage of wave power from:          ignore references to visual
+                                                               pollution
+             MP8. idea that waves might not always be          allow waves are weather
+                  present;                                     dependent
+             MP9. (may) cause harm to wildlife;
+             MP10. possible storm damage to the generator;
+
+
+
+
+                                                                    Total for Question 2 = 5 marks
+ Question
+                                       Answer                                   Notes              Marks
+  number
+3 (a)           any three from:                                                                      3
+                MP1. idea that plastic is an insulator OR that metal   allow plastic has no free
+                      is a conductor;                                  electrons
+                                                                       allow plastic does not
+                                                                       conduct
+                MP2. idea that charge/electrons are transferred        allow electrons gained /
+                     (by rubbing/friction);                            lost
+                MP3. charge/electrons remain/build up on plastic       must be clearly linked
+                     parts;                                            to plastic
+                MP4. charge/electrons flow through the metal           must be clearly linked
+                     parts/travel to earth;                            to metal
+
+
+   (b)   (i)                                                           ignore unit conversions       3
+                                                                       until evaluation
+                substitution into energy = charge × voltage;
+                rearrangement;
+                evaluation;                                            −1 for POT error
+
+                e.g.
+                (0.00)5 = charge × 6000
+                charge = (0.00)5 / 6000
+                (charge =) 8.3 × 10−7 (C)                              allow 8 × 10−7,
+                                                                       8.33… × 10−7 (C)
+
+
+         (ii)   idea of bringing pad near another uncharged            allow water from tap,         2
+                insulator;                                             (small) pieces of paper,
+                                                                       hair, balloon etc. as the
+                                                                       insulator
+                                                                       allow gold leaf
+                                                                       electroscope
+                attraction used to demonstrate charge on sponge;       reject references to
+                                                                       repulsion unless linked
+                                                                       to gold leaf
+                                                                       electroscope
+
+
+
+                                                                       Total for Question 3 = 8 marks
+  Question
+                                          Answer                             Notes             Marks
+  number
+4   (a)   (i)    momentum = mass × velocity;                        all standard symbols         1
+                                                                    and rearrangements
+                                                                    e.g. m = p / v
+                                                                    ignore m, M for
+                                                                    momentum
+
+          (ii)   substitution;                                                                   3
+                 rearrangement;
+                 evaluation to 2 or more s.f.;
+                                                                    answer of 78 (kg) gets 2
+                                                                    marks only
+                 e.g.
+                 1100 = mass × 14
+                 mass = 1100 / 14
+                 (mass =) 79 (kg)                                   allow 78.6, 78.57…
+                                                                    condone 78.5
+
+
+    (b)          substitution into F = ∆p / t;                      ignore not converting        3
+                                                                    kN to N
+                                                                    allow use of
+                                                                    ∆p = (80 × 14 =) 1120
+                 rearrangement;
+                 evaluation;                                        −1 for POT error
+
+                 e.g. 15 000 = 1100 / t
+                 t = 1100 / 15 000
+                 (t =) 0.073 (s)                                    allow 0.07, 0.0733…,
+                                                                    0.075, 0.0746…
+
+
+    (c)          idea that airbag increases the (collision) time;                                2
+                 reduces the rate of change of momentum;            condone slows down
+                                                                    change of momentum
+
+                                                                    allow reduces
+                                                                    acceleration
+
+                                                                    allow use of equation
+                                                                    AND statement that
+                                                                    change in momentum is
+                                                                    constant (which reduces
+                                                                    the force)
+
+
+
+
+                                                                     Total for Question 4 = 9 marks
+  Question
+                                      Answer                                   Notes              Marks
+  number
+5  (a)                                                                ignore equations              3
+                energy required;                                      ignore heat for energy
+
+                for a unit mass / per gram (of mass) / per kilogram
+                (of mass);
+                to change per unit temperature / change by 1°(C) /    allow other statements
+                change by 1 K;                                        that imply changing e.g.
+                                                                      increasing, raising, heat
+                                                                      up, decreasing etc.
+
+
+   (b)   (i)    substitution into ∆Q = mc∆T;                                                        3
+                rearrangement;
+                correct evaluation to 2 or more s.f.;
+                                                                      answer of 2.9, 1.6, 1.0
+                                                                      gets 1 mark for showing
+                                                                      rearrangement
+                e.g.
+                3500 = 58 × c × [37−21]
+                c = 3500 / 58 × 16
+                c = 3.8                                               allow 3.77…
+
+         (ii)   any one from:                                         ignore suggestions of         1
+                                                                      human error
+                MP1. energy also heating boiling tube;                allow thermometer,
+                                                                      support
+                MP2. energy is being transferred/lost to/gained       allow alternatives to
+                     from surroundings;                               surroundings e.g. air
+                MP3. stearic acid may be impure;
+
+
+
+
+                                                                        Total for Question 5 = 7 marks
+ Question
+                                         Answer                                      Notes             Marks
+  number
+6 (a)            idea that there must be a current in the wire;             allow charge/electrons       2
+                                                                            moving in the wire
+                                                                            reject references to
+                                                                            positive electrons
+                 this current must be to the right;                         allow electrons moving
+                                                                            to the left
+
+
+   (b)   (i)     any one of:                                                ignore electric shocks,      1
+                                                                            safety glasses, gloves
+                 MP1. idea of avoiding fall objects from hitting            allow idea of not
+                      hands/feet etc;                                       standing underneath
+                 MP2. taking care of heating effect of current;
+                 MP3. idea of protecting floor from damage;
+
+         (ii)    correct calculation of mean;                                                            2
+                 answer given to 3 significant figures;                     independent mark
+
+                 e.g.
+                 (mean current =) 1.833…(A)
+                 (mean current =) 1.83 (A)
+
+         (iii)   y-axis scale with a sensible, continuous scale such that   reject if scale uses         3
+                 plotted data covers 50% of the grid;                       multiples of 0.3, 0.7 or
+                                                                            0.9 or if discontinuous
+                 y-axis labelled with current/I AND amps/A;
+                 all data plotted correctly;                                allow ecf from (ii)
+                                                                            reject if scale is
+                                                                            discontinuous
+                                                                            data should be plotted
+                                                                            to within half a small
+                                                                            square
+
+
+
+
+         (iv)    straight line drawn with approximately equal               allow ecf from incorrect     1
+                 distribution of points either side;                        plotting/scale
+                                                                            line does not need to
+                                                                            pass through origin
+(v)   any three from:                                                                       3
+      MP1. indication that 1.0 kg is 1000 g;                  can be inferred from
+                                                              working
+                                                              e.g. 2×500g = 1kg
+      MP2. use of data from table to show that ratio          e.g. 500g gives 1.50A
+           supports 3.0 A current value;                      and 1000g is double
+                                                              500g, 100g gives 0.30A
+                                                              and 1000g is 10 times
+                                                              100g
+      MP3. (because) current is (directly) proportional to
+           mass;
+      MP4. idea that 1.0 kg is (far) beyond range of
+           collected data/graph;
+      MP5. idea that pattern may not continue outside range
+           of data collected/graph;
+
+
+
+                                                              Total for Question 6 = 12 marks
+ Question
+                                      Answer                                       Notes               Marks
+  number
+7 (a)           C and D ticked with A and F unticked = 1 mark;                                           2
+                all of B, C, D and E ticked with A and F unticked = 2
+                marks;;
+                                                                        if either A or F ticked then
+                                                                        award 0 marks
+
+
+
+
+   (b)          wave drawn with lower amplitude throughout;             ignore vertical position of      2
+                                                                        wave in the grid
+                                                                        peak to peak should be
+                                                                        less than 4 squares
+                                                                        vertically throughout trace
+                wave drawn with lower frequency throughout;             should be less than 2½
+                                                                        waves in the trace
+
+
+   (c)   (i)    conversion of temperature into kelvin;                  allow 319 seen anywhere          2
+                                                                        in working
+                substitution and evaluation;                            apply ecf if 46 used as
+                                                                        kelvin temperature giving
+                                                                        194, 193.9, 193.876 (m/s)
+                                                                        for 1 mark
+
+                e.g.
+                temperature = 46 + 273 = 319 K
+                speed = (0.606 × 319) + 166 = 360 (m/s)                 allow 359, 359.3… (m/s)
+
+         (ii)   substitution into speed = frequency × wavelength;       allow ecf from (i)               3
+                rearrangement;
+                evaluation;
+                                                                        use of 194 (m/s) from (i)
+                                                                        gives an answer of 0.013
+                                                                        (m)
+                                                                        answer of 0.023 gets 2
+                                                                        marks only
+                e.g.
+                360 = 15 000 × wavelength
+                wavelength = 360 / 15 000
+                (wavelength =) 0.024 (m)                                allow 0.02, 0.0239… (m)
+
+
+
+
+                                                                           Total for Question 7 = 9 marks
+ Question
+                                       Answer                                     Notes             Marks
+  number
+8 (a)    (i)    idea that star A is closer (to Earth than star C);     allow RA                       1
+
+         (ii)   star D;                                                                               3
+                (because) it (is the only star that) has a mass        dependent on 1st mark
+                (much) larger than the mass of the Sun;                being awarded
+                (because) it has a much lower value of absolute        dependent on 1st mark
+                magnitude;                                             being awarded
+                                                                       allow lowest value of
+                                                                       absolute magnitude
+                                                                       2 marks max. if answer
+                                                                       suggests that
+                                                                       colour/temperature is
+                                                                       relevant
+
+
+   (b)          any three from:                                                                       3
+                MP1. (hydrogen) fusion stops (in core);                allow runs out of
+                                                                       hydrogen
+                MP2.    core collapses;                                allow core contracts
+                MP3.    (which) restarts fusion (in core);             allow idea that fusion of
+                                                                       heavier elements starts
+                MP4.    star becomes red supergiant;                   allow super red giant
+                MP5.    fusion of heavier elements stops (in core);
+                MP6.    star explodes (as supernova);                  allow planetary nebula
+                                                                       formed
+
+
+   (c)   (i)    evaluation of change of wavelength;                                                   4
+                substitution into ∆λ/λ = v/c;                          −1 if 7.780 × 10−7 used as
+                                                                       λ
+                rearrangement;
+                evaluation of speed;
+                                                                       2.314 × 105 (m/s) gets 3
+                                                                       marks only
+                e.g.
+                ∆λ = (7.780-7.774) = 6 × 10−10 (m)
+                6 × 10−10 / 7.774 × 10−7 = v / 3.0 × 108
+                v = 6 × 10−10 / 7.774 × 10−7 × 3.0 × 108
+                (v =) 2.315 × 105 (m/s)                                allow 2.3 × 105
+
+         (ii)   MP1.    nearby galaxies show smaller {red-shift /      allow RA                       4
+                        change in wavelength};
+                MP2.    nearby galaxies are travelling slower than     allow RA
+                        further galaxies;
+                MP3.    (all light red-shifted) suggests universe is   allow (all) galaxies are
+                        expanding;                                     moving away from each
+                                                                       other
+                MP4.    suggesting universe was once at a single
+                        point;
+
+
+
+                                                                         Total for Question 8 = 15 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

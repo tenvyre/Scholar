@@ -1,0 +1,488 @@
+Mark Scheme (Results)
+
+Summer 2019
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH1)
+Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest
+awarding body. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers. For further
+information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our
+contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all
+kinds of people, wherever they are in the world. We’ve been involved in education for
+over 150 years, and by working across 70 countries, in 100 languages, we have built an
+international reputation for our commitment to high standards and raising achievement
+through innovation in education. Find out more about how we can help you and your
+students at: www.pearson.com/uk
+
+
+
+
+Summer 2019
+Publications Code 4PH1_2P_msc_20190822
+All the material in this publication is copyright
+© Pearson Education Ltd 2019
+General Marking Guidance
+
+          All candidates must receive the same treatment. Examiners
+           must mark the first candidate in exactly the same way as
+           they mark the last.
+
+          Mark schemes should be applied positively. Candidates
+           must be rewarded for what they have shown they can do
+           rather than penalised for omissions.
+
+          Examiners should mark according to the mark scheme not
+           according to their perception of where the grade boundaries
+           may lie.
+
+          There is no ceiling on achievement. All marks on the mark
+           scheme should be used appropriately.
+
+          All the marks on the mark scheme are designed to be
+           awarded. Examiners should always award full marks if
+           deserved,   i.e.   if   the   answer   matches   the   mark
+           scheme. Examiners should also be prepared to award zero
+           marks if the candidate’s response is not worthy of credit
+           according to the mark scheme.
+
+          Where some judgement is required, mark schemes will
+           provide the principles by which marks will be awarded and
+           exemplification may be limited.
+
+          When examiners are in doubt regarding the application of
+           the mark scheme to a candidate’s response, the team leader
+           must be consulted.
+
+          Crossed out work should be marked UNLESS the candidate
+           has replaced it with an alternative response.
+ Question
+                                 Answer                    Notes   Marks
+ number
+1 (a)       B – gravitational;                                       1
+
+            A is incorrect because there are no charges
+            C is incorrect because there are no magnetic
+            fields
+            D is incorrect because nuclear forces are
+            short range
+   (b)      D – universe;                                            1
+
+            A is incorrect because the universe contains
+            billions of galaxies
+            B is incorrect because each solar system
+            contains several planets
+            C is incorrect because galaxies contain
+            billions of stars
+
+   (c)      A – absolute magnitude;                                  1
+
+            B is incorrect because colour determines the
+            surface temperature of a star
+            C is incorrect because diameter determines
+            the power of a star
+            D is incorrect because temperature
+            determines the power of a star
+ Question
+                                           Answer                                  Notes             Marks
+ number
+2 (a)   (i)     Points plotted to within half a small square;
+                                                                          Points should lie on a       1
+                                                                          very good curved line.
+
+
+
+
+         (ii)   Best fit line is smooth curve;                            ECF their data points.       1
+
+
+
+
+        (iii)       As number of (primary) turns increases, (secondary)   Allow RA                     2
+                    voltage decreases;
+                                                                          Allow unqualified
+                                                                          ‘inversely proportional’
+                                                                          for 2 marks.
+                    At a decreasing rate/is non-linear;
+                                                                          Ignore:
+                                                                          ‘negative exponential’
+b)   (i)    (Np/Ns) = (Vp/Vs);                           Allow any correct             1
+                                                         rearrangment.
+                                                         Allow ”i(nput) and
+                                                         o(utput)” or “1 and
+                                                         2”for “p(rimary) and
+                                                         s(econdary)”.
+                                                         Allow correct word
+                                                         equation.
+
+                                                         Ignore ‘P’ for ‘N’
+                                                         Condone ‘T’, ’t’ or ‘n’ for
+                                                         ‘N’
+                                                         Condone ‘coils’ for
+                                                         ‘turns’
+
+                                                                                       2
+     (ii)   Substitution of values for Np, VP and Vs ;   Allow any row of data
+                                                         from table or co-
+                                                         ordinates for a point
+                                                         on the line on the
+                                                         graph
+
+
+
+            Evaluation of Ns ;                           Accept answer in range
+                                                         57-60.
+                                                         Accept non-integer
+                                                         number of turns.
+
+
+
+
+            e.g. 40 / Ns = (6.8/9.9) = 0.686….;
+
+
+
+            Ns = 40 /0.601.. = 58(.2….) ;
+ Question
+                               Answer                                 Notes                   Marks
+ number
+3 (a)       Any FIVE from:                              A fully labelled diagram can score
+                                                        all the marks.                          5
+
+            MP1. measure time for a set distance;       allow measuring wavelength for a
+                                                        known frequency
+
+            MP2. realistic values suggested for         e.g.
+            experiment to work;                          at least 1m for microphones
+                                                            and oscilloscope method
+                                                         at least 100m for seeing and
+                                                            hearing a clap method
+                                                         at least 50m for wall and echo
+                                                            method
+                                                         wavelength measured at least
+                                                            10cm
+
+            MP3. suitable measuring instrument named;    e.g. stop clock, stopwatch, ruler,
+                                                        tape measure, oscilloscope, trundle
+                                                        wheel, timer
+
+
+
+            MP4. further detail of setup;                e.g.
+                                                         two microphones on bench
+                                                            connected to oscilloscope
+                                                         start timing when see a clap and
+                                                            stop when hear it
+                                                         clap by wall and time how long
+                                                            for clap to come back
+                                                         moving a microphone until
+                                                            waveforms line up on
+                                                            oscilloscope
+                                                         For echo method, idea time and
+                                                            distance is “there and back”
+
+
+
+
+            MP5. idea of repeats AND average;
+
+
+
+            MP6. speed = distance / time;               allow speed = frequency ×
+                                                        wavelength for appropriate
+                                                        method
+(b)   (i)    Measurement of one period on oscilloscope;                                         3
+
+             Use of x-scale;
+                                                          -1 POT error
+             Evaluation of period in s;                   Allow 1 SF answer
+
+             e.g.                                         Condone period = 0.0005 (s) or
+                    Period = 4 squares                    0.002 (s) or in standard form for 2
+                    Period = 4 x 0.25 (ms)                marks MAX.
+                    Period = 1.0 x 10-3 (s)
+
+
+
+      (ii)   Substitution into given equation f = 1/ T;   Allow ECF from b) (i)                 2
+
+             Evaluation;
+
+             i.e f = 1/(1.0 x 10-3)
+             f = 1000 (Hz)
+ Question
+                                        Answer                                Notes            Marks
+  number
+4 (a)             A helium nucleus /                                                             1
+                  2 protons and 2 neutrons/
+                  4 nucleons, 2 protons;                              Ignore chemical
+                                                                      symbol
+
+
+
+    (b)   (i)     Arrow labelled Y, through X away from nucleus;                                 2
+
+                  Line of action of force would pass through centre
+                  of nucleus by eye;
+
+
+
+          (ii)    Arrow labelled Z, opposite direction to their                                  2
+                  answer from b) (i) by eye;
+
+                  Same size as their answer from b) (i) by eye;       If no arrow Y,
+                                                                      condone correct
+                                                                      direction for arrow Z,
+                                                                      i.e. force arrow
+                                                                      pointing away from
+                                                                      point X.
+
+
+
+          (iii)    MP1 Force on alpha is repulsive;                   Allow ‘like charges        3
+                                                                      repel’ for MP1 and
+                                                                      MP2
+                   MP2 Alpha and nucleus must be same (type of)
+                  charge;
+
+                   MP3 Alpha is positive therefore nucleus is
+                  positive;
+4   (c)              Selection of F = ma;                             Can be implied from        3
+                                                                      working
+                     Substitution or re-arrangement;
+
+                     Evaluation;
+                                                                      -1 for PoT error
+                     e.g. a = 3.6 / 6.6 x 10-27 = 5.5 x 1026 m/s2
+                                                                      Allow 5.45 x 1026,
+                                                                      5.454 x 1026, 5.4545…
+                                                                      x 1026 etc
+                                                                      Condone 5.4 x 1026
+ Question
+                                   Answer                           Notes              Marks
+ number
+5 (a)       An arrow drawn from left to right by eye;                                    1
+
+
+
+
+   (b)      Comparative statements for side containing A:   Allow RA for B               4
+
+            Wavefronts closer together/EQ;                  Allow e.g.“waves more
+                                                            compressed together”
+            (therefore) wavelength smaller;
+
+            Same speed;
+
+            (v = f x   so) frequency larger;
+                                                            Condone mention of
+                                                            the Doppler effect for 1
+                                                            mark if no other mark
+                                                            scored.
+ Question
+                                      Answer                                 Notes            Marks
+ number
+6 (a)   (i)     Substitution (including conversion of time to                                   3
+                seconds);
+
+                Re-arrangement of given equation P = W/t;           Allow W or E for energy
+                                                                    or work.
+                                                                    Can be implied from
+                                                                    their working.
+
+                Evaluation;
+
+                e.g. Energy = 75 x (22 x 60) = 99 000 (J)
+                                                                    Accept 1650 or 5.9
+                                                                    million for 2 marks.
+        (ii)    Any ONE assumption from                                                         1
+                  dog does not change temperature                  Ignore unqualified
+                  dog does not change power output                 ‘100% efficient’ or ‘no
+                  rate of transfer is constant (despite increase   energy lost’
+                    in temp of water)
+                  no heating of outside
+                    world/surroundings/material of bag
+                  no heating from the surroundings
+
+        (iii)   Use of Q = m x c x ∆ ;                                                          4
+
+                Substitution of their energy, mass, c;              Allow ECF from (a)(i)
+
+                Evaluation of temp change;                          Allow ECF from
+                                                                    evaluation of temp
+                                                                    change.
+                Calculation of final temp = temp change + 16;
+
+                e.g. 99 000 = 8.7 x 4200 x ∆
+                temp rise = 99 000/(8.7 x 4200) = 2.7
+                final temp = 19 (oC);
+                                                                    Accept 16.04… for all
+                                                                    marks (ecf E without
+                                                                    min->s conversion)
+                                                                    Accept answer to 3 or
+                                                                    more sf i.e 18.7
+(b)   Any THREE from                                                               3
+
+      MP1 Dog and water are at different temperatures;
+
+      MP2 Dog and water in physical contact so likely to
+          be conduction;
+
+      MP3 No movement of particles from dog to water,      Allow “no gap between
+          so not convection / EQ;                          dog and bag so no
+                                                           convection”
+      MP4 Dog and bag are both solids, so convection
+          impossible;
+
+
+
+      MP5 Not much radiation as dog and water similar
+          temperatures;
+ Question
+                                    Answer                                Notes             Marks
+ number
+7 (a)       Cosmic Microwave Background Radiation (CMBR)         Allow one missing            2
+                                                                 word
+
+            (Cosmological) Red shift of galaxies
+                                                                 Accept reference to
+                                                                 Hubble’s Law.
+
+
+
+                                                                 Allow higher level idea
+                                                                 of ratio of hydrogen to
+                                                                 helium as alternative to
+                                                                 either marking point.
+
+   (b)      CMBR                                                                              4
+
+            MAX TWO from
+              MP1 CMBR appears to be the same in all
+            directions/is everywhere;
+                                                                 Allow implication of
+             MP2 Which implies all parts of the Universe         idea of coming from
+            were in contact a long time ago;                     single point
+
+                                                                 Allow frequency has
+             MP3 Wavelength has increased as the universe        decreased
+            has expanded;
+                                                                 Allow RA
+             MP4 universe was (significantly) hotter long
+            ago;
+
+            Red Shift of Galaxies
+
+            MAX TWO from
+                                                                 Condone “star” for
+             MP5 The further the galaxy is from Earth, the       “galaxy” for MP5
+            greater the red-shift;
+
+             MP6 The greater the red-shift, the faster the
+            galaxy is moving away;
+                                                                 Allow ‘red shift’ for
+             MP7 Speed of galaxies increases (is directly        ‘speed of galaxies’
+            proportional to) with increased distance;
+                                                                 Allow ‘galaxies moving
+              MP8 Relationship between speed and distance        apart from each other’
+            implies expansion from a single point or since the   for ‘relationship
+            Big Bang;                                            between speed and
+                                                                 distance’
+ Question
+                                    Answer                           Notes              Marks
+ number
+8 (a)          Centre of gravity;                           Accept ‘Centre of Mass’       1
+
+
+
+
+  (b)   (i)    Moment = force x (perpendicular) distance;   Condone M = f x d             1
+
+        (ii)    Any correct moment;                         Allow calculation             4
+                i.e. 2.1 x 0.28 or W x 0.032                performed in cm
+
+
+
+                Evidence of use of principle of moments;
+                i.e. 2.1 x 28 = W x 3.2
+
+                Re-arrangement ; i.e. W = 2.1 x 28 /3.2
+
+                Evaluation; W = 18 (N)                      Accept unrounded
+                                                            18.375, 18.4 N.
+
+                                                            Condone for 1 mark
+                                                            statement of principle of
+                                                            moments.
+ Question
+                                        Answer                            Notes             Marks
+ number
+9 (a)   (i)     Selection of P=F/A;                                                           4
+
+                Conversion of g to kg;                           0.0037 seen anywhere
+
+                Evaluation of weight;
+
+                Evaluation of pressure;
+
+
+                Correct answer: 140 (Pa)                         Accept any value that
+                i.e.                                             rounds to 140. i.e 142,
+                W = 3.7 x 10-3 x 10 = 3.7 x 10-2 N;              142.3,
+                P = 3.7 x 10-2 / (2.6 x 10-4);
+                P = 140 (Pa);                                    Accept use of 9.8(1) for
+                                                                 ‘g’, giving 139(.46)
+
+         (ii)   Same weight (and larger cross-sectional area);   Allow ‘force’ for weight     2
+
+                P=F/A so smaller pressure;
+
+   (b)                                                           Responses with no            3
+                                                                 period of time at 0 oC
+                                                                 score max 1 mark.
+
+                Increases continuously from -10 oC to 0 oC;       Accept
+                                                                  Any gradient
+                Remains constant at 0 oC;                         Straight lines or
+                                                                     curves for the
+                Increases continuously from 0 oC to 20 oC;           increasing
+                                                                     temperature parts
+                                                                  Any non-zero
+                                                                     amount of time at 0
+                                                                     o
+                                                                      C by eye
+
+                                                                 Ignore any numbers on
+                                                                 the time axis.
+
+
+
+   (c)          Any TWO from:                                                                 2
+                    Bonds between particles are weakened or      Allow particles get
+                    broken;                                      (slightly) further
+                                                                 apart/EQ;
+
+                    Particles go from regular to irregularly
+                    packed/EQ;
+
+                    Particles go from vibrating (about a fixed
+                    position) to sliding past each other/EQ;
+                                                                 ignore references to KE
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

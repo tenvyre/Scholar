@@ -1,0 +1,561 @@
+Mark Scheme (Results)
+
+Summer 2013
+
+
+
+
+International GCSE
+Physics (4PH0) Paper 1PR
+
+Science Double Award (4SC0)
+Paper 1PR
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning company. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk for our BTEC qualifications.
+
+Alternatively, you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+ If you have any subject specific questions about this specification that require the help of a subject
+specialist, you can speak directly to the subject team at Pearson.
+
+Their contact details can be found on this link: www.edexcel.com/teachingservices.
+
+
+
+You can also use our online Ask the Expert service at www.edexcel.com/ask. You will need an Edexcel
+username and password to access this service
+
+
+
+Pearson: helping people progress, everywhere
+
+Our aim is to help everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been involved in education for
+over 150 years, and by working across 70 countries, in 100 languages, we have built an international
+reputation for our commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+Summer 2013
+Publications Code UG036657
+     All the material in this publication is copyright
+     © Pearson Education Ltd
+    Question
+                                              Answer                                     Notes                            Marks
+    number
+
+1    (a)          total internal reflection                     Accept TIR                                                    1
+
+     (b)   (i)    prism drawn in correct orientation (by eye)   Accept a freehand sketch of the triangular prism              1
+
+                                                                Size of prism unimportant, e.g. can fill the entire
+                                                                square, but horizontal and vertical edges must be
+                                                                drawn
+
+
+
+
+           (ii)   correct reflection of rays (by eye):          Accept freehand sketch                                       1
+
+                                                                Accept correct external reflection
+
+                                                                e.g. reflection as shown below gets 1 mark for 1(b)(ii)
+                                                                despite the error in the 1(b)(i) response
+Question
+                                             Answer                                                              Notes                            Marks
+number
+
+2 (a)   (i)    B- 2 cm                                                                                                                                1
+
+
+
+        (ii)   C- 8 cm                                                                                                                                1
+
+
+
+  (b)          Idea that in a transverse wave the direction of vibration is            Allow                                                          3
+               perpendicular to the direction of the wave;                             (for vibration) oscillation / displacement / disturbance
+               (May be shown with labels on the diagram)                               (for direction of wave) direction of travel / energy /
+                                                                                       transfer
+               Idea that longitudinal wave the direction of vibration is parallel to   (for perpendicular) at right angles, is ⊥ to
+               the direction of the wave;                                              (for parallel) the same as, //
+               (May be shown with labels on the diagram)
+
+               A named freehand sketch of either wave indicating the two               the minimum labeliing is to name of the type of wave
+               directions;                                                             they have drawn.
+               e.g.
+                                                                                       Allow sine waves with appropriate arrows
+
+                                                                                       Allow diagrams indicating compression and
+               transverse                                                              rarefaction e.g. in a spring
+
+                                                                                       Allow for 1 mark (but only if other mark is scored) a
+                                                                                       comparison of the directions of vibration of both waves
+                                                                                       without relating them to the direction of the wave
+               Longitudinal
+                                                                                       e.g. transverse vibrates up and down but longitudinal
+                                                                                       vibrates back and forward
+
+
+
+
+  (c)          any two of                                                                                                                             2
+            MP1 can travel through vacuum OR needs no medium;
+
+            MP2 speed (in a vacuum) OR speed = 3 X108 (m/s);              “speed in a vacuum” where seen, scores 2 marks
+                                                                         (MP1 and MP2)
+            MP3 obeys laws of reflection / refraction;                    Accept reflect, refract, diffract
+
+            MP4 obeys wave equation OR speed = frequency × wavelength;
+
+            MP5 carries energy/ information;
+
+            MP6 they are transverse
+
+
+
+(d)   i     D - X-rays                                                                                                     1
+
+
+
+      ii    A – absorbed by the bone                                                                                       1
+
+
+
+      iii   X-rays OR gamma rays                                         allow symbol γ
+                                                                         do not allow UV
+                                                                                                                           2
+
+            idea of causing damage to cancer cells                       Independent mark
+            e.g. cells killed/mutated/ionised/destroys;
+    Question
+                                             Answer                               Notes   Marks
+    number
+
+3     (a)                                                                                         2
+                         temperature           boiling   boiling
+                                              point of   point of
+                                              nitrogen    water
+
+                             in °C             -196
+
+                           in Kelvin                       373      ignore -273
+
+
+
+               one mark for each correct;;
+3    (b)     (i)    Plotting to nearest half-square (minus one for each plotting     3
+                    error, up to max 2 marks) ;;
+
+
+                    line of best fit that intersects x-axis between -250 and -300;
+
+
+
+             (ii)   point (0, 0.85) circled or otherwise indicated;
+
+                                                                                     1
+
+
+
+
+    b(iii)          Reading from graph to nearest small square (±5 degrees);         1
+    Question
+                                          Answer                                                     Notes                         Marks
+    number
+
+4    (a)       any three of                                                                                                            3
+
+               MP1 idea that there is current (in the wire/coil);
+
+               MP2 idea that (the coil has) a magnetic field;                Allow ideas of electromagnetic field, electromagnet
+
+               MP3 idea that coil’s magnetic field interacts with field of   Allow - ‘magnetic fields touch / overlap’
+               permanent magnet;                                             Ignore - ‘cutting of magnetic fields’
+
+               MP4 idea that there is a force on the coil/wire;              Allow ideas of LHM rule, Fleming’s LHR, catapult
+                                                                             field, attraction, repulsion
+
+               MP5 Idea that current or force reverses every half turn;      Allow action of a commutator described
+(b)   (i)    any two of                                                                                                                  2
+
+             MP1 increase magnetic field( e.g. stronger magnets or
+             magnets closer or magnets curved round coil);
+
+             MP2 increase current OR voltage Or more cells;                   Allow “use thicker wire”
+
+                                                                              Ignore “stronger battery”
+
+             MP3 increase number of turns (on coil);
+
+             MP4 a sensible alternative suggestion e.g. use two or more       Allow idea of 3 phase supply, iron stator
+             sets of coils at angles, lubricate axle;
+
+
+
+      (ii)   Suggestion that clearly results in reversal of                                                                              1
+
+             the current OR the cell connections OR the magnet’s field;
+
+
+
+(c)          any two of                                                                                                                  2
+
+             MP1 Idea that force is increased (by stronger field);            Allow idea that iron is magnetised
+
+             MP2 Idea of radial magnetic field (rather than a uniform one);   Allow idea that magnetic field acts “all the way around”
+
+             MP3 Coil remains in the field for a longer time;                 Allow idea that force acts over a larger part of a cycle
+    Question
+                                            Answer                                                  Notes                            Marks
+    number
+
+5   (a)    B   constant velocity of 5 m/s                                  Allow speed is 5 m/s                                          2
+
+           D   Idea that velocity/speed = 0                                Allow “stops”, “stationary”,“at rest”
+
+     (b)       Idea of greater slope (for stage E);                        Allow reverse argument, provided stage A is identified        1
+               e.g. the gradient is steeper                                e.g. “stage A has a shallower slope”
+
+                                                                           Allow attempts to demonstrate through
+                                                                           - calculation of both gradients
+                                                                           - qualitative comparison of data
+
+     (c)       distance = speed × time OR distance = area under graph;     The correct relationship can be implicit in the working       4
+               attempt to find any area;
+               attempt to total correct areas (or use trapezium method);
+               evaluation;
+               e.g.                                                        59.5 (m) with no working = full marks
+               distance = area under graph
+               7 × 7 or ½ × 7 × 3                                          Allow the trapezium method -
+               (7 × 7) + (½ × 7 × 3)     = 49 + 10.5                       e.g. 7 × ( (7+10) ÷ 2 ) = 7 × 8.5
+               59.5 (m)                                                    = 59.5 (m)
+
+     (d)       Correct equation shown ;                                    Allow d/t                                                     3
+               e.g. (average speed) = distance (moved) / time (taken)
+
+               Substitution of correct distance and suitable time;
+               Correct evaluation ;
+               e.g.106.5/27
+               3.94 (m/s)                                                  Allow (ecf) max 2
+                                                                           4.26 (m/s) (use of time = 25 s)
+                                                                           3.55 (m/s) (use of time = 30 s)
+                                                                           Allow reverse argument max 2
+                                                                           e.g. 106.5 ÷ 4 = 26.6 (s)
+    Question
+                                                 Answer                                               Notes                     Marks
+    number
+
+6    (a)   (i)    any three of                                                                                                      3
+
+                  Idea of collisions / impact (with walls);                   Ignore collisions between particles
+
+                  Continuous bombardment;
+
+                  force produced;                                             Allow idea of momentum changing
+
+                  Pressure = force ÷ area;
+
+           (ii)   Idea that the student is right OR the pressure decreases;                                                         3
+
+                  AND any two of                                              Both marks depend on previous correct response
+                                                                              (e.g. pressure decreases)
+
+                  The number(or mass) of molecules stays the same;
+
+                  The gas volume increases;                                   Allow idea that area of can in contact with gas
+                                                                              increases OR gas particles have more space
+
+                  Pressure is inversely proportional to volume;               Allow mention of p1V1 = p2V2 in this context
+
+                  Particles collide with the wall less frequently;            Allow “longer time between collisions”
+
+     (b)          (Average speed) increases;                                                                                       1
+    Question
+                                                  Answer                                                        Notes                         Marks
+    number
+
+7    (a)   (i)     pressure difference = height (or depth) x density x g ;             Allow h × ρ × g (and rearrangements)                       1
+                                                                                       Reject “gravity” for g in 7(a)(i)
+           (ii)    substitution into correct equation;                                 Allow standard form                                        2
+                   evaluation;
+                   e.g. 1028 X 10 X 700
+                        7 196 000 (Pa)                                                 Allow use of g = 9.8(1) Æ 7 059 276 or 7 052 080
+
+           (iii)   (total pressure =) 72 x105 + 1 x 105 (Pa);                          Allow 7 296 000 (Pa) OR answer to 7(a)(ii) + 100 000       1
+
+     (b)   (i)     pressure = force/area                                               Allow p = F/A                                             1
+
+           (ii)     Substitution into correct equation;                                Substitution and transposition either order               3
+                    Transformation;
+                    Evaluation;
+                   e.g. 41 × 105 = F/3.1
+                   F= 41 × 105 x 3.1
+                   1.271 x 107 (N)                                                     12 710 000, 127.1 x 105 , 1.3 x 107
+     (c)           because fresh water has a lower density than sea water OR reverse                                                             1
+                   argument;
+
+     (d)           any five of                                                                                                                   5
+                   MP1 suitable measuring instruments mentioned;                       Allow scales
+                   e.g. measuring cylinder and (electronic) balance                    Ignore newtonmeter, weighing machine
+                   MP2 method of obtaining correct mass;                               Ignore weight
+                   e.g. subtract mass of container, use of tare
+                   MP3 detail to ensure accuracy of liquid volume;                     Allow keep temperature constant
+                   e.g. burette, pipette, density bottle, account taken of meniscus
+                   MP4 equation stated - density = mass ÷ volume;                      Allow ρ=m/V
+                   MP5 suitable units used,
+                   e.g. g for mass and cm3 for volume                                  Allow ml, l
+                   MP6 Idea of appropriate repeating or averaging at any stage         Allow “discard anomalous results”
+    Question
+                                             Answer                                          Notes   Marks
+    number
+
+8    (a)       all 3 for both marks;;                             each incorrect tick = -1               2
+
+               any two for 1 mark ;
+
+                                   item          Tick if needed
+
+                    ammeter
+                    steel spring
+                    retort stand and clamp
+                    rubber band                  given
+                    ruler
+                    thermometer
+                    mass hanger
+                    mass                         given
+(b)    I    5.5 (in the table)                                                                                                               1
+
+      ii    suitable scale for axes;                                                                                                         5
+            axes labelled with units;
+            points plotted to nearest mm square (minus one for each
+            plotting, up to max 2 marks);;                                          -1 for each incorrect plot
+            Line (curve) of best fit acceptable;                                    Allow (ecf) a balanced straight line of best fit that
+                                                                                   takes account of any plotting errors and indicated
+                                                                                   anomalies
+
+
+
+
+      iii   No / yes (no mark )                                                                                                              2
+
+            Idea that Hooke’s law should show (direct) proportionality;
+
+            Use of data (from the table or graph) to explain that the results do    Allow (ecf) - converse from straight drawn line, using
+            not show this;                                                         data from their graph (not the table)
+            e.g. ‘line is a curve’, ‘(table shows) rubber band extends unevenly’   e.g. ‘Yes’ AND ‘line is a straight’
+                                                                                    Total                                                    10
+    Question
+                                                Answer                                          Notes                           Marks
+    number
+
+9    (a)    I    0.45;                                                 no unit penalty                                              1
+
+
+
+           ii    Power = current × voltage;                                                                                         1
+                                                                       Allow P = I × V and rearrangements
+
+
+           iii    Substitution;                                                                                                    2
+                  Evaluation;
+                 e.g. 1.5= I x 0.45
+                 I = 3.3 (A) (answer to at least 2 s.f.)               Allow reverse argument yielding 1.35 (W) for 1mark
+
+     (b)    i    conversion of time to seconds;                        Allow solution in stages i.e. from P=IV and P =E/t          3
+                 substitution into correct equation (E = I × V × t);
+                 evaluation;
+                  e.g. time = 7 × 5 × 60 × 60      ( = 126 000 )
+                 E = 3.3 x 9 x 7 x 5 x 60 x 60                         Allow for full marks
+                 3 742 000 (J )                                        3 402 000 (J) (from use of 3 A given above)
+                                                                       3 780 000 (J) (from 1.5 x 20 x 7 x 5 x 60 x 60)
+
+                                                                       Allow max of 1 if time not in seconds, e.g.
+                                                                       1040 (J) (from 3.3 x 9 x 7 x 5, time in hours)
+                                                                       62400 (J) (from 3.3 x 9 x 7 x 5 x 60, time in minutes)
+
+           ii    A description to include                                                                                          2
+                                                                       Reject “electricity” for the first mark
+                 electrical;
+
+                 to light (and heat);                                  Allow chemical to electrical to light for 1 mark only
+                                                                        Total                                                      9
+Question
+                                             Answer                                               Notes                          Marks
+number
+
+1     (a        I    MP1 Any circuit including correct circuit symbols for   ignore other components for MP1                             3
+0      )                • battery /cell / d.c. power supply
+                        • ammeter
+                        • voltmeter              ;
+                ii   MP2 ammeter clearly measures current through the        allow even if voltmeter in series with ammeter
+                     wire;                                                   allow circuit line drawn through meter
+                     MP3 voltmeter clearly across wire;                      allow voltmeter across a section of the test wire
+                                                                                                                                         3
+
+                     Idea of measuring current through the wire;
+
+                     Idea of measuring voltage across the wire;
+
+                     Idea of a range of values (of I and V);
+                     e.g. alter variable resistor OR repeat for different
+                     voltages
+
+(b)             i    any one of                                                                                                          1
+                     resistance changes (with temperature) ;                 Reject incorrect relationship between R and Θ               1
+                ii   wire gets hot and melts/burns/catches                   Ignore damage to wire
+                     fire/dangerous;                                                                                                     1
+                                                                             Reject insulating the wire
+                     V proportional to I only at constant temperature;
+       (c)           Ohms Law is only true if temperature constant;          Allow to return to room temperature
+                     any one of                                              Allow V = I × R and rearrangements
+           i         putting the wire in a water bath ;
+                     taking the reading quickly;
+                     switching off between readings;
+                     using only small currents;
+                       voltage = current × resistance ;
+
+           ii        horizontal line above axis;                                                                                         1
+Total   10
+Question
+                                     Answer                            Notes                       Marks
+number
+
+11 (a)   i    GPE = mass × g × height ;             Allow GPE = m × g × h and                             1
+                                                    rearrangements
+         ii   Substitution into correct equation;   Reject “gravity” for g in 11(a)(i)                    2
+              Evaluation;
+              e.g. 0.25 x 10 x 1.75
+              4.375 (J)
+                                                    4.4, 4.38
+                                                    Allow use of 9.81 (or 9.8) Æ 4.29 for full
+                                                    marks
+
+   (b)        Value given in 11(a)(ii);                                                               1
+
+
+   (c)   i    KE = ½ × mass × speed2 ;              Allow KE = ½ × m × v2 and                         1
+                                                    rearrangements
+         ii                                                                                           3
+              Substitution into correct equation;
+                                                    Substitution and transposition either order
+              Transformation;
+              Evaluation;
+
+                                                    Accept 5.0, 5 and allow truncation e.g. 4.97
+               e.g. 3.1 = ½ × 0.25 × v2             m/s
+              v2 = 3.1 ÷ ½ × 0.25
+              v = 4.98 (m/s)
+
+                                                    Total                                             11
+Question
+                                 Answer                                           Notes                        Marks
+number
+
+12   (a)    A description to include any 5 of                  Correct process using consistently incorrect        5
+           MP1 nucleus absorbs neutron OR nucleus hit by       particle instead of neutron (e.g. electron) =
+           neutron;                                            max 4
+           MP2 splits into (two) fragments/parts OR daughter   NB uranium, U-235 or nucleus must be
+           atoms OR daughter nuclei;                           mentioned
+           MP3 extra neutrons released;
+           MP4 (kinetic) energy released;                      Reject cells, molecules, more uranium
+           MP5 released neutrons hit further nuclei OR
+           uranium nuclei;
+           MP6 moderator slows down the neutrons/ makes it     Ignore heat
+           more likely for a neutron to be absorbed;
+                                                               allow atoms OR uranium atoms
+           MP7 control rods absorb extra neutrons;
+           MP8 idea that control rods help prevent a
+           “runaway” chain reaction;
+
+     (b)   kinetic/movement energy;                                                                               1
+
+     (c)    Idea that the shielding absorbs radiation /        Allow “stops radiation /particles from             1
+           particles / energy;                                 escaping”
+                                                               Ignore “radioactvity” escaping
+
+                                                               Total                                              12
+ Question
+                                     Answer                                             Notes   Marks
+ number
+
+13 (a)   i     there is a voltage;                                                                  2
+
+                And one of
+               (because there is a) change of flux OR field (lines)
+               are cut;                                               Allow induced current
+               (which is) an induced voltage / emf;
+
+         ii     greater deflection/voltage;                                                         2
+                Idea that rate of change of flux (linkage) is
+               greater;                                               ignore speed of magnet
+               eg more magnetic field lines cutting coil (per
+               second)
+
+   (b)   i     Idea that deflection is smaller;                                                    1
+
+         ii    Idea that deflection is greater;                                                    1
+
+         iii   Idea that deflection is in opposite direction;                                      1
+                                                                      Total                        7
+Question
+                                        Answer                                           Notes                     Marks
+number
+
+14   (a)   i     (Nuclei / atoms ) with                                Ignore electrons                                2
+                  same number of protons OR same atomic number;        Allow “(nuclei) of the same element”
+                  different number of neutrons OR different mass       Allow different number of nucleons
+                 number;
+
+           ii     (stable isotopes) do not emit (ionising) radiation   Ignore “radioactive”, “decay”                   1
+                 OR (stable isotopes) do not emit alpha, beta and      ignore idea of remaining the same element
+                 gamma radiation ;                                     for ever
+     (b)    i     210 – 84 OR 126                                                                                     1
+
+           ii    ideas that                                             allow a calculation / nuclear equation        2
+                 proton number increases by 1;                         Ignore discussion of “number of nucleons”
+                 neutron number decreases by 1;
+
+           iii   beta decay                                            allow β or β- or β+                             1
+
+     (c)          Any two of                                                                                          2
+                 idea that gamma is not a particle;
+                 e.g.    gamma rays have no (rest) mass                Allow photons
+                        gamma rays do not have a proton number
+                        gamma rays do not contain any protons or
+                        neutrons
+                 gamma rays are electromagnetic radiation OR
+                 energy;
+                 no particles are lost (from the nucleus) when a
+                 gamma ray is emitted;
+
+                                                                       Total                                          9
+Further copies of this publication are available from
+Edexcel Publications, Adamsway, Mansfield, Notts, NG18 4FN
+
+
+Telephone 01623 467467
+Fax 01623 450481
+Email publication.orders@edexcel.com
+Order Code UG036657 Summer 2013
+
+
+
+For more information on Edexcel qualifications, please visit our website
+www.edexcel.com
+
+
+
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

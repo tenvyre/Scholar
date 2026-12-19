@@ -1,0 +1,294 @@
+Mark Scheme (Results)
+
+January 2014
+
+
+International GCSE
+Physics (4PH0) Paper 2P
+
+Edexcel Level 1/Level 2 Certificates
+Physics (KPH0) Paper 2P
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit our
+qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively, you can
+get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all
+kinds of people, wherever they are in the world. We’ve been involved in education for
+over 150 years, and by working across 70 countries, in 100 languages, we have built an
+international reputation for our commitment to high standards and raising achievement
+through innovation in education. Find out more about how we can help you and your
+students at: www.pearson.com/uk
+
+
+
+
+January 2014
+Publications Code UG037827
+All the material in this publication is copyright
+© Pearson Education Ltd 2014
+General Marking Guidance
+
+
+
+ All candidates must receive the same treatment. Examiners must mark
+  the first candidate in exactly the same way as they mark the last.
+ Mark schemes should be applied positively. Candidates must be rewarded
+  for what they have shown they can do rather than penalised for
+  omissions.
+ Examiners should mark according to the mark scheme not according to
+  their perception of where the grade boundaries may lie.
+ There is no ceiling on achievement. All marks on the mark scheme should
+  be used appropriately.
+ All the marks on the mark scheme are designed to be awarded.
+  Examiners should always award full marks if deserved, i.e. if the answer
+  matches the mark scheme. Examiners should also be prepared to award
+  zero marks if the candidate’s response is not worthy of credit according
+  to the mark scheme.
+ Where some judgement is required, mark schemes will provide the
+  principles by which marks will be awarded and exemplification may be
+  limited.
+ When examiners are in doubt regarding the application of the mark
+  scheme to a candidate’s response, the team leader must be consulted.
+ Crossed out work should be marked UNLESS the candidate has replaced
+  it with an alternative response.
+Question
+                                Answer                                              Notes                      Marks
+ number
+1 (a) (i)   B (53)                                                                                                  1
+
+        (ii) D (131)                                                                                                1
+
+  (b)       Any two of -                                                                                            2
+            MP1 Beta is (moderately) ionising;                 Ignore I-131 is radioactive, it emits beta
+            MP2 Beta has a short range;
+            MP3 idea that I-131 has a short half-life;
+            MP4 idea that iodine is absorbed (easily) by the
+            thyroid;
+            MP5 (hence) reduces damage to healthy cells;
+            MP6 (hence) does not penetrate out of the body;
+            MP7 (therefore) kills (only) tumour cells;
+
+
+                                                                                                            Total 4 marks
+Question
+                                Answer                                           Notes                 Marks
+ number
+2 (a)      Similarity - both have magnitude/OWTTE;                                                          2
+           Difference - vector has direction OR scalar does
+           not have direction;
+
+  (b)                                                                                                       3
+                Quantity       Scalar       Vector
+
+                 Density                                      Ignore density (already completed)
+                 energy
+
+                  force
+
+               momentum
+
+                 speed
+
+                  velocity
+           One or two correct ticks = 1 mark
+           Three or four correct ticks = 2 marks
+           All five correct ticks = 3 marks
+
+                                                                                                   Total 5 marks
+ Question
+                                        Answer                                                  Notes                       Marks
+ number
+3 (a) (i)      smoke particles in air (in smoke cell) OR pollen on water   Accept correct description of Brownian motion        1
+               OR dust particles in air;                                   applied to unspecified particles in a suitable
+                                                                           medium
+
+
+
+        (ii)   Any two of -                                                                                                     2
+               MP1 Idea that tiny/smaller particles are hitting;
+               MP2 Larger (observed) particles are moved;
+               MP3 Idea of random motion of larger particles;
+                                                                           Allow zig-zag movement
+
+  (b)          Any six ideas about arrangement and motion of particles                                                      max 6
+               Max 2 for each state                                        Accept same ideas shown in labelled diagrams
+
+               Solid –
+               Regular pattern OR close packed;
+               Vibration in position;                                      Condone fixed position
+               Little space between particles;
+
+               Liquid –
+               Irregular pattern;
+               Able to move over/past other particles;                     Condone no fixed position
+               Little space between particles;                             Ignore vibration relating to liquid
+
+               Gas –
+               No pattern;
+               Able to move freely/fast;                                   Condone no fixed position
+               Larger space between particles;                             Ignore vibration relating to gas
+
+                                                                                                                   Total 9 marks
+Question
+                                           Answer                                                  Notes                        Marks
+ number
+4 (a)          Any three of -                                                Ignore repeat readings                             Max 3
+               MP1 use a stirrer / stir with thermometer;
+               MP2 centralise / spread heat source;
+               MP3 move thermistor and thermometer to same level;
+               MP4 move thermistor and thermometer closer together;          Assume horizontal separation meant
+               MP5 Use thermometer with finer scale / digital thermometer;
+
+
+  (b)          (milli)Ammeter;                                               Allow ampmeter                                         1
+
+  (c)   (i)    Scale; (at least half the grid)                                                                                      5
+               Axes labelled including units;                                Accept axes reversed
+               Plotting ±½ small square;;                                    -1 each plotting error, minimum 0 for plotting
+               Line of best fit;                                             Curve through either (80, 0.2) or (100, 0.4)
+                                                                             Allow line bisecting these two points
+                                                                                                      Voltage in
+                                                                               Temperature in C
+                                                                                                          V
+                                                                                        20               6.0
+                                                                                        40               2.2
+                                                                                        60               1.1
+                                                                                        80               0.2
+                                                                                       100               0.4
+
+
+
+
+ (c)    (ii)   DOP (80, 0.2) circled (if supported by line of best fit)      Allow (100, 0.4) circled if supported by line of       1
+                                                                             best fit
+    Question
+                                         Answer                                                Notes                      Marks
+    number
+                                                                           Accept rearrangements and symbols
+4    (d)   (i)    voltage = current x resistance;                          e.g. current = voltage  resistance, V=IR,           1
+                                                                           R=V/I
+           (ii)   Substitution into correctly rearranged equation;                                                              3
+                  Conversion between amps and milliamps;
+                  Calculation yielding value correct to at least 2 s.f.;   Accept x 1000 in calculation
+                  e.g.
+                  I = 5.9  680
+                  = 0.00868 (A)
+                  = 8.7 (mA)                                               Allow 1 mark max if response is only a
+                                                                           successful reverse argument leading to 5.8 V
+                                                                           or 5.78 V
+                                                                                                                    Total 14 marks
+Question
+                              Answer                                         Notes                 Marks
+number
+ 5         any four from -                              Responses should be in the context of       max 4
+                                                        momentum
+           MP1 momentum reduced;
+           MP2 by same amount;                          ignore “momentum absorbed”
+           MP3 over longer time;
+           MP4 so force reduced;
+           MP5 use of “force = rate of change of        ignore “impact reduced”
+           momentum”;                                   simple mention of eqn is insufficient
+           MP6 less force means less damage/injuries;
+
+                                                                                                Total 4 marks
+ Question
+                                        Answer                                            Notes                       Marks
+ number
+6 (a)   (i)      set-up showing any two from-                                                                               2
+                 clear indication of equipment needed;              ray-box or pins
+                 correct refraction at one surface of glass block
+                 shown;                                             Allow ruler for apparent depth method
+                 protractor shown in use;
+
+                                                                    Allow apparent depth method, i.e.
+         (ii)    angle of incidence;                                real depth;                                             2
+                 angle of refraction;                               apparent depth;
+
+                 OR
+                 critical angle;
+                 idea of grazing emergence;
+                                                                    Accept for two marks
+         (iii)   find sin i and sin r;                               (n =) sin i/sin r                                     2
+                 refractive index is the ratio of sines;             (n =) 1/ sin c
+                                                                     graph of sin i vs sin r
+                 OR
+                 find sin c;                                        Allow refractive index = real depth ÷ apparent
+                 refractive index is 1/ sin c;                      depth
+                                                                    for two marks
+
+   (b)   (i)     Diagram –                                          judge by eye                                            2
+                 reflection at first back surface;                   straightness of ray and correctness of angle
+                 reflection at second back surface;                  emergent ray parallel to incident ray
+
+
+         (ii)    Refracted / slows down / wavelength decreases      Ignore: direction change ideas                          1
+                                                                    it does nothing / nothing happens
+                                                                                                                Total 9 marks
+ Question
+                                  Answer                                                 Notes                    Marks
+ number
+7 (a)       Rods magnetised;                                                                                           2
+            And repel;                                            Reject ideas of charge for one mark only
+
+   (b)      MP1. A named magnetic material e.g.(soft) iron;       ACCEPT steel, mu-metal, nickel, cobalt               3
+            MP2. because the material is capable of being
+              magnetised;
+                                                                  accept RA steel would stay magnetised/apart
+            MP3. DOP (iron only) but does not retain its
+              magnetism;
+
+
+   (c)      any two from-                                                                                              2
+            MP1. field (in coil) switches polarity;
+            MP2. field (in rods) weaker;
+                                                                  allow
+                                                                   100 times a second or mains frequency
+
+            MP3. (since) field alternates with current or at 50      hysteresis ideas
+              Hz;                                                    domain theory
+                                                                     reluctance ideas
+            MP4. rods may not have time to become fully
+              magnetised;
+
+                                                                                                             Total 7 marks
+  Question
+                                        Answer                                            Notes        Marks
+  number
+8   (a)         weight of (the) plank                                                                       1
+
+
+   (b)   (i)    moment = force x (perpendicular) distance (from                                             1
+                pivot)
+
+         (ii)   substitution;                                                                               2
+                final value;
+                e.g.
+                1200 x 0.75
+                900 (Nm)
+
+   (c)          principle of moments (stated or implied);             Allow ecf from (b)                    4
+                correct calculation of distance from hand to pivot;   2.25 (m) seen in working
+                calculation of total anticlockwise moment;            (F x 2.25) + (200 x 0.75)
+                final value;
+                e.g.
+                (F x 2.25) + (200 x 0.75) = (1200 x 0.75)             Allow 333 N
+                F = 330 (N)
+
+
+                                                                                                  Total 8 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

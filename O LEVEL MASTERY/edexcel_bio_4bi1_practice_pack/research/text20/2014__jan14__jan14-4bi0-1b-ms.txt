@@ -1,0 +1,603 @@
+Mark Scheme (Results)
+
+January 2014
+
+
+International GCSE
+Biology (4BI0) Paper 1B
+Science Double Award (4SC0) Paper 1B
+
+Edexcel Level 1/Level 2 Certificates
+Biology (KBI0) Paper 1B
+Science (Double Award) (KSC0) Paper 1B
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit our
+qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively, you can
+get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been involved in
+education for over 150 years, and by working across 70 countries, in 100 languages,
+we have built an international reputation for our commitment to high standards and
+raising achievement through innovation in education. Find out more about how we can
+help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2014
+Publications Code UG037582
+All the material in this publication is copyright
+© Pearson Education Ltd 2014
+General Marking Guidance
+
+
+
+   All candidates must receive the same treatment. Examiners must mark the
+    first candidate in exactly the same way as they mark the last.
+   Mark schemes should be applied positively. Candidates must be rewarded for
+    what they have shown they can do rather than penalised for omissions.
+   Examiners should mark according to the mark scheme not according to their
+    perception of where the grade boundaries may lie.
+   There is no ceiling on achievement. All marks on the mark scheme should be
+    used appropriately.
+   All the marks on the mark scheme are designed to be awarded. Examiners
+    should always award full marks if deserved, i.e. if the answer matches the
+    mark scheme. Examiners should also be prepared to award zero marks if the
+    candidate’s response is not worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the principles
+    by which marks will be awarded and exemplification may be limited.
+   When examiners are in doubt regarding the application of the mark scheme
+    to a candidate’s response, the team leader must be consulted.
+   Crossed out work should be marked UNLESS the candidate has replaced it
+    with an alternative response.
+Question
+                               Answer                        Notes          Marks
+number
+
+1                                                       Tick cross hybrid        4
+                                                        =0
+            Feature of         Type of organism
+            organism
+                            Bacteria   Fungus   Virus
+
+           have a protein     ()       ()      ()
+           coat
+
+           all are                             ;
+           pathogens
+
+           cell walls                          ;
+           made of chitin
+
+           contain DNA                         ;
+           in a nucleus
+
+           respire                             ;
+
+                                                                            Total 4
+                                                                             Marks
+Question
+                                  Answer                               Notes        Marks
+number
+
+2 (a)      1. repeated / 3 readings / 3 times / average /                           Max 2
+              more than once / eq;
+
+           2. similar (pattern for red / for green);
+
+           3. anomaly ignored in calculation of average
+              for blue light;
+
+
+  (b)      measuring cylinder / syringe / scale on the side /     Ignore measure         1
+           eq;                                                    volume
+
+
+
+  (c)      colour / wavelength of light;                          Light alone = 0        1
+
+
+
+  (d)      1. mass of plant / size of plant / length of plant /   Ignore heat       max 3
+           amount of plant;
+                                                                  Same size test
+           2. species of plant / type of plant / same plant;      tube/beaker = 0
+
+           3. age of plant;                                       Ignore time
+
+           4. temperature (of water) / room temperature;          Ignore same
+                                                                  funnel exit
+           5. mass/amount of sodium hydrogen carbonate /
+           conc. of carbon dioxide / eq;
+
+           6. volume/amount of water / volume of indicator /
+           eq;
+
+           7. light intensity / light duration / eq;
+
+                                                                                    Total 7
+                                                                                     marks
+Question
+                                     Answer                            Notes       Marks
+number
+
+3 (a)   (i)    lung / lungs;                                                            1
+
+
+
+        (ii)   1. gains oxygen / oxygenated /eq;                  Ignore refs to
+                                                                  pressure /
+               2. loss of carbon dioxide / eq;                    velocity              2
+
+                                                                  Ignore colour
+                                                                  change
+
+
+
+        (b)    prevent backflow / eq;                                                   1
+
+
+
+  (c)   (i)    0.3;                                                                     1
+
+
+
+        (ii)   3;                                                                       1
+
+
+
+        (iii) 75;; allow one mark for 0.8 / 24 / 2.4 in working                         2
+
+                                                                                   Total 8
+                                                                                    marks
+Question
+                            Answer                          Notes   Marks
+number
+
+4 (a)                                                                    4
+
+                Genotype        Alleles     Expected
+                                            number of
+                                            digits per
+                                              hand
+
+              (homozygous        DD;              (six)
+              dominant)
+
+              homozygous         (dd)         5 / five;
+              recessive;
+
+              (heterozygous)     (Dd)            6 / six;
+
+  (b)      Parent genotypes     Probability of child                     2
+                                 with polydactyly
+
+              (Dd x DD)                   1.0;
+
+              (Dd x dd)                   (0.5)
+
+              (Dd x Dd)                   0.75;
+
+                                                                    Total 6
+                                                                     marks
+Question
+                                  Answer                           Notes     Marks
+number
+
+5          1. egg (cell) nucleus removed / enucleated / eq;                       5
+
+           2. body cell nucleus inserted /
+              adult cell nucleus inserted / eq;
+
+           3. electricity / electric shock;
+
+           4. cell division / mitosis;
+
+           5. embryo;
+                                                              Ignore fetus
+           6. uterus / womb ;
+
+           7. surrogate (mother);
+                                                                             Total 5
+                                                                              marks
+Question
+                                Answer            Notes   Marks
+number
+
+6 (a)                                                         4
+
+                                         Number
+           the number of different        (1)
+           tertiary consumers
+           the number of trophic           4;
+           levels
+           the number of food              4;
+           chains
+           the number of different         3;
+           predators
+           the number of different         7;
+           consumers
+Question
+                                      Answer                             Notes         Marks
+number
+
+6 (b)   (i)    1. temperature / heat;                               Ignore food /      max 2
+                                                                    predators /
+               2. gravity;                                          oxygen / smell
+               3. moisture / dryness / water / eq;
+
+
+
+        (ii)   difference for one mark:                                                max 3
+
+               more in centre / less at edge;
+
+               reasons for two marks:
+
+               1. less light (in centre);                           Allow converse
+
+               2. reference to predators / humans / eq;             Ignore safer /
+                                                                    shelter
+               3. more leaf litter/food (in centre);                unqualified
+               4. reference to named abiotic factor such as water   More leaf litter
+               / temperature;                                       to hide from
+                                                                    predators = 2
+
+        (iii) square drawn;                                         Allow small            1
+                                                                    squares inside a
+                                                                    large square
+
+                                                                                        Total
+                                                                                          10
+                                                                                       marks
+Question
+                                    Answer                         Notes         Marks
+number
+
+7 (a)   (i)   correct reference to oxygen + carbon dioxide;                          1
+
+
+
+        (ii) 1. large (surface) area;                                            max 3
+
+              2. thin / eq;                                   Ignore thin cell
+                                                              walls
+              3. blood supply / capillaries;
+
+              4. permeable;
+Question
+                                     Answer                                Notes       Marks
+number
+
+7 (b)   (i)     S – scale linear;                                                          5
+                L – straight and through points;
+                A – correct way;                                      Ignore
+                A – labelled (breathing rate) per minute/             extrapolation
+                    (breaths) per minute + OC;
+                P – points plotted accurately;
+
+
+        (ii)    breathing rate higher (in warmer water) / mouth                            1
+                opens more often (at higher temperature) / eq;
+
+        (iii)   different size may need different amount of           Ignore idea of       1
+                oxygen / bigger fish may need more oxygen /           fair test
+                different size may have different breathing rates /
+                eq;
+
+        (iv) 1. species / type / eq;                                  Ignore time /    max 2
+                                                                      size of fish /
+                2. age;                                               type of tank /
+                                                                      food
+                3. gender;
+
+                4. oxygen level / volume of water / size of tank /
+                   number of fish / source of water / light;
+
+                                                                                        Total
+                                                                                          13
+                                                                                       Marks
+Question
+                                   Answer                             Notes         Marks
+number
+
+8 (a)         protect eyes / prevent blindness / eq;                                    1
+
+
+
+  (b)         1. diffusion;                                                            2
+
+              2. high concentration to low concentration / eq;
+
+
+
+  (c)         1;                                                                        1
+
+
+
+  (d)   (i)   surface area 24 unit cm2;;                         If number wrong    Max 2
+                                                                 but units cm2 or
+              or                                                 mm2 = 1
+              surface area 2400 unit mm2;;
+
+        (ii) volume 8 unit cm3;;                                 If number wrong    Max 2
+                                                                 but units cm3 or
+              or                                                 mm3 = 1
+              volume 8000 unit mm3;;
+Question
+                                  Answer                      Notes   Marks
+number
+
+8 (e)                      Cube A       Cube B       Cube C               3
+
+            largest
+            surface
+            area             ;
+
+            largest
+            surface
+            area to                                     ;
+            volume
+            ratio
+
+            greatest
+            proportion
+            of cube                                     ;
+            coloured
+            red
+
+  (f)      1. humans/larger organisms have smaller SA:VOL             3 max
+             ratio;
+
+           2. diffusion;
+
+           3. too slow / less efficient /
+              therefore less (relative) penetration / eq;
+
+           4. need to move oxygen / nutrients /
+              named substance;
+
+           5. mass flow / circulatory system / eq;
+                                                                       Total
+                                                                         14
+                                                                      marks
+Question
+                                  Answer                           Notes   Marks
+number
+
+9          C    leaves from top and bottom;                                     6
+
+           O    same species / same tree / same age of tree
+           /
+                eq;
+
+           R    repeat / many trees / many leaves / eq;
+
+           M1   METHOD OF MEASUREMENT:
+                chlorophyll / colour / chromatography / eq;
+
+           M2    METHOD OF EXTRACTION:
+                (heat with) ethanol / crush / eq;
+
+           S1+S2       same location / soil / time of year / day
+           /
+                      mass / surface area / eq;;
+                                                                           Total 6
+                                                                            marks
+Question
+                                 Answer                              Notes        Marks
+number
+
+10 (a)     1. warmer / eq;                                                            3
+           2. avoid sweating / avoid water loss /
+              avoid dehydration;
+           3. avoid overheating / respiration produces heat /
+              eq;
+           4. less food available / less water in plants / eq;
+
+
+   (b)     1. avoid the sun / avoid high temperature /                                2
+              avoid heat / to shade / avoid overheating /
+              stay cool / cooler at night;
+
+           2. avoid sweating / avoid water loss /
+              avoid dehydration;
+
+
+   (c)     1. (eating) plants / plants contain water / grass;    Ignore food /    1 max
+                                                                 other animals
+           2. respiration;
+
+
+   (d)     1. (osmo)receptors;                                                    6 max
+           2. hypothalamus;
+           3. pituitary gland;
+           4. ADH;                                               Ignore less
+           5. (ADH) increases / more (ADH);                      urine / less
+           6. kidney / nephron;                                  water in urine
+           7. collecting duct;
+           8. more permeable;
+           9. reabsorption (of water) / water into blood;
+                                                                                   Total
+                                                                                     12
+                                                                                  marks
+Question
+                                  Answer                                 Notes         Marks
+number
+
+11   (a)   1. source of food / source of nutrients / eq;                               1 max
+
+           2. smell / eq;
+
+
+
+     (b)   1. Cheviot and East Friesian (chosen);                                      4 max
+
+           2.(parent sheep with) bare legs and
+             (parent sheep with) bare backsides;
+
+           3. cross / breed / mate / eq;
+
+           4. select/choose/use offspring with bare legs and
+              bare back side;
+
+           5. repeat / many generations / eq;
+
+
+     (c)   1. farmer / humans / you (choose parents) / eq;          Allow converse          2
+
+           2. faster process / eq;
+
+           3. does not affect survival / no survival of fittest /
+              no competition /
+              adaptations may not improve survival / eq;
+
+
+     (d)   1. kills/harms other organisms / not specific / eq;      Ignore pollution   2 max
+                                                                    / harm to sheep
+           2. affect food chain / bioaccumulation / eq;             or crops or
+                                                                    meat or wool or
+           3. resistance;                                           humans
+
+                                                                    Ignore immune
+
+                                                                    Ignore cost /
+                                                                    reapplication
+
+                                                                                       Total 9
+                                                                                        marks
+Question
+                                  Answer                    Notes   Marks
+number
+
+12    (a)   1. large (petals);                                      3 max
+            2. coloured / bright / white (petals) / eq;
+            3. scent / smell;
+            4. nectar / nectary;
+
+
+     (b)                                                               5
+
+                               In flowering   In mammals
+                                  plants
+             female            ovule;         ovary;
+             gametes are
+             made in the
+             male gametes      anther         testes;
+             are made in the
+             gametes are       pollination    copulation;
+             brought
+             together by
+             fertilisation     ovule          fallopian
+             takes place in                   tube;
+             the
+             embryo            seed           uterus;
+             develops in the
+Question
+                                 Answer                               Notes        Marks
+number
+
+12   (c)   1. used in growth / used in repair /                   Allow converse   3 max
+              used in asexual reproduction / eq;                  answers for
+                                                                  meiosis
+           2. no genetic variation / clones /
+              genetically identical cells produced /
+              exact genetic copies of cells / eq;
+
+           3. chromosome number stays the same / eq;
+
+           4. one round of division / 2 cells produced;
+
+           5. diploid cells produced /
+              not used to make gametes;
+     (d)   1. same colour / no colour variation /                                  2 max
+              same phenotype / look the same / all identical /
+              same characteristics / eq;
+
+           2. no genetic variation / clones / alleles the same;
+
+           3. quicker production;                                 Ignore more
+                                                                  produced /
+           4. production all year round;                          profit
+
+                                                                                    Total
+                                                                                      13
+                                                                                   Marks
+Question
+                                    Answer                               Notes        Marks
+number
+
+13 (a)   (i)   removal/loss/cutting down of trees/ forest / eq;                            1
+
+         (ii) idea of more CO2 / eq;                                                       3
+              (less) photosynthesis;
+              idea of less O2 / eq;
+   (b)               Gas            Source         Effect on the                      5 max
+                                                   environment
+
+                  methane       (cattle farming)    greenhouse
+                                                   effect / global   Allow increase
+                                                   warming / eq;     in temperature
+
+                    (water       (combustion)       greenhouse
+                   vapour)                         effect / global
+                                                   warming / eq;     Ignore rain
+
+                   sulphur       (burning fossil    (causes acid
+                  dioxide /          fuels)             rain)
+                  nitrogen                                           Ignore carbon
+                   oxides;                                           dioxide
+
+                  carbon          (incomplete         (affects
+                 monoxide;        combustion)       transport of
+                                                     oxygen in
+                                                       blood)
+
+                    (CFC)        (refrigerators     affect ozone
+                                    and air            layer /
+                                  conditioning      greenhouse
+                                     units)        effect / global
+                                                   warming / eq;
+
+                                                                                      Total 9
+                                                                                       marks
+Question
+                                 Answer                             Notes         Marks
+number
+
+14 (a)     (yeast) glucose ONLY;                               Allow if C6H12O6        2
+
+           alcohol/ethanol + carbon dioxide (+ energy)         Allow C2H5OH
+           ONLY;                                               and CO2
+
+
+
+   (b)     limewater;                                                             2 max
+           (clear to) cloudy / (clear to) milky / eq;
+
+           or
+
+           hydrogen carbonate indicator;
+           (orange to) yellow / eq;
+                                                                                  Total 4
+                                                                                   marks
+
+
+
+                                                        Total for Paper: 120 Marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

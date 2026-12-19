@@ -1,0 +1,114 @@
+{
+  "ai": {
+    "providerID": "openrouter",
+    "id": "nvidia/nemotron-3.5-super-vl:free",
+    "modelID": "nvidia/nemotron-3.5-super-vl:free",
+    "variant": "thinking",
+    "name": "Nemotron 3.5 Super VL (free)",
+    "context": 131072,
+    "output": 8192,
+    "cost": 0,
+    "verified": "2026-12-13",
+    "notes": [
+      "The model runs through the local OpenCode service; the browser never receives a key.",
+      "The free tier is rate-limited. When the limit is hit, the app shows the reset time and keeps self-marking available.",
+      "Answers are sent to the OpenCode provider only when you press Check with AI. The app sends the question, mark scheme and your answer — not your name."
+    ],
+    "availableModels": [
+      {
+        "providerID": "opencode",
+        "modelID": "deepseek-v4.1-flash-free",
+        "variant": "max",
+        "name": "DeepSeek V4.1 Flash Free",
+        "context": 200000,
+        "output": 32000,
+        "cost": 0,
+        "description": "Current default. Free tier via OpenCode. Rate-limited."
+      },
+      {
+        "providerID": "openrouter",
+        "modelID": "meta/muse-ember-1.1:free",
+        "variant": "max",
+        "name": "Muse Ember 1.1 (free)",
+        "context": 131072,
+        "output": 8192,
+        "cost": 0,
+        "description": "Free via OpenRouter. Good general purpose."
+      },
+      {
+        "providerID": "openrouter",
+        "modelID": "recursive/flint-v1.1:free",
+        "variant": "none",
+        "name": "Flint 1.1 (free)",
+        "context": 32768,
+        "output": 4096,
+        "cost": 0,
+        "description": "Free via OpenRouter. Lightweight."
+      },
+      {
+        "providerID": "openrouter",
+        "modelID": "scaledown/toolcall:free",
+        "variant": "none",
+        "name": "Toolcall (free)",
+        "context": 32768,
+        "output": 4096,
+        "cost": 0,
+        "description": "Free via OpenRouter. Optimized for tool use."
+      },
+      {
+        "providerID": "openrouter",
+        "modelID": "liquid/lfm-3-1.7b:free",
+        "variant": "none",
+        "name": "LFM3-1.7B (free)",
+        "context": 32768,
+        "output": 4096,
+        "cost": 0,
+        "description": "Free via OpenRouter. Small fast model."
+      },
+      {
+        "providerID": "openrouter",
+        "modelID": "nvidia/nemotron-3.5-super-vl:free",
+        "variant": "thinking",
+        "name": "Nemotron 3.5 Super VL (free)",
+        "context": 131072,
+        "output": 8192,
+        "cost": 0,
+        "description": "Free via OpenRouter. Vision + reasoning."
+      },
+      {
+        "providerID": "openrouter",
+        "modelID": "~deepseek/deepseek-flash-latest",
+        "variant": "max",
+        "name": "DeepSeek Flash Latest",
+        "context": 65536,
+        "output": 4096,
+        "cost": 0.026,
+        "description": "Cheap paid via OpenRouter. ~$0.026/$0.26 per 1M tokens."
+      },
+      {
+        "providerID": "openrouter",
+        "modelID": "deepseek/deepseek-v4.1-flash",
+        "variant": "max",
+        "name": "DeepSeek V4.1 Flash",
+        "context": 65536,
+        "output": 4096,
+        "cost": 0.05,
+        "description": "Paid via OpenRouter. ~$0.05/$0.48 per 1M tokens. Not rate-limited like free tier."
+      }
+    ]
+  },
+  "server": {
+    "port": 8767,
+    "host": "127.0.0.1",
+    "maxBody": 1000000,
+    "maxAnswer": 8000,
+    "maxQuestion": 8000,
+    "maxScheme": 10000
+  },
+  "app": {
+    "maxSessions": 200,
+    "maxAttemptsPerQuestion": 10,
+    "storageQuotaMB": 4.2,
+    "autoSaveIntervalMs": 2000
+  }
+}

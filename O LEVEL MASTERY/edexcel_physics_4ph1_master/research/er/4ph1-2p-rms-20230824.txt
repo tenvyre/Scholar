@@ -1,0 +1,499 @@
+Mark Scheme (Results)
+
+Summer 2023
+
+
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2023
+Question Paper Log Number P71957A
+Publications Code 4PH1_2P_2306_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2023
+General Marking Guidance
+
+
+
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+            •   Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+            •   Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+ Question
+                                       Answer                            Notes               Marks
+  number
+1 (a)            B – 16 g;                                                                      1
+
+                 A cannot be correct as g on Earth is not 100
+                 C cannot be correct as g on Earth is not 1
+                 D cannot be correct as g on Earth is not 0.1
+
+   (b)   (i)     substitution into given formula;               ignore units here               2
+                 correct evaluation;                            accept 0.00592 Nm (i.e.
+                                                                unit on answer line
+                                                                changed)
+                                                                condone 1sf answer
+
+                 correct answer: 0.59(2) (N cm)                 accept 0.00592 Nm (i.e.
+                                                                unit on answer line
+                                                                changed)
+                                                                -1 POT error otherwise
+                 e.g.
+                 moment = 0.16 × 3.7
+                 moment = 0.592 (N cm)
+
+         (ii)    0.59(2) (N cm);                                ECF candidate’s answer          1
+                                                                from (i)
+
+         (iii)   substitution;                                  ECF candidate’s answer          2
+                                                                from (ii) for substitution
+                                                                only
+
+                 re-arrangement and evaluation;                 ignore reverse
+                                                                argument
+                 e.g.                                           accept 0.16 x 3.7 for
+                 0.592 = F × 7.4                                0.59(2)
+                 F = 0.592 ÷ 7.4 = 0.08(0)
+                                                                0.592/7.4 = 0.080
+                                                                or 0.59 /7.4 = 0.0797…
+                                                                or 0.6 /7.4 = 0.08108…
+                                                                all score 2 marks
+                                                                     Total for question 1: 6 marks
+    Question
+                                          Answer                              Notes              Marks
+    number
+2    (a)             arrangement:                                                                   2
+                     fixed (position) / eq;                          condone ideas of
+                                                                     “regular” or “uniform”
+                     motion:
+                     vibrating /eq ;
+
+
+     (b)       (i)                                                   ignore references to           2
+                                                                     bonds, spacing or
+                                                                     arrangement
+                     (movement now) random;
+
+                     idea that particles are no longer in fixed      allow flowing past each
+                     position;                                       other, reference to
+                                                                     non-zero speed, non-
+                                                                     zero KE
+                                                                     condone ‘free to move’
+
+
+
+           (ii)      D - thermometer;                                                               1
+
+                     A cannot be the answer as a balance measures
+                     mass
+                     B cannot be the answer as a ruler measures
+                     length
+                     C cannot be the answer as a stopwatch
+                     measures time
+
+           (iii)     temperature increases from 5 oC to 45 oC;                                      3
+                     temperature remains constant at some stage
+                     below 45 degrees;
+                     single constant temperature section at 32 oC;   ignore first constant
+                                                                     section at 5 degrees
+                                                                     ignore second constant
+                                                                     section at 45 degrees
+
+
+
+
+                                                                          Total for question 2: 8 marks
+ Question
+                                        Answer                                    Notes              Marks
+  number
+3 (a)    (i)                                                             reject reference to           2
+                                                                         positive electrons
+
+                 idea of transfer of electrons (from grid);
+
+                 grid has lost electrons;                                this statement alone
+                                                                         scores 2
+                                                                         reject “lost from
+                                                                         electron supply”
+
+         (ii)    KE = ½ m v2                                             accept word equation          1
+                                                                         accept velocity for
+                                                                         speed
+                                                                         allow either case letters
+
+         (iii)   substitution in correct formula;                                                      3
+                 re-arrangement;
+                 correct evaluation;                                     unrounded answer is
+                                                                         53452248 (m/s)
+                 correct answer: 5.3 × 107 (m/s)
+                                                                         allow full credit for
+                 e.g.                                                    correct answer with no
+                 1.3 × 10−15 = ½ × 9.1 x 10−31 × v2                      working
+                 v2 = 2.857… × 1015                                      POT in final answer e.g.
+                 v = 5.345… × 107 (m/s)                                  5.345… x 103 for 2
+                                                                         marks
+
+                                                                         POT in v2 giving 1.69… x
+                                                                         10n (m/s) for v for 2
+                                                                         marks
+
+                                                                         accept unrooted answer
+                                                                         without POT error i.e.
+                                                                         2.857… x 1015 (m/s) for
+                                                                         2 marks
+
+                                                                         accept POT and
+                                                                         unrooted answer e.g.
+                                                                         2.86 x 10n (m/s) for 1
+                                                                         mark max
+
+                                                                         accept answer in any
+                                                                         form except fractional
+
+   (b)           idea that electrons are (all) negatively charged/like   reject idea of positive       2
+                 charged;                                                electrons for this MP
+                                                                         only
+                                                                         condone ‘similar
+                                                                         charge’
+
+
+                 like charges repel;
+                                                                         accept idea of like
+                                                                         charges experiencing a
+                                                                         repulsive force
+(c)   (i)    2.5 (cm);                                      allow 2.4 - 2.6 (cm)          1
+
+
+      (ii)   substitution into given formula;               ECF candidate’s answer        3
+                                                            to (c)(i)
+                                                            ignore POT at this point
+
+             conversion of ms to s and cm to m;
+
+             correct evaluation using radius;               allow 654 cm/s (i.e. cm
+                                                            for m on answer line)
+
+             correct answer: 6.5 (m/s)                      allow full credit for
+                                                            correct answer with no
+             e.g.                                           working
+             orbital speed = 2 π r ÷ T                      allow answers that
+             orbital speed = 2 π 2.5 x 10−2 ÷ (24 × 10−3)   round to the range 6.3
+             orbital speed = 6.544… m/s                     to 6.8 (m/s)
+                                                            -1 for POT
+                                                            conversion of
+                                                            milliseconds to minutes
+                                                            scores 2 (393 m/s)
+
+                                                              Total for question 3: 12 marks
+ Question
+                                   Answer                              Notes              Marks
+ number
+4 (a)       0.41 × 13;                                                                       2
+            5.3(3);
+
+   (b)      5.15 / 5.45 / 5.48 / 5.5;                         allow ecf from (a)             1
+
+
+   (c)      same as candidate’s answer to (b)                                                1
+            i.e. 5.48 (kg m/s);
+
+   (d)      total mass = 0.58 (kg);                                                          3
+            substitution of candidate’s answer to part (c);   accept re-calculation of
+                                                              total momentum ‘from
+            rearrangement and correct evaluation;             first principles’
+
+                                                              acceptable values for
+                                                              the velocity here are
+                                                              8.88…,9.40… , 9.448…,
+                                                              9.48… or ecf from (c)
+
+
+
+
+            correct answer: 9.4 (m/s)                         allow full credit for
+                                                              correct answer with no
+            e.g. total momentum = 5.48 kg m/s                 working
+            total mass = 0.58 kg
+            velocity = 5.48 ÷ 0.58
+            velocity = 9.448… (m/s)
+
+                                                                  Total for question 4: 7 marks
+ Question
+                                       Answer                                     Notes             Marks
+ number
+5 (a)                                                                                                  3
+                (uranium) initial nucleus absorbs a neutron /eq ;        ignore
+                                                                         collide/hit/aimed at
+                                                                         reject
+                                                                         atoms/molecules/partic
+                                                                         les etc
+
+                (uranium) nucleus splits/fission releasing (further)
+                neutron(s);
+
+                idea of neutrons can be absorbed by or can cause
+                further fissions with other (uranium) nuclei
+
+   (b)          any TWO from:                                            ignore named material         2
+                absorb neutron(s);                                       e.g. boron
+
+                idea of preventing them from causing fission;
+
+                idea of slowing rate of fission;                         condone reduces rate of
+                                                                         reaction
+                                                                         condone control rate of
+                                                                         fission/rate of reaction
+
+   (c)          fission is the splitting of a nucleus;                   allow reasonable              2
+                                                                         alternative for split
+
+                fusion is the combining of nuclei;                       allow reasonable
+                                                                         alternative for
+                                                                         combining, including
+                                                                         ‘fusing’
+                                                                         reject
+                                                                         atoms/particles/molecu
+                                                                         les/neutrons
+   (d)   (i)    C – fusion;                                                                            1
+
+                A cannot be correct as there are very few nuclei
+                with Z > 82;
+                B cannot be correct as there are very few nuclei
+                with A > 56;
+                D cannot be correct as fusion is required to produce
+                excited nuclei
+
+         (ii)   idea of (electrostatic) repulsion of nuclei or protons                                 1
+                (prevents fusion);
+
+                                                                             Total for question 5: 9 marks
+ Question
+                                         Answer                              Notes             Marks
+  number
+6 (a)    (i)     (stepping up voltage) reduces current;                                           2
+                 reducing current reduces heating in the wire;     allow idea of less
+                                                                   energy loss or less
+                                                                   power loss
+                                                                   ignore unqualified
+                                                                   reference to efficiency
+
+         (ii)    (Np ÷ Ns) = (Vp ÷ Vs)                             input (primary) voltage        1
+                                                                   ÷ output (secondary)
+                                                                   voltage = primary turns
+                                                                   ÷ secondary turns;
+                                                                   allow any correct
+                                                                   rearrangement
+                                                                   allow T or n for turns
+                                                                   condone ‘coils’ for
+                                                                   ‘turns’
+                                                                   reject phrase ‘turns
+                                                                   ratio’
+         (iii)   substitution;                                                                    3
+                 re-arrangement;
+                 correct evaluation;                               -1 for PoT
+                 correct answer: 32 000                            allow full credit for
+                                                                   correct answer with no
+                                                                   working
+
+                 (Np ÷ Ns) = (Vp ÷ Vs)                             rounding at different
+                 (1400 ÷ Ns) = (15 ÷ 340)                          stages gives correct
+                 Ns = (340 ÷ 15) × 1400                            answers in range 31700
+                 Ns = 31 733                                       - 35000 worth full
+                                                                   marks
+
+   (b)                                                             ignore references to           3
+                                                                   a.c.
+
+                 constant current gives constant magnetic field;   allow ‘flux’ or ‘field
+                                                                   lines’ for ‘magnetic
+                                                                   field’
+
+                 induction (in transformers) requires a changing   allow idea about
+                 magnetic field;                                   requiring field line
+                                                                   cutting for induction
+
+
+                 no voltage will be induced;                       condone current for
+                                                                   voltage
+
+                                                                      Total for question 6: 9 marks
+ Question
+                                          Answer                                     Notes           Marks
+  number
+7 (a)    (i)     protractor;                                                                           1
+
+
+         (ii)    angle of incidence between 42 and 46 degrees;                                         2
+                 angle of refraction between 26 and 30 degrees;
+
+
+
+         (iii)   refractive index = sin(angle of incidence) ÷ sin(angle of   allow standard            1
+                 refraction)                                                 symbols i.e.
+
+                                                                             n or eta for ref.
+                                                                             index
+                                                                             i , r etc
+
+         (iv)    substitution;                                               Allow ecf from (ii)       2
+                 correct evaluation;
+
+                 correct answer: 1.5                                         allow full credit for
+                                                                             correct answer with
+                 e.g.                                                        no working
+                 n = sin(i) ÷ sin(r)
+                 n = sin() ÷ sin() = 1.479…
+                                                                             reject division of i
+                                                                             and r giving approx
+                                                                             1.5-1.6
+
+                                                                             range of values with
+                                                                             ‘in tolerance’ values
+                                                                             for i and r is 1.34-
+                                                                             1.64
+   (b)   (i)     15 (nm);                                                                              1
+
+
+         (ii)    substitution into given formula;                            ecf from (i)              3
+                 re-arrangement;                                             allow in either order
+                 correct evaluation;
+
+                 correct answer: 7 100 000 (m/s)                             allow full credit for
+                                                                             correct answer with
+                 e.g.                                                        no working
+                 Δλ ÷ λ = v/c                                                -1 POT error
+                 15 ÷ 630 = v ÷ (3.0 × 108)                                  use of observed
+                 v = (3.0 × 108) × (15 ÷ 630)                                wavelength instead
+                 v = 7.14 × 10 6 (m/s)                                       of 630 nm i.e. 645
+                                                                             nm giving 6.976…
+                                                                             x106 (m/s) gives 1
+                                                                             mark max
+(iii)                                                          ignore references to        2
+                                                               single
+                                                               point/singularity,
+                                                               universe expansion,
+                                                               Big Bang itself
+
+
+
+        link between twice the redshift and twice the speed;   accept redshift and
+                                                               speed are directly
+                                                               proportional
+                                                               condone link
+                                                               between larger
+                                                               redshift and larger
+                                                               speed
+        PLUS one from:
+        link between larger speed and larger distance;         accept quotation of
+                                                               Hubble’s Law
+        (which in turn means that) galaxies are moving apart
+        /moving away from each other;
+                                                               condone stars for
+                                                               galaxies
+                                                               reject planets etc
+                                                               for galaxies
+
+
+                                                               Total for question 7: 12 marks
+ Question
+                                  Answer                                   Notes              Marks
+ number
+8 (a)       Any FIVE from:                                                                      5
+            MP1     mass found on balance;                        condone scales
+                                                                  reject scale
+                                                                  allow idea of a known
+                                                                  mass e.g. 1 kg
+            MP2     time measured on                              allow idea of a
+            timer/stopwatch/stopclock;                            specified time e.g. 10
+                                                                  minutes
+
+
+            MP3   temperature change = final temp – initial
+            temp;                                                 allow idea of a
+                                                                  specified temp change
+                                                                  e.g. 10 degrees
+                                                                  accept idea of
+                                                                  measuring temperature
+                                                                  change
+            MP4   energy supplied = voltmeter reading ×
+            ammeter reading × time;                               accept energy = power
+                                                                  x time
+                                                                  accept use of
+            MP5      rearrangement of formula sheet equation;     joulemeter
+                   i.e. c = energy supplied/(m × temp change)
+
+            MP6    keep taking temperature after heater
+            switched off for max temp;
+
+            MP7     plot a graph of temperature against time;
+
+            MP8     find gradient of temperature-time graph;
+
+            MP9     use of “equation gradient = power of heater
+            / m x c” or re-arrangement;
+
+            MP10    (whole experiment) repeated and averaged;
+
+   (b)      concrete can store/absorb/release a lot of energy     allow idea of large           2
+            (because of high SHC);                                energy store per unit
+                                                                  mass
+
+
+
+
+            water temp maintained for longer/ temp rise for       allow idea of being able
+            water more than temp drop for concrete;               to provide heating to
+                                                                  the water for a long
+                                                                  time
+
+
+
+                                                                     Total for question 8: 7 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

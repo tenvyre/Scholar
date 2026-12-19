@@ -1,0 +1,403 @@
+Mark Scheme (Results)
+
+Summer 2013
+
+
+
+International GCSE
+Physics (4PH0) Paper 2P
+
+Edexcel Level 1/Level 2 Certificate
+Physics (KPH0) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning company. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk for our BTEC qualifications.
+
+Alternatively, you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+If you have any subject specific questions about this specification that require the help of a subject
+specialist, you can speak directly to the subject team at Pearson.
+
+Their contact details can be found on this link: www.edexcel.com/teachingservices.
+
+
+
+You can also use our online Ask the Expert service at www.edexcel.com/ask. You will need an Edexcel
+username and password to access this service
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Our aim is to help everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been involved in education for
+over 150 years, and by working across 70 countries, in 100 languages, we have built an international
+reputation for our commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2013
+Publications Code UG037250
+All the material in this publication is copyright
+© Pearson Education Ltd 2013
+ Question
+                                    Answer                               Notes            Marks
+ number
+1 (a) (i)      C (decreases by 2)                                                             1
+
+
+        (ii)   D (decreases by 4)                                                             1
+
+
+  (b)          D (has less penetrating power)                                                 1
+
+
+  (c)          Any four of:                                                                   4
+               MP1 Use of ratemeter / scaler / counter;          Allow description e.g.
+                                                                 “count the clicks”
+                                                                 Allow Geiger counter
+                                                                 Ignore GM detector or
+                                                                 tube
+                                                                 Ignore descriptions of
+                                                                 GM tube
+               MP2 Idea of measuring background radiation
+               e.g. background count / correction
+               /subtraction;
+
+               MP3 A safety precaution (based on distance or     Allow
+               absorption) e.g. use of tongs / shielding;        “stand back”,
+                                                                 “wear gloves /
+                                                                 protective clothing”
+                                                                 “do not point source
+                                                                 at people”
+               MP4 A controlled variable (time / distance /      Ignore “counts per
+               positioning) e.g. “source near/by/to detector”,   minute”
+               “for a minute”;
+
+               MP5 A practical consideration e.g. repeat /       Ignore:
+               average / reset (scaler);                         mention of anomalies
+
+               MP6 Mention of becquerel / Bq                     Accept phonetic
+                                                                 spellings
+
+                                     Total for question 1 = 7 marks
+ Question
+                                   Answer                                Notes             Marks
+ number
+2 (a) (i)      Power (rating) or watt(s);                                                     2
+
+               Rate of energy transfer / joule per second /      Ignore equation from
+               J/s ;                                             p2:
+                                                                 energy (transferred)
+                                                                 time (taken)
+
+        (ii)   Any two of                                                                     2
+               MP1 Idea of a fault causing a hazard;              Ignore: current surge,
+                                                                 fire
+               MP2 Idea that current goes to Earth / not to       Allow:
+               user;                                             • prevents
+                                                                      electrocution /
+                                                                      shock
+                                                                 • flow of charge as
+                                                                      current
+                                                                 • current to ground
+                                                                 Ignore:
+                                                                 electricity / energy
+                                                                 goes to earth
+               MP3 Idea of fuse action, e.g. blows /melts /
+               breaks circuit;
+
+               MP4 idea of a low resistance path;                Allow case at earth
+                                                                 potential
+
+  (b)   (i)    Agree / disagree - no mark                                                     3
+               Any three of
+               MP1 Statement of an appropriate equation e.g.     Allow abbreviation and
+               power = current x voltage;                        rearrangements e.g.
+                                                                 P=IV, I=P/V
+               MP2 At least one appropriate current value        Ignore s.f.
+               calculated, e.g. 2.92 (A) or 0.13 (A);            30 ÷ 230 = 0.13 (A)
+                                                                 70 ÷ 24 = 2.9 (A)
+                                                                 Allow
+                                                                 70 ÷ 230 = 0.30 (A)
+               MP3 Idea that fuse rating must be more than       Allow reverse
+               working current;                                  arguments, e.g. “lower
+                                                                 value fuse would melt”
+               MP4
+               EITHER
+               Idea that 2.92 A is close to 3A, making 3A fuse
+               a poor choice for soldering iron ‘B’;
+               OR                                                Allow ecf from
+               Idea that 3A is much larger than 0.13 A,          incorrect calculation
+               making 3A fuse a poor choice for soldering iron
+               ‘A’
+(ii)   Any three of                                      May be shown on a        3
+                                                         labelled diagram
+                                                         Ignore equations
+
+       MP1 primary AND secondary (coils);                Allow input and output
+                                                         (coils)
+       MP2 (soft) iron core;                             Ignore:
+                                                         magnet
+
+       MP3 primary/input (coil) has more turns;          Allow:
+                                                         • reverse argument
+                                                         • clear indication of
+                                                             relative turns on
+                                                             diagram (judge by
+                                                             eye)
+                                                         • appropriate
+                                                             numbers
+
+       MP4 further structural detail e.g. insulated
+       wire, core laminations;
+
+
+                               Total for question 2 = 10 marks
+ Question
+                                       Answer                                Notes            Marks
+ number
+3 (a) (i)       90 (K)                                                                            1
+
+         (ii)   Any three of                                          Ignore:                    3
+                                                                      molecules vibrate
+                MP1 Idea that particles/molecules move apart;         Allow: molecules
+                                                                      spread out,
+                                                                      take up more space
+                                                                      May be shown on
+                                                                      labelled diagram
+                MP2 Idea that particles/molecules gain (kinetic)      Allow:
+                energy;                                               idea of moving faster
+                                                                      Ignore :
+                                                                      ‘move more’
+                MP3 Idea that particles/molecules move more           Allow bonds break
+                freely;                                               Ignore unqualified
+                                                                      ‘move more’
+                MP4 Idea that particles/molecules leave the liquid;   Allow escape
+                                                                      Ignore evaporate
+
+   (b)   (i)    Any two of                                                                       2
+                MP1 radiation / infrared;                             Allow IR
+                MP2 Idea of reflection;
+                MP3 Idea of little/no absorption;
+                MP4 Idea of poor emission;                            Allow bad radiator
+
+         (ii)   Any two of                                                                        2
+                (in a vacuum there are) no                            Allow:
+                atoms/molecules/particles;                            no ‘medium’
+                                                                      no ‘material’
+                so no/poor conduction;                                There are no
+                                                                      molecules to conduct
+                                                                      = 2 marks
+                so no/little convection (currents);                   There are no
+                                                                      molecules to convect
+                                                                      = 2 marks
+(c)   Any two of                                                                    2
+                                                            Ignore “heat rises”
+      MP1 Idea that there is cold gas/air/oxygen just
+      above the liquid (surface);
+
+      MP2 Idea that the gas/air/oxygen in the room is
+      warmer;
+
+      MP3 Idea that convection currents in air (above     Allow:
+      liquid surface) unlikely;                           warm air won’t fall,
+                                                          cool air won’t rise
+                                                          Ignore density
+                                                          arguments
+      MP4 Idea that (evaporated) oxygen /air / gas would Allow:
+      insulate the surface;                               gas is a poor
+                                                          conductor
+       MP5 Idea that oxygen/gas would build up pressure   Allow:
+      in a sealed vessel;                                 flask would burst if it
+                                                          had a lid
+                            Total for question 3 = 10 marks
+    Question                        Answer                                   Notes           Marks
+4    (a) (i)       Momentum = mass x velocity                        Allow abbreviations         1
+                                                                     and rearrangements
+                                                                     e.g. p=mv,
+                                                                     mass = momentum
+                                                                              velocity
+
+           (ii)     Substitution into correct equation;                                          2
+                    Calculation;
+                    e.g. 17 000 x 13
+                    220 000 (kg m/s)                                 Allow 221 000
+     (b)    (i)    Answers should be in the context of momentum                                 2
+
+                   (when the lorry stops) the load still has
+                   momentum;
+
+                   Idea that lorry stops in a shorter time;          Allow:
+                   OR                                                (mv-mu) = Ft
+                   Idea that load takes more time to stop;
+                                                                     Allow for TWO marks
+                                                                     lorry loses momentum
+                                                                     more quickly;;
+                                                                     OR
+                                                                     load loses momentum
+                                                                     more slowly;;
+
+           (ii)                                                      Ignore action and          3
+                                                                     reaction arguments
+                   MP1                                               Allow:
+                   Centre of gravity is closer to the front of the   centre of mass nearer
+                   lorry;                                            front of lorry
+                                                                     there is more weight
+                                                                     near the front of the
+                                                                     lorry / near B
+                                                                     C of G further from
+                                                                     rear (wheel)
+                   MP2                                               Allow:
+                   Clockwise and anticlockwise moments equal;        • Moments are
+                                                                         balanced
+                                                                     • total moment = 0
+                   MP3
+                   Increase in force related to decrease in
+                   distance (to provide balancing moment);
+     (c)   (i)1     Pressure = force ;                               Allow abbreviations        1
+                                area                                 and rearrangements,
+                                                                     e.g. P=F/A, force =
+                                                                     pressure x area
+
+           (ii)2   Substitution into correctly rearranged formula;                              2
+                   Calculation;
+                   e.g. 53 000 ÷ 390 000
+                   0.14 (m2)                                         0.136 0.135897
+                                                                      Allow 1400 cm2
+                                          Total for question 4 = 11 marks
+  Question
+                                       Answer                                  Notes              Marks
+  number
+5  (a)    (i)     C (the same speed in free space)                                                   1
+
+          (ii)    B (there must be a current in the circuit)                                            1
+
+    (b)   (i)     Voltmeter connected in parallel with any circuit     Ignore a line through         2
+                  component;                                           the voltmeter symbol
+                   Component chosen is the LED;
+
+          (ii)    Axes labelled- quantity and unit ;                   voltage in V (or V/V)         4
+                                                                       AND
+                                                                       all bars (or points)
+                                                                       labelled
+                  Linear scale such that longest bar occupies at       Ignore orientation
+                  least half the grid;                                 Allow non-zero origin
+
+                  Plotting---ignore order of bars                      Bar length plotted to
+                  5 bars correctly plotted;;                           nearest ½ small
+                  If only 3 bars correctly plotted allow 1 mark for    square
+                  plotting
+                                                                       ALL data plotted
+                                                                       correctly as floating
+                                                                       “x’s” gets only one
+                                                                       mark for plotting
+
+                                                                       Reject both plotting
+                                                                       marks if a line graph is
+                                                                       drawn (only scale and
+                                                                       axes marks are
+                                                                       available in this case)
+
+          (iii)   Student is right/wrong – no mark
+
+                  Any two of                                                                        2
+                  MP1 idea that the visible spectrum is a sequence,    Red to blue (start
+                  with the end colours identified;                     either end)
+                                                                       Allow ROYGBIV etc
+                  MP2 Colour correctly related to wavelength (e.g.
+                  red has longest wavelength);
+
+                  MP3 Colour correctly related to voltage (e.g. blue
+                  needs highest voltage);
+
+                                                                       Wavelength (or
+                                                                       frequency) correctly
+                                                                       related to voltage = 2
+                                                                       marks, e.g.
+                                                                       f increases with V
+                                                                       λ increases with 1/V
+
+                                            Total for question 5 = 10 marks
+ Question
+                                      Answer                                  Notes            Marks
+ number
+6 (a)           C (kinetic energy to electrical energy)                                           1
+
+  (b)    (i)                                                         No mark for stating the      3
+                                                                     formula, since
+                                                                     E=IxVxt
+                                                                     is given on page 2
+
+                Conversion to seconds;                               60 seen in working
+                Substitution into correctly rearranged equation;
+                Calculation;
+                e.g. (time = ) 60 (s)
+                 39 000 000
+                  (490 x 60)
+                 1300 (V)                                            1330, 1327, 1326.5 (V)
+                                                                     Correct answer without
+                                                                     working scores full
+                                                                     marks
+                                                                     Allow 1.3 kV for THREE
+                                                                     marks
+                                                                     Allow Power of Ten
+                                                                     error , for a maximum
+                                                                     of TWO marks e.g.
+                                                                     1.326 x10-3, 1.33, 130
+         (ii)   Any four of                                                                       4
+                MP1 (High voltage leads to) low current;
+
+                MP2 mention of a relevant equation e.g. P=IV,
+                P=I2R;
+
+                MP3 Less energy is lost (from the wires);            Allow less heat loss
+
+                MP4 More efficient;                                  Ignore cost argument
+
+                MP5 can use thinner wires;                            Allow:
+                                                                     Can transmit the
+                                                                     energy further
+
+   (c)   (i)    Current that changes direction (continuously);       Allow switches from          2
+                                                                     +ve to –ve.
+                100 times per second;                                Allow 50 times/cycles
+                                                                     per second.
+                                                                     Allow time period e.g.
+                                                                     0.01 s, 0.02 s, 1/50s
+         (ii)   Transformers change the voltage / current;           Allow step-up, step-         2
+                                                                     down
+
+                Transformers use alternating current / a.c.;         Allow reverse
+                                                                     argument
+
+
+                                        Total for question 6 = 12 marks
+Further copies of this publication are available from
+Edexcel Publications, Adamsway, Mansfield, Notts, NG18 4FN
+
+
+Telephone 01623 467467
+Fax 01623 450481
+Email publication.orders@edexcel.com
+Order Code UG037250 Summer 2013
+
+
+
+For more information on Edexcel qualifications, please visit our website
+www.edexcel.com
+
+
+
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

@@ -1,0 +1,664 @@
+Mark Scheme (Results)
+
+
+
+
+January 2019
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH0) Paper 1P
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2019
+Publications Code 4PH0_1P_1901_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2019
+General Marking Guidance
+
+
+
+
+           •   All candidates must receive the same treatment. Examiners
+               must mark the first candidate in exactly the same way as
+               they mark the last.
+           •   Mark schemes should be applied positively. Candidates
+               must be rewarded for what they have shown they can do
+               rather than penalised for omissions.
+           •   Examiners should mark according to the mark scheme not
+               according to their perception of where the grade
+               boundaries may lie.
+           •   There is no ceiling on achievement. All marks on the mark
+               scheme should be used appropriately.
+           •   All the marks on the mark scheme are designed to be
+               awarded. Examiners should always award full marks if
+               deserved,   i.e.   if   the   answer   matches   the   mark
+               scheme. Examiners should also be prepared to award zero
+               marks if the candidate’s response is not worthy of credit
+               according to the mark scheme.
+           •   Where some judgement is required, mark schemes will
+               provide the principles by which marks will be awarded and
+               exemplification may be limited.
+           •   When examiners are in doubt regarding the application of
+               the mark scheme to a candidate’s response, the team leader
+               must be consulted.
+           •   Crossed out work should be marked UNLESS the candidate
+               has replaced it with an alternative response.
+ Question
+                                          Answer                                  Notes             Marks
+ number
+1 (a)   (i)     B (1.0 m);                                                                            1
+
+                A is incorrect because it is only half the wavelength
+                C is incorrect because it is 1.5 wavelengths
+                D is incorrect because it is 2 wavelengths
+
+         (ii)   C (4 cm);                                                                             1
+
+                A is incorrect because it is a quarter of the amplitude
+                B is incorrect because it is half of the amplitude
+                D is incorrect because it is double the amplitude
+
+
+
+   (b)                                                                    allow suitably labelled     3
+                                                                          diagrams
+                vibrations / oscillations / disturbance;
+                (are) parallel or perpendicular to direction of energy
+                transfer / wave (travel/movement);
+                correct identification of both types;
+                e.g.
+
+
+
+
+                gets 3 marks
+
+
+
+   (c)          any two from:                                                                         2
+                 MP1. speed (in vacuo);                                   allow quoted speed
+                                                                          3.0x108 m/s
+                MP2. idea that they don’t need a medium to propagate;     allow can travel
+                                                                          through vacuum
+                MP3. can all be reflected / refracted / diffracted;
+                MP4. all carry energy / information;
+                                                                          apply positive
+                                                                          marking, not list
+                                                                          marking
+(d)   (i)     A (gamma rays);                                                                        1
+
+              B is incorrect because infrared is not ionising enough
+              C is incorrect because microwave is not ionising enough
+              D is incorrect because radio is not ionising enough
+
+      (ii)    D (visible light);                                                                     1
+
+              A is incorrect because microwave is not visible to
+              humans
+              B is incorrect because radio is not visible to humans
+              C is incorrect because ultraviolet is not visible to humans
+
+      (iii)   any two from:                                                                          2
+               MP1. idea that x-rays are ionising / cause cell damage;      allow x-rays
+                                                                            dangerous to health
+                                                                            cause cancer
+
+                                                                            unqualified
+                                                                            “dangerous”/”harmful”
+                                                                            is insufficient
+               MP2. idea that risk increases with greater exposure;         allow “to avoid
+                                                                            excessive exposure”
+               MP3. idea that exposure reduced by increasing distance       allow exposure
+                    away;                                                   reduced by shielding
+                                                                            of walls
+
+
+
+
+                                                                            Total for question 1 = 11 marks
+ Question
+                                      Answer                                     Notes                Marks
+ number
+2 (a)   (i)      C;                                                                                     1
+
+                 A is incorrect because it is a thermistor
+                 B is incorrect because it is a fixed resistor
+                 D is incorrect because it is a variable resistor
+
+         (ii)    B;                                                                                     1
+
+                 A is incorrect because it is a thermistor
+                 C is incorrect because it is a LDR
+                 D is incorrect because it is a variable resistor
+
+
+
+   (b)   (i)     power = current × voltage;                         allow rearrangements and            1
+                                                                    standard symbols e.g. P = I × V
+
+         (ii)    substitution OR rearrangement;                                                         2
+                 evaluation to 2 or more s.f.;
+
+                 e.g.
+                 2200 = current × 230
+                 OR current = power/voltage
+                 (current =) 9.6 (A)                                9.565… OR 9.57
+                                                                    condone rounding to 9.5 or
+                                                                    9.56
+
+         (iii)   D (13 A);                                                                              1
+
+                 A is incorrect because this fuse would blow in
+                 normal operation
+                 B is incorrect because this fuse would blow in
+                 normal operation
+                 C is incorrect because this fuse would blow in
+                 normal operation
+
+         (iv)    any two from:                                                                          2
+                 fuse (wire) melts / eq.;                           condone ‘fuse blows’
+
+                 circuit is broken;                                 allow current is cut off / eq.
+
+                 preventing heater from overheating;
+
+
+
+
+                                                                                Total for question 2 = 8 marks
+ Question
+                                  Answer                                 Notes             Marks
+ number
+3 (a)       both poles the same;                                ignore additional poles      2
+            both poles labelled as north / N;;                  labelled near dashed
+                                                                lines
+
+
+
+   (b)                                                          allow suitably clear         3
+                                                                diagrams
+            any suitable method, e.g.
+            place plotting compass {near magnet(s) / in         allow steel dust, iron
+            magnetic field}/                                    powder for iron filings
+            use of iron filings;                                filings must be suitably
+                                                                qualified
+            move compass to different position (and repeat) /   allow using multiple
+            tap paper gently (to reveal shape);                 compasses
+            compass gives direction of field;                   must be clear
+
+
+
+
+                                                                     Total for question 3 = 5 marks
+ Question
+                                         Answer                              Notes            Marks
+ number
+4 (a)   (i)     pressure = force ÷ area;                             allow rearrangements       1
+                                                                     and standard symbols
+                                                                     e.g. p = F ÷ A
+
+         (ii)   calculation of total weight;                                                    3
+                substitution and rearrangement;
+                evaluation;
+
+                e.g.
+                0.432 (= 0.072 x 6)
+                (area =) 0.432 / 820                                 (0.072 x 6) / 820
+                (area =) 0.000 53 (m2)                               0.000 52683 (m2)
+                                                                     5.2683×10-4 (m2)
+                                                                     allow 0.0005 (m2)
+                                                                     0.000 0878 (m2)
+                                                                     gains 2 marks
+                                                                     POT error loses a mark
+
+
+
+   (b)   (i)    pressure decreases;                                  accept quantitative        2
+                                                                     method
+                (because) area (in contact with table) increases /
+                weight (over the same area) decreases;
+
+         (ii)   density remains constant;                            density not affected       2
+                (because) mass of squares AND volume of squares      allow because the
+                is the same;                                         material is the same
+
+
+
+
+                                                                          Total for question 4 = 8 marks
+ Question
+                                    Answer                                 Notes               Marks
+ number
+5 (a)   (i)      substitution into E = V × I × t;               no mark for formula alone        3
+                                                                as given in paper
+                 rearrangement;
+                 correct evaluation to 2 s.f.;                  correct answers not given
+                                                                to 2 s.f. gain 2 marks only
+                                                                e.g. 9 (s), 8.55 (s), 8.547…
+                                                                (s) etc.
+                 e.g.
+                 25 = 4.5 x 0.65 x time
+                 (time =) 25 / (4.5 x 0.65)
+                 (time =) 8.5 (s)
+
+          (ii)   GPE = mass × g × height;                       allow rearrangements and         1
+                                                                standard symbols
+                                                                e.g. GPE = m × g × h
+
+         (iii)   substitution;                                                                   3
+                 rearrangement;
+                 evaluation;                                    answer of 0.000 64 (m)
+                                                                gains 2 marks only
+
+                 e.g.
+                 5.0 = 0.780 x 10 x height
+                 (height =) 5.0 / (0.780 x 10)
+                 (height =) 0.64 (m)                            allow 0.641… (m)
+                                                                allow use of g = 9.81
+                                                                giving 0.65 (m)
+
+         (iv)    any two from:                                                                   2
+                  MP1. energy transferred (to surroundings)     condone energy wasted
+                       as heat / sound;                         as heat/sound
+                  MP2. mass also has KE;
+                  MP3. mass of string has been ignored /
+                       eq.;
+                  MP4. motor not 100% efficient;                energy lost to
+                                                                wires/winding in motor
+
+
+
+   (b)           any four from:                                 check diagram for force          4
+                                                                arrows
+                 MP1. current in coil;
+                 MP2. (creates) magnetic field around           allow coil becoming
+                      wires / coil;                             electromagnet
+                 MP3. interaction between this field and
+                      field of magnets;
+                 MP4. (produces) a force on the wires / coil;   can be shown on the
+                                                                diagram
+                 MP5. forces on opposite sides of the coil
+                      are in opposite directions;
+                 MP6. idea that direction of current           allow commutator
+                      reverses (every half turn);              switches current around
+
+
+
+
+                                                                            Total for question 5 = 13 marks
+
+
+
+ Question
+                                    Answer                                    Notes            Marks
+ number
+6 (a)           use of stopwatch / stop clock;                      allow use of datalogger      2
+                                                                    condone timer
+                start timing when released and stop timing
+                when parachute hits the floor;
+
+
+
+   (b)          independent = mass (of parachute);                                               2
+                dependent = time (taken for fall);
+
+
+
+   (c)          any one from:                                       however expressed            1
+                (constant) height;
+                still air / no wind;
+                release from rest;
+                same area of parachute / same parachute;
+
+
+
+   (d)   (i)    correct average;                                                                 2
+                given to 2 decimal places;                          mark independently
+
+                e.g.
+                0.87666…
+                0.88
+
+         (ii)   suitable linear scale chosen (>50% of grid used);   ignore orientation           4
+                axes labelled with quantities and unit;
+                plotting correct to nearest half square (minus      ignore final point
+                one for each plotting error) ;;                     i.e. two plotting errors
+                                                                    = no marks for plotting
+
+
+                                                                                average
+                                                                     mass         time
+                                                                     in g        taken
+                                                                                   in s
+
+                                                                       20         1.68
+                                                                       40         1.26
+                                                                       60         1.11
+                                                                       80         0.99
+                                                                      100         0.93
+                                                                      120         0.88
+      (iii)   acceptable curve of best fit drawn;             i.e. smooth curve with     1
+                                                              even distribution of
+                                                              points either side
+                                                              allow ecf from plotting
+                                                              errors
+                                                              ignore parts of curve
+                                                              outside plotted points
+                                                              if extrapolated
+
+
+
+
+(e)   (i)     down arrow labelled weight;                     allow gravitational        2
+                                                              force
+                                                              ignore ‘gravity’
+              up arrow labelled air resistance / drag;        allow friction
+                                                              ignore lift, upthrust
+
+      (ii)    any three from:                                                            3
+               MP1. idea of unbalanced force at the start     e.g. only weight is
+                     (which causes acceleration);             acting
+               MP2. air resistance increases with speed;
+               MP3. idea of forces become balanced;           e.g. weight is equal to
+                                                              air resistance
+              MP4. (therefore) no resultant force (near the
+                   bottom);
+
+
+
+
+                                                                    Total for question 6 = 17 marks
+ Question
+                               Answer                                 Notes           Marks
+  number
+7           any five from:                                                              5
+             MP1. determine / measure distance;               allow idea of
+                                                              measuring
+                                                              diameter/radius and
+                                                              calculating distance
+            MP2. determine / measure time;
+            MP3. appropriate measuring instrument for
+                 distance OR time;
+            MP4. use a suitable distance / count laps (of
+                 known length);
+            MP5. repeat experiment and calculate average;
+            MP6. use of speed = distance ÷ time;
+            MP7. suitable experimental precaution e.g.        ignore ‘human error’
+                 reaction time considered, time from and to   allow mark a
+                 predetermined points;                        start/finish point
+
+
+
+
+                                                                   Total for question 7 = 5 marks
+ Question
+                                       Answer                                  Notes           Marks
+ number
+8 (a)   (i)      (unbalanced) force = mass × acceleration;             allow                     1
+                                                                       rearrangements and
+                                                                       standard symbols
+                                                                       e.g. F = m × a
+
+         (ii)    substitution OR rearrangement;                                                  2
+                 evaluation;
+
+                 e.g.
+                 49 = 45 × a OR a = F / m
+                 (a =) 1.1 (m/s2)                                      allow 1.088… (m/s2)
+                                                                       reject 1.08 (m/s2)
+
+         (iii)   any suitable suggestion;                                                        1
+                 e.g.
+                 friction between snow / ground and sledge             allow air resistance,
+                                                                       drag
+                 ground is not level
+                 towing rope / direction at an angle to the ground /
+                 direction of movement
+
+
+
+   (b)   (i)     acceleration = change in velocity ÷ time (taken);     allow                     1
+                                                                       rearrangements and
+                                                                       standard symbols
+                                                                       e.g. a = Δv ÷ t
+                                                                       a = v-u ÷ t
+
+         (ii)    substitution AND rearrangement;                       v=a×t                     2
+                 evaluation to at least 2s.f.;
+
+                 e.g.
+                 v = 1.3 × 2.4 (+ 0)
+                 (v =) 3.1 (m/s)                                       allow 3.12 (m/s)
+
+
+
+   (c)   (i)     area under the line / graph;                                                    1
+
+         (ii)    any three from:                                                                 3
+                  MP1. (constant) acceleration between 0 and A;
+                  MP2. constant velocity between A and B;              allow no acceleration
+                  MP3. constant deceleration / negative acceleration
+                       between B and C;
+                  MP4. deceleration is less than acceleration;
+
+
+
+
+                                                                           Total for question 8 = 11 marks
+ Question
+                                      Answer                            Notes             Marks
+ number
+9 (a)           Geiger-muller tube;                             allow                       1
+                                                                GM tube
+                                                                spark counter
+                                                                geiger counter
+
+
+
+   (b)   (i)    any two from:                                                               2
+                 MP1. rocks / buildings / radon gas;
+                 MP2. cosmic rays / (radiation from) the Sun;
+                 MP3. medical sources;
+                 MP4. nuclear waste / accidents;
+                 MP5. some foods e.g. coffee, bananas etc.;
+
+         (ii)   any three from:                                                             3
+                 MP1. remove the radioactive source;
+                 MP2. measure background count;
+                 MP3. repeat the measurement and calculate
+                        average;
+                 MP4. idea of scaling background count to       allow background
+                        same time as count measurement;         count taken for 20
+                                                                minute period
+                MP5. subtract background count from the
+                     non-corrected measurement;
+
+
+
+   (c)          number of neutrons decreases by one;                                        2
+                number of protons increases by one;             condone atomic
+                                                                number for protons
+
+                                                                ‘neutron becomes a
+                                                                proton’ gains both
+                                                                marks
+                                                                ‘atomic number
+                                                                increases by 1, mass
+                                                                number stays the
+                                                                same’ gains both marks
+                                                                allow for one mark if
+                                                                no other scored for the
+                                                                idea that the nucleus
+                                                                becomes a different
+                                                                element
+
+
+
+   (d)          any two from:                                                               2
+                 MP1. reduce exposure time;                     allow keeping in lead
+                                                                container when not in
+                                                                use
+                MP2. handle with tongs / at a distance;
+MP3. use shielding;                   allow use of gloves,
+                                      mask etc.
+MP4. wear a film badge / monitor;
+MP5. not pointing source at anyone;
+
+
+
+
+                                           Total for question 9 = 10 marks
+ Question
+                                   Answer                               Notes            Marks
+  number
+10 (a)      particles collide with walls (of can);              allow bombard, hit,        3
+                                                                impact upon
+            idea that force is produced (by bombarding          allow Newton’s Laws /
+            particles);                                         momentum
+                                                                argument
+            pressure is force on an area;                       allow p = F / A
+                                                                ignore ideas of
+                                                                particles closer to
+                                                                each other
+
+
+
+   (b)      MP1 pressure increases;                                                        3
+
+            any two from MP2 to MP4
+            MP2. increase in {(average) speed / kinetic         allow alternatives for
+                energy} of particles (due to higher temp);      particles e.g.
+                                                                molecules
+            MP3. particles collide with wall more often;
+            MP4. particles collide with wall with more force;   allow ‘hit harder’
+                                                                allow greater change
+                                                                of momentum
+
+
+
+   (c)      substitution into p1V1 = p2V2;                      no mark for equation       3
+                                                                as given in paper
+            rearrangement;
+            evaluation;                                         -1 for POT error
+
+            e.g.
+            p1 × 8500 = 100 × 43000
+            (p1 =) (100 x 43000) / 8500
+            (p1 =) 510 (kPa)                                    allow 505.88…
+
+
+
+
+                                                                   Total for question 10 = 9 marks
+ Question
+                                        Answer                                  Notes            Marks
+  number
+11 (a)  (i)       any two from:                                         allow 1 mark for           2
+                                                                        unqualified “optical
+                                                                        fibres” in the absence
+                                                                        of any other marks
+                   MP1. optical fibres for communication;
+                   MP2. endoscopes;
+                   MP3. optical fibres in decorative lamps etc.;
+                   MP4. safety reflector;                               e.g. bicycle/car
+                                                                        reflector, cat’s eye
+                   MP5. prism in {binoculars / camera / periscope /
+                        rangefinder};
+
+          (ii)    idea that light travels from more (optically) dense   allow if expressed in      2
+                  medium to less (optically) dense medium;              terms of refractive
+                                                                        index
+                                                                        allow “has to go from
+                                                                        glass to air” / eq.
+                  incident angle greater than critical angle;
+
+
+
+    (b)   (i)     normal line drawn correctly by eye where light ray                               1
+                  meets flat surface at A;
+
+          (ii)    angle measured in the range 24-30°;                   allow ecf from             1
+                                                                        incorrect normal
+
+          (iii)   ray emerges from block at position A;                                            2
+                  refracting correctly away from normal;
+
+          (iv)    sin(c) = 1 ÷ n;                                       allow rearrangements       1
+                                                                        and word equations
+
+          (v)     substitution AND rearrangement;                                                  2
+                  evaluation;
+
+                  e.g.
+                  n = 1 ÷ sin(40°)
+                  (n =) 1.6                                             allow 1.557…
+
+
+
+
+                                                                         Total for question 11 = 11 marks
+  Question
+                                        Answer                               Notes            Marks
+  number
+12 (a)           series circuit containing lamp and some form of                                4
+                 power supply;
+                 ammeter in series with lamp;                        allow any recognisable
+                                                                     symbol
+                 voltmeter in parallel with lamp;                    allow any recognisable
+                                                                     symbol
+                 some method of varying the voltage across the       e.g. variable power
+                 lamp;                                               supply, variable
+                                                                     resistor in series,
+                                                                     potentiometer circuit
+                                                                     etc.
+
+
+
+    (b)   (i)    one correctly read pair of values from the graph;                              4
+                 one correct value for resistance calculated;        penalise failure to
+                 second correct value for resistance calculated;     convert mA to A once
+                                                                     only
+                 resistance increases (as voltage increases);
+
+
+
+          (ii)   increasing voltage increases the current;                                      3
+                 (causing) greater (rate of) electron collisions;
+                 (causing) increase in temperature;
+
+
+
+    (c)          similar shape curve drawn so that all parts are                                1
+                 above the existing line;
+
+
+
+
+                                                                      Total for question 12 = 12 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

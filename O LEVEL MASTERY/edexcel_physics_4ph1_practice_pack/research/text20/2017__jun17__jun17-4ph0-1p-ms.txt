@@ -1,0 +1,653 @@
+Mark Scheme (Results)
+
+Summer 2017
+
+Pearson Edexcel International GCSE
+Physics (4PH0) Paper 1P
+Science (Double Award) (4SC0) Paper 1P
+
+Pearson Edexcel Level 1/Level 2 Certificate
+Physics (KPH0) Paper 1P
+Science (Double Award) (KSC0) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit
+our qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively,
+you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been involved
+in education for over 150 years, and by working across 70 countries, in 100
+languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more
+about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2017
+Publications Code 4PH0_1P_1706_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2017
+    General Marking Guidance
+
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than
+    penalised for omissions.
+   Examiners should mark according to the mark scheme not
+    according to their perception of where the grade boundaries may
+    lie.
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may
+    be limited.
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be
+    consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+ Question
+                                   Answer                      Notes   Marks
+ number
+1 (a)         D; (beta particle)                                         1
+
+              The only correct answer is D
+
+              A is not correct because it is an em wave
+
+              B is not correct because it is an em wave
+
+              C is not correct because it is a particle with
+              2p and 2n
+
+  (b)    i    A; (a nucleus)                                             1
+
+              The only correct answer is A
+
+              B is not correct because electrons are
+              negative and thus attract the positive
+              nucleus
+
+              C is not correct because gamma rays are
+              uncharged
+
+              D is not correct because neutrons are
+              uncharged
+
+        ii    C;                                                         1
+
+              The only correct answer is C
+
+              A is not correct because it shows no
+              deflection and alpha particles should be
+              repelled
+
+              B is not correct because it shows attraction
+
+              D is not correct because it shows attraction
+
+        iii   D;                                                         1
+
+              The only correct answer is D
+
+              A is not correct because it penetrates bone
+              whereas alpha particles would be stopped by
+              skin
+
+              B is not correct because it penetrates muscle
+
+              C is not correct because it penetrates skin
+iv   A;( high ionising ability)                                               1
+
+     The only correct answer is A
+
+     B is not correct because mass of radioactive
+     source or particle is irrelevant to smoke
+     detectors
+
+     C is not correct because the half-life does
+     not affect how a smoke detector works, but
+     how long it works for
+
+     D is not correct because alpha particles have
+     a short range
+
+                                                     Total for question 1 = 5 marks
+ Question
+                                Answer                           Notes            Marks
+ number
+2 (a)        Metals conduct heat;                      condone ‘metals conduct’     2
+                                                       for 1 mark
+
+             Suitable qualifier DOP;
+             e.g.
+             quickly/good/better than non-metals
+
+  (b)        Black;                                    ignore references to         2
+                                                       absorption, radiation
+             (because) they are good emitters;
+
+   c    i    Any four from:-                                                        4
+             MP1. air next to radiator;
+             MP2. air (particles) gains thermal        allow air becomes hot
+                   energy /particles move faster;
+             MP3. spaces between particles increase;   allow air particles are
+                                                       more spread out, air
+                                                       expands but not air
+                                                       particles expand
+             MP4.     this heated air is less dense;   ignore hot air particles
+                                                       are less dense
+             MP5.     (therefore) hot air rises;       ignore heat rises
+
+   c    ii   any sensible suggestion;                  allow                        1
+             e.g. maximise surface area                lots of smaller pipes
+                                                       increase temperature of
+                                                       hot water
+                                                       radiator lower down
+
+
+                                                          Total for question 2 = 9 marks
+  Question
+                            Answer                             Notes             Marks
+  number
+3 a          ultraviolet;                             UV                           1
+
+   b         gamma;                                   accept   γ                   1
+
+
+   c         frequency decreases;                                                  2
+             because c= f.λ OR speed is constant;     accept eqn in words
+                                                      all travel at same speed
+
+   d         infrared;                                IR                           1
+
+   e     i   any three from:-                                                      3
+              MP1. time taken (is noted);
+              MP2. for the beam /microwaves to get    for signal to get to
+                 to plane and return;                 plane and back
+                                                      accept ‘bounce back’
+              MP3. distance calculated from speed =   any form of the eqn
+                distance/time;
+              MP4. distance is halved;                allow time halved
+
+        ii   any suitable and sensible suggestion;                                 1
+             e.g.
+              planes move very fast
+              planes travel a long distance in a
+                short time
+              planes can arrive from any direction
+              updates distance/position of plane
+                frequently
+
+
+                                                      Total for question 3 = 9 marks
+ Question
+                              Answer                              Notes              Marks
+  number
+4    a      covered with a non-conductor/eq;             accept named insulator        1
+    (i)                                                  e.g. plastic, rubber
+                                                         do not accept thermal
+                                                         ideas
+
+   (ii)     Any two from                                                               2
+            MP1. a (thin) wire which melts /eq;          low melting point,
+                                                         ‘blows’
+            MP2. when current in excess of 5A/which      allow at 5A
+                 limits the current to 5A;
+
+            MP3. to break the circuit;                   allow ‘stops the current’
+                                                         ‘cuts off the current’
+
+  (iii)     outside case is made of metal/eq;            allow conducting for          2
+                                                         metal
+            direct connection to ground;                 e.g. ‘connected to
+                                                         earth’
+                                                         ‘connected to the earth
+                                                         (pin) in the plug’
+
+  (iv)      outside case (of appliance) is made of an    ignore wires, leads           2
+            insulator / there is no metal or conductor   accept named insulator
+            on the outside;
+            (therefore) can’t get a shock from it/it     no need for earth lead
+            doesn’t need to be earthed/it is safe to
+            touch;
+
+   (b)      re-settable;                                 allow                         2
+                                                         reusable
+            cuts off the circuit faster;                 detects leakage current
+                                                         in the earth lead
+                                                         ignore cost
+
+
+                                                          Total for question 4 = 9 marks
+ Question
+                            Answer                              Notes             Marks
+ number
+5 a         any four from:-                                                         4
+            MP1. nuclear to KE (of fission             allow nuclear to thermal
+               products);                              for 1 mark
+                                                       instead of MP1 AND MP2
+            MP2. KE (of fission products) to
+              thermal energy (of coolant);
+
+
+
+            MP3. thermal energy (of coolant) to        allow thermal energy to
+              thermal energy (of water);               KE for 1 mark
+                                                       instead of MP3 AND MP4
+            MP4. thermal energy (of water)
+              transferred to KE of the steam;
+
+
+
+            MP5. KE of steam transferred to KE of      allow KE to electrical
+              turbines;                                energy for 1 mark
+                                                       instead of MP5 AND MP6
+            MP6. KE of turbines transferred to
+              electrical energy in generator;
+
+
+
+  b         C; (hydroelectric power station)                                        1
+
+            The only correct answer is C
+
+            A is not correct because wind farms use
+            KE
+
+            B is not correct because geothermal
+            power stations use thermal energy
+
+            D is not correct because coal-fired
+            power stations use thermal energy
+
+
+
+   c        A; (coal-fired power station)                                           1
+
+            The only correct answer is A
+
+            B is not correct because solar farms use
+            em radiation
+          C is not correct because hydroelectric
+          power stations use GPE
+
+          D is not correct because wind farms use
+          KE
+
+
+
+
+d   i     B; (thermal)                                                          1
+
+          The only correct answer is B
+
+          A is not correct because lamps do not
+          emit sound in normal use
+
+          C is not correct because electrical
+          energy is the input energy
+
+          D is not correct because light is the
+          useful energy output
+
+
+
+    ii    efficiency = useful (energy) output ;     with or without ‘x100’      1
+                        total (energy) input
+
+    iii   substitution;                                                         2
+          evaluation;
+          e.g.
+           Efficiency = 1.5    (X100)
+                        188
+          = 0.0080                 (0.80 as a %)    0.007979 or 0.7979 %
+
+                                                    0.008% loses 1 mark
+
+
+
+
+                                                     Total for question 5 = 10 marks
+Question
+                                      Answer                                      Notes               Marks
+ number
+6 a i      any one of:-                                                                                 1
+           background light affects readings (of LDR);                  light affects results / LDR
+           to control the level of light;                               idea of fair test
+
+      ii                                                                                                3
+
+                  type of variable         example                    accept
+
+               control                     light level in the     voltage / power of
+                                           room/eq;               source
+
+               dependent                   current;
+
+               independent                 light intensity;       distance from LDR;
+
+
+  b   i                                                                                                 1
+                         50          3.9   16.0       3.8       7.9
+
+           ;
+
+      ii   3.9 (mA);                                                    allow ans which round to        1
+                                                                        3.9 e.g. 3.85
+                                                                        allow truncation e.g. 3.8
+
+  c   i    labels (quantity and unit) on both axes;                                                     4
+           scales on both axes;                                         check that scale is linear
+                                                                        and occupies at least half
+                                                                        the grid
+
+           points (to ½ sq);;                                           -1 for each error
+                                                                        accept point (50, 3.9) or
+                                                                        (50, 7.9)
+
+
+
+
+      ii   curve of best fit;                                           if point (50,7.9) plotted       1
+                                                                        line must avoid this point
+d   i    pattern sentence;                                                            2
+         e.g.
+         as distance increases, current decreases
+
+         it’s a non-linear relationship;              allow
+                                                       decreasing rate
+                                                       curved line (of best
+                                                          fit)
+                                                       slope changes
+                                                       inverse square
+                                                      reject
+                                                       negative correlation
+                                                       inversely proportional
+                                                       exponential
+
+
+d   ii   resistance reduces;                          however expressed               1
+
+e        shifted downwards;                           accept shifted to LEFT          2
+                                                      (assumes inverse graph
+         (because) less light gets through;           plotted)
+
+
+                                                    Total for question 6 = 16 marks
+Question
+                                 Answer                               Notes               Marks
+ number
+7 a    i        drag/friction labelled on up arrow;        ignore upthrust, resultant,      3
+                                                           unqualified resistance, air
+                                                           resistance
+                weight labelled on down arrow;             reject unqualified gravity
+
+                both arrows same size;                     judge by eye
+
+
+
+           ii   force up = force down;                     accept                           3
+                                                            weight = drag (or
+                                                              resistance or friction)
+                                                            balanced forces
+                                                            resultant force is zero
+                (therefore) no acceleration;
+                (hence TV =) constant velocity/speed;      ignore maximum velocity
+
+   b   i        any two from:-                             ignore oil, steel balls,         2
+
+
+                long thin container e.g. measuring         condone beaker
+                cylinder;
+                metre rule;                                allow ruler, (metal) tape
+                                                           measure
+                (electric) balance;                        scales
+                micrometer;                                callipers
+                light gates;
+                stop clock/ EQ;
+                magnet (to remove the balls);
+
+       ii       any 5 from:-                               the medium can be air,           5
+                                                           water or oil
+
+                MP1.   labelled diagram;                   must be more than repeat
+                                                           of previous diagram
+                MP2.   fixed and measured distance;        mark start and end
+                                                           position
+                MP3. time over the distance;
+                MP4. measures diameter or mass;
+                MP5. repeat and average (for same          allow repeat for reliability
+                  ball);
+                MP6. use of speed = distance/ time;
+                MP7. prelim experiment to determine        criterion for diameter of
+                  range / criterion for choice of range;   ball
+                MP8. start some distance from the
+                  top/allow for forces to equalise;
+                MP9. determine velocity at different
+                  points and plot graph;
+c   discussion of                                                           2
+    either
+    idea of discrete data (however
+    expressed);
+    bar chart DOP;
+    or
+    data is continuous (however expressed);
+    scatter gram DOP;                         Allow line graph
+
+                                                           Total for 7 = 15 marks
+    Question
+                                Answer                          Notes            Marks
+    number
+8   a           to reduce drag/eq;                    aerodynamic,                 1
+                                                      streamlined
+
+    b     i     work done = force X distance (moved   in words or accepted         1
+                in direction of force);               symbols
+
+          ii    conversion of units;                                               3
+                substitution;
+                evaluation;
+                e.g.
+                180 000 x 17                          3 060 000
+                3 100 000 (J)                         3.1 x 106 (J)
+
+          iii   substitution;                                                      3
+                evaluation;
+                unit;
+                e.g.                                  ecf from ii (e.g. 26 100
+                3 060 000                             000)
+                8
+                380 000
+                W                                     382 500 (e.g. from ecf
+                                                      3 262 500)
+                                                      watts, J/s
+
+    c     i     acceleration = change of velocity     in words or accepted         1
+                                 time taken           symbols e.g. Δv/t
+
+          ii    substitution;                                                      2
+                evaluation;
+                e.g.
+                = 14.8 - 6 = 8.8
+                     6        6
+                = 1.5 (m/s )2
+                                                      1.467
+                                                      ans in range 1.4 to 1.5
+
+          iii   distance = area under graph;          seen or implied              3
+                one area correct;
+                correct answer;
+                e.g.
+                ½ x 6 x 8.8    or 6 x 6   or          6x8     or      2 x 8.8
+                14.8 x 2
+                92 (m)                                ans which round to 92
+d   i    P= F/A;                                in words or accepted        1
+                                                symbols or rearranged
+
+    ii   factor of 6 (wheels) accounted for;                                4
+         substitution;
+         rearrangement;
+         evaluation;
+         e.g.
+         240 000 = 180 000/A
+         A = 180 000
+              240 000
+          = 0.75 m2 for 6
+         0.13 (m2)                              0.125 (m2)
+
+                                                if 0.75 seen, then 3
+                                                marks
+
+                                                POT errors = -1
+                                                CHECK carefully as
+                                                240000/180000 = 1.33
+
+
+
+
+                                               Total for question 8 = 19 marks
+  Question
+                               Answer                           Notes              Marks
+  number
+9 a i         idea that ray does not change            allow so it can               1
+              direction at A;                          calculate angle at B
+                                                       condone no refraction
+
+        ii    idea that refraction is                  allow                         1
+              wavelength/colour dependent;              dispersion for
+                                                           refraction,
+                                                        would get different
+                                                           angles/spectrum
+                                                           for different colours
+
+        iii   the normal;                                                            1
+
+  b     i     61  ± 2                                                              1
+
+        ii    sin i = n                                allow                         1
+              sin r                                    sine
+
+        iii                                            allow                         2
+              substitution;                            ecf from (b) (i)
+              evaluation (to 2 SF);                    allow evaluation to 3
+              e.g.                                     or 4 SF
+              sin 61 = n air to glass                  sin 30 = n glass to air
+              sin 30                                   sin 61
+                                                       n glass to air = 0.57
+              n air to glass = 1.7(49)                 (0.572)
+
+                                                       accept ans in range
+                                                       1.7 to 1.8
+                                                       (0.56 to 0.58)
+
+  c     i     sin c = 1/n;                             allow a labelled              2
+                                                       diagram
+              OR either of these for both marks
+
+              c is the angle (of incidence) inside
+              the glass above which TIR occurs;;
+
+              c is the angle (of incidence) inside
+              the glass for which refracted angle is
+              90;;
+
+        ii    reflection shown;                                                      2
+              at the correct angle;                    judge by eye
+
+                                                       reflection plus
+                                                       refraction = 0
+
+
+                                                         Total for question 9 = 11 marks
+ Question
+                              Answer                                 Notes            Marks
+ number
+10 a i        a nucleus splits;                           not atom                      1
+
+        ii    using a conservation of nucleons method;                                  2
+              2;
+
+                                                                                        2
+        iii    MP1. one of the released neutrons is       allow hits, collides
+                 absorbed by another uranium              allow matching plurals
+                 nucleus;
+
+               MP2. (hence) releasing more or other       ignore creates neutron
+                 neutrons;
+
+
+        iv     MP1. barium or krypton named;              allow symbols                 2
+
+               MP2. (one of the two nuclei) formed        ignore emission/come off
+                    from (uranium) fission / splitting;   etc
+                                                          care that repeat of stem
+                                                          is not credited
+
+    b         MP1. a neutron changes into proton;         1n 1p +1e                    2
+
+              MP2. mass/nucleon number remains            allow ‘it’
+                   constant;                              ignore ‘electrons have no
+                                                          mass’
+
+
+                                                           Total for question 10 = 9 marks
+ Question
+                              Answer                               Notes              Marks
+ number
+11 a          any two of:-                                                              2
+               MP1. pull (existing) magnet out of coil;   magnet moves to L etc
+               MP2. push S pole first into coil;          reverse the magnet
+               MP3. push N pole into other side of
+                  coil;
+               MP4. reverse the connections to the
+                  coil;
+
+    b   i     coil moves through /cuts;                   conductor or wire             2
+                                                          moving through
+                                                          allow rotates through
+
+              the magnetic field (of the magnet);         magnetic field lines
+
+
+
+        ii    any two from:-                                                            2
+               MP1. faster rotation;
+               MP2. stronger magnet or field;             (soft) iron core
+               MP3. more turns on the coil;               more coils on the loop
+               MP4. larger area of coil;
+
+        iii   any two from:-
+              MP1. energy is transferred to/by lamp;      energy is lost as thermal     2
+                                                          energy or light in the
+                                                          lamp
+              MP2.   more input energy required;
+
+              MP3.   so more work done (moving coil);     coil works harder
+
+
+
+                                                             Total for question 11 = 8 marks
+
+                                                                                   Total = 120
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

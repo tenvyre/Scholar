@@ -1,0 +1,407 @@
+Mark Scheme (Results)
+
+
+
+
+January 2019
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH0) Paper 2P
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide a wide
+range of qualifications including academic, vocational, occupational and specific programmes for employers.
+For further information visit our qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively,
+you can get in touch with us using the details on our contact us page at www.edexcel.com/contactus.
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress in their lives
+through education. We believe in every kind of learning, for all kinds of people, wherever they are in the world.
+We’ve been involved in education for over 150 years, and by working across 70 countries, in 100 languages, we
+have built an international reputation for our commitment to high standards and raising achievement through
+innovation in education. Find out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2019
+Publications Code 4PH0_2P_1901_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2019
+General Marking Guidance
+
+
+
+
+           •   All candidates must receive the same treatment. Examiners must mark
+               the first candidate in exactly the same way as they mark the last.
+           •   Mark schemes should be applied positively. Candidates must be rewarded
+               for what they have shown they can do rather than penalised for omissions.
+           •   Examiners should mark according to the mark scheme not according to
+               their perception of where the grade boundaries may lie.
+           •   There is no ceiling on achievement. All marks on the mark scheme should
+               be used appropriately.
+           •   All the marks on the mark scheme are designed to be awarded. Examiners
+               should always award full marks if deserved, i.e. if the answer matches the
+               mark scheme. Examiners should also be prepared to award zero marks if
+               the candidate’s response is not worthy of credit according to the mark
+               scheme.
+           •   Where some judgement is required, mark schemes will provide the
+               principles by which marks will be awarded and exemplification may be
+               limited.
+           •   When examiners are in doubt regarding the application of the mark
+               scheme to a candidate’s response, the team leader must be consulted.
+           •   Crossed out work should be marked UNLESS the candidate has replaced
+               it with an alternative response.
+ Question
+                                         Answer                              Notes             Marks
+ number
+1 (a)           gravitational (force);                              allow gravity,               1
+                                                                    gravitational pull,
+                                                                    gravity pull
+
+                                                                    ignore centripetal force
+
+                                                                    reject gravitational
+                                                                    potential, gravitational
+                                                                    field strength
+
+   (b)   (i)                                                        allow Earth for planet       2
+                                                                    allow star for Sun
+
+
+
+
+                any 1 correct label;
+                all three correct;;
+
+         (ii)   time period of moon is shorter;                     however expressed            2
+                                                                    allow RA
+                                                                    ignore ‘moon travels
+                                                                    faster’
+                idea that it travels a shorter distance / orbital   allow RA
+                radius is smaller;                                  allow ‘orbit of moon is
+                                                                    smaller’
+                                                                    ignore unqualified
+                                                                    ‘smaller circumference’,
+                                                                    ‘smaller
+                                                                    radius/diameter’
+
+
+
+
+                                                                          Total for question 1 = 5 marks
+ Question
+                                  Answer                      Notes             Marks
+ number
+2 (a)       a quantity with magnitude / size;         allow ‘amount’ for          2
+                                                      magnitude
+            (and) direction;
+
+   (b)                                                                            3
+
+
+
+
+                                                      reject any row with two
+                                                      ticks
+            one or two correct ticks = 1 mark ;
+            three or four correct ticks = 2 marks;;
+            all five correct ticks = 3 marks;;;
+
+
+
+
+                                                           Total for question 2 = 5 marks
+ Question
+                                  Answer           Notes           Marks
+ number
+3 (a)       B;                             reject if more than       2
+                                           one letter given
+            C;                             reject if more than
+                                           one letter given
+
+   (b)      substitution;                                            3
+            rearrangement;
+            evaluation;                    -1 for POT error
+
+            e.g.
+            380 000 = m × 10 × 45
+            (m =) 380 000 / (10 × 45)
+            (m =) 840 (kg)                 allow 844, 844.4…(kg)
+                                           862 (kg) if g=9.8
+                                           861 (kg) if g=9.81
+
+
+
+
+                                                Total for question 3 = 5 marks
+ Question
+                                          Answer                Notes             Marks
+ number
+4 (a)   (i)      0.717;                                allow 0.7, 0.72, 0.70,       2
+                                                       0.703…
+                 N;                                    allow newton(s)
+                                                       condone n
+                                                       marks are
+                                                       independent
+
+         (ii)    density = mass / volume;              allow symbols,               1
+                                                       e.g. ρ = m/V, d = m/V
+                                                       or rearrangements
+
+         (iii)   substitution OR rearrangement;                                     2
+                 evaluation;                           -1 for POT error
+
+                 e.g.
+                 8960 = 0.0717 / V OR V = m / ρ
+                 (V =) 8.00 × 10-6 (m3)                allow 8 × 10-6,
+                                                       8.002… × 10-6
+                                                       answer does not need
+                                                       to be in standard form
+                                                       e.g. 0.000008 (m3) gets
+                                                       both marks
+
+
+
+   (b)   (i)     bar chart / bar graph;                accept column graph          1
+                                                       condone histogram
+
+         (ii)    steel is more dense;                                               2
+                 OR
+                 granite is less dense;
+
+                 steel is (approximately) 3× denser;   allow ratio of densities
+                                                       in range 2.8-3.1
+                                                       ignore comparison of
+                                                       masses
+                                                       accept correct
+                                                       values of both
+                                                       densities for 2 marks
+                                                       e.g.
+                                                       steel = 7900 kg/m3
+                                                       granite = 2700 kg/m3
+                                                       tolerance ±100 on each
+
+
+
+
+                                                             Total for question 4 = 8 marks
+  Question
+                           Answer                                Notes                 Marks
+  number
+5   (a)      MP1. measure time for a set distance;   allow measuring wavelength          6
+                                                     for a known frequency
+             MP2. realistic values suggested for     e.g.
+                  experiment to work;                • greater than 1m for
+                                                       microphones and
+                                                       oscilloscope method
+                                                     • greater than 100m for seeing
+                                                       and hearing a clap method
+                                                     • greater than 50m for wall and
+                                                       echo method
+                                                     • wavelength measured
+                                                       greater than 10cm
+             MP3. suitable measuring instrument      e.g. stop clock, stopwatch,
+                  named;                             ruler, tape measure,
+                                                     oscilloscope
+             MP4. further detail of setup;           e.g.
+                                                     • two microphones on bench
+                                                       connected to oscilloscope
+                                                     • start timing when see a clap
+                                                       and stop when hear it
+                                                     • clap by wall and time how
+                                                       long for clap to come back
+                                                     • moving a microphone until
+                                                       waveforms line up on
+                                                       oscilloscope
+             MP5. idea of repeats and average;
+             MP6. reference to                       allow
+                  speed = distance / time;           speed = frequency ×
+                                                     wavelength
+(b)   (i)     straight line of best fit drawn within    line does not need to              1
+              indicated area;                           be extended beyond
+                                                        data range for this
+                                                        mark
+
+
+
+
+      (ii)    line of best fit extended as a straight   condone straight line              2
+              line to 20°C;                             extension of dot to dot line
+              student’s own value from graph ± half a   allow range of
+              square;                                   342-345 (m/s)
+                                                        allow ecf from line drawn in (i)
+
+      (iii)   speed (of sound) decreases (with          allow ‘sound slows                 2
+              temperature);                             down’
+                                                        ignore references to
+                                                        particle speed
+              so wavelength decreases (with             allow λ is smaller
+              temperature);
+
+
+
+
+                                                                   Total for question 5 = 11 marks
+ Question
+                              Answer                                Notes                 Marks
+  number
+6           any two advantages:                                                             4      exp
+             MP1. idea that fuel will last for a long   ignore idea that fuel is
+                  time;                                 limitless / will not run out
+
+            MP2. high energy density of fuel;           allow idea that a small
+                                                        amount of fuel yields a lot of
+                                                        energy
+            MP3. no CO2 emissions / no greenhouse
+                 gases / does not contribute to
+                 global warming / does not produce
+                 acid rain;
+
+            MP4. reliable electricity output / does     allow idea that it can supply
+                 not depend on weather;                 electricity / energy constantly
+                                                        ignore unqualified ‘it is
+                                                        reliable’
+
+            any two disadvantages:
+             MP5. waste products are radioactive /
+                  difficult to dispose of;
+
+            MP6. chance of nuclear accident;            e.g. nuclear meltdown, risk
+                                                        from tsunamis etc.
+            MP7. high security risk;
+
+            MP8. high construction /                    ignore unqualified ‘it is
+                 decommissioning cost;                  expensive’
+
+
+
+
+                                                                           Total for question 6 = 4 marks
+ Question
+                                      Answer                          Notes         Marks
+ number
+7 (a)           fewer turns on the secondary;                 allow RA                 1
+
+
+
+   (b)   (i)    word equation or                              Vp/Vs = Is/Ip            1
+                      VpIp = VsIs ;                           or
+                                                               Vs/Vp = Ip/Is
+                                                              or
+                                                              I1V1 = I2V2
+
+         (ii)   correct equation substituted OR rearranged;                            2
+                evaluation;
+
+                e.g.
+                230 × Ip = 5.5 × 1.0 OR Ip = VsIs/Vp
+                (Ip =) 0.024 (A)                              allow 0.0239…(A)
+                                                              allow 0.02 (A) if
+                                                              supported by
+                                                              working
+
+
+
+   (c)          any two from:                                                          2
+                 MP1. input power increases;                  allow energy for
+                                                              power
+                 MP2. (input) voltage remains the same;
+                 MP3. (input) current increases;
+
+
+
+
+                                                                  Total for question 7 = 6 marks
+ Question
+                                       Answer                             Notes          Marks
+ number
+8 (a)           weight of crane arm;                              allow weight of arm,     1
+                                                                  weight of crane
+
+
+
+   (b)   (i)    moment = force × (perpendicular) distance (from   allow symbols,           1
+                pivot);                                           e.g. M = F × d
+                                                                  or rearrangements
+
+         (ii)   substitution;                                                              2
+                evaluation;                                       -1 for POT error
+
+                e.g.
+                (moment =) 150 000 × 1.2
+                (moment =) 180 000 (Nm)
+
+
+
+   (c)   (i)    (at equilibrium) (sum of) clockwise moment(s) =   allow in correct         1
+                (sum of) anticlockwise moment(s);                 symbols
+
+         (ii)   correct expression for moment of weight of rock                            3
+                or weight of crane arm seen;
+                correct use of principle of moments;              allow ecf from (b)
+                evaluation;                                       -1 for POT error
+
+                e.g.
+                F × 6.8 OR 18(000) × 2.8
+                180 000 = (18000 × 2.8) + (F × 6.8)
+                F = 19 000 (N)                                    19058.8…(N)
+
+
+
+
+                                                                      Total for question 8 = 8 marks
+ Question
+                                       Answer                            Notes            Marks
+ number
+9 (a)   (i)      momentum = mass × velocity;                    allow rearrangements         1
+                                                                and standard symbols
+                                                                e.g. p = m × v
+                                                                reject m for
+                                                                momentum
+
+         (ii)    substitution and evaluation;                                                1
+                 e.g.
+                 (p =) 0.039 × 0.56
+                 (p =) 0.022 (kgm/s)                            0.02184 (kgm/s)
+                                                                allow 0.02 (kgm/s) if
+                                                                supported by working
+
+         (iii)   use of conservation of momentum;               allow ‘momentum              3
+                                                                before = momentum
+                                                                after’ seen anywhere
+                                                                can also be implied
+                                                                from calculation
+                 evaluation of total mass;
+                 evaluation of mass of truck;
+
+                 e.g.
+                 0.022 = m × 0.26                               allow ecf from (ii)
+                 total mass = 0.084                             allow 0.0846…(kg)
+                 mass of truck = (0.084 – 0.039 =) 0.045 (kg)   allow 0.0456…(kg)
+
+
+
+   (b)           total mass (of system) is now greater;                                      3
+                 total momentum is the same as before;          allow “momentum is
+                                                                conserved”
+                 velocity will be lower than before;
+                                                                calculation of new
+                                                                velocity = 0.169… m/s
+                                                                scores all 3 marks
+
+
+
+
+                                                                        Total for question 9 = 8 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

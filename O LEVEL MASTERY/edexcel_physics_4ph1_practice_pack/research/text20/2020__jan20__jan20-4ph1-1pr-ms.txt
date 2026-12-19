@@ -1,0 +1,572 @@
+Mark Scheme (Results)
+
+January 2020
+
+
+Pearson Edexcel International GCSE
+in Physics (4PH1)
+Paper 1PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest
+awarding body. We provide a wide range of qualifications including
+academic, vocational, occupational and specific programmes for employers.
+For further information visit our qualifications websites at www.edexcel.com
+or www.btec.co.uk. Alternatively, you can get in touch with us using the
+details on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been
+involved in education for over 150 years, and by working across 70 countries, in
+100 languages, we have built an international reputation for our commitment to
+high standards and raising achievement through innovation in education. Find out
+more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2020
+Publications Code 4PH1_1PR_msc_2020305
+All the material in this publication is copyright
+© Pearson Education Ltd 2020
+    General Marking Guidance
+
+•   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+•   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than
+    penalised for omissions.
+•   Examiners should mark according to the mark scheme not
+    according to their perception of where the grade boundaries may
+    lie.
+•   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+•   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+•   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may
+    be limited.
+•   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be
+    consulted.
+•   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+ Question
+                                    Answer                                  Notes              Marks
+ number
+1 (a)       D – arrow S;                                                                         1
+
+            A is incorrect as arrow P shows twice the amplitude
+            B is incorrect as arrow Q shows the wavelength
+            C is incorrect as arrow R shows half of the
+            wavelength
+
+
+
+   (b)      B – arrow Q;                                                                         1
+
+            A is incorrect as arrow P shows twice the amplitude
+            C is incorrect as arrow R shows have of the
+            wavelength
+            D is incorrect as arrow S shows the amplitude
+
+
+   (c)      D – transverse;                                                                      1
+
+            A is incorrect as water waves are not
+            electromagnetic
+            B is incorrect as gravitational waves are not
+            detectable by water
+            C is incorrect as the water molecules vibrate at
+            right angles to the direction of travel of the wave.
+
+
+   (d)      substitution into given equation ‘f= 1/T’;                                           2
+            evaluation;
+
+            e.g.
+            frequency = 1/2.7
+            frequency = 0.37 (Hz)                                  accept any value that
+                                                                   rounds to 0.37 Hz
+
+
+
+                                                                     Total for Question 1 = 5 marks
+ Question
+                                  Answer                                       Notes              Marks
+  number
+2 (a)       9 (kPa);                                                                                1
+
+
+   (b)      (liquid) pressure = depth (of liquid) × density × g;   accept                           1
+                                                                   d, h, height for depth
+                                                                   rho, ρ for density
+                                                                   g.f.s or gravitational field
+                                                                   strength for g
+
+                                                                   reject gravity for g
+
+
+   (c)      substitution;                                          allow ecf from (a)               3
+            rearrangement;
+            evaluation;
+                                                                   allow use of g = 9.8(1) m/s2
+                                                                   giving 0.96 m
+            e.g.
+            pressure difference = 9 kPa
+            9 000 = d × 960 × 10
+            d = 9000 / (9600)
+            d = 0.94 (m)                                           allow 0.937(5)
+                                                                   POT error penalty of 1
+                                                                   mark, except if formula is
+                                                                   incorrect i.e. no ‘g’
+
+
+
+                                                                       Total for Question 2 = 5 marks
+ Question
+                                      Answer                                     Notes              Marks
+  number
+3 (a)    (i)    B – consumption of alcohol by the driver;                                             1
+
+                A is incorrect because condition of tyres only
+                affects braking distance
+                C is incorrect because mass of vehicle only affects
+                braking distance
+                D is incorrect because wet road only affects braking
+                distance
+
+         (ii)   D – speed of the vehicle;                                                             1
+
+                A is incorrect because condition of brakes only
+                affects braking distance
+                B is incorrect because condition of road only affects
+                braking distance
+                C is incorrect because mass of vehicle only affects
+                braking distance
+
+
+   (b)    (i)   work done = force × distance;                           allow correct                 1
+                                                                        rearrangements
+                                                                        allow standard symbols
+                                                                        i.e. W/E/WD for work
+                                                                        done, F/f for force,
+                                                                        d/D/s for distance
+
+         (ii)   substitution;                                           allow subs and re-            3
+                                                                        arrange in either order
+                rearrangement;
+                evaluation;
+
+                e.g.
+                590000 = 46000 × distance
+                d = 590000/46000
+                d = 13 (m)                                               allow 12.8 (m), 12.83
+                                                                        (m) etc
+
+
+   (c)    (i)   thermal;                                                                              1
+
+         (ii)   mechanic(ally);                                                                       1
+
+
+
+
+                                                                           Total for Question 3 = 8 marks
+    Question
+                                    Answer                          Notes             Marks
+    number
+4              MP1   nebula/gas cloud;                                                  5
+
+               MP2   protostar;
+
+               MP3   main sequence (then red supergiant);
+
+               MP4   supernova;
+
+               MP5   neutron star/ black hole;
+                                                            1 mark penalty for any
+                                                            incorrect sequence
+
+
+
+                                                              Total for Question 4 = 5 marks
+  Question
+                                         Answer                                   Notes              Marks
+  number
+5   (a)      substitution into given equation v2 = u2 + (2 x a x s);     accept mgh = 1/2mv2              3
+             evaluation of v2;
+             evaluation of v to 3sf or more i.e. 16.1 (m/s);             accept use of
+                                                                         g = 9.8(1) m/s2 giving
+                                                                         v = 16.0, 15.97 etc.
+
+             e.g.
+             v2 = u2 + (2 x a x s)
+             v2 = 02 + (2 x 10 x 13)
+             v2 = 260
+             v =√260 = 16.1 (m/s)
+
+
+    (b)      any FIVE from:                                                                               5
+
+             MP1     ball has weight;                                    allow ‘has
+                                                                         gravitational force’
+                                                                         REJECT ‘has gravity’
+
+             MP2     ball accelerates;                                   REJECT ‘balls slows
+                                                                         down’
+
+             MP3     drag increases (while accelerating);                allow ‘air resistance’
+                                                                         for ‘drag’
+
+             MP4     resultant force decreases;
+
+             MP5     (so) acceleration decreases;
+
+             MP6     drag = weight / resultant = 0 / forces balanced;
+
+             MP7     terminal velocity/constant speed /acceleration=0;
+
+
+
+
+                                                                         Total for Question 5 = 8 marks
+  Question
+                                                  Answer                                Notes              Marks
+  number
+6  (a)           correct symbol for voltmeter in parallel with any                                              2
+                 component;
+                 voltmeter drawn in parallel with the LDR;
+
+
+   (b)   (i)     V = I × R;                                                    allow any                        1
+                                                                               re-arrangement
+                                                                               allow word equation
+                                                                               condone ‘i’ for current
+                                                                               reject ‘c’ or ‘C’ for
+                                                                               current
+
+         (ii)    substitution;                                                                                  2
+                 evaluation;                                                   POT error gives 1 mark
+                                                                               penalty
+
+                 e.g.
+                 V = 7.8 x 10-3 × 73
+                 V = 0.57 (V)                                                  allow 0.5694 (V) for
+                                                                               both marks
+                                                                               ‘0.6 (V)’ scores 1 mark
+
+         (iii)   idea that voltages of two resistors in series adds up to                                       2
+                 supply voltage;
+                 calculation of correct voltage;                               allow ecf from 6(c)(ii)
+
+                 e.g.
+                 Vcell = 1.5 = VLDR + Vresistor
+                 VLDR = 1.5 – 0.56(94)
+                 VLDR = 0.93 (V)                                               allow 0.9306 (V) for
+                                                                               both marks
+
+
+   (c)   (i)     resistance decreases (with increasing L.I);                                                    2
+                 non-linear/decreasing rate/curve;
+
+         (ii)    increases;                                                                                     1
+
+
+         (iii)   larger current means larger voltage across fixed resistor;                                     2
+                 total voltage remains constant;
+
+
+
+
+                                                                              Total for Question 6 = 12 marks
+ Question
+                                          Answer                                  Notes              Marks
+  number
+7 (a)    (i)     B – joule per coulomb;                                                                1
+
+                 A is incorrect because this is not a correct unit for
+                 volt
+                 C is incorrect because this is not a correct unit for
+                 volt
+                 D is incorrect this is not a correct unit for volt
+
+         (ii)    energy (transferred) = charge × voltage;                allow standard symbols        1
+                                                                         and rearrangements
+
+         (iii)   substitution;                                                                         3
+                 conversion of kV to V;
+                 evaluation;
+
+                 e.g.
+                 energy = 1.6 × 10-19 × 150 × 103
+                 energy = 2.4 × 10-14 (J)
+
+
+   (b)    (i)    charge = current × time;                                allow standard symbols        1
+                                                                         and rearrangements
+
+         (ii)    substitution and re-arrangement;                                                      3
+                 conversion of ms to s;
+                 evaluation;                                             accept conversion to
+                                                                         microamps or milliamps
+                                                                         provided micro- (μ) or
+                                                                         milli- (m) clear on
+                                                                         answer line
+
+                 e.g.
+                 charge = current × time
+                 current = 2.9 × 10-8 / 0.68 × 10-3
+                 current = 4.3 × 10-5 (A)                                allow 4.265 × 10-5 (A)
+
+
+
+
+                                                                           Total for Question 7 = 9 marks
+ Question
+                                               Answer                                     Notes           Marks
+ number
+8 (a)            any FIVE from:                                                    ignore                      5
+                                                                                   • geometry
+                                                                                     equations
+                                                                                   • use of a ruler to
+                                                                                     measure rock
+                                                                                   • density = mass /
+                                                                                     volume
+                  MP1 use a balance (to measure the mass);
+
+                  MP2 mention a displacement method;
+
+                  MP3 measure the mass first;                                       Can be implied
+                                                                                    from order of
+                                                                                    response.
+
+                  MP4 (because) a wet rock weighs more;
+
+                  MP5 use of eureka/displacement can or measuring cylinder;
+
+                  MP6 mention of eye-level or parallax avoidance;
+
+                  MP7 make sure rock completely submerged;                          explicit mention
+                                                                                    only
+
+                  MP8 make sure no water splashes out/put rock in gently;
+
+
+   (b)   (i)     density = mass / volume;                                           accept correct             1
+                                                                                    rearrangements
+                                                                                    accept symbols
+                                                                                    i.e. rho, m/M, v/V
+
+         (ii)    substitution;                                                                                 3
+                 evaluation;
+                 answer to 2 sf;                                                    2 sf marked
+                                                                                    independently
+
+                 e.g.
+                 density = 32/12
+                 density = 2.66… g/cm3
+                 density = 2.7 g/cm3 to 2 sf
+
+         (iii)   quartz;                                                                                       2
+                 as the density of rock X is the same as the density of quartz;
+
+
+
+
+                                                                             Total for Question 8 = 11 marks
+ Question
+                                      Answer                                 Notes              Marks
+ number
+9 (a) (i)       4;                                                                                2
+                2;
+
+        (ii)    removal of electron(s) (from an atom);              allow gaining                 1
+                                                                    electron(s)
+
+
+
+        (iii)   alpha particles are absorbed by/cannot penetrate/   allow do not penetrate        2
+                stopped by a few cm in air;                         casing (of deionser)
+                                                                    condone ‘do not
+                                                                    penetrate skin/clothes’
+                so alphas do not reach the workers;
+
+
+  (b)   (i)     time taken;                                         accept any synonym            2
+                                                                    e.g. period/amount of
+                                                                    time/
+                for (radio)activity/mass/number of (remaining)
+                nuclei to half;
+
+        (ii)    evidence of halving of 70;                                                        3
+                420 days means 3 half-lives;                        accept however
+                                                                    presented i.e.
+                                                                    70→35→17.5→8.75
+                evaluation of 8.75 (kBq);                           allow 9 (kBq)
+
+
+
+
+                                                                      Total for Question 9 = 10 marks
+  Question
+                                        Answer                             Notes             Marks
+  number
+10 (a)    (i)     n =1/sin(c);                                     accept any                  1
+                                                                   rearrangement or word
+                                                                   equation
+
+          (ii)    substitution;                                                                2
+                  evaluation;
+
+                  e.g.
+                  n = 1/sin(26)
+                  n = 2.3                                          allow 2.28…
+
+          (iii)   correct TIR at first boundary;                                               3
+                  refraction at boundary at 7 o’clock;             allow ECF for incorrect
+                                                                   TIR and correct
+                                                                   subsequent
+                                                                   boundaries.
+                  refraction away from the normal at exit point;
+(b)   (i)     any FOUR from:                                                                     4
+               MP1 any method of recording an incident ray;        accept marks on a
+                                                                   clear, labelled diagram
+
+               MP2   any method of recording a refracted ray;
+
+               MP3   range of angle of incidences;
+
+
+               MP4   normal lines drawn;
+
+               MP5   angles measured using a protractor;
+
+      (ii)    axes labelled;                                                                     3
+              appropriate scale with data enclosed by 3 x 3 grid
+              or larger;
+              points plotted correctly within ½ a square;
+
+      (iii)   best fit straight line drawn with ruler;             judge by eye                  1
+
+      (iv)    evidence of gradient triangle used;                  accept markings on            2
+                                                                   graph or evidence of a
+                                                                   gradient calculation.
+              evaluation of 1.6;                                   accept answer in range
+                                                                   1.55 – 1.65 consistent
+                                                                   with candidate’s LoBF
+                                                                   allow ecf from
+                                                                   candidate’s LoBF
+
+
+
+
+                                                                   Total for Question 10 = 16 marks
+  Question
+                                     Answer                                   Notes            Marks
+  number
+11 (a)       any THREE from:                                                                     3
+              MP1 walls further apart;
+              MP2 fewer collisions between particles and walls       reject unqualified
+                   per second/lower frequency of collisions;         ‘fewer collisions’
+              MP3 means (average) force on walls lower;              accept idea that
+                                                                     force per collision is
+                                                                     the same
+             MP4 lower force means lower pressure for same
+                 wall surface area;
+                                                                     ignore references to
+                                                                     particles colliding
+                                                                     with each other
+
+                                                                     accept
+    (b)      substitution into given equation “p1 × V1 = p2 × V2”;                               3
+             rearrangement to give p2;
+             evaluation of p2;
+
+             e.g.
+             101 × 110 = p2 × 140
+             p2 = 101 × 110 / 140
+             p2 = 79 000 (Pa)                                        allow 79357.1… (Pa),
+                                                                     79(.4) kPa , standard
+                                                                     form
+
+
+    (c)      any THREE from:                                                                     3
+              MP1 pressure outside balloon is lower than inside
+                   balloon;
+              MP2 pressure difference causes a force;
+              MP3 force is outwards on balloon;
+              MP4 force causes extension of balloon;                 accept ‘stretching’
+
+
+
+
+                                                                     Total for Question 11 = 9 marks
+  Question
+                                         Answer                                   Notes              Marks
+  number
+12 (a)            A – arrangement W;                                                                   1
+
+                  B cannot be correct as arrangement X would give a
+                  downwards force
+                  C and D cannot be correct because at the position
+                  of the wire, the magnetic field is zero, so there
+                  cannot be a magnetic force on the wire
+
+
+    (b)   (i)     substitution into “W = mg”;                           ignore POT for this mark       2
+                  evaluation;
+
+                  e.g.
+                  W = 0.0065 × 10                                       accept use of g = 9.8(1)
+                                                                        m/s2 giving 63.7 or 63.8
+                                                                        (mN)
+                  W = 65 (mN)
+
+          (ii)    resultant force is difference between weight and                                     5
+                  magnetic force;
+                  resultant force = 31 mN;                              allow ecf from (b)(i)
+                  substitution in “F=ma”;
+                  re-arrangement;
+                  evaluation;                                           POT error gives 1 mark
+                                                                        penalty
+                                                                        5.2(3) scores 3 MAX (no
+                                                                        evidence of resultant
+                                                                        idea)
+                  e.g.
+                  resultant force = 65 – 34 = 31 mN
+                  resultant force = 31 × 10-3 = 6.5 × 10-3 × a
+                  a = 31 × 10-3 / 6.5 × 10-3
+                  a = 4.8 (m/s2)                                        allow 4.76(9) (m/s2)
+                                                                        use of g = 9.81 m/s2 gives
+                                                                        4.57 (m/s2)
+
+          (iii)   EITHER                                                                               2
+                    • increase the current;                             ignore unqualified
+                                                                        reference to increasing
+                                                                        the turns/creating a coil
+                   • by increasing the voltage of power supply;
+                  OR
+                   • increase the magnetic field strength;
+                   • by using stronger magnets/moving the poles
+                     closer together;
+
+          (iv)    use a.c. rather than d.c.;                                                           2
+                  since a.c. current has alternating/changing current
+                  direction;
+
+
+
+                                                                         Total for Question 12 = 12 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

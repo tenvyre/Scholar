@@ -1,0 +1,757 @@
+ Mark Scheme (Results)
+ November 2009
+
+
+ IGCSE
+
+
+
+
+IGCSE Physics (4420/2H)
+
+
+
+
+  Edexcel Limited. Registered in England and Wales No. 4496750
+  Registered Office: One90 High Holborn, London WC1V 7BH
+
+4420_2H Nov 2009                                                 i
+Edexcel is one of the leading examining and awarding bodies in the UK and throughout the
+world. We provide a wide range of qualifications including academic, vocational, occupational
+and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support they need
+to help them deliver their education and training programmes to learners.
+For further information, please call our GCE line on 0844 576 0025, our GCSE team on 0844 576
+0027, or visit our website at www.edexcel.com.
+
+
+
+
+If you have any subject specific questions about the content of this Mark
+Scheme that require the help of a subject specialist, you may find our Ask
+The Expert email service helpful.
+
+Ask The Expert can be accessed online at the following link:
+
+http://www.edexcel.com/Aboutus/contact-us/
+
+
+
+Alternately, you can speak directly to a subject specialist at Edexcel on our
+dedicated Science telephone line: 0844 576 0037
+
+(If you are calling from outside the UK please dial + 44 1204 770 696 and
+state that you would like to speak to the Science subject specialist).
+
+
+
+
+November 2009
+Publications Code UG022386
+All the material in this publication is copyright
+
+© Edexcel Ltd 2009
+
+
+
+
+                                                    ii
+4420_2H Nov 2009
+The following abbreviations have been used:
+
+ecf     error carried forward
+
+dop     dependent on previous
+
+owtte   or words to that effect
+
+ora     or reverse argument
+
+ Question     Acceptable Answers                       Extra Information    Mark
+ Number
+ 1 (a)        wire melts/blows                                              1
+              breaks circuit/no current                                     1
+
+ Question     Acceptable Answers                       Extra Information    Mark
+ Number
+ 1 (b)        Use of P = V I                                                3
+              1500 / 240
+              = 6.25 (A)
+
+ Question     Acceptable Answers                       Extra Information    Mark
+ Number
+ 1 (c)(i)     13A                                                           1
+
+
+ Question     Acceptable Answers                       Extra Information    Mark
+ Number
+ 1 (c)(ii)    all the others would blow dop                                 1
+
+
+ Question     Acceptable Answers                       Extra Information    Mark
+ Number
+ 1 (d)        toaster / oven / kettle /bread machine   not microwave        1
+              /soldering iron etc.
+
+
+                                                                       (Total 8 marks)
+
+
+
+
+ 4420_2H Nov 2009                             1
+Question     Acceptable Answers                          Extra Information     Mark
+Number
+2 (a)(i)     protons and neutrons/ Helium atom                                 2
+
+             2p + 2n /He nucleus/nuclei scores 2
+
+2 (a)(ii)    another source of background radiation      buildings             1
+                                                         rock
+                                                         soil
+                                                         nuclear power
+                                                         medical uses
+                                                         radon etc
+2 (b)        less absorption/space less dense or                               1
+             vacuum
+             owtte
+2 (c)(i)     time for activity to halve owtte                                  1
+
+Question     Acceptable Answers                          Extra Information     Mark
+Number
+2 (c)(ii)    1. method shown on graph                                          1
+             6 000 (years)                                                     1
+
+             2. count similar to background/no                                 1
+             (carbon-14) activity
+
+
+Question     Acceptable Answers                  Extra Information            Mark
+Number
+2 (c)(iii)   smoke detector                                                   1
+             sterilising
+             tracers
+             checking welds
+             cancer treatment                    accept ‘medical’
+             etc
+
+                                                                         (Total 9 marks)
+
+
+
+
+                                           2
+4420_2H Nov 2009
+Question    Acceptable Answers                       Extra Information    Mark
+Number
+3 (a)       force                                    either order         1
+            distance                                                      1
+
+            direction                                                     1
+                                                     independent marks
+
+Question    Acceptable Answers                       Extra Information    Mark
+Number
+3 (b)       2000/ 5                                                       1
+            = 400 (W)                                                     1
+
+Question    Acceptable Answers            Extra Information               Mark
+Number
+3 (c)(i)    efficiency                    = ( input energy – waste        1
+            = useful output energy/       energy) / input energy
+              input energy
+
+3 (c)(ii)   20 000/ 50 000                0.4 scores 3 (c) marks          1
+            = 0.4 or 40%                                                  1
+
+
+                                                                     (Total 8 marks)
+
+
+
+
+                                      3
+4420_2H Nov 2009
+Question    Acceptable Answers                        Extra Information     Mark
+Number
+4 (a)(i)    (loft) insulation or named material                             1
+
+4 (a)(ii)   curtains/shutters/double glazing/triple                         1
+            glazing
+
+
+Question    Acceptable Answers                        Extra Information    Mark
+Number
+4 (b)       air heated/hot air                                             1
+            expands / less dense                      not ’lighter’        1
+            rises                                                          1
+
+            ora
+
+                                                                      (Total 5 marks)
+
+
+
+
+                                            4
+4420_2H Nov 2009
+Question     Acceptable Answers                        Extra Information     Mark
+Number
+5 (a)        2nd                                                             2
+             5th
+
+Question     Acceptable Answers                        Extra Information     Mark
+Number
+5 (b)(i)     one line with arrow                       do not credit         1
+             second line with arrow                    either if they        1
+                                                       contradict
+5 (b)(ii)    attract / move towards                                          1
+
+5 (b)(iii)   opposite poles attract                                          1
+             independent mark       no ecf
+
+
+Question     Acceptable Answers                        Extra Information     Mark
+Number
+5 (c)(i)     flat circular coil                        allow solenoid        1
+
+
+Question     Acceptable Answers                        Extra Information     Mark
+Number
+5 (c)(ii)    (no)                                                            1
+             lines not evenly spaces and/or parallel
+
+
+                                                                        (Total 8 marks)
+
+
+
+
+                                             5
+4420_2H Nov 2009
+Question   Acceptable Answers                      Extra Information   Mark
+Number
+6 (a)      A   diffraction                                             1
+           B    reflection                                             1
+           C   refraction                                              1
+
+           independent marks
+
+Question   Acceptable Answers                      Extra Information   Mark
+Number
+6 (b)      wavelength changes                                          2
+
+           wavelength reduced                      scores both marks
+
+6 (c)      wavefront(s) as concave curve(s) more                       2
+           curved than A
+
+           three equally spaced
+
+           independent marks
+
+
+                                                                 (Total 7 marks)
+
+
+
+
+                                        6
+4420_2H Nov 2009
+Question     Acceptable Answers                 Extra Information              Mark
+Number
+7 (a)(i)     (total) clockwise moment(s)        accept just ‘balanced’         1
+             = (total) anticlockwise            accept ‘no unbalanced force’
+             moment(s)
+
+Question     Acceptable      Extra Information                                 Mark
+Number       Answers
+7 (a)(ii)    3.6 (kN) (2)    credit either ‘12 x 2.7 = weight/load × 9’        2
+                                        or ‘ = 12 x 2.7 ÷ 9’
+                                        or any transposed version which
+                                            will calculate to 3.6 with (1)
+
+
+Question     Acceptable Answers                          Extra Information     Mark
+Number
+7 (b)(i)     (size and) direction shown                                        1
+
+
+Question    Acceptable      Extra Information                                  Mark
+Number      Answers
+7 (b)(ii)   acceleration    or momentum/velocity/displacement/impulse          1
+
+
+                                                                        (Total 5 marks)
+
+
+
+
+                                           7
+4420_2H Nov 2009
+Question    Acceptable Answers     Extra Information                             Mark
+Number
+8 (a)(i)    there is no movement   credit ‘internal kinetic energy is zero’      1
+            (of any sort)          assume that the reference is to the
+                                   particles so credit ‘kinetic energy is
+                                   zero’ with (1)
+
+
+Question    Acceptable Answers     Extra Information                             Mark
+Number
+8 (a)(ii)   303                    do not credit ‘-303’ or ‘303 ˚C’              1
+
+
+Question    Acceptable Answers                         Extra Information         Mark
+Number
+8 (b)(i)    any of                                     do not credit just ‘the   1
+                • the temperature in kelvin(s)         temperature’
+                • the temperature on the kelvin        allow ‘the
+                   scale                               temperature in
+                • the absolute temperature             degrees (sic)
+                                                               kelvin(s)’
+
+Question    Acceptable        Extra Information                                  Mark
+Number      Answers
+8 (b)(ii)   1190 (kPa) (3)    or credit 1188.1...... (kPa) with (2)              3
+                              or credit the use of 303 and 288 with (1)
+                              do not credit ‘625’, ‘620’ or ‘630’
+
+                                                                         (Total 6 marks)
+
+
+
+
+                                         8
+4420_2H Nov 2009
+Question   Acceptable Answers                           Extra Information   Mark
+Number
+9 (a)        advantages - (1) each any two of           ignore references   2
+               • (energy source is) renewable           to cost(s)
+               • no (chemical) pollution (in use)
+               • (in UK it is generally) windier in
+                   winter when more energy
+                   required
+
+Question   Acceptable Answers                           Extra Information   Mark
+Number
+9 (b)      disadvantages - (1) each any two of          ignore references   2
+               • not much power/energy from each        to cost(s)
+               • (so) large numbers are needed
+               • (so) large space is needed
+               • limited number of suitable sites
+               • wind not always available
+               • not safe to operate at (very) high
+                  wind speeds
+               • noise (pollution when in use)
+               • eyesore/damage scenic
+                  value/visual pollution
+               • obstruction to shipping/low flying
+                  aircraft/
+               • danger to birds (from collision with
+                  them/their blades)
+               • damage/destroy (natural) habitat
+               • (chemical) pollution during
+                  manufacture
+
+                                                                      (Total 4 marks)
+
+
+
+
+                                          9
+4420_2H Nov 2009
+Question   Acceptable Answers                Extra Information                    Mark
+Number
+10 (a)     any two (1) each                  allow any device which uses an       2
+               • (d.c.) electric motor       electric motor for example a
+               • (loud) speaker              washing machine, an electric drill
+               • ammeter/voltmeter           etc but do not credit such devices
+               • Barlow’s wheel              with more than one of the two
+                                             available marks
+
+Question   Acceptable Answers                 Extra Information                   Mark
+Number
+10 (b)     any two (1) each                   ignore references to bigger         2
+               • increase the                 magnets
+                  strength/intensity of
+                  the magnetic                ignore references to
+                  field/use a more            resistance/number of
+                  powerful magnet             coils/number of turns
+               • increase the
+                  current/voltage/p.d.        do not credit just
+                                              ‘change the intensity’ ‘change
+                                              the current’
+
+Question   Acceptable Answers                              Extra Information      Mark
+Number
+10 (c)     thumb          → direction of force       (1)   if any digit           3
+                                                           connected to more
+           first finger   → magnetic field N to S (1)      than one box
+                                                           cancel both
+           second finger → current from + to -       (1)   connections
+
+
+
+Question   Acceptable Answers                Extra Information                    Mark
+Number
+10 (d)     the wire/current is parallel to   do not credit just ‘the              1
+           the (magnetic) field              current/wire is not
+                                             perpendicular/at right angles/90˚
+                                             to the (magnetic) field’
+
+                                                                            (Total 8 marks)
+
+
+
+
+                                             10
+4420_2H Nov 2009
+Question      Acceptable Answers            Extra Information                         Mark
+Number
+11 (a)(i)     gravitational potential       or GPE = m × g × h                        1
+              energy                        or any correctly transposed
+              = mass × g × height           version
+                                            accept ‘acceleration due to
+                                            gravity’ or ‘acceleration of free
+                                            fall’ or ‘gravitational field strength’
+                                            for g
+
+Question      Acceptable Answers            Extra Information                         Mark
+Number
+11 (a)(ii)    either 5 880 000 (1) J (1)    either 5 762 400 or 5 768 200             2
+                  or      5880(1) kJ (1)
+                  or        5.88(1)MJ (1)
+                                            note 588 000 J/joules is (1)
+
+
+Question      Acceptable Answers            Extra Information                         Mark
+Number
+11 (a)(iii)   5 880 000 J                   or same as answer to (a)(ii) with         1
+                                            same unit
+
+Question      Acceptable Answers                            Extra Information         Mark
+Number
+11 (a)(iv)    any one of                                                              1
+                  • no energy/work wasted
+                  • process is 100 %/perfectly
+                     efficient
+                  • no heat/sound output
+                  • no friction                             do not credit ‘no
+                  • no air resistance                       wind resistance’
+                  • no kinetic energy/not moving      at
+                     top/70 m
+
+
+
+Question      Acceptable Answers                 Extra Information                    Mark
+Number
+11 (b)(i)     kinetic energy = ½ mass ×          or KE = ½mv2                         1
+              speed2                             or any correctly transposed
+                                                 version
+
+                                                 do not credit ‘velocity’ rather
+                                                 than ‘speed’
+
+
+
+
+                                            11
+4420_2H Nov 2009
+Question     Acceptable Answers        Extra Information             Mark
+Number
+11 (b)(ii)   14 (m/s) (3)              otherwise evidence that       3
+                                       823.2 kJ = 823 200 J (1)
+                                       speed2 / v2 = 823200 ÷ 4200
+                                       or = 196 (1)
+
+                                       use of 823.3 scores 2 max
+                                       (leads to 0.4427... m/s)
+
+                                                              (Total 9 marks)
+
+
+
+
+                                  12
+4420_2H Nov 2009
+Question      Acceptable Answers             Extra Information                    Mark
+Number
+12 (a)(i)     2 0 (2)      m/s2 (1)          or m s-2 or m/s/s                    3
+
+                                             allow for (1) ‘28 ÷ 1.4’ or any
+                                             other correct indication that the
+                                             slope of the ascending line is
+                                             being used
+
+
+Question      Acceptable Answers             Extra Information                    Mark
+Number
+12 (a)(ii)    19.6 (m) (3)                   or                                   3
+                                             clear indication that the distance
+                                             is given by the area under (the
+                                             main part of) the graph
+
+                                             (1)
+                                             a numerical statement which, if
+                                             correctly evaluated, leads to
+                                             19.6 e.g. ½ × 1.4 × 28 (1)
+
+
+Question      Acceptable Answers             Extra Information                    Mark
+Number
+12 (a)(iii)   (0).06 (s)                                                          1
+
+
+
+Question      Acceptable Answers                       Extra Information          Mark
+Number
+12 (b)(i)     (unbalanced) force = mass ×              or F = ma                  1
+              acceleration                             or any correctly
+                                                       transposed version
+
+
+Question      Acceptable Answers            Extra Information                     Mark
+Number
+12 (b)(ii)    1250 (kg) (2)                 or 25000 ÷ 20 (kg) (1)                2
+
+
+                                                                         (Total 10 marks)
+
+
+
+
+                                            13
+4420_2H Nov 2009
+Question     Acceptable Answers     Extra Information                           Mark
+Number
+13 (a)       103 680 (2) J/joules   credit 4 × 60 × 60 (s) or 14400 (s) with    3
+             (1)                    (1)
+
+                                    note 28.8 J/joules is (2) and 28.8 is (1)
+                                    and 1728 J/joules is (2)
+
+
+Question     Acceptable Answers                         Extra Information       Mark
+Number
+13 (b)(i)    charge                                                             1
+
+
+Question     Acceptable Answers         Extra Information                       Mark
+Number
+13 (b)(ii)   coulomb                    allow minor misspellings                1
+
+                                        allow C
+
+
+                                                                        (Total 5 marks)
+
+
+
+
+                                         14
+4420_2H Nov 2009
+Question      Acceptable Answers                                Extra Information     Mark
+Number
+14 (a)(i)     (triangular) prism(s)                                                   1
+
+
+
+Question      Acceptable Answers           Extra Information                          Mark
+Number
+14 (a)(ii)    total internal reflection    all three words needed                     1
+                                           accept minor misspellings but do not
+                                           credit
+                                           anything which could be ‘refraction’
+                                           however accept ‘t.i.r.’
+
+Question      Acceptable Answers            Extra Information                          Mark
+Number
+14 (b)(i)     1. normal                     do not credit ‘perpendicular’ or           3
+                                            ‘vertical’
+              2. y = x
+                                            do not accept ‘x = y’
+              3. refractive index = sin
+              i                             accept n = sin y
+                                    sin               sin u
+              r
+
+
+Question      Acceptable Answers                                Extra Information     Mark
+Number
+14 (b)(ii)    the angle of incidence is bigger than the         accept ‘i > c’        1
+              critical angle
+
+Question      Acceptable Answers                                Extra Information     Mark
+Number
+14 (b)(iii)   sin(e) of critical angle =          1       .     or sin c = 1          1
+                                           refractive index                n
+
+
+                                                                                 (Total 7 marks)
+
+
+
+
+                                                 15
+4420_2H Nov 2009
+Question     Acceptable Answers                     Extra Information            Mark
+Number
+15 (a)(i)    (wave)speed = frequency ×              or any correctly             1
+             wavelength                             transposed version
+
+             or v = fλ
+
+
+
+Question     Acceptable Answers         Extra Information                        Mark
+Number
+15 (a)(ii)   250 (2) metre(s)/m (1)     either credit 250 000 metre(s)/m         3
+                                        with (2)
+
+                                        or evidence of correct transposition
+                                        with (1)
+
+                                        or evidence of 1200 kHz = 1 200
+                                        000 Hz with (1)
+
+
+Question     Acceptable        Extra Information                                 Mark
+Number       Answers
+15 (b)       0.00000083 (3)    or 0.0000008333.......                      (2)   3
+
+
+                               or evidence that time period =       1   . (1)
+                                                                frequency
+
+
+                                                                         (Total 7 marks)
+
+
+
+
+                                           16
+4420_2H Nov 2009
+Question   Acceptable Answers                    Extra Information              Mark
+Number
+16 (a)     either pressure = force    or p =     or any correctly transposed    1
+           F                                     equation
+                             area
+           A
+
+
+Question   Acceptable Answers                             Extra Information     Mark
+Number
+16 (b)     sharp blade has smaller area                   allow credit (up to   2
+           (1)                                            (2) marks) for
+                                                          converse reasoning
+           either (so) same force will give a greater
+                       pressure                     (1)
+
+               or (so) same pressure (obtained) with
+                       a smaller force
+
+
+Question   Acceptable Answers            Extra Information                      Mark
+Number
+16 (c)     5000 N on 1 m2 (2)            units must be correctly given          2
+
+                                         either any other correct example
+                                         example
+                                         0.5 N on 1 cm2
+
+                                         or for (1) mark evidence that
+                                         5 kPa = 5000 Pa
+
+                                                                         (Total 5 marks)
+
+
+
+
+                                          17
+4420_2H Nov 2009
+Question      Acceptable Answers                          Extra Information                    Mark
+Number
+17 (a)        steam produced (in boiler(s))               all in correct order for (3) marks   3
+              (1)                                         accept
+              drives turbine                              drives/rotates/turns/spins but
+              (1)                                         not just ‘moves’
+              rotates generator
+              (1)
+
+
+Question      Acceptable Answers                            Extra Information                  Mark
+Number
+17 (b)(i)     neutrons ... protons                          or nucleons … protons              1
+
+                                                            or nucleons … neutrons
+
+                                                            either order but both
+                                                            required
+
+
+Question      Acceptable Answers                            Extra Information                  Mark
+Number
+17 (b)(ii)    235         236
+                                                            or U 235 and U 236                 1
+                    U   and        U                        both required either order
+              92              92
+
+
+
+
+Question      Acceptable               Extra Information                                       Mark
+Number        Answers
+17 (b)(iii)   Kr and Ba                either order but both required and no others            1
+
+                                       further details of the nuclei are not required but
+                                       if any are given e.g. the mass number they
+                                       must be correct from the equation
+
+
+Question      Acceptable Answers                       Extra Information                       Mark
+Number
+17 (b)(iv)    (the) moderator                          accept ‘the graphite’                   1
+                                                       do not credit ‘the control rods’
+
+
+Question      Acceptable Answers                       Extra Information                       Mark
+Number
+17 (b)(v)     (three) neutrons are emitted             accept ......... other uranium          2
+              which can collide with/hit               atoms/particles
+              other uranium nuclei     (1)
+                                                       idea of a cascade or domino
+              this will start new fission              effect required for this mark
+              processes which
+              in turn will lead to more and            or one or both marks may be
+              so on         (1)                        shown diagrammatically but do
+
+
+
+
+                                                     18
+4420_2H Nov 2009
+                    not credit any point
+                    contradicted on the diagram
+                    and in the written response
+
+
+
+                                              (Total 9 marks)
+
+                                 PAPER TOTAL: 120 MARKS
+
+
+
+
+                   19
+4420_2H Nov 2009
+Further copies of this publication are available from
+International Regional Offices at www.edexcel.com/international
+
+For more information on Edexcel qualifications, please visit www.edexcel.com
+Alternatively, you can contact Customer Services at www.edexcel.com/ask or on + 44 1204 770 696
+
+Edexcel Limited. Registered in England and Wales no.4496750
+Registered Office: One90 High Holborn, London, WC1V 7BH
+

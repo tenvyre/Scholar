@@ -1,0 +1,540 @@
+Mark Scheme (Results)
+
+
+January 2022
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH1) Paper 1PR and (Science
+
+Double Award) (4SD0) Paper 1PR
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page
+at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across
+70 countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2022
+Question Paper Log Number P70712A
+Publications Code 4PH1_1PR_2201_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2022
+General Marking Guidance
+
+
+
+         All candidates must receive the same treatment. Examiners
+          must mark the first candidate in exactly the same way as they
+          mark the last.
+         Mark schemes should be applied positively. Candidates must
+          be rewarded for what they have shown they can do rather than
+          penalised for omissions.
+         Examiners should mark according to the mark scheme not
+          according to their perception of where the grade boundaries
+          may lie.
+         There is no ceiling on achievement. All marks on the mark
+          scheme should be used appropriately.
+         All the marks on the mark scheme are designed to be awarded.
+          Examiners should always award full marks if deserved, i.e. if
+          the answer matches the mark scheme. Examiners should also
+          be prepared to award zero marks if the candidate’s response
+          is not worthy of credit according to the mark scheme.
+         Where some judgement is required, mark schemes will
+          provide the principles by which marks will be awarded and
+          exemplification may be limited.
+         When examiners are in doubt regarding the application of the
+          mark scheme to a candidate’s response, the team leader must
+          be consulted.
+         Crossed out work should be marked UNLESS the candidate has
+          replaced it with an alternative response.
+  Question
+                                   Answer                                          Notes           Marks
+  number
+1   (a)      B (124);                                                                                  1
+
+             A is incorrect because this is the number of protons
+             C is incorrect because this is the number of protons and neutrons
+             D is incorrect because this is twice the number of protons added to the neutrons
+
+
+    (b)      C (a high frequency electromagnetic wave);                                                1
+
+             A is incorrect because this is the description of alpha radiation
+             B is incorrect because this is the description of beta radiation
+             D is incorrect because this is the description of neutron radiation
+
+
+    (c)      all 4 rows correct = 3 marks;;;                                                           3
+             2-3 rows correct = 2 marks;;
+             any 1 row correct = 1 mark;
+
+
+
+
+             more than one tick in a row negates the mark for that row
+
+
+
+
+                                                                      Total for Question 1 = 5 marks
+ Question
+                                       Answer                                       Notes              Marks
+ number
+2 (a)           D (ultraviolet);                                                                           1
+
+                A is incorrect because frequencies lower than visible light are non-ionising
+                B is incorrect because frequencies lower than visible light are non-ionising
+                C is incorrect because frequencies lower than visible light are non-ionising
+
+
+  (b)           one use for x-rays;                                                                        2
+                e.g. taking photos or detecting of (broken) bones,     allow treating cancer /
+                internal structures (of objects),                      sterilising medical equipment
+
+                one use for gamma rays;
+                e.g. radiotherapy, sterilising medical equipment,      allow treating cancer
+                reference to tracing, airport scanning of luggage,
+                irradiating food (for preservation)
+
+
+   (c)   (i)    speed = frequency × wavelength;                        allow standard symbols and          1
+                                                                       rearrangements e.g.
+                                                                       λ=v/f
+                                                                       condone s for speed
+
+         (ii)   substitution;                                                                              3
+                rearrangement;
+                evaluation;                                            -1 for POT error
+
+                e.g.
+                3.0 × 108 = 2.8 × 1019 × wavelength
+                wavelength = speed / frequency
+                (wavelength =) 1.1 × 10-11 (m)                         allow 1.07… × 10-11 (m)
+
+
+  (d)           B;                                                                                         1
+
+                A is incorrect because it shows an exponential relationship
+                C is incorrect because it shows a proportional relationship
+                D is incorrect because it shows no relationship
+
+
+
+
+                                                                          Total for Question 2 = 8 marks
+  Question
+                                          Answer                                    Notes                 Marks
+  number
+3   (a)          idea that like poles repel;                                                                1
+
+
+    (b)          it is made of plastic / idea that plastic is non-                                          1
+                 magnetic;
+
+
+    (c)          correct shape e.g. lines deviating away from both      reject if any field lines touch     2
+                 magnets;                                               or cross except at pole
+                 correct direction e.g. any arrows must face towards
+                 poles;
+
+
+    (d)   (i)    reading will increase;                                                                     2
+                 (because) magnetic field / (repulsive) force will be   allow statement to the effect
+                 stronger;                                              that magnet B will be pushed
+                                                                        down more (by magnet A)
+
+          (ii)   reading will decrease;                                 allow reading will become           2
+                                                                        negative / zero ;
+                 (because) magnets will now attract;                    allow statement to the effect
+                                                                        that magnet B will be pulled
+                                                                        upwards
+
+
+
+                                                                          Total for Question 3 = 8 marks
+ Question
+                                   Answer                  Notes             Marks
+  number
+4 (a)       both have magnitude;                                                  2
+            (only) vectors have a direction;
+
+
+
+
+   (b)      charge;                            if 4 circled,                      3
+                                               2 marks max.
+            power;                             if 5-6 circled,
+                                               1 mark max.
+            temperature;                       no marks if all circled
+
+
+   (c)      (resultant force =) 6 (N);         ignore sign                        2
+            (direction =) left;                allow indication of same
+                                               direction as 8 (N) force
+                                               condone West
+
+
+
+
+                                                 Total for Question 4 = 7 marks
+  Question
+                                        Answer                                 Notes                 Marks
+  number
+5   (a)          idea that 15% of total energy;                    allow reverse argument e.g.         2
+                                                                   85% of total energy is wasted
+                 is transferred usefully;
+
+
+    (b)          correct efficiency read from graph;                                                   4
+                 substitution into efficiency formula;             allow ecf from incorrect
+                                                                   efficiency
+                 rearrangement;
+                 evaluation;
+
+                 e.g.
+                 90% or 0.9 seen in working
+                 0.9 = 6.0 / total energy input                    allow working in J or kJ
+                 total energy input = useful energy / efficiency
+                 (total energy input =) 6.7 (kJ)
+                                                                   allow any correctly rounded
+                                                                   value for 4 marks
+                                                                   allow 6.6 or 6.6 recurring (kJ)
+                                                                   for 3 marks
+
+
+    (c)   (i)    uranium or plutonium;                             allow specifically named fuel       1
+                                                                   e.g. uranium-235, plutonium-
+                                                                   239
+                                                                   condone incorrect isotope
+                                                                   number
+          (ii)   neutron;                                                                              5
+                 unstable;
+                 daughter;
+                 neutrons;
+                 kinetic;
+
+
+
+
+                                                                   Total for Question 5 = 12 marks
+  Question
+                                         Answer                                    Notes              Marks
+  number
+6   (a)    (i)    ;;;                                                                                     3
+                  all four stars in the correct positions = 3 marks
+                  any two stars in the correct positions = 2 marks
+                  any 1 star in the correct position = 1 mark
+
+
+
+
+           (ii)   Antares (A);                                                                            1
+
+
+    (b)           any three from:                                                                         3
+                   MP1. nebula is (cold) cloud of dust/gas;
+                   MP2. gravity causes cloud to collapse/eq;
+                   MP3. temperature of cloud increases/eq;
+                   MP4. creating a protostar;
+                   MP5. idea that (main sequence star created when)
+                         fusion starts;
+
+
+     (c)          any four from:                                                                          4
+                   MP1. idea that hydrogen fusion stops (in core);      condone idea of hydrogen
+                                                                        runs out
+                   MP2. core collapses;                                 allow star collapses
+                   MP3. core temperature of star increases;
+                   MP4. (star expands to) become a red (super)
+                        giant;
+                   MP5. surface temperature of star decreases
+                        (during red giant phase)
+                   MP6. helium fusion begins;
+                   MP7. white dwarf formed when helium fusion
+                        stops (in core);
+                   MP8. idea of rest of star released (as a planetary
+                        nebula);
+
+
+
+                                                                        Total for Question 6 = 11 marks
+ Question
+                                  Answer                                     Notes             Marks
+ number
+7 (a)       any five from MP1-MP7:                               allow marking points from           6
+                                                                 diagram
+
+            apparatus:
+            MP1. method of creating thin beam of light;          e.g. laser, ray box etc.
+                                                                 ignore torch
+            MP2. protractor;
+
+            method:
+            MP3. draw round the block;
+            MP4. shine light into the block at an angle to the   however expressed
+                 normal;
+            MP5. mark incident and refracted rays;
+            MP6. measure angles from the normal;
+
+            MP7. repeat for different angles of incidence;
+
+            PLUS
+
+                                                                 allow simple use of
+            MP8. graph of sin(i) and sin(r) with n found from    n=sin(i)/sin(r)
+            gradient
+  (b)       optical fibres;                                                                          2
+            named prismatic use e.g. cats eye reflector,
+            binoculars, periscope etc;
+
+
+
+                                                                    Total for Question 7 = 8 marks
+ Question
+                                     Answer                                     Notes                Marks
+ number
+8 (a) (i)      reflection;                                                                             1
+
+        (ii)   substitution into speed = distance / time;          ignore units                        4
+                                                                   condone incorrect conversion
+                                                                   of time from 43 ms i.e. 43,
+                                                                   43/60, 43 × 1000, 43 × 60
+               rearrangement;
+               evaluation of correct total distance;
+               halved to find distance to fish;                    accept wherever applied i.e.
+                                                                   to the time or to the distance
+                                                                   travelled.
+
+               e.g.
+               1500 = distance / 0.043
+               distance = speed × time
+               (distance =) 64.5
+               (distance = 64.5 ÷ 2) = 32 (m)
+                                                                   64.5, 65 = 3 marks (no
+                                                                   halving)
+                                                                   32250 etc = 3 marks (POT)
+                                                                   64500 etc = 2 marks (POT and
+                                                                   no halving)
+
+
+  (b)   (i)    3.0 ± 0.5 (cm);                                     accept ‘3’                          1
+
+        (ii)   any three from:                                                                         3
+                MP1. all frequencies show reduction in amplitude
+                      or intensity with distance;
+                MP2. this reduction is non-linear;                 ignore ‘inverse proportion’
+                                                                   condone ‘(negative)
+                                                                   exponential’
+                MP3. penetration decreases with increasing         however expressed e.g. 2MHz
+                     frequency;                                    penetrates more than 4 MHz
+                                                                   which penetrates more than
+                                                                   10MHz
+                MP4. use of data from graph to justify MP3;        e.g. relative values at a given
+                                                                   distance
+                                                                   or distances at which the
+                                                                   frequencies are at a given
+                                                                   value
+
+
+
+                                                                      Total for Question 8 = 9 marks
+ Question
+                                        Answer                                      Notes               Marks
+ number
+9 (a)            LED drawn on branch of circuit containing only R1;                                        2
+                 LED drawn in the correct orientation;
+
+
+  (b)    (i)     correct ammeter symbol drawn on main branch of                                            1
+                 circuit and in series with cell;
+
+         (ii)    voltage across R2 is the same / 4.5 V;                                                    2
+                 (because) they are in parallel;                        allow higher level answers in
+                                                                        terms of energy transferred
+                                                                        per unit charge
+
+
+   (c)   (i)     energy (transferred) = charge × voltage;               allow standard symbols and         1
+                                                                        rearrangements
+                                                                        e.g. Q = E / V
+                                                                        reject C for charge
+
+         (ii)    substitution;                                                                             3
+                 rearrangement;
+                 evaluation;
+
+                 e.g.
+                 4.1 = charge × 4.5
+                 (charge =) 4.1 / 4.5
+                 (charge =) 0.91 (C)                                    allow 0.911…(C)
+
+         (iii)   idea that a voltmeter is needed;                                                          3
+                 voltmeter should be connected across / in parallel
+                 (with R2);
+                 suitable means of varying circuit current described;   e.g. changing number of
+                                                                        cells, using a variable power
+                                                                        supply, adding variable
+                                                                        resistor to the circuit
+
+
+
+                                                                         Total for Question 9 = 12 marks
+  Question
+                                          Answer                                         Notes                 Marks
+  number
+10 (a)     (i)     substitution into a = ∆v / t;                                                                 2
+                   evaluation to 3 or more s.f.;
+
+                   e.g.
+                   acceleration = (4.20 – 1.45) / 0.286
+                   (acceleration =) 9.62 (m/s2)
+
+           (ii)    idea that air resistance / friction also acts on ball;   allow drag                           2
+                   which opposes the ball’s weight;                         allow idea that frictional force
+                                                                            is upwards whilst weight is
+                                                                            downwards
+                                                                            allow idea that resultant force
+                                                                            is less that weight
+                                                                            ignore idea of reaction time /
+                                                                            other human errors
+           (iii)   substitution into v2 = u2 + 2×a×s;                       allow use of a=9.6, 9.8, 9.81 or     3
+                                                                            10
+                   rearrangement;
+                   evaluation;
+                                                                            reject ‘change in speed ×
+                                                                            time’ giving 0.78(65) as
+                                                                            incorrect physics
+                                                                            allow answers using correct
+                                                                            average velocity.
+                   e.g.
+                   4.202 = 1.452 + (2 × 9.6 × s)
+                   s = (v2 - u2) / 2a
+                   (s =) 0.809 (m)                                          allow range 0.78-0.81 (m)
+
+
+     (b)   (i)     suitable scale on both axes;                                                                  2
+                   all points plotted correctly to nearest half square;
+
+
+
+
+           (ii)    smooth curve drawn with an even distribution of          ECF candidate plotting               1
+                   data points either side;
+
+           (iii)   gradient of graph is equal to the speed / velocity                                            3
+                   of the ball;
+                   gradient is increasing (as time increases);              allow “curve gets steeper”
+                                                                            allow idea of greater distance
+                                                                            in a unit of time
+                   speed / velocity is increasing (as time increases);      DOP
+
+                                                                            award 1 mark for idea that
+                                                                            graph is a curve if no other
+                                                                            marks awarded
+
+                                                                            Total for Question 10 = 13 marks
+  Question
+                                        Answer                                        Notes             Marks
+  number
+11 (a)           substitution into p1 × V1 = p2 × V2 OR                                                   3
+                 rearrangement;
+                 evaluation of volume;
+                 correctly expressed in standard form;
+
+                 e.g.
+                 100 × 0.0043 = 270 × V2
+                 OR V2 = p1 × V1 / p2
+                 (V2 =) 0.0016 (m3)                                    allow 0.00159… (m3)
+                 (V2 =) 1.6 × 10-3 (m3)                                allow 1.59… × 10-3 (m3)
+
+
+    (b)   (i)    idea that particles move more slowly at lower         allow RA if clear                  3
+                 temp;                                                 allow lower kinetic energy
+                                                                       (KE)
+                                                                       reject no KE
+
+                 particles collide with walls less often;
+                 particles collide with walls less force;              allow particles colliding less
+                                                                       hard
+                                                                       note: with walls/eq must be
+                                                                       mentioned once
+
+          (ii)   dimensionally correct substitution into               ignore units                       4
+                 p1 / T1 = p2 / T2;
+                 conversion of either temperature into kelvin;
+                 rearrangement;                                        can be implied
+                 correct subsequent evaluation of p2 with consistent
+                 conclusion;
+
+                 e.g.
+                 270 / 293 = p2 / 275
+                 293 or 275 used anywhere in calculation
+                 p2 = 270 × 275 / 293
+                 (p2 =) 253 (kPa) so light will not show
+                                                                       27 (kPa) so light will show
+                                                                       scores 3 marks
+                                                                       243 (kPa) so light will show
+                                                                       scores 2 marks
+
+
+                                                                       Total for Question 11 = 10 marks
+  Question
+                                   Answer                                     Notes                 Marks
+  number
+12 (a)       idea that the temperature outside the box is         however described                   1
+             greater than the temperature inside the box;
+                                                                  e.g. “it is hotter outside the
+                                                                  box than inside the box”
+
+    (b)      any two from:
+             MP1. air / cardboard is a poor conductor / (good)    ignore idea of trapped air          2
+                   insulator;
+                                                                  condone idea of ‘non-
+                                                                  conductor’
+             MP2. air is a gas (which are poor conductors);
+             MP3. particles in air are far apart / collide with
+                  each other rarely;
+             MP4. idea that thicker objects (of the same
+                  material) conduct slower;
+
+
+    (c)      idea that air (particles) cannot move around;        e.g. air cannot flow or air         2
+                                                                  trapped
+             lid stops or reduces convection currents forming;
+
+                                                                  accept idea that box is a solid
+                                                                  and convection is impossible
+                                                                  in solids for 1 mark
+    (d)      white / silver ;                                                                         2
+             (because) these are poor emitters of infrared /      accept ‘radiators’ for
+             radiation;                                           emitters
+
+                                                                  ignore references to
+                                                                  absorption or reflection
+
+                                                                  Total for Question 12 = 7 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

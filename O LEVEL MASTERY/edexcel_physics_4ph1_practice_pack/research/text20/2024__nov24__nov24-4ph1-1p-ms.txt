@@ -1,0 +1,616 @@
+Mark Scheme (Results)
+
+November 2024
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page
+at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across
+70 countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+November 2024
+Question Paper Log Number P75952A
+Publications Code 4PH1_1P_2411_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2024
+General Marking Guidance
+
+
+
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as they
+                mark the last.
+            •   Mark schemes should be applied positively. Candidates must
+                be rewarded for what they have shown they can do rather than
+                penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade boundaries
+                may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be awarded.
+                Examiners should always award full marks if deserved, i.e. if
+                the answer matches the mark scheme. Examiners should also
+                be prepared to award zero marks if the candidate’s response
+                is not worthy of credit according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of the
+                mark scheme to a candidate’s response, the team leader must
+                be consulted.
+            •   Crossed out work should be marked UNLESS the candidate has
+                replaced it with an alternative response.
+  Question
+                                             Answer                                Notes             Marks
+  number
+1   (a)            elliptical orbit drawn;                               allow partial elliptical      2
+                                                                         orbits
+                   star (approximately) at the focus of the ellipse;     reject if star at the
+                                                                         centre of the ellipse
+
+
+    (b)      (i)   arrow drawn pointing from moon towards planet;        arrow does not need to        1
+                                                                         start at moon but line
+                                                                         of arrow must pass
+                                                                         through moon and
+                                                                         planet
+                                                                         ignore force arrows
+                                                                         associated with comet
+
+          (ii)     B - gravitational;                                                                  1
+
+                   A is incorrect as any electrical force would not be
+                   strong enough
+                   C is incorrect as any magnetic force would not be
+                   strong enough
+                   D is incorrect as nuclear forces are short range
+
+
+    (c)            substitution into given formula;                      allow use of 3.14, 22/7       3
+                                                                         for π
+                   correct evaluation;                                   −1 for POT error
+                   answer given to 2 s.f.;                               any final value
+                                                                         expressed to 2 s.f. gets
+                                                                         this mark
+
+                   e.g.
+                   orbital speed = 2π × 8.7 × 1010 / 2.5 × 108
+                   orbital speed = 2186.54848… (m/s)                     allow 2185.44,
+                                                                         2187.4… (m/s)
+                   orbital speed = 2200 (m/s)                            allow 2.2 × 103 (m/s)
+
+
+    (d)            blue star is hotter (than the Sun);                   allow blue star is            2
+                                                                         hottest
+                   region is further away (from the star);               allow region for blue
+                                                                         star has larger radius /
+                                                                         eq
+
+
+
+
+                                                                           Total for Question 1 = 9 marks
+  Question
+                                         Answer                                     Notes              Marks
+  number
+2 (a)     (i)     kinetic energy = ½ × mass × speed2;                   allow velocity for speed         1
+                                                                        allow standard symbols
+                                                                        e.g. KE = ½ × m × v2
+
+          (ii)    substitution;                                                                          2
+                  evaluation;
+
+                  e.g.
+                  KE = ½ × 85 × 4.52
+                  KE = 860 (J)                                          allow 861, 860.6, 860.62,
+                                                                        860.63, 860.625 (J)
+
+          (iii)   identical answer to (ii);                             expect 860 (J)                   1
+                                                                        allow ecf from (ii)
+
+          (iv)    gravitational potential energy = mass × g × height;   allow standard symbols           1
+                                                                        e.g. GPE = m × g × h
+                                                                        ignore gravity for g
+
+          (v)     substitution;                                         allow use of g = 9.8, 9.81       3
+                                                                        allow ecf from (ii) or (iii)
+                  rearrangement;
+                  evaluation;
+                                                                        allow use of v2 = u2 + 2as
+                                                                        for full marks
+                  e.g.
+                  860 = 85 × 10 × h
+                  h = 860 ÷ 850 = 1.0(125) (m)
+                  (h =) 1.0 (m)                                         allow 1 (m) if supported by
+                                                                        valid working
+                                                                        allow 1.00 – 1.03 (m)
+
+    (b)   (i)     velocity shown to decrease from an initial positive   allow if velocity initially      3
+                  value;                                                increases from 0 (m/s) and
+                                                                        then decreases
+                                                                        reject if velocity remains
+                                                                        at maximum value (flat
+                                                                        line)
+                  straight line of negative gradient drawn;             judge by eye
+                  finishes at 0 (m/s);
+
+                  e.g.
+                                                         OR
+(ii)    B - gradient;                                                                       1
+
+        A is incorrect as that would give the distance
+        travelled
+        C and D are incorrect as the x and y axes are
+        integral features of the graph, not the data
+
+
+(iii)   any two from:                                                                       2
+        MP1. idea that Moon and Earth have different        allow RA
+              masses;                                       allow density for mass
+                                                            condone Earth is
+                                                            heavier/Moon is lighter
+        MP2. gravitational field strength is proportional
+             to mass;
+        MP3. gravitational field strength on the Moon is    allow RA
+             less;                                          condone less gravity on
+                                                            Moon
+
+
+
+
+                                                              Total for Question 2 = 14 marks
+ Question
+                                        Answer                              Notes              Marks
+ number
+3 (a)           plastic is an (electrical) insulator;              allow idea the plastic        2
+                                                                   doesn’t conduct
+                                                                   (electricity)
+                                                                   allow reference to
+                                                                   double insulation
+                idea that it prevents an electric shock;           ignore references to
+                                                                   current transferring to
+                                                                   surroundings
+
+
+  (b)    (i)    power = current × voltage;                         allow standard symbols        1
+                                                                   and rearrangements
+                                                                   e.g. I = P / V
+                                                                   ignore C, c for current
+
+         (ii)   substitution OR rearrangement;                                                   2
+                evaluation;
+
+                e.g.
+                350 = current × 230 OR current = power / voltage
+                (current =) 1.5 (A)                                allow 1.52… (A)
+
+
+   (c)          idea the circuit breaker is faster (at isolating   allow circuit breaker is      2
+                circuit);                                          more sensitive
+                idea the circuit breaker is resettable;            allow circuit breaker
+                                                                   can be reused / used
+                                                                   multiple times
+
+
+
+
+                                                                      Total for Question 3 = 7 marks
+ Question
+                                     Answer                                        Notes               Marks
+  number
+4 (a)          becquerel(s)/Bq;                                       accept with any prefix (e.g.          1
+                                                                      kBq) or recognisable spelling
+                                                                      allow bq, BQ
+
+
+  (b)          idea that background radiation is always present;      allow radiation all around us,        2
+                                                                      in the
+                                                                      surroundings/environment,
+                                                                      everywhere etc.
+               appropriate named source of background radiation       e.g. from:
+               mentioned;                                                 • the Sun / cosmic rays
+                                                                          • rocks / soil
+                                                                          • radon
+                                                                          • weapons testing
+                                                                          • food
+                                                                          • nuclear disasters
+                                                                          • medical equipment
+                                                                      reject CMBR
+
+
+  (c)   (i)    (average) time;                                        allow how long it takes               2
+               for halving of:
+                • the (radio)activity;                                allow count rate for activity
+                • number of nuclei;                                   allow atoms for nuclei
+                • mass of isotope;                                    ignore mass of
+                                                                      substance/sample
+
+        (ii)   lines drawn on graph indicating an activity and half   e.g. line drawn across from           2
+               of that activity;                                      600 and down to 19
+               half-life = 19 (minutes);                              accept any answer that rounds
+                                                                      to 19 (minutes) for 2 marks
+
+
+  (d)          data point taken from graph;                                                                 4
+               constant correctly calculated using data point;
+               constant correctly calculated from a second data
+               point taken from graph;
+
+
+
+
+               conclusion consistent with calculated constants;       dependent on first three marks
+                                                                      being awarded (DOP)
+                                                                      conclusion must be clearly
+                                                                      linked to a comparison of the
+                                                                      constants
+
+
+
+
+                                                                          Total for Question 4 = 11 marks
+ Question
+                                     Answer                                     Notes            Marks
+ number
+5 (a)       at least three horizontal, straight field lines, parallel   judge by eye               2
+            and equally spaced;
+            at least one arrow on field line from N to S;               reject any
+                                                                        contradictory field
+                                                                        line directions for
+                                                                        this mark
+
+
+  (b)       vertical arrow;                                             allow arrow drawn          2
+                                                                        anywhere on
+                                                                        diagram
+            downwards;                                                  DOP
+
+
+   (c)      any three from:                                                                        4
+             MP1. wire/coil/current has a magnetic field;
+             MP2. field of wire/coil/current interacts with field       allow idea that fields
+                   of magnet;                                           overlap
+                                                                        ignore cutting field
+             MP3. idea of there being a force on wire AB or CD;         allow if shown on
+                                                                        diagram
+             MP4. idea that forces are in opposite/different            allow upward force
+                  directions;                                           on one side and
+                                                                        downward force on
+                                                                        other side
+                                                                        ignore references to
+                                                                        movement
+             MP5. (because) the currents (in the sides of the coil)
+                  are in opposite/different directions;
+
+            with one from:
+             MP6. forces do not change direction;                       allow idea that there
+                                                                        is no (net) moment
+                                                                        (when the coil is
+                                                                        vertical)
+             MP7. idea that current cannot swap direction;              allow current is not
+                                                                        a.c.
+             MP8. lack of split-ring / commutator;                      allow idea that a
+                                                                        split-ring /
+                                                                        commutator is
+                                                                        needed
+
+
+
+
+                                                                        Total for Question 5 = 8 marks
+ Question
+                                         Answer                                   Notes               Marks
+  number
+6 (a)            any three from:                                                                        5
+                 MP1. means of recording position of block;            allow drawing around
+                                                                       block on paper
+                 MP2. means of recording rays;                         allow drawing paths of
+                                                                       rays, marking positions of
+                                                                       incident/emerging rays
+                 MP3. mark normal where light enters/leaves the        allow if shown in diagram
+                      block;
+                 MP4. measurement of angles of incidence and
+                      refraction;
+                 MP5. repeat for range of angles of incidence;
+
+                 with any two from:
+                 MP6. sin(i)÷ sin(r) used to calculate n;              allow graph plotted of
+                                                                       sin(i) against sin(r)
+                 MP7. for different angles of incidence and            allow use of gradient to
+                      averaged;                                        determine n
+
+
+   (b)   (i)     sin(c) = 1/n;                                         allow any correct                1
+                                                                       rearrangement
+                                                                       allow word formula
+
+         (ii)    substitution OR rearrangement;                        allow sin(c) = 0.83…             2
+                 evaluation;
+
+                 e.g.
+                 sin(c) = 1 / 1.2 OR c = sin−1(1/n)
+                 (c = sin−1(1/1.2) =) 56 (degrees)                     allow 56.4… (degrees)
+                                                                       allow answers that round
+                                                                       to 56 (degrees)
+
+         (iii)   any two from:                                                                          2
+                  MP1. idea that all light is reflected inside a       allow if seen in a diagram
+                        medium;                                        allow idea that all light is
+                                                                       reflected rather than
+                                                                       being refracted
+                  MP2. for light travelling from a higher refractive   allow higher (optical)
+                       index to a lower refractive index;              density to lower (optical)
+                                                                       density
+                  MP3. (when) angle (of incidence) is greater than
+                       critical angle;
+
+
+   (c)   (i)     24 (degrees);                                         allow 22-26 (degrees)            1
+
+         (ii)    ray emerges into air;                                 allow dashed lines               2
+                                                                       arrow not required
+                 ray refracts correctly, bending away from the         judge by eye
+                 normal;                                               ignore reflected rays
+
+
+
+
+                                                                        Total for Question 6 = 13 marks
+  Question
+                                         Answer                                    Notes            Marks
+  number
+7   (a)    (i)    weight / gravitational (force) / gravitational pull     ignore gravity              1
+                  (of Earth);
+
+           (ii)   one vertical upwards arrow and one vertical             allow if drawn              2
+                  downwards arrow;                                        anywhere on diagram
+                                                                          ignore any horizontal
+                                                                          arrows
+                                                                          ignore labels on arrows
+                  two arrows are equal length;                            DOP
+                                                                          judge by eye
+
+
+     (b)   (i)    pressure (difference) = density × g × height;           allow standard symbols      1
+                                                                          e.g. p = ρ × g × h
+                                                                          condone d for density,
+                                                                          condone gfs for g
+                                                                          ignore gravity
+
+           (ii)   substitution;                                           allow use of g = 9.8,       2
+                                                                          9.81
+                  evaluation in kPa;
+                                                                          391 400 (kPa) scores 1
+                                                                          mark
+                  e.g.
+                  pressure = 1030 × 10 × 38
+                  (pressure =) 390 (kPa)                                  allow 391(.4) (kPa)
+                                                                          allow 380, 383, 384,
+                                                                          383.5…, 383.9… (kPa)
+
+
+     (c)   (i)    idea of collisions between particles and the walls of   allow atoms, molecules      3
+                  the storage tank;                                       for particles
+                                                                          allow equivalent
+                                                                          expressions for
+                                                                          collisions e.g. bounce,
+                                                                          hit etc.
+                  idea of particles exerting a force on the walls;        condone air exerts a
+                                                                          force on the walls
+                  idea of a force exerted over an area gives a            allow p = F/A quoted
+                  pressure;
+(ii)   conversion of either temperature in kelvin;   allow if seen anywhere        4
+                                                     in working
+       substitution into given formula;              allow ecf for °C values
+                                                     used or incorrect kelvin
+                                                     temperatures
+                                                     accept calculation of
+                                                     constant value i.e. 410
+                                                     ÷ 275.5 = 1.488…
+       rearrangement;
+       evaluation;                                   −1 for POT error
+
+                                                     3000, 2952 (kPa) scores
+                                                     3 marks (not converting
+       e.g.                                          to kelvin)
+       T = 275.5 (K) or T = 291 (K)
+       410 / 275.5 = p2 / 291
+       p2 = 410 × 291 / 275.5
+       (p2 =) 430 (kPa)                              allow 433.1, 433.0…
+                                                     (kPa)
+
+
+
+
+                                                      Total for Question 7 = 13 marks
+ Question
+                                   Answer                                     Notes              Marks
+ number
+8 (a)                                                                both marking points can       2
+                                                                     be awarded from
+                                                                     clearly labelled
+                                                                     diagrams
+            reference to vibrations / oscillations;                  ignore up and down,
+                                                                     forwards and backwards
+            (vibrations/oscillations) are parallel to direction of   allow equivalent
+            wave/energy transfer for longitudinal AND                statements of
+            (vibrations/oscillations) are perpendicular to           parallel/perpendicular
+            direction of wave/energy transfer for transverse;
+
+
+  (b)       wavefronts (at whale B) are compressed /                 allow alternative             3
+            wavelength (at whale B) is smaller;                      phrases for compressed
+            speed of sound is constant;
+            frequency = speed of sound ÷ wavelength (therefore       allow any
+            frequency increases);                                    rearrangement of the
+                                                                     formula
+                                                                     allow symbols for
+                                                                     formula
+
+
+  (c)       substitution into speed = frequency × wavelength;                                      3
+            rearrangement;
+            evaluation;                                              −1 for POT error
+                                                                     if no other marks
+                                                                     scored, allow selection
+                                                                     of correct formula for 1
+                                                                     mark
+            e.g.
+            3.0 × 108 = frequency × 5.4 × 10-7
+            frequency = 3.0 × 108 / 5.4 × 10-7
+            (frequency =) 5.6 × 1014 (Hz)                            allow 6 × 1014,
+                                                                     5.55… × 1014 (Hz)
+                                                                     reject 5.5 × 1014 (Hz)
+
+
+
+
+                                                                        Total for Question 8 = 8 marks
+ Question
+                                       Answer                                 Notes             Marks
+ number
+9 (a)           complete circuit with correct symbols for cell,      condone more than one        4
+                ammeter and voltmeter;                               cell / battery drawn
+                                                                     ignore orientation of
+                                                                     diode relative to cell
+                variable resistor in series with diode;              circuit symbol must be
+                                                                     correct
+                                                                     condone incorrect
+                                                                     orientation of symbol
+                ammeter in series with diode;
+                voltmeter in parallel with diode;                    reject if voltmeter
+                                                                     drawn in parallel with
+                                                                     variable resistor and
+                                                                     diode
+
+                e.g.
+
+
+
+
+  (b)   (i)     0.38 (A);                                                                         1
+
+        (ii)    voltage = current × resistance;                      allow standard symbols       1
+                                                                     and rearrangements
+                                                                     e.g. R = V / I
+                                                                     ignore c, C for current
+
+        (iii)   substitution OR rearrangement;                                                    2
+                evaluation;
+
+                e.g.
+                2.9 = 0.15 × R OR R = V / I
+                (resistance =) 19 (Ω)                                allow 19.3… (Ω)
+
+        (iv)     MP1. calculation of resistance in diagram 2;        allow 19(.3) + 13 or         4
+                                                                     32(.3) (Ω) seen
+                                                                     allow ecf from (iii)
+                                                                     allow 12.6 Ω used for RB
+                 MP2. idea that resistance is larger in diagram 2;   allow RA
+                                                                     award this mark if MP1
+                                                                     awarded
+                 MP3. calculation of current in diagram 2;           allow ecf from MP1
+                                             e.g. I (= 2.9 / 32(.3)) =
+                                             0.09 (A)
+MP4. conclusion that current is smaller in   dependent on one of
+     diagram 2;                              MP1-MP3 being awarded
+                                             allow RA
+
+
+
+
+                                               Total for Question 9 = 12 marks
+   Question
+                                         Answer                                      Notes                    Marks
+   number
+10   (a)    (i)    metal/material;                                     ignore unqualified “type of rod”         1
+
+            (ii)   time (taken for coin to fall off);                  allow how long it takes (for the         1
+                                                                       coin to fall off)
+
+           (iii)   any two from:                                                                                2
+                    MP1. rods the same length;                         allow a mark for “rods same
+                    MP2. rods the same                                 size/volume” if MP1 or MP2 have
+                         diameter/thickness/width/area;                not been awarded
+                    MP3. coins of the same mass;
+                    MP4. same mass/amount of wax;                      allow same type of wax
+
+            (iv)   repeat the experiment;                              reject if method modified e.g.           2
+                                                                       testing additional metals
+                   calculate the mean (time for each rod);             allow calculate the average
+                                                                       allow identify/ignore anomalies
+
+
+     (b)    (i)    suitable linear scale for time axis;                reject multiples of 30, 45, 60, 80       3
+                                                                       for 10 small squares
+                                                                       allow use of false origin
+                                                                       scale should be such that length
+                                                                       of tallest bar must be at least
+                                                                       half the grid
+                   time axis labelled with quantity and unit AND       condone missing “material” label
+                   material axis labelled;                             if bars are labelled iron, steel
+                                                                       etc.
+                   all bars correct length to within ½ small square;
+
+
+
+
+                   e.g.
+
+
+
+
+            (ii)   material/data is categoric/discrete/not             allow discontinuous for not              1
+                   continuous;                                         continuous
+
+
+
+
+                                                                           Total for Question 10 = 10 marks
+  Question
+                                       Answer                                         Notes             Marks
+  number
+11 (a)       D - nuclear fusion;                                                                             1
+
+
+
+             A is incorrect as the abundance of nuclei with high proton
+             number is too small
+             B is incorrect as the energy release per decay is too small
+             C is incorrect as fusion below Fe-57 is endothermic
+
+
+    (b)      all numbers written in the correct rows = 4 marks;;;;                                           4
+             any three numbers written in the correct rows = 3 marks;;;
+             any two numbers written in the correct rows = 2 marks;;
+             any one number written in the correct row = 1 mark;
+             e.g.
+
+
+
+
+                                                                           Total for Question 11 = 5 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

@@ -1,0 +1,999 @@
+Examiners’ Report
+June 2025
+Int GCSE Physics 4PH1 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+https://www.edexcel.com or https://www.btec.co.uk.
+
+Alternatively, you can get in touch with us using the details on our contact us page.
+
+
+
+
+Giving you insight to inform next steps
+
+ResultsPlus is Pearson’s free online service giving instant and detailed analysis of your students'
+exam results.
+
+  • See students' scores for every exam question.
+
+  • Understand how your students' performance compares with class and national averages.
+
+  • Identify potential topics, skills and types of question where students may need to develop
+    their learning further.
+
+For more information on ResultsPlus, or to log in, visit https://www.edexcel.com/resultsplus. Your
+exams officer will be able to set up your ResultsPlus account in minutes via Edexcel Online.
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: https://www.pearson.com/uk.
+
+June 2025
+
+Publications Code 4PH1_1P_2506_ER
+
+All the material in this publication is copyright
+
+© Pearson Education Ltd 2025
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                         1
+Introduction
+The examination was written to assess the full range of grades from 1 to 9. Consequently, some
+questions were written to be challenging whilst others were designed to be more straightforward
+and accessible. A range of different question types were included in the examination such as
+objective and multiple choice calculations, and both short and long written responses.
+Approximately 20% of the marks available in the examination were for candidates'
+demonstrations of experimental skills and understanding. Candidates were provided with a full
+list of the formulae to be used in this examination. Successful candidates were well-acquainted
+with the content of the specification and could recall facts whilst applying their understanding to
+new and complex situations. They were competent in performing quantitative work and could
+rearrange and substitute data into given formulae to obtain the correct answer. Successful
+candidates also showed evidence of undertaking all the required practicals themselves and could
+produce detailed, coherent methods whilst recalling the relevant results of these experiments.
+Less successful candidates showed gaps in their knowledge of topics and either had limited
+experience or could not recall information from the required practical tasks. These candidates
+often did not address the demands of the question and overlooked the importance of the
+command words being used.
+
+
+
+
+2                                                                          Int GCSE Physics 4PH1 1P
+Question 1(a)
+This question was answered to a high standard by most candidates. The correct formula was
+selected from the formulae booklet in almost all cases and most candidates went on to score full
+marks in the calculation. Only the weakest candidates experienced difficulties, usually associated
+with rearranging the formula.
+
+
+
+
+  This candidate has selected the correct formula but made a mistake in the calculation.
+  However, their clear working has allowed them to score one mark for a correct substitution
+  into the formula. They then make a mistake when rearranging, which prevents further
+  marks from being awarded.
+
+
+
+
+  Candidates who find calculations challenging should be advised to substitute data before
+  attempting a rearrangement. Once a mistake has been made, no marks can be given and
+  substitution into an incorrectly rearranged formula is not permitted.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                        3
+Question 1(b)i
+Diagrams were generally drawn clearly and showed the correct direction for the friction arrow.
+Some candidates drew their arrows freehand, but most of these were clearly pointing to the left.
+
+
+
+
+    This response scored 0 marks. It is not clear that the force of friction is acting to the left.
+
+
+
+
+    Candidates should draw force arrows using a ruler, to add clarity when judging their
+    direction.
+
+
+
+
+4                                                                                 Int GCSE Physics 4PH1 1P
+Question 1(b)ii
+Most candidates recognised that the speed would decrease. However, fewer candidates gained
+the second marking point. When answering questions involving velocity, candidates should
+consider both the magnitude and the direction of the vector quantity.
+
+
+
+
+  This response scored 1 mark. The first marking point has clearly been met, but the
+  explanation given is insufficient.
+
+
+
+
+  This response scored 2 marks. The candidate clearly recognises that it is due to friction
+  acting in the opposite direction to velocity that causes the puck to slow down.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                      5
+Question 2(a)i
+Most candidates scored at least one mark in this question. The most common mistake was
+selecting the correct diagram for the orbit of the Earth around the Sun. Some candidates ticked
+multiple boxes in a row, which prevented the mark from being awarded for that row.
+
+
+
+
+6                                                                       Int GCSE Physics 4PH1 1P
+Question 2(a)ii
+Most candidates answered this question correctly by simply writing "gravity". Some candidates
+incorrectly gave gravitational field strength, gravitational potential or centripetal force (which was
+not accepted as it is the effect of a force, not the force itself), indicating an incomplete
+understanding of the differences between these and gravitational force.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                            7
+Question 2(b)i
+Most candidates knew the answer to this question. "Universe" was a common incorrect response.
+
+
+
+
+8                                                                      Int GCSE Physics 4PH1 1P
+Question 2(b)ii
+Although the question referred specifically to the stars in Table 2, many candidates gave
+generalised responses, usually linking colour to temperature but sometimes including unrelated
+properties of stars. Several candidates mistakenly believed that white stars are hotter than blue-
+white stars, often citing Sirius B as the hottest.
+
+Other candidates frequently related colour to other quantities such as mass or luminosity or
+incorrectly associated it with a particular stage in the star’s life cycle.
+
+
+
+
+  This response scored 1 mark. The candidate has recognised that the colour of the stars
+  represents their (surface) temperature. However, their understanding of which colour is
+  hottest/coolest is incorrect.
+
+
+
+
+  It is a common misconception that red is hot and blue is cold.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                        9
+     This is an excellent response that scored full marks. The candidate has clearly
+     communicated their understanding of the link between colour and temperature and has
+     given a comprehensive order of the stars from the table.
+
+
+
+
+10                                                                   Int GCSE Physics 4PH1 1P
+Question 2(b)iii
+Most candidates were able to identify the stages correctly. However, some included extra stages,
+which were either irrelevant or wrong. Some candidates misunderstood what was being asked
+and gave detailed explanations of the stages rather than naming them.
+
+
+
+
+  This response scored 2 marks. The candidate has not included the neutron star evolutionary
+  stage despite it being more likely than a black hole.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                       11
+Question 2(b)iv
+Many responses focused on Vega’s size rather than its mass, which was the relevant physical
+property, often not stating that the mass should be in relation to the Sun. Some candidates
+misunderstood the question and discussed Vega’s current evolutionary stage.
+
+Some candidates missed the instruction to consider what additional information would be useful
+beyond the colour and evolutionary stage that had already been provided in the table.
+
+
+
+
+     This response scored 1 mark. The candidate knows that a property of the star should be
+     compared to the Sun but has not given the correct property.
+
+
+
+
+12                                                                      Int GCSE Physics 4PH1 1P
+  This response also scored 1 mark. This candidate has selected the correct property of the
+  star, but does not know that the mass should be compared to the mass of the Sun.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                      13
+Question 3(a)i
+Many explanations mentioned that the voltages must sum to the supply voltage but did not
+clearly link this to the fact that they were looking at a series circuit and did not state this.
+Numerical justifications of the 2.1V were also a commonly accepted response.
+
+
+
+
+14                                                                       Int GCSE Physics 4PH1 1P
+Question 3(a)ii-iv
+Mistakes were seen frequently in these linked calculations. Many candidates chose an incorrect
+voltage in Q03(a)(ii) but were still able to score full marks for an otherwise correct calculation.
+Most candidates knew that the current in Q03(a)(iii) was the same as previously calculated and
+scored this mark. In Q03(a)(iv) incorrect voltages were, again, seen frequently, which carried a
+greater penalty due to the voltage being given explicitly in the question.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                        15
+     This candidate chose an incorrect voltage in Q03(a)(ii) but still scored 2 marks as their clear
+     working enabled the examiner to see where the mistake was made. In Q03(a)(iii) the mark
+     was given for error carried forward (ecf). The candidate scored full marks in Q03(a)(iv). This
+     time, they have selected the correct voltage and used their value of the current correctly.
+
+
+
+
+     Candidates should show all the steps in their working so that marks can be awarded in the
+     event that the candidate makes a mistake.
+
+
+
+
+16                                                                             Int GCSE Physics 4PH1 1P
+  This response scored full marks. The candidate has completed all the calculations correctly.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                         17
+Question 3(b)i
+This question proved challenging to some candidates, as was the intention. Many candidates
+scored MP1, however MP3 in both routes was seen the least and was the discriminator. Some
+candidates got the scenario the wrong way round and suggested that the thermistor resistance
+increased. The second marking point on the left side of the Mark Scheme was seen quite often,
+establishing the link with lower resistance and a higher current.
+
+
+
+
+     This response scored 1 mark. The candidate correctly states that the resistance of the
+     thermistor will decrease but fails to make any links to why this will lead to a higher voltmeter
+     reading.
+
+
+
+
+18                                                                             Int GCSE Physics 4PH1 1P
+  This response scored full marks. In addition to stating that the resistance of the thermistor
+  will decrease, the candidate then recognises that the current in the circuit will increase,
+  which leads to a higher voltmeter reading for the resistor since voltage = current x
+  resistance and the resistance of the resistor will not change.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                          19
+Question 3(b)ii
+This question was answered well by most candidates. Many used the diagram to show, even if not
+stated, that the thermistor was in the water. Most candidates scored from the first 3 marking
+points. The last two were rarely seen.
+
+Some candidates added unnecessary equipment or failed to explain how temperature could be
+interpreted from the results.
+
+
+
+
+20                                                                     Int GCSE Physics 4PH1 1P
+Question 4(a)
+The question stem already covered the production of neutrons, so candidates were expected to
+identify a different useful product. Responses that mentioned radiation or radioactive particles
+did not address the actual question, which was looking for energy as the useful output.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                     21
+Question 4(d)i
+Many responses gave examples of ionising radiation rather than explaining the term. Others
+were too vague, referring to the removal of electrons from objects or substances rather than
+atoms or molecules. Some candidates mistakenly stated that electrons could be gained during
+ionisation, which was not credited.
+
+
+
+
+22                                                                    Int GCSE Physics 4PH1 1P
+Question 4(d)ii
+Some candidates mixed up spontaneously with not being predictable. Many candidates simply re-
+worded the stem of the question.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                  23
+Question 4(d)iii
+This three-mark question required candidates to explain why shielding is necessary, how it works,
+and what it prevents. Some responses were too general, referring to danger which is less specific
+than the harm caused by radiation escaping from the reactor vessel.
+
+
+
+
+24                                                                        Int GCSE Physics 4PH1 1P
+  This response scored 2 marks. The candidate has identified that the shielding prevents
+  radiation from escaping and also that the radiation is harmful. However, they have not
+  explained how the shielding stops the radiation escaping.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                   25
+     This response scored 3 marks. The candidate correctly states that the shielding absorbs the
+     radiation, so the radiation cannot escape. The reference to the radiation causing cancer is
+     sufficient for communicating that it is harmful.
+
+
+
+
+26                                                                          Int GCSE Physics 4PH1 1P
+Question 5
+Many candidates showed a good understanding of how an electric motor operates. However, not
+all clearly stated that the current is reversed, not just changed, and that this results in a reversal
+of the direction of the force. The explanation of the roles of the split ring commutator and the
+brushes were often vague. Some responses also confused the principles of a DC electric motor
+with electromagnetic induction, particularly when discussing the coil and the magnets.
+
+Candidates often described induction as “cutting field lines” or confused the production of
+magnetic fields with the generation of current.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                           27
+28   Int GCSE Physics 4PH1 1P
+  This response scored 2 marks. The candidate scores MP5 for recognising the role of the
+  commutator and also MP4 for the role of the brushes. There is no overall explanation as to
+  how the motor works, so the candidate has not fully answered the question.
+
+
+
+
+  Candidates should read questions carefully to ensure their answers fulfil all the demands of
+  the question.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                         29
+30   Int GCSE Physics 4PH1 1P
+  This response scored 4 marks. The candidate scores MP1, MP2 and MP3 for their basic
+  explanation as to how the motor turns. The candidate also scores MP6 for their knowledge
+  of the purpose of the commutator. Their explanation of the brushes is insufficient to score
+  any further marks.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                        31
+32   Int GCSE Physics 4PH1 1P
+  This excellent response scored 6 marks. The candidate gives a full and comprehensive
+  explanation of how the motor works including understanding of the roles of the
+  commutator and brushes.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                 33
+Question 6(a)
+Many candidates gave the correct answer or an alternative from the notes column. Some weaker
+candidates thought that the delay was caused by the time taken for sound to travel from one
+student to the other.
+
+
+
+
+34                                                                    Int GCSE Physics 4PH1 1P
+Question 6(b)
+Some candidates failed to convert centimetres to metres, which meant that the calculation of
+energy in Q06(b)(i) was incorrect as it could not result in joules. However, many responses were
+otherwise correct and most candidates knew to give their final answer to more significant figures
+than the 3000J stated in the question. The mean calculation in Q06(b)(ii) proved accessible for
+most candidates. Mistakes were only seen in incorrect rounding or, occasionally, misusing a
+calculator when adding the values together and dividing the total by 3.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                      35
+Question 6(c)
+The intention of this question was missed by most candidates. Candidates were expected to
+assess the graph and the conclusion on the basis of the quality of the data eg the small number
+of data points, poor range etc. Many candidates did not link their answer to the data provided in
+this question. For example, they wrote about why power should be greater with more mass and
+used formulae. Others stated the test is not fair as you do not know the age / height / fitness /
+diet of the subjects, all scoring zero marks. The most common ideas were the anomalous result
+and MP8.
+
+The strongest answers referred directly to the data points and suggested specific additional
+measurements.
+
+
+
+
+36                                                                        Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   37
+     This response scored 1 mark for MP8. The candidate is correct but has failed to explore this
+     question in depth.
+
+
+
+
+38                                                                          Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   39
+     This response scored 3 marks. The candidate has given a more detailed conclusion (gaining
+     MP4 and MP6) in addition to suggesting that one of the points may be anomalous (MP5).
+
+
+
+
+40                                                                        Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   41
+     This candidate has critiqued the conclusion in great detail on the basis of the data presented
+     in the graph. They score MP1, MP2, MP5 and MP6 for a total of 4 marks in this response.
+
+
+
+
+42                                                                            Int GCSE Physics 4PH1 1P
+Question 7(a)ii
+Most responses correctly stated the link between pressure and depth, though fewer gave full
+explanations. Some candidates referred to the formula involving density, gravitational field
+strength and height, but did not define height or explain how it related to the water in the
+container. A few responses wrongly suggested that water density varied throughout the
+container.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                 43
+     This response scored full marks. The candidate has demonstrated a full understanding of
+     the link between depth and pressure and the further link to the volume of the bubbles.
+
+
+
+
+44                                                                      Int GCSE Physics 4PH1 1P
+Question 7(b)
+The best answers to this question began with the relevant formula and used it to structure their
+explanations. Some responses lacked clarity, with repeated or vague statements such as the
+pressure being spread out over the nails. There was some confusion between two approaches:
+one considering force as constant and changing area, and the other changing force for a given
+area. Some responses mixed these ideas and lost marks as a result.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                     45
+     This response scored 3 marks from the first alternative on the mark scheme. The candidate
+     has presented their ideas clearly to give a comprehensive explanation of the observations
+     described in the question.
+
+
+
+
+46                                                                        Int GCSE Physics 4PH1 1P
+Question 8(a)
+This was answered well in most cases with just a few candidates getting confused between
+longitudinal and transverse waves. Lots of candidates added a diagram of a transverse wave but
+many were not labelled correctly so could not be used to support their answer. There were often
+poorly expressed ideas about what the oscillations/vibrations were perpendicular to. Vague
+expressions such as "perpendicular to motion" were not credited.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                    47
+48   Int GCSE Physics 4PH1 1P
+  This response was awarded 1 mark for the idea that something is perpendicular to the
+  direction of travel (of the wave).
+
+
+
+
+  Candidates should be familiar with definitions and be able to recall them when asked.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                  49
+50   Int GCSE Physics 4PH1 1P
+  This response also scored 1 mark. The idea of vibrations was credited, but the link to them
+  being perpendicular to motion was too vague to be awarded the second mark.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                        51
+52   Int GCSE Physics 4PH1 1P
+  This response scored 2 marks. The writing and the diagram are clear enough to get both
+  marks on their own merits.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                   53
+Question 8(b)
+The scale factor was well understood in Q08(b)(i) even if the measurements were incorrect. Most
+candidates also scored well in the subsequent calculation, although many did not do the unit
+conversion of cm to m. This was a very accessible question and with the ecf’s the majority were
+able to get marks and show skills even if not fully correct.
+
+
+
+
+54                                                                      Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   55
+     This candidate does not know how to measure wavelength from the diagram but has used
+     the scale factor correctly. The following calculation scores 2 marks out of 3 since the units of
+     wavelength have not been converted from cm to m.
+
+
+
+
+     Candidates should know that the distance between adjacent wavefronts is equal to the
+     wavelength of the wave.
+
+
+
+
+56                                                                             Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   57
+     This candidate has correctly determined the wavelength from the diagram. However, they
+     do not convert this into metres when performing the subsequent calculation.
+
+
+
+
+     When performing calculations, work in standard units. The standard unit of distance (and
+     wavelength) is the metre, m.
+
+
+
+
+58                                                                       Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   59
+     This candidate scored full marks. Their working is clear and easy to follow.
+
+
+
+
+60                                                                             Int GCSE Physics 4PH1 1P
+Question 8(c)
+Most candidates knew that the frequency at point X would be greater than the source frequency.
+However, the quality of explanations supporting this statement varied significantly between
+candidates. The least commonly awarded marking point was the clear observation that
+wavefronts were closer together, followed by a recognition that the wave speed was constant.
+Some candidates did not clearly distinguish between wavefronts, wavelength and waves, leading
+to confusion.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                   61
+     This mid-level response scored 2 marks. The candidate knows that the frequency is greater
+     and also that wavelength decreases. To improve their answer, they could use ideas about
+     wavefronts to support the statement about wavelength and also provide a link between
+     wavelength and frequency in the form of an equation.
+
+
+
+
+62                                                                        Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   63
+     This high-level response scored 3 marks. The candidate has recognised that the wavefronts
+     in front of X become compressed, which explains the decreasing wavelength. The response
+     only lacks a link between wavelength and frequency.
+
+
+
+
+64                                                                        Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   65
+     This highest-level response scores all 4 marks and shows a comprehensive understanding of
+     the Doppler effect.
+
+
+
+
+66                                                                        Int GCSE Physics 4PH1 1P
+Question 9(a)
+Most candidates scored the mark in this question, despite a wide variance in spellings.
+
+
+
+
+  Despite photography film being a detector of radiation, it would not work in this context and
+  so was not credited.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                          67
+     A correct answer.
+
+
+
+
+68                       Int GCSE Physics 4PH1 1P
+  Another correct, albeit abbreviated, answer.
+
+
+
+
+Int GCSE Physics 4PH1 1P                         69
+Question 9(b)
+This was answered well with marking points 1, 2 and 4 being the most popular correct responses.
+Many candidates wrote about using lead clothing, which was ignored.
+
+
+
+
+     This response scored one mark (MP4). Lead apron was ignored.
+
+
+
+
+     This response also scored one mark (MP4). Wearing a lab coat is too generic and would offer
+     no more protection from radiation than any other clothing.
+
+
+
+
+70                                                                          Int GCSE Physics 4PH1 1P
+  This response scored two marks (MP2 and MP4).
+
+
+
+
+  This response also scored two marks (MP1, MP2 and MP4). The unusual spelling of tongs
+  was easy enough to understand to still be credited.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                  71
+Question 9(c)i
+Most candidates scored two marks in this calculation. Some candidates still scored a single mark
+for clearly presenting the idea that the time was equivalent to two half-lives. However, in most
+cases, when the final answer was incorrect there were no marks awarded.
+
+
+
+
+     This correct calculation was awarded two marks. Had the answer been incorrect, the first
+     mark could still have been awarded from the very clear working.
+
+
+
+
+72                                                                       Int GCSE Physics 4PH1 1P
+  This candidate has arrived at an incorrect final answer. However, their working clearly shows
+  the idea that this time period represents two half-lives, so the first mark was awarded.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                          73
+Question 9(c)ii
+Many candidates calculated 5 % of 840 when attempting this question, which suggested that the
+question had not been fully understood. Others used the unit of counts per second from part (i)
+rather than becquerels as required for the mark.
+
+
+
+
+     This candidate has incorrectly calculated 5% of 840. However, they scored a single mark for
+     giving the correct unit of activity.
+
+
+
+
+74                                                                          Int GCSE Physics 4PH1 1P
+  This candidate has performed the calculation correctly and also given the correct unit of
+  activity. Full marks were awarded.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                      75
+Question 10(a)
+The context of this question led some candidates to focus on magnetic fields and forces rather
+than the heating effect of the current. Among those who did refer to heating, the explanation was
+often vague, using imprecise terms such as ‘dangerous’. Only a minority of responses referred to
+the effect of increased current on the resistance of the rod.
+
+
+
+
+     This candidate has correctly recognised that the rod may heat up but has not linked this to
+     any experimental error or safety risk.
+
+
+
+
+76                                                                          Int GCSE Physics 4PH1 1P
+  This candidate has attempted to give as many suggestions as they can think of. However,
+  the correct idea of the wire heating up and increasing in resistance scored both marks.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                    77
+Question 10(b)
+Most candidates correctly identified that a change in mass was required and some then
+converted grams to kilograms. This conversion often earned two marks, even when candidates
+could not proceed beyond that point. It is helpful to remember that derived units such as
+Newtons require inputs in SI units, so making such conversions at the start is a good strategy for
+gaining marks, even if they cannot complete the solution.
+
+
+
+
+     This candidate scored the first mark only for calculating the difference in mass. The
+     candidate does not know how to use this to determine the force.
+
+
+
+
+78                                                                         Int GCSE Physics 4PH1 1P
+  This candidate scored 3 marks. The calculation is correct, but the lack of converting the units
+  of mass from grams to kilograms resulted in a one-mark penalty.
+
+
+
+
+  Candidates should know that the standard unit of mass is the kilogram, kg, and to convert
+  non-standard units when attempting calculations.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                            79
+     This response scores full marks. Using the value of 9.8N/kg for g is acceptable.
+
+
+
+
+80                                                                             Int GCSE Physics 4PH1 1P
+Question 10(c)
+Where points were inaccurately plotted, the mark for the line of best fit was rarely awarded. The
+second line, intended to show the effect of reversing the current, should have started from the
+same point as the first. Most candidates incorrectly began this line from the origin, which meant
+only one of the three marks could be awarded.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                      81
+82   Int GCSE Physics 4PH1 1P
+  No marks were awarded here. There is a plotting error, but the mark for Q10(c)(ii) could still
+  have been awarded for an appropriate line of best fit.
+
+
+
+
+  Candidates should not join the points together when plotting graphs in physics. A single line
+  of best fit should be drawn with an equal distribution of points about the line.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                           83
+84   Int GCSE Physics 4PH1 1P
+  This was the most commonly seen response. The plotting and line of best fit is correct. The
+  candidate has not fully understood the context so was only awarded one mark for their
+  second line.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                        85
+86   Int GCSE Physics 4PH1 1P
+  A perfect graph. This candidate clearly has an excellent understanding of the context and
+  has shown that they can apply their knowledge correctly.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                      87
+Question 11(a)i
+A surprising number of candidates did not gain this mark. Some candidates simply cited potential
+difference, whilst others tried to use V = IR as a basis for the definition. As seen earlier with
+transverse waves, it is important that candidates learn and accurately recall core definitions.
+
+
+
+
+88                                                                        Int GCSE Physics 4PH1 1P
+  A weak and common response that defines voltage as the product of current and resistance.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                      89
+90   Int GCSE Physics 4PH1 1P
+  A correct definition.
+
+
+
+
+Int GCSE Physics 4PH1 1P   91
+Question 11(a)ii-iii
+Q11(a)(ii) was well-answered with occasional power of ten (POT) errors. Weaker candidates made
+mistakes when dividing with numbers in standard form and arrived at irrationally high values of
+voltage for their final answer.
+
+In Q11(a)(iii), many candidates gained 3 or 4 marks, POT dependent. Weaker responses showed a
+lack of mathematical skills for rearranging or choosing the wrong formula.
+
+
+
+
+92                                                                      Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   93
+     This candidate scored 1 mark in Q11(a)(ii). The initial substitution is correct, but nothing
+     further of credit is seen. The work in Q11(a)(iii) was awarded 3 marks. The calculation should
+     have resulted in the correct answer, but POT errors have arisen due to the candidate not
+     knowing how to process numbers in standard form.
+
+
+
+
+94                                                                            Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   95
+     This candidate scored 3 marks in Q11(a)(ii) for the clear working leading to a value of 625V.
+     The work in Q11(a)(iii) was awarded 3 marks. A POT error has arisen due to the candidate
+     writing down the value for the mass of the electron incorrectly.
+
+
+
+
+     Candidates should check their work at the end of the examination (time permitting) to avoid
+     careless errors such as that seen in this response.
+
+
+
+
+96                                                                           Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   97
+     This candidate scored 2 marks in Q11(a)(ii). The value of 600V is given in the question so the
+     expectation is to evaluate to more significant figures than this. The work in Q11(a)(iii) was
+     awarded 4 marks and is wholly correct.
+
+
+
+
+98                                                                            Int GCSE Physics 4PH1 1P
+Int GCSE Physics 4PH1 1P   99
+  This response is correct for both parts and scored full marks.
+
+
+
+
+100                                                                Int GCSE Physics 4PH1 1P
+Question 11(b)i
+Many candidates repeated the idea in the question that UV light was converted into
+electromagnetic waves, but did not identify these as visible light rays. The question intentionally
+avoided stating the specific part of the spectrum to allow candidates to do so. Some candidates
+missed the point that UV light is invisible to humans and that a lamp emitting no visible light
+could not be classed as operating effectively. Instead, they discussed dangers of UV or gave
+explanations involving refraction or scattering.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                                       101
+  This response scored 1 mark. The candidate states that visible light is emitted but does not
+  recognise the importance of UV light being invisible.
+
+
+
+
+102                                                                      Int GCSE Physics 4PH1 1P
+  Both marks are clearly seen in this response.
+
+
+
+
+Int GCSE Physics 4PH1 1P                          103
+Question 11(b)ii
+The idea that UV light would escape directly from the lamp, rather than being emitted from the
+coating, was not always clearly expressed. Many candidates did, however, provide specific
+harmful effects of UV radiation rather than vague terms such as cancer. Few recognised that UV is
+ionising radiation, which had not been mentioned in the question stem but was relevant.
+References to the harmful effects of mercury were less common.
+
+
+
+
+  This response scored 2 marks for MP1 and MP3.
+
+
+
+
+104                                                                       Int GCSE Physics 4PH1 1P
+  This response scored 2 marks for MP1 and MP4. Suggestions involving mercury were less
+  common than those involving UV.
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                              105
+Paper Summary
+Based on their performance on this paper, candidates should:
+
+ • Take note of the number of marks available for each question and use this as a guide for the
+   amount of detail expected in the answer.
+
+ • Take note of the command word used in each question to determine how the examiner
+   expects the question to be answered, for example whether to give a description or an
+   explanation.
+
+ • Be able to use the formulae listed in the specification confidently in terms of substitution,
+   rearrangement and evaluation.
+
+ • Know the SI units for physical quantities and be able to convert from non-SI units to SI units
+   when required.
+
+ • Show all working so that some credit can still be given for answers that are only partly correct.
+
+ • Take advantage of opportunities to draw labelled diagrams as well as, or instead of, written
+   answers.
+
+
+
+
+106                                                                         Int GCSE Physics 4PH1 1P
+Grade boundaries
+Grade boundaries for this, and all other papers, can be found on the website on this link:
+https://qualifications.pearson.com/en/support/support-topics/results-certification/grade-
+boundaries.html
+
+
+
+
+Int GCSE Physics 4PH1 1P                                                              107
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London WC2R 0RL.
+

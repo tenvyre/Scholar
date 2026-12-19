@@ -1,0 +1,787 @@
+Mark Scheme (Results)
+
+Summer 2015
+
+
+
+Pearson Edexcel International GCSE
+Physics (4PH0) Paper 1P
+Science Double Award (4SC0) Paper 1P
+
+Pearson Edexcel Level 1/Level 2 Certificate
+Physics (KPH0) Paper 1P
+Science (Double Award) (KSC0) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest
+awarding body. We provide a wide range of qualifications including
+academic, vocational, occupational and specific programmes for employers.
+For further information visit our qualifications websites at www.edexcel.com
+or www.btec.co.uk. Alternatively, you can get in touch with us using the
+details on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been
+involved in education for over 150 years, and by working across 70 countries, in
+100 languages, we have built an international reputation for our commitment to
+high standards and raising achievement through innovation in education. Find out
+more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2015
+Publications Code UG042407
+All the material in this publication is copyright
+© Pearson Education Ltd 2015
+  General Marking Guidance
+
+ All candidates must receive the same treatment. Examiners must
+  mark the first candidate in exactly the same way as they mark the
+  last.
+ Mark schemes should be applied positively. Candidates must be
+  rewarded for what they have shown they can do rather than
+  penalised for omissions.
+ Examiners should mark according to the mark scheme not according
+  to their perception of where the grade boundaries may lie.
+ There is no ceiling on achievement. All marks on the mark scheme
+  should be used appropriately.
+ All the marks on the mark scheme are designed to be awarded.
+  Examiners should always award full marks if deserved, i.e. if the
+  answer matches the mark scheme. Examiners should also be
+  prepared to award zero marks if the candidate’s response is not
+  worthy of credit according to the mark scheme.
+ Where some judgement is required, mark schemes will provide the
+  principles by which marks will be awarded and exemplification may
+  be limited.
+ When examiners are in doubt regarding the application of the mark
+  scheme to a candidate’s response, the team leader must be
+  consulted.
+ Crossed out work should be marked UNLESS the candidate has
+  replaced it with an alternative response.
+Question
+                           Answer               Notes          Marks
+ number
+1 (a)      A - fission                                                  1
+
+
+  (b)      A - absorbing some of the neutrons                           1
+
+
+
+                                                        Total 2 marks
+ Question
+                                Answer                            Notes           Marks
+ number
+2 (a) (i)      6 (m/s);                                                               1
+
+        (ii)   10 (s);                                                                1
+
+  (b)   (i)    Acceleration = change in velocity    ;       allow accepted            1
+                                  time (taken)              symbols
+
+        (ii)   Substitution in correct equation;                                      3
+               Evaluation;
+               Unit;
+               e.g. 12 ÷ 10
+               = 1.2                                        ms-2
+               m/s2                                         condone m/s/s
+
+  (c)   (i)    (average) speed = distance (moved)       ;   allow accepted            1
+                                      time                  symbols
+
+        (ii)   Substitution in correct equation;                                      2
+               Evaluation;
+               e.g. 390 ÷ 60                                 (388.5 ÷ 60 =
+                                                            6.475)
+               6.5 (m/s)
+
+  (d)          MP1 Idea that distance is given by area      ignore                    2
+               under the graph;                             steepness of lines,
+                                                            velocity,
+                                                            acceleration,
+                                                            width
+
+               MP2 Comparison of the two areas (by
+               eye or by calculation);
+                                                            NOTE: a valid
+                                                            comparison that
+                                                            includes MP1 +MP2
+                                                            gains both marks
+                                                            e.g. the first 30s
+                                                            area is larger than
+                                                            the last 30s
+
+
+
+                                                                    Total 11 marks
+ Question
+                              Answer                            Notes                 Marks
+ number
+3 (a) (i)       C – a fuse                                                                1
+
+
+         (ii)   Idea of independent switching for   Allow                                 1
+                lamps / rooms;                      idea of one bulb blowing but
+                                                    not affecting others
+                                                    idea that bulbs in parallel are
+                                                    bright(er than in series)
+
+
+   (b)          MP1. Idea of current changing       vary is not enough                    2
+                     direction;
+
+
+                MP2. Continuously;
+                                                    Allow + and – current Can
+                                                    be shown as a diagram
+                                                    /graph (assume axes labels)
+                                                    Minimum requirement: MP1
+                                                    shows both + and - (e.g.
+                                                    approximate sine curve)
+                                                    MP2 more than one cycle
+
+   (c)   (i)    Conversion to seconds;              Allow 3600 or 25200 seen              3
+                                                    anywhere in working
+                Substitution in correct formula;
+                Evaluation;
+
+                e.g. t = 7 × 3600 (= 25200 s)
+
+                E = 0.12 × 230 × 7 × 3600           (695520)
+
+                700 000(J)                          Correct answer without
+                                                    working scores full marks
+                                                    Accept alternative matching
+                                                    unit
+                                                    e.g. 696 kJ
+                                                    11592 = 2 marks (time in
+                                                    mins)
+                                                    193.2 = 2 marks (time in
+                                                    hours)
+                                                    Answer in Wh or Wmin with
+                                                    matching unit scores full
+                                                    marks.
+
+
+         (ii)   B - same as - less than                                                  1
+
+                                                                     Total 8 marks
+Question
+                       Answer                            Notes                 Marks
+ number
+4        Max of three electrical hazards                                          6
+         identified;;;
+
+           Max of three amplifying details    Max of 2 amplifications for
+           relevant to the hazard(s)          any one hazard.
+           identified;;;                      A repeated amplification can
+                                              only be credited once e.g.
+                                              shock, fire, provide plenty of
+                                              sockets
+                                              e.g.
+           MP1. Idea of water in contact      Idea that water conducts
+             with something electrical e.g.   electricity;
+             plugs/sockets/switches;
+                                              Idea that this can cause
+                                              shock;
+
+           MP2. Idea that an electrical       (risk of ) burns;
+             device with a heating element
+             reaches a high temperature;      idea that insulation can
+                                              melt and cause a fire;
+
+
+
+           MP3. Idea that damaged             Live parts should not be
+             equipment poses a hazard;        exposed;
+             e.g. microwave oven              Idea that this can cause
+                                              shock;
+                                              leaky microwave radiation
+                                              can cause cancer;
+
+           MP4. Idea overloaded cables or     circuits should have correct
+             sockets;                         fuses;
+                                              can cause a fire;
+
+                                              don’t use multiway socket
+                                              extensions;
+                                              provide sufficient sockets;
+
+           MP5. Idea of trip hazard from      Do not use extension
+             trailing cables;                 cables;
+                                              Provide sufficient sockets;
+                                              Use short mains leads;
+                                              NOTE
+MP6. Idea of misusing             Appropriate training/safety
+  equipment e.g. sticking metal   regime, e.g. use of ‘blanks’
+  objects into a socket or        to cover sockets that
+  exposed heating element;        children can reach;
+                                  Idea that this can cause
+                                  shock;
+                                  Use proper (insulated)
+                                  tools;
+
+                                                     Total 6 marks
+Question
+                             Answer                        Notes               Marks
+ number
+5 (a)         Any two of -                       Ignore                             2
+                                                (more) accurate ruler
+              MP1. mention of no zero error;
+              MP2. Mention that ruler is
+                   should be vertical;
+              MP3. use of a fiducial marker;    e.g. a pin
+              MP4. use of ruler with finer      Allow
+                   calibrations;                 more detailed ruler
+                                                 smaller intervals
+              MP5. means to reduce parallax;    ignore
+                                                proximity
+              MP6. use of calliper;
+
+
+  (b)   (i)   Distance                                                              1
+
+        (ii) Any two of -                                                           2
+             MP1. Idea of weight is the force   in any form including
+                   on the mass / W=mg ;         numerical
+
+
+              MP2. change grams to kilogram;    Accept ÷ 1000
+
+              MP3. 1N of force for every        Ignore ÷ 100 without
+                   100g;                        further explanation
+
+              MP4. g is 10 (N/kg);              Allow idea of gravitational
+                                                field strength
+                                                Accept x 10
+
+
+
+                                                                        Continued
+ Question
+                             Answer                                Notes                Marks
+ number
+5 (b) (iii)   Suitable linear scale chosen (>50%        no awkward scale                    5
+              of grid used);
+       (iv)   Axes labelled with quantities and         Orientation unimportant
+              unit;
+              Plotting correct to nearest half square   i.e. two plotting errors = no
+              (minus one for each plotting error);;     marks for plotting
+              Line of best fit acceptable;              i.e. straight line
+
+
+
+
+       (iv)   straight line seen extended to the                                            2
+              force axis;                               F value to 3 SF unless line
+              1.40 ≤ F ≤1.46 (N);                       goes through 1.40 accept
+                                                        force = 1.4
+                                                        Answer in range = two
+                                                        marks
+        (v)   NO mark for Yes/No answer                 Allow                               2
+              Any two of -
+              MP1. Correct statement of Hooke’s         extension is (directly)
+                    law;                                proportional to force
+
+              MP2. graph shows equal decrements              equal steps
+                   for distance with force                   the line is straight
+                                                        ignore graph is
+                                                             directly proportional
+                                                             inversely proportional
+                                                             negative correlation
+
+              MP3. (line goes down because)                the “wrong” distance is
+                   different distance has been              measured
+                   measured;                               extension can be worked
+                                                            out from data
+                                                           more force = larger
+                                                            extension
+
+              MP4. graph does not pass through
+                   the origin;
+
+
+                                                                           Total 14 marks
+  Question
+                               Answer                         Notes            Marks
+  number
+6   (a)   (i)   Any two of:                             accept a labelled             2
+                                                        diagram
+                MP1. Idea of marking the line/points;   allow
+                                                        use of iron filings
+                                                        use a compass
+                MP2. Idea of moving the compass (to     allow
+                     a new point along the line);        tapping paper
+                                                            to line up iron
+                                                            filings
+                                                         multiple
+                                                            compasses
+                MP3. Idea of starting a new line from
+                     a different place;
+
+          (ii) Any two of:                                                            2
+               MP1. Correct shape only;                 all field lines must
+                                                        be correct
+                                                        minimum of two
+                                                        curved lines of
+                                                        correct shape
+                                                        added anywhere
+                                                        in the field
+                MP2. lines not crossing each other;
+                MP3. correct direction arrow shown on   reject for MP3
+                     at least one line;                 any conflict of
+                                                        arrows
+
+
+    (b)                                                 ignore arrows                 3
+                MP1 all field lines between the poles can only be given
+                shown parallel and straight (by eye);  if minimum of 2
+                                                       lines shown
+                MP2 minimum of 3 straight lines evenly
+                spaced (by eye) between the poles;
+                MP3 Opposite poles shown adjacent;
+
+
+                                                                      Total 7 marks
+ Question
+                                 Answer                           Notes            Marks
+ number
+7 (a) (i)        gravitational potential energy = mass ×   Allow abbreviations         1
+                g × height                                 e.g.
+                                                           g.p.e. = mgh
+                                                           for g/gravitational
+                                                           field strength reject
+                                                           ‘gravity’
+
+        (ii)    Substitution into correct equation;                                    2
+                Evaluation;
+                e.g. g.p.e. = 0.19 × 10 × 17
+                = 32 (J)                                   32.3 (J) (or 31.6 J
+                                                           when g = 9.8 ms-2)
+                                                           allow
+                                                           32300 for 1 mark
+
+        (iii)   Value same as for (a)(ii)                  Allow “the same”            1
+
+  (b)   (i)     Judge by eye                               NB NO label = no            2
+                                                           mark
+                Weight shown acting downwards;             Allow
+                                                           abbreviations for
+                                                           labels e.g W, mg
+                                                           ignore
+                                                           gravity
+
+                Drag shown acting against motion;
+
+
+                       drag
+
+
+
+
+                                            weight
+
+
+        (ii)    k.e. = ½ × mass × velocity2                Allow abbreviations         1
+                                                           e.g. k.e. = ½mv2
+
+        (iii)   Substitution into correct equation;                                    2
+                Evaluation;
+                e.g. k.e. = ½ × 0.19 × 132
+                = 16 (J)                                   (16.055)
+                                                            16055 gets 1 mark
+        (iv) A      an unbalanced force acts on the                                    1
+             squirrel
+
+
+                                                                   Total 10 marks
+Question
+                               Answer                            Notes         Marks
+ number
+8 (a)         (Average speed) increases;                                               1
+
+  (b)         Any three of the following ideas-         allow                          3
+              MP1. Idea of (continuous) random
+                    motion;
+              MP2. collide /impacts / eq;               bombard, hit,
+                                                        impact upon
+              MP3. With walls (of balloon);
+              MP4. idea that force is produced (by      momentum
+                    bombarding molecules);              argument / N3
+              MP5. idea as pressure as force on an      p = F/A
+                    area;
+  (c)         Any one of the following ideas-           allow RA                       1
+              MP1. convection (current moves hot air    ignore hot air rises
+                       upwards);
+              MP2. hot air/it is less dense;            condone lighter
+                                                        reject for MP2
+                                                        less dense particles
+  (d)   (i)   Density = mass ;                          Accept symbols or              1
+                       volume                           rearrangement
+                                                        e.g. =m/V
+
+        (ii) Substitution into correct equation;         allow sub and                 3
+                                                        rearrangement in
+                                                        either order
+              Rearrangement;
+              Evaluation;
+              e.g. 0.95 = m
+                          2800
+              m = 0.95 x 2800
+              = 2700 (kg)                               2660
+  (e)   (i)   Any one of the following ideas -           Allow                         1
+
+              MP1. atmospheric density decreases as      number of
+                      height increases;                    molecules
+                                                           decreases
+              MP2. depth (from top of atmosphere)       (from .g.h idea)
+                      decreases;
+              MP3. temperature of air is colder /
+                      (cold)molecules move slower;
+
+        (ii) Any one of the following ideas -           Allow                          1
+              MP1. air inside/balloon expands;
+              MP2. (hot) air escapes (from the
+                       balloon);
+              MP3. hot air (now) cools down / need to   idea that outside
+                       use burner;                      air is cooler at
+                                                        altitude
+                                                                      Total 11 marks
+Question
+                           Answer                            Notes           Marks
+ number
+9          Any four of -                                                             4
+            MP1. either                               ignore other
+               transfer between the two is by         comments about
+               conduction;                            conduction,
+               or                                     convection ,
+               same SA either way up.                 absorption and
+                                                      reflection
+            MP2. Infrared (radiation) mentioned;
+
+            MP3. Idea of emission of thermal energy; for thermal energy
+                                                      accept
+                                                      heat or radiation
+                                                      e.g.
+                                                      black emits heat
+            MP4. a correct effect of (surface) colour  e.g.
+              on emission;                             black is a good
+                                                          emitter
+                                                       white is a poor
+                                                          emitter
+            MP5. Comparative of surfaces;             e.g. the black loses
+                                                      more heat than the
+                                                      white
+            MP6. correct statement about thermal
+              energy flow at equilibrium
+              temperature;
+
+
+                                                                     Total 4 marks
+ Question
+                              Answer                            Notes             Marks
+ number
+10 (a)         B      galaxy – solar system – Sun –                                       1
+               planet
+
+   (b)   (i)   MP1. Idea that (orbit) shapes both      accept elliptical, oval,           2
+                    (approximately) circular;         eccentricity
+               MP2. Idea that both planets orbit      Allow “Sun is at centre
+                    the same star /Sun;               of orbit”
+               MP3. similar plane of orbit;
+               MP4. Same direction of orbit;
+
+         (ii) different orbital radii ;               Allow                               1
+                                                       Earth (orbit) radius <
+                                                          Mars orbit radius
+                                                       different time period
+                                                       correct reference to
+                                                          speed of orbit
+                                                       different
+                                                          circumference
+                                                      reject incorrect
+                                                      comparisons
+
+   (c)         Substitution into correct equation;    2 π r /T ONLY                       3
+               Evaluation;
+               Answer to two significant figures;     NO mark for equation as
+                                                      it is given on page 2
+               e.g. v = 2× π × 23 500     (1 mark)
+                          1.26
+
+               = 117 000                  (2 marks)   Bald correct answer to 3
+                                                      or more s.f. scores 2
+               =120 000 (km/day)          (3 marks)   marks, e.g. 117186
+
+   (d)                                                Ignore references to                2
+                                                      gravity
+               MP1. Idea that the orbital radii of
+                    the two Moons are different;
+               MP2. Idea that orbit radius of         ORA
+                    Enceladus is larger;              NB
+                                                      MP1 will be subsumed
+                                                      within MP2 response
+                                                      e.g orbit radius of
+                                                      Enceladus is ten times
+                                                      as big (ORA) gets both
+                                                      marks
+                                                      Allow response in terms
+                                                      of orbit / orbit
+                                                      diameter / orbit
+                                                      circumference
+                                                                          Total 9 marks
+ Question
+                              Answer                          Notes             Marks
+ number
+11 (a) (i)     A – electromagnetic waves                                            1
+
+         (ii) time;                                accept                           2
+                                                   how long it takes
+                                                   do not accept ‘half of the
+                                                   time’
+               for amount of (radioactive)         accept for ‘amount’
+               isotope to halve;                   (number of un-decayed)
+                                                   nuclei / atoms / molecules
+                                                   / (un-decayed) mass of
+               OR                                  isotope
+               for (radio)activity to halve;
+
+   (b)         Any two of -                        specific concepts and            2
+                                                   terminology are needed
+                                                   if the source is external
+                                                   max mark is ONE
+                                                   allow
+               MP1. (α or β) would have            ORA
+                    insufficient range;            penetration
+
+               MP2. (α or β) would be absorbed     ORA
+                    by patient/air;                stopped by skin / bone
+
+               MP3. (α or β) are more ionising     Allow (α or β) would be
+                    (than gamma rays);             (more) likely to cause
+                                                   cancer/ damages cells
+                                                   (than gamma rays), ORA
+
+   (c)   (i)   Any two of -                        specific concepts and            2
+                                                   terminology are needed
+                                                   do not credit repeat of
+                                                   stem
+                                                   Reject for 1 mark.
+                                                   (it/nucleus) breaks down
+               MP1. Idea that activity is due to    allow
+                    nucleus decaying;               nucleus is unstable
+                                                    nucleus emits gamma
+                                                    nucleus changes into
+                                                       new isotope
+               MP2. (after some time) fewer        fewer atoms of the same
+                    radioactive nuclei /atoms      isotope left
+                    left;
+               MP3. Number (of nuclei)             decay rate decreases
+                    decaying per second
+                    decreases;
+(ii) one halving calculated;                                                    3
+     Idea of four half-lives / halvings;      4 repeated halving seen
+                                              fraction remaining is
+                                               1/16 of activity
+     Evaluation;
+     e.g.                                  Allow
+     (420/2=) 210     for 1 mark
+
+     24 ÷ 6 = 4 (half-lives)                 four divisions by 2 seen
+                                              for 2nd mark
+                                            remaining fraction =
+                                              1/16 = 0.0625
+     26 MBq (26.25)                        Correct answer without
+                                           working scores full marks
+
+
+
+                                                               Total 10 marks
+ Question
+                                Answer                             Notes            Marks
+  number
+12 (a) (i)      Any two of -                                 NB do not credit              2
+                                                            repeat of ‘totally’,
+                                                            ‘internally’
+                MP1. Idea that the reflection is (from a     within
+                     surface) inside the material;
+                MP2. Idea that all of the light is
+                     reflected;
+                MP3. Idea that reflection occurs inside     Allow inside the
+                     the optically more dense medium;       higher refractive
+                                                            index medium
+                MP4. light incident at angle greater than
+                     critical angle
+
+         (ii)   Any two sensible uses –                                                    2
+                e.g.                                        allow
+                  optical fibres for communication;        only allow bald
+                                                            ‘optical fibre’ if no
+                                                            other O.F. mark
+                                                            given
+                   in endoscopes;                          description of use
+                   optical fibres in decorative
+                    lamps/eq;
+                   in safety reflector;                    e.g bicycle/car
+                                                            reflector, cat’s eye
+                   (Rectifying) prism in
+                    binoculars/telescope;
+                   (Viewing) prism in camera;
+                   (Reflecting) prism in periscope;
+                   (Reflecting) prism in rangefinder;
+
+   (b)   (i)    B - OB                                                                     1
+
+         (ii)   sin c = 1/n                                 Allow                          1
+                                                            rearrangements
+                                                            and abbreviations
+                                                            μ for n
+                                                            condone
+                                                            sin i for sin c
+
+         (iii) Substitution and rearrangement in correct                                   2
+               equation;
+               Evaluation;
+               e.g. n=1/sin 42° = 1/0.6691
+               n= 1.5                                    1.49, 1.50
+                                                         (1.4945)
+
+
+
+                                                                           Total 8 marks
+ Question
+                                Answer                          Notes            Marks
+  number
+13 (a) (i)      2 (cm)                                                                 1
+
+
+         (ii)   Sketched wave (at least 1 cycle) with a   Shape of wave and            2
+                larger amplitude;                         position of axis
+                                                          unimportant (i.e.
+                                                          ignore conditions of
+                                                          wind and tide)
+                Sketched wave (at least 1 cycle) with a
+                longer wavelength;
+
+   (b)          Any five of -                                                          5
+                                                          ignore
+                                                          measurement of
+                                                          distance
+                                                          bald ‘clap’
+                MP1. A method to make a loud enough        wooden blocks
+                   sound;                                  noise has to
+                                                              heard over
+                                                              100m
+                MP2. Speed = distance
+                               time;
+                MP3. Need for still air;                  RA
+                MP4. Repeat AND average;                   allow repeat AND
+                                                          sort out anomalies
+                MP5. Need to check/reset stopwatch
+                   zero reading;
+                MP6. Idea of clear visual signal;          e.g.
+                                                           when the sound
+                                                              is seen to be
+                                                              made
+                                                           smoke from
+                                                              starting pistol
+                MP7. measurement of time interval          (because) light
+                   (between visual signal and sound);     travels faster than
+                                                          sound
+                MP8. Idea of reaction time(s) (could be
+                   a problem);
+
+
+                                                                           Continued
+  Question
+                               Answer                          Notes           Marks
+  number
+ 13 (c) (i)    wave speed = frequency × wavelength       Allow abbreviations          1
+cont                                                     and
+                                                         rearrangements,
+                                                         e.g. v=fλ
+
+
+           (ii) Conversion to Hz;                        Allow 106 seen at            3
+                                                         any stage
+               Substitution into correct equation and
+               rearrangement;
+               Evaluation;
+               e.g. 31 MHz = 31 000 000 Hz
+               wavelength = 300 000 000 ÷ 31 000
+               000
+               9.7 m                                     allow answers
+                                                         which round to 9.7
+                                                         (9.6774)
+
+     (d)       Any one of the following ideas -          ignore references            1
+                                                         to
+                                                          transverse and
+                                                            longitudinal
+                                                          em spectrum
+                MP1. the two waves travel at different
+                     speeds;
+                MP2. the two waves travel the same
+                     distance (or 1 wavelength) in
+                     different times;
+
+
+                                                                     Total 13 marks
+ Question
+                                 Answer                           Notes           Marks
+  number
+14 (a) (i)      Voltmeter connected in parallel with any   Ignore a line                  2
+                circuit component;                         through the
+                Component chosen is the thermistor;        voltmeter symbol
+
+
+         (ii)   (because voltage is) a controlled          Allow                          1
+                variable;                                  idea of fair test
+
+
+         (iii) Any one of -                                                               1
+               MP1. Idea of adjustment (of current or
+                     circuit resistance);
+               MP2. To control the current;
+
+
+   (b)          Any three of -                                                            3
+                                                           however expressed
+                  references to the data:
+                MP1. (yes it works) when the temps are     e.g. About the
+                  high, the current almost matches the     same from 80 °C to
+                  temperature;                             100 °C;
+                MP2. (no it’s not OK) when the temps       e.g. not equal at
+                  are lower, the current value does not    20mA 20 °C
+                  match the temperature;
+                MP3. It is only right at 10 (and 100);
+
+                  Practicality ideas:
+                MP4. The current cannot be negative
+                  when the temperature is negative;
+                MP5. Idea that Voltage will not be
+                  constant/ voltage has to be adjusted
+                  to keep it constant;
+
+                  line ideas
+                MP6. Line/ graph is curved /eq;            allow (graph shows
+                                                           that) current not
+                                                           directly
+                                                           proportional to
+                                                           temperature
+                MP7. Line/ graph does not pass             allow 0,0
+                  through the origin;
+
+
+
+                                                                          Total 7 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

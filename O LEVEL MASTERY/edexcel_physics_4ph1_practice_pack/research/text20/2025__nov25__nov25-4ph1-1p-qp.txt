@@ -1,0 +1,1881 @@
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                 thealevelphysicstutor.com
+
+
+
+
+                                                Please check the examination details below before entering your candidate information
+                                          Candidate surname                                            Other names
+
+
+                                         Centre Number                  Candidate Number
+
+
+
+
+                                         Pearson Edexcel International GCSE (9–1)
+                                         Thursday 13 November 2025
+                                         Morning (Time: 2 hours)                         Paper
+                                                                                         reference         4PH1/1P 4SD0/1P
+
+                                          Physics                                                                                        
+
+
+                                          UNIT: 4PH1
+                                          Science (Double Award) 4SD0
+                                          PAPER: 1P
+                                          You must have:                                                                        Total Marks
+                                          Ruler, calculator, protractor, Equation Booklet (enclosed)
+
+
+
+                                Instructions
+                                •• Use   black ink or ball-point pen.
+                                    If pencil is used for diagrams/graphs it must be dark (HB or B).
+                                 • Fill in the boxes at the top of this page with your name,
+                                    centre number and candidate number.
+                                 •• Answer   all questions.
+                                    Answer the questions in the spaces provided
+                                    – there may be more space than you need.
+                                  • Show all the steps in any calculations and state the units.
+                                Information
+                                •• The total mark for this paper is 110.
+                                   The marks for each question are shown in brackets
+                                   – use this as a guide as to how much time to spend on each question.
+
+                                Advice
+                                •• Read   each question carefully before you start to answer it.
+                                    Write your answers neatly and in good English.
+                                 •• Try to answer every question.
+                                    Check your answers if you have time at the end.
+
+
+                                                                                                                                        Turn over
+
+
+          P78770RA
+          ©2025 Pearson Education Ltd.
+          M:1/1/1/1/1/1/1/1/1/1/1/1/
+                                                        *P78770RA0136*
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                   thealevelphysicstutor.com
+
+
+
+
+                                                              FORMULAE
+
+           You may find the following formulae useful.
+
+
+
+
+                                                                                                                                                                                                              DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                 energy transferred = current × voltage × time                E=I×V×t
+
+                                    1                                              1
+                 frequency =                                                  f=
+                               time period                                         T
+                           work done                                               W
+                 power =                                                      P=
+                           time taken                                              t
+
+                           energy transferred                                      E
+                 power =                                                      P=
+                              time taken                                           t
+
+                                   2π × orbital radius                             2×π×r
+                 orbital speed =                                              v=
+                                      time period                                    T
+
+                 (final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+                                                                              v2 = u2 + (2 × a × s)
+
+                 pressure × volume = constant                                 p1 × V1 = p2 × V2
+
+                   pressure                                                    p1 p2
+                             = constant                                          =
+                 temperature                                                   T1 T2
+
+
+           Where necessary, assume the acceleration of free fall, g = 10 m / s2.
+
+
+
+
+             2
+                                           *P78770RA0236*                                                   
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                          thealevelphysicstutor.com
+
+
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                         BLANK PAGE
+
+
+
+
+                                                                                                                                                                                                                3
+                                                                                                                                                                                 *P78770RA0336*     Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                  thealevelphysicstutor.com
+
+
+
+
+                                                       Answer ALL questions.
+             Some questions must be answered with a cross in a box . If you change your mind about an
+
+
+
+
+                                                                                                                                                                                                              DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                answer, put a line through the box and then mark your new answer with a cross .
+           1 This question is about stars.
+                 (a) The table gives information about four different stars.
+
+                                                               Mass in multiples of
+                            Star               Colour                                  Evolutionary stage
+                                                               the mass of the Sun
+
+                         Betelgeuse              red                   16.5              red supergiant
+
+                           Sirius A          blue‑white                 2.4              main sequence
+
+                           Sirius B             white                   1.0               white dwarf
+
+                          The Sun               yellow                  1.0              main sequence
+
+
+           		       (i) Which of these stars has the lowest surface temperature?
+                                                                                                          (1)
+
+                               A Betelgeuse
+
+                               B Sirius A
+
+                               C Sirius B
+                               D The Sun
+
+           		       (ii) Which of these stars will become a supernova in the future?
+                                                                                                          (1)
+
+                               A Betelgeuse
+
+                               B Sirius A
+
+                               C Sirius B
+
+                               D The Sun
+
+
+
+
+             4
+                                         *P78770RA0436*                                                         
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                             thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                              		 (iii) Sirius B and the Sun have approximately the same mass but are different
+                                                                                                                                                                                       colours and in different evolutionary stages.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              			 Describe two other differences between Sirius B and the Sun.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              1 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              2 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                           (b) Sirius B orbits with Sirius A as part of a binary star system.
+                                                                                                                                                                              		 The mean orbital radius of Sirius B is 29.7 × 109 km.
+                                                                                                                                                                              		 The time for Sirius B to complete one orbit is 50 years.
+                                                                                                                                                                              		 Calculate the mean orbital speed of Sirius B.
+                                                                                                                                                                              		 Give your answer in km / s.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                              mean orbital speed = .......................................... . . . . . . . . . . . . . . . . . . . . km / s
+                                                                                                                                                                                                                                                                                                                                                                                                               (Total for Question 1 = 7 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  5
+                                                                                                                                                                                                                                                                                  *P78770RA0536*                                                                                                                                                                                                                               Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme   thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                              DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                        BLANK PAGE
+
+
+
+
+             6
+                                       *P78770RA0636*                                       
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                              2 A car travels at a constant speed of 14 m / s along a road.
+                                                                                                                                                                                           (a) Calculate the distance travelled by the car in a time of 30 seconds.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              		 Use the formula
+
+                                                                                                                                                                                                                                                                                   distance travelled = average speed × time taken
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                 distance travelled = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+
+                                                                                                                                                                                           (b) The driver of the car sees an obstacle in the road ahead and applies the brakes.
+                                                                                                                                                                              		                          (i) Which of these is a description of the thinking distance of the car?
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+
+                                                                                                                                                                                                                                        A distance travelled between applying the brakes and the car coming to
+                                                                                                                                                                                                                                          a stop
+                                                                                                                                                                                                                                        B distance travelled between seeing the obstacle and applying
+                                                                                                                                                                                                                                          the brakes
+                                                                                                                                                                                                                                        C distance travelled between seeing the obstacle and the car coming to
+                                                                                                                                                                                                                                          a stop
+                                                                                                                                                                                                                                        D distance travelled as the car slows down
+
+                                                                                                                                                                              		                        (ii) Which of these factors would increase the braking distance of the car?
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+
+                                                                                                                                                                                                                                        A car travelling at a lower initial speed
+
+                                                                                                                                                                                                                                        B driver being tired
+
+                                                                                                                                                                                                                                        C worn tyres on the car
+
+                                                                                                                                                                                                                                        D a dry road instead of a wet road
+
+                                                                                                                                                                              		 (iii) State the only factor that affects both the thinking distance and the braking
+                                                                                                                                                                                       distance of the car.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                              (Total for Question 2 = 5 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 7
+                                                                                                                                                                                                                                                                                  *P78770RA0736*                                                                                                                                                                                                                              Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                   thealevelphysicstutor.com
+
+
+
+
+           3 This is a simplified diagram of the electrical wiring in a house.
+
+                                                                                                                                                             230 V a.c.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                            DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                            circuit
+                                                                                                                                                                                                                                                                                                            breaker
+                                                                                                                                                                                              circuit
+                                                                                                                                                                                                                                            6A                                                            32 A
+                                                                                                                                                                                              breaker
+
+                                                                                                                                                                                                                           lights                                                    sockets
+
+
+
+
+                        (a) A current larger than 32 A flows in the sockets.
+           		 Describe how having the circuit breaker in series with the sockets protects
+              the house.
+                                                                                                                                                                                                                                                                                                                                                               (2)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                        (b) A student suggests that fuses could be used instead of the circuit breakers.
+           		 Give two disadvantages of using fuses instead of circuit breakers.
+                                                                                                                                                                                                                                                                                                                                                               (2)
+
+           1 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           2 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                  8
+                                                                                                                   *P78770RA0836*                                                                                                                                                                                                                                               
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                            (c) Explain why the wiring in the house includes an earth wire.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                              (Total for Question 3 = 6 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 9
+                                                                                                                                                                                                                                                                                  *P78770RA0936*                                                                                                                                                                                                                              Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                           thealevelphysicstutor.com
+
+
+
+
+           4 The diagram shows a force pulling a block up a ramp.
+
+
+
+
+                                                                                                                                                                                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                           DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                 distance pulled along ramp = 3.7 m
+
+
+
+
+                                                  force = 120 N
+                                                                         height lifted = 0.82 m
+
+
+
+
+                 (a) Show that the work done by the force is about 440 J.
+           		 Use the formula
+
+                                              work done = force × distance moved
+                                                                                                                                                     (2)
+
+
+
+
+               (b) The block gains 12 J of energy in its gravitational store when it is lifted through a
+                   height of 0.82 m.
+           		 Calculate the mass of the block.
+                                                                                                                                                     (2)
+
+
+
+
+                                                                                   mass = ................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . kg
+
+
+            10
+                                       *P78770RA01036*                                                                                                            
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                            (c) A student states that most of the input energy is destroyed when the block is
+                                                                                                                                                                                                pulled up the ramp.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              		 Comment on the student’s statement.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                              (Total for Question 4 = 6 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               11
+                                                                                                                                                                                                                                                                           *P78770RA01136*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                  thealevelphysicstutor.com
+
+
+
+
+           5 This question is about radioactivity.
+                        (a) Uranium‑238 decays by emitting an alpha particle to become an isotope
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                           DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                            of thorium.
+           		 Complete the equation for the alpha decay of uranium‑238.
+                                                                                                                                                                                                                                                                                                                                                               (3)
+
+
+
+
+                                                                           238
+                                                                                                        U →                                                                                     90
+                                                                                                                                                                                                                   Th +                                                                                                    α
+                        (b) The isotope of thorium produced in the decay of uranium‑238 is also radioactive.
+           		 Thorium decays by emitting a beta particle.
+           		 Describe how the structure of a thorium nucleus changes when a beta particle
+              is emitted.
+                                                                                                                                                                                                                                                                                                                                                               (2)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                         (c) A teacher demonstrates radioactivity using a radioactive rock.
+           		 The rock contains uranium‑238 and other radioactive isotopes.
+           		 The teacher takes precautions to reduce the risk of contamination and irradiation
+              by the radioactive rock.
+           		                          (i) Suggest a safety precaution that would reduce the risk of contamination by
+                                           the radioactive rock.
+                                                                                                                                                                                                                                                                                                                                                               (1)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                12
+                                                                                                            *P78770RA01236*                                                                                                                                                                                                                                                    
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                              		                        (ii) Suggest a safety precaution that would reduce the risk of irradiation by the
+                                                                                                                                                                                                             radioactive rock.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                              		 (iii) The teacher measures the amount of radiation emitted by the radioactive rock
+                                                                                                                                                                                       in a time of 1 minute using a Geiger‑Müller (GM) tube and counter.
+                                                                                                                                                                              			 The teacher repeats this measurement to obtain a total of five measurements
+                                                                                                                                                                                  of the count rate.
+                                                                                                                                                                              			 The table shows the teacher’s results.
+
+                                                                                                                                                                                                                                                                                                                                        Count rate
+                                                                                                                                                                                                                                                                                                                                   in counts per minute
+
+                                                                                                                                                                                                                                                                                                                                                                        54
+
+                                                                                                                                                                                                                                                                                                                                                                        58
+
+                                                                                                                                                                                                                                                                                                                                                                        52
+
+                                                                                                                                                                                                                                                                                                                                                                        35
+
+                                                                                                                                                                                                                                                                                                                                                                        55
+
+
+                                                                                                                                                                              			 Calculate the mean count rate.
+                                                                                                                                                                              			 Give your answer to 2 significant figures.
+                                                                                                                                                                              .(3)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                        mean count rate = .............................................................. counts per minute
+                                                                                                                                                                                                                                                                                                                                                                                                         (Total for Question 5 = 10 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               13
+                                                                                                                                                                                                                                                                           *P78770RA01336*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme   thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                              DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                        BLANK PAGE
+
+
+
+
+            14
+                                     *P78770RA01436*                                        
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                    thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                              6 This question is about magnetism.
+                                                                                                                                                                                 (a) Diagram 1 shows the ends of two strong bar magnets and the space between the
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                     bar magnets.
+
+
+
+
+                                                                                                                                                                                                                          Diagram 1
+
+                                                                                                                                                                              		     There is a uniform magnetic field in the space between the bar magnets.
+                                                                                                                                                                              		     (i) One of the magnetic field lines has already been drawn.
+                                                                                                                                                                              			 Complete diagram 1 by drawing three more magnetic field lines and labelling
+                                                                                                                                                                                  the poles of the bar magnets.
+                                                                                                                                                                                                                                                                    (3)
+
+
+
+
+                                                                                                                                                                                                                                                                           15
+                                                                                                                                                                                                   *P78770RA01536*                                              Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                  thealevelphysicstutor.com
+
+
+
+
+           		                        (ii) Describe a method a student could use to show the shape and direction of
+                                          the magnetic field between the bar magnets.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                           DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+           			 You may draw a diagram to help your answer.
+                                                                                                                                                                                                                                                                                                                                                               (3)
+
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+           		 (iii) Name a magnetically soft material.
+                                                                                                                                                                                                                                                                                                                                                               (1)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                16
+                                                                                                            *P78770RA01636*                                                                                                                                                                                                                                                    
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                              thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                 (b) A student investigates how the length, L, of a current‑carrying wire in a magnetic
+                                                                                                                                                                                     field affects the size of the force on the wire.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              		 The student uses a power supply and keeps the current in the wire constant.
+                                                                                                                                                                              		 They use the same magnet throughout the experiment.
+                                                                                                                                                                              		 Diagram 2 shows part of the student’s equipment.
+
+                                                                                                                                                                                              connecting wire                                          connecting wire
+
+
+
+
+                                                                                                                                                                                                                 N                  L       S
+
+
+
+
+                                                                                                                                                                                                                             Diagram 2
+
+                                                                                                                                                                              		     (i) Table 1 lists the variables in the student’s investigation.
+                                                                                                                                                                              			 Add one tick (ü) to each row to show whether each variable is an
+                                                                                                                                                                                  independent, dependent or control variable.
+                                                                                                                                                                                                                                                                            (3)
+
+
+                                                                                                                                                                                                 Variable              Independent          Dependent           Control
+
+                                                                                                                                                                                       current
+
+                                                                                                                                                                                       length of wire in field
+
+                                                                                                                                                                                       force on wire
+
+                                                                                                                                                                                       magnetic field strength
+
+
+                                                                                                                                                                                                                               Table 1
+
+
+
+
+                                                                                                                                                                                                                                                                                    17
+                                                                                                                                                                                                    *P78770RA01736*                                                     Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme   thealevelphysicstutor.com
+
+
+
+
+           		     (ii) Table 2 shows the student’s results.
+
+
+
+
+                                                                                                                                                                                              DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                     Length of wire in field             Force
+                                            in mm                         in N
+
+                                                  0                       0.00
+
+                                                  5                       0.32
+
+                                                10                        0.64
+
+                                                15                        0.92
+
+                                                20                        1.28
+
+                                                25                        1.58
+
+                                                30                        1.92
+
+
+                                                              Table 2
+
+           			 Plot a graph of the results on the grid.
+                                                                                        (3)
+           		 (iii) Draw a line of best fit.
+                                                                                        (1)
+
+
+
+
+            18
+                                     *P78770RA01836*                                          
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                       thealevelphysicstutor.com
+
+
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              		 (iv) The student repeats the experiment but with a smaller current in the wire.
+                                                                                                                                                                              			 Draw another line on the grid to show the expected results when using a
+                                                                                                                                                                                  smaller current.
+                                                                                                                                                                                                                                                                     (2)
+                                                                                                                                                                                                                                      (Total for Question 6 = 16 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                             19
+                                                                                                                                                                                                   *P78770RA01936*                                               Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                           thealevelphysicstutor.com
+
+
+
+
+           7 The diagram shows an electric circuit used to determine the brightness of the light in
+             a room.
+
+
+
+
+                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                        DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                       R
+
+
+
+
+                 (a) Add a voltmeter to the diagram to measure the voltage of resistor R.
+                                                                                                                                                     (2)
+
+
+                 (b) (i) State the formula linking voltage, current and resistance.
+                                                                                                                                                     (1)
+
+
+
+
+           		       (ii) The voltage across resistor R is 1.9 V.
+           			 The resistance of resistor R is 800 Ω.
+           			 Calculate the current in the circuit.
+           			 Give your answer in milliamps, mA.
+                                                                                                                                                     (3)
+
+
+
+
+                                                                                current = .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . mA
+
+
+
+            20
+                                         *P78770RA02036*                                                                                                         
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                            (c) Explain why the voltage across the light dependent resistor (LDR) decreases if the
+                                                                                                                                                                                                brightness of the light in the room increases.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (4)
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                           (d) Another resistor is connected in parallel with resistor R. The new resistor has a
+                                                                                                                                                                                               higher resistance than resistor R.
+                                                                                                                                                                              		 Explain what happens to the current in the LDR in the circuit diagram.
+                                                                                                                                                                              		 Assume that the brightness of the light in the room remains constant.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                         (Total for Question 7 = 12 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               21
+                                                                                                                                                                                                                                                                           *P78770RA02136*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                  thealevelphysicstutor.com
+
+
+
+
+           8 The diagram shows a pot made of clay.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                           DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                     (Source: © Victoria Sergeeva / Shutterstock)
+
+                        (a) Describe a method that could be used to accurately determine the volume of clay
+                            used in the pot.
+                                                                                                                                                                                                                                                                                                                                                               (4)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                        (b) Give the name of a piece of apparatus that could be used to measure the mass of
+                            the clay pot.
+                                                                                                                                                                                                                                                                                                                                                               (1)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                22
+                                                                                                            *P78770RA02236*                                                                                                                                                                                                                                                    
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                               thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                 (c) The clay pot can be used to hold liquids.
+                                                                                                                                                                              		 A student needs to determine the volume of liquid that can be contained in
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                 the pot.
+                                                                                                                                                                              		 The student measures the mass of the empty pot and then measures the mass of
+                                                                                                                                                                                 the pot again when it is filled with a liquid.
+                                                                                                                                                                              		 The table shows the student’s measurements.
+
+
+                                                                                                                                                                                                      Mass of empty pot in kg                            1.2
+
+                                                                                                                                                                                                      Mass of pot filled with liquid in kg               6.8
+
+
+                                                                                                                                                                              		 The density of the liquid used is 920 kg / m3.
+                                                                                                                                                                              		 Calculate the volume of liquid that can be contained in the pot.
+                                                                                                                                                                              		 Use the formula
+
+                                                                                                                                                                                                                      mass
+                                                                                                                                                                                                         density =
+                                                                                                                                                                                                                     volume
+                                                                                                                                                                                                                                                                                                                  (4)
+
+
+
+
+                                                                                                                                                                                                                                             volume = .................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . m3
+                                                                                                                                                                                                                                        (Total for Question 8 = 9 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                        23
+                                                                                                                                                                                                   *P78770RA02336*                                                                                             Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                            thealevelphysicstutor.com
+
+
+
+
+           9 The photograph shows a car being driven along a straight race track.
+
+
+
+
+                                                                                                                                                                                                                        DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                         (Source: © Shayne T Wright/Shutterstock)
+
+                 The car starts from rest and accelerates along the straight race track.
+                 After crossing the finish line, the driver applies the brakes to bring the car to rest.
+                 The graph shows how the velocity of the car changes with time after the car starts to
+                 accelerate.
+                          100
+                                                                                       Q
+
+
+                           80
+
+
+
+              Velocity                               P
+                           60
+               in m/s
+                                                                                                    R
+
+                           40
+
+
+
+                           20
+
+
+                                                                                                              S
+                             0
+                                 0.0       2.5           5.0       7.5          10.0         12.5         15.0            17.5
+                                                                  Time in seconds
+
+                 (a) What feature of the graph gives the magnitude of the acceleration of the car?
+                                                                                                                    (1)
+                            A area between line and time axis
+
+                            B axes labels
+
+                            C curved section of the line
+
+                            D gradient of the line
+
+            24
+                                         *P78770RA02436*                                                                  
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                           (b) At which point on the graph does the driver of the car first apply the brakes?
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                             A P
+
+                                                                                                                                                                                                                             B Q
+
+                                                                                                                                                                                                                             C R
+
+                                                                                                                                                                                                                             D S
+
+                                                                                                                                                                                            (c) Explain why the graph is a curve for the first 11.0 seconds.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                           (d) Calculate the distance travelled by the car from 11.0 seconds to 15.0 seconds.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                    distance = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+                                                                                                                                                                                                                                                                                                                                                                                                              (Total for Question 9 = 7 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               25
+                                                                                                                                                                                                                                                                           *P78770RA02536*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme   thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                              DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                        BLANK PAGE
+
+
+
+
+            26
+                                     *P78770RA02636*                                        
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                             thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                              10 This question is about light.
+                                                                                                                                                                                           (a) Light is an example of a wave.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              		 State what is meant by the term wave.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                           (b) Diagram 1 shows a ray of light incident on a mirror.
+
+
+
+
+                                                                                                                                                                                                                                                  ray of light
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                           mirror
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                         Diagram 1
+
+
+
+
+                                                                                                                                                                              		 Draw another ray of light on diagram 1 to show the path of the ray after it is
+                                                                                                                                                                                 incident on the mirror.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   (2)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                27
+                                                                                                                                                                                                                                                                            *P78770RA02736*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                              thealevelphysicstutor.com
+
+
+
+
+                 (c) Diagram 2 shows a ray of red light entering a semi‑circular glass block from
+                     the air.
+
+
+
+
+                                                                                                                                                                                                                                                                                                    DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                             DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+           		 When the ray of red light is incident on the glass–air boundary, the light refracts
+              with an angle of refraction of 90°
+
+
+
+                                           air
+                                           glass
+
+
+
+
+                               ray of red light
+
+                                                             Diagram 2
+
+           		       (i) Using diagram 2, determine the critical angle for red light at the
+                        glass–air boundary.
+                                                                                                                                                                         (1)
+
+
+
+
+                                                                        critical angle = ................................................. . . . . . . . . . . . . . degrees
+           		       (ii) Calculate the refractive index of the glass.
+                                                                                                                                                                         (3)
+
+
+
+
+                                                                                    refractive index = ......................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+            28
+                                        *P78770RA02836*                                                                                                                              
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                              		 (iii) The refractive index of blue light in glass is higher than the refractive index of
+                                                                                                                                                                                       red light in glass.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              			 A ray of blue light has an angle of incidence equal to the critical angle of the
+                                                                                                                                                                                  red light.
+                                                                                                                                                                              			 Explain what would happen to the ray of blue light at the glass–air boundary.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                    (Total for Question 10 = 11 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               29
+                                                                                                                                                                                                                                                                           *P78770RA02936*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                     thealevelphysicstutor.com
+
+
+
+
+           11 The diagram shows apparatus that can be used to demonstrate convection currents.
+
+                                       smoke
+
+
+
+
+                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                         DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                           tube A                                                               tube B
+
+
+
+
+                                                                             candle
+
+
+                 The apparatus consists of a box with two tubes, A and B, that allow air to enter and
+                 leave the box.
+                 During the demonstration, a candle is placed inside the box directly underneath
+                 tube B.
+                 A source of smoke is placed above tube A.
+
+
+
+
+            30
+                                       *P78770RA03036*                                                        
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                           Using ideas about convection, explain why the smoke moves down into the box
+                                                                                                                                                                                           through tube A.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                           You may add to the diagram to help your answer.
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                         (Total for Question 11 = 5 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               31
+                                                                                                                                                                                                                                                                           *P78770RA03136*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme   thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                              DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                        BLANK PAGE
+
+
+
+
+            32
+                                     *P78770RA03236*                                        
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                              12 This question is about gas pressure.
+                                                                                                                                                                                           (a) Diagram 1 shows some gas particles contained in a box.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                        Diagram 1
+
+                                                                                                                                                                              		                          (i) The gas particles move in random motion.
+                                                                                                                                                                              			 State what is meant by the term random motion.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                              		                        (ii) The gas exerts a pressure due to the gas particles colliding with the walls of
+                                                                                                                                                                                                             the box.
+                                                                                                                                                                              			 Explain how these collisions produce a pressure.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               33
+                                                                                                                                                                                                                                                                           *P78770RA03336*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                  thealevelphysicstutor.com
+
+
+
+
+           		 (iii) The volume of the box is increased but the temperature of the gas
+                    remains constant.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                           DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+           			 Explain how increasing the volume of the box affects the pressure of the gas
+               in the box.
+           			 Assume the amount of gas remains constant.
+                                                                                                                                                                                                                                                                                                                                                               (3)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                        (b) Diagram 2 shows a device used to measure differences in gas pressure. This
+                            device is called a manometer.
+           		 The difference between the pressure of the atmosphere and the pressure of the
+              gas supply causes a difference in the height of the liquid levels on each side of
+              the manometer.
+
+
+                                                                                                                                                                                                                                                                               from atmosphere
+
+
+
+                                                                   from gas supply
+
+                                                                                                                                                                                                   height difference
+
+
+
+
+                                                                                                                                                                                                                                                                                                        liquid
+
+
+
+
+                                                                                                                                                                                     Diagram 2
+
+
+
+
+                34
+                                                                                                            *P78770RA03436*                                                                                                                                                                                                                                                    
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                              		                          (i) The liquid in the manometer is oil, which has a density of 820 kg/m3.
+                                                                                                                                                                              			 The pressure difference between the atmosphere and the gas supply is
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                  1850 Pa.
+                                                                                                                                                                              			 Calculate the height difference between the liquid levels in the manometer.
+                                                                                                                                                                              			 Use the formula
+
+                                                                                                                                                                                                                                                pressure difference = height × density × gravitational field strength
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                   height difference = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+
+                                                                                                                                                                              		                        (ii) Different liquids can be used in the manometer.
+                                                                                                                                                                              			 Liquid mercury has a density of 14 000 kg / m3.
+                                                                                                                                                                              			 Suggest why liquid mercury would be more appropriate to use in the
+                                                                                                                                                                                  manometer when measuring very large pressure differences.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                          QUESTION 12 CONTINUES ON NEXT PAGE.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               35
+                                                                                                                                                                                                                                                                           *P78770RA03536*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                                                               thealevelphysicstutor.com
+
+
+
+
+                 (c) The pressure of a sample of gas is 232 kPa at a temperature of 16 °C.
+           		 Calculate the temperature when the pressure of the sample of gas increases to
+
+
+
+
+                                                                                                                                                                                          DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+              249 kPa.
+           		 Give your answer in degrees Celsius (°C)
+           		 Assume that the volume and the mass of the gas sample remain constant.
+                                                                                                                                                         (4)
+
+
+
+
+                                                                           temperature = .................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . ° C
+                                                                       (Total for Question 12 = 16 marks)
+
+                                                                         TOTAL FOR PAPER = 110 MARKS
+
+
+
+
+            36
+                                       *P78770RA03636*                                                                                                              
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                    thealevelphysicstutor.com
+
+
+
+
+                                         Pearson Edexcel International GCSE (9–1)
+                                         Thursday 13 November 2025
+                                                                             Paper
+                                         Morning (Time: 2 hours)
+                                                                             reference     4PH1/1P 4SD0/1P
+
+                                          Physics
+                                                                                                         
+
+
+                                          UNIT: 4PH1
+                                          Science (Double Award) 4SD0
+                                          PAPER: 1P
+                                          Equation Booklet
+                                          Do not return this Booklet with the question paper.
+
+
+
+
+                                                                                                        Turn over
+
+
+          P78770RA
+          ©2025 Pearson Education Ltd.
+          M:1/1/1/1/1/1/1/1/1/1/1/1/
+                                                           *P78770RA*
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme         thealevelphysicstutor.com
+
+
+
+
+           These equations may be required for both International GCSE Physics (4PH1) and
+           International GCSE Combined Science (4SD0) papers.
+
+            1. Forces and Motion
+
+                                 distance moved
+            average speed =
+                                    time taken
+
+            acceleration = change in velocity                  a
+                                                                     v  u 
+                              time taken                                  t
+            (final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+                                                               v2  u 2   2  a  s 
+
+            force = mass × acceleration                        F=m×a
+
+            weight = mass × gravitational field strength       W=m×g
+
+            2. Electricity
+
+            power = current × voltage                          P=I×V
+
+            energy transferred = current × voltage × time      E=I×V×t
+
+            voltage = current × resistance                     V=I×R
+
+            charge = current × time                            Q=I×t
+
+            energy transferred = charge × voltage              E=Q×V
+
+            3. Waves
+
+            wave speed = frequency × wavelength                v=f×λ
+
+                                  1                                   1
+            frequency =                                         f =
+                             time period                              T
+
+                                  sin angle of incidence            sin i
+            refractive index =                                  n=
+                                  sin angle of refraction           sin r
+
+                                               1                              1
+             sin critical angle                              sin c =
+                                       refractive index                       n
+
+
+
+
+             2                                                                                   P75952A
+                                                                                                P78770RA
+                                                                                                  
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme                thealevelphysicstutor.com
+
+
+
+
+            4. Energy resources and energy transfers
+
+                           useful energy output
+            efficiency =                        ×100%
+                            total energy output
+
+            work done = force × distance moved                 W=F×d
+
+            gravitational potential energy = mass × gravitational field strength × height
+                                                               GPE = m × g × h
+
+                                   1                               1
+            kinetic energy =         × mass × speed2           KE   m  v 2
+                                   2                               2
+
+                        work done                                   W
+            power =                                            P=
+                        time taken                                  t
+
+            5. Solids, liquids and gases
+
+                         mass                                       m
+            density =                                          
+                        volume                                      V
+
+                           force                                    F
+            pressure =                                         p=
+                            area                                    A
+            pressure difference = height × density × gravitational field strength
+                                                               p=h×ρ×g
+
+               pressure                                        p1 p2
+                         = constant                              =
+             temperature                                       T1 T2
+
+            pressure × volume = constant                       p 1 × V1 = p 2 × V2
+
+            8. Astrophysics
+
+                               2   orbital radius                2  r
+            orbital speed =                                    v
+                                   time period                        T
+
+           The equations on the following page will only be required for International GCSE Physics.
+
+
+
+
+          P78770RA
+          P75952A                                                                                            3
+                                                                                                   Turn
+                                                                                                       Turn over
+                                                                                                            over
+Edexcel IGCSE Physics 4PH1 · Paper 1 · November 2025 · Question Paper · Mark Scheme             thealevelphysicstutor.com
+
+
+
+
+           These additional equations may be required in International GCSE Physics papers 2P
+           and 2PR.
+
+            1. Forces and Motion
+
+            momentum = mass × velocity                         p=m×v
+
+
+            force =
+                      change in momentum
+                                                               F
+                                                                     mv  mu 
+                           time taken                                     t
+
+            moment = force × perpendicular distance from the pivot
+
+            5. Solids, liquids and gases
+
+            change in thermal energy = mass × specific heat capacity × change in temperature
+                                                               ΔQ = m × c × ΔT
+
+            6. Magnetism and electromagnetism
+
+            relationship between input and output voltages for a transformer
+                                                               input (primary) voltage   primary turns
+                                                                                       =
+                                                             output (secondary) voltage secondary turns
+
+            input power = output power                         Vp Ip = Vs Is
+                                                               for 100% efficiency
+
+            8. Astrophysics
+
+             change in wavelength velocity of a galaxy           0  v
+                                  =                                     
+             reference wavelength    speed of light              0    0 c
+
+           END OF EQUATION LIST
+
+
+
+
+             4                                                                                      P78770RA
+                                                                                                     P75952A
+                                                                                                      
+

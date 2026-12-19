@@ -1,0 +1,555 @@
+Mark Scheme (Results)
+November 2010
+
+
+IGCSE
+
+
+
+
+IGCSE Physics (4420) Paper 1F
+
+
+
+
+ Edexcel Limited. Registered in England and Wales No. 4496750
+ Registered Office: One90 High Holborn, London WC1V 7BH
+Edexcel is one of the leading examining and awarding bodies in the UK and throughout the
+world. We provide a wide range of qualifications including academic, vocational, occupational
+and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support they
+need to help them deliver their education and training programmes to learners.
+For further information, please call our GCE line on 0844 576 0025, our GCSE team on 0844
+576 0027, or visit our website at www.edexcel.com.
+
+
+
+
+If you have any subject specific questions about the content of this Mark
+Scheme that require the help of a subject specialist, you may find our Ask
+The Expert email service helpful.
+
+Ask The Expert can be accessed online at the following link:
+
+http://www.edexcel.com/Aboutus/contact-us/
+
+
+
+Alternately, you can speak directly to a subject specialist at Edexcel on
+our dedicated Science telephone line: 0844 576 0037
+
+
+(If you are calling from outside the UK please dial + 44 1204 770 696 and
+state that you would like to speak to the Science subject specialist).
+
+
+
+
+November 2010
+All the material in this publication is copyright
+
+© Edexcel Ltd 2010
+IGCSE PHYSICS 4420/1F – November 2010
+
+
+      The following abbreviations have been used
+
+      aps                accept phonetic spelling
+
+      dna                do not allow
+
+      dop                dependent on previous
+
+      ecf                error carried forward
+
+      owtte              or words to that effect
+
+Question      Acceptable Answers                     Extra Information   Mark
+Number
+1(a)          7                                                              1
+              7                                                              1
+              7                                                              1
+                                                                            (3)
+
+Question      Acceptable Answers                     Extra Information   Mark
+Number
+1(b)          protons                                                        1
+              neutrons                                                       1
+                                                                            (2)
+
+Question      Acceptable Answers                     Extra Information   Mark
+Number
+2(a)          straight
+                                                                            (1)
+
+Question      Acceptable Answers                     Extra Information   Mark
+Number
+2(b)          15(mm)
+                                                                            (1)
+
+Question      Acceptable Answers                     Extra Information   Mark
+Number
+2(c)          outside range of readings/table                                   1
+
+              beyond elastic limit/Hooke’s Law not                              1
+              obeyed /spring might break
+                                                                            (2)
+
+Question      Acceptable Answers                     Extra Information   Mark
+Number
+2(d)(i)       not a straight line/line is curved
+                                                                            (1)
+
+Question      Acceptable Answers                     Extra Information   Mark
+Number
+2(d)(ii)      rubber (band)                          any polymer
+              elastic (band)
+                                                                            (1)
+Question    Acceptable Answers                         Extra Information   Mark
+Number
+3(a)(i)     line drawn from ‘metal’ to pins, screws,
+            fuse ends
+                                                                              (1)
+
+Question    Acceptable Answers                         Extra Information   Mark
+Number
+3(a)(ii)    earth wire top left                                                1
+            fuse bottom right                                                  1
+                                                                              (2)
+
+Question    Acceptable Answers                         Extra Information   Mark
+Number
+3(a)(iii)   plastic casing/
+            double insulation
+                                                                              (1)
+
+Question    Acceptable Answers                         Extra Information   Mark
+Number
+3(a)(iv)    gets hot                                   independent marks       1
+            melts/blows /breaks                                                1
+                                                                              (2)
+
+Question    Acceptable Answers                         Extra Information   Mark
+Number
+3(a)(v)     stop cable (or wires) being pulled out
+            /grip cable (or wires)
+                                                                              (1)
+
+Question    Acceptable Answers                         Extra Information   Mark
+Number
+3(b)        get shock / electrocuted
+                                                                              (1)
+Question   Acceptable Answers                      Extra Information   Mark
+Number
+4(a)(i)    constant speed
+           constant velocity
+           constant motion
+           no acceleration
+                                                                          (1)
+
+Question   Acceptable Answers                      Extra Information   Mark
+Number
+4(a)(ii)   stationary
+           at rest
+           stopped
+           not moving
+                                                                          (1)
+
+Question   Acceptable Answers                      Extra Information   Mark
+Number
+4(b)       C                                                                  1
+           time going backwards                                               1
+
+           E                                                                  1
+           distance from entrance reducing/going                              1
+           backwards
+
+                                                                          (4)
+Question   Acceptable Answers     Extra Information      Mark
+Number
+5(a)       D                                                 1
+           E                                                 1
+                                                            (2)
+
+Question   Acceptable Answers     Extra Information      Mark
+Number
+5(b)(i)    longitudinal
+                                                            (1)
+
+Question   Acceptable Answers     Extra Information      Mark
+Number
+5(b)(ii)   sound/P-wave           ecf from (i)
+                                                            (1)
+
+Question   Acceptable Answers     Extra Information      Mark
+Number
+5(c)(i)    cycles per second      owtte
+                                                            (1)
+
+Question   Acceptable Answers     Extra Information      Mark
+Number
+5(c)(ii)   kilohertz              aps
+                                                            (1)
+
+Question   Acceptable Answers     Extra Information      Mark
+Number
+5(d)       (wave) speed = f x λ   allow any transposed
+                                  version
+                                                            (1)
+Question   Acceptable Answers      Extra Information      Mark
+Number
+6(a)(i)    cold air                                           1
+           dropping dop                                       1
+                                                             (2)
+
+Question   Acceptable Answers      Extra Information      Mark
+Number
+6(a)(ii)   conduction              any two in any order          1
+           radiation                                             1
+           evaporation
+                                                             (2)
+
+Question   Acceptable Answers      Extra Information      Mark
+Number
+6(b)       non-conducting          either way round              1
+           insulator               allow ‘insulating’            1
+                                   ‘non-conductor’
+           fibre-glass                                        1
+                                                             (3)
+
+
+Question   Acceptable Answers      Extra Information      Mark
+Number
+7(a)       density = mass/volume   allow symbols
+                                                             (1)
+
+Question   Acceptable Answers      Extra Information      Mark
+Number
+7(b)(i)    balance                 allow newton meter            1
+           weighing scales         dna ‘scales’                  1
+
+           rule
+                                                             (2)
+
+Question   Acceptable Answers      Extra Information      Mark
+Number
+7(b)(ii)   8.0(g/cm2)
+                                                             (1)
+
+Question   Acceptable Answers      Extra Information      Mark
+Number
+7(c)(i)    measuring cylinder
+
+                                                             (1)
+
+Question   Acceptable Answers      Extra Information      Mark
+Number
+7(c)(ii)   floats (in water)
+
+                                                             (1)
+Question   Acceptable Answers                         Extra Information   Mark
+Number
+8(a)(i)    voltage on secondary
+           greater than voltage on primary
+                                                                             (1)
+
+Question   Acceptable Answers                         Extra Information   Mark
+Number
+8(a)(ii)   alternating current
+                                                                             (1)
+
+Question   Acceptable Answers                         Extra Information   Mark
+Number
+8(b)       number of turns                                                    1
+           on primary coil dop                                                1
+                                                                             (2)
+
+Question   Acceptable Answers                         Extra Information   Mark
+Number
+8(c)       outside power station                      before pylon
+           /after generation                          /transmission
+                                                                             (1)
+
+Question   Acceptable Answers                         Extra Information   Mark
+Number
+9(a)(i)    not continuous/
+           two values only
+                                                                             (1)
+
+Question   Acceptable Answers                         Extra Information   Mark
+Number
+9(a)(ii)   continuing signal starts at intersection                              1
+           of signal and dotted line
+
+           any linking lines are vertical                                        1
+
+           signal going between                                                  1
+           only the two horizontal levels shown
+
+                                                                             (3)
+
+Question   Acceptable Answers                         Extra Information   Mark
+Number
+9(b)       easier to design/process/regenerate
+                                                                             (1)
+Question    Acceptable Answers                        Extra Information        Mark
+Number
+10(a)       voltage = current x resistance            or any transposed
+                                                      version
+                                                      allow symbols
+
+            V=IxR
+                                                                                  (1)
+
+Question    Acceptable Answers                        Extra Information        Mark
+Number
+10(b)(i)    charge/electrons / coulombs               dna ‘ions’
+
+                                                                                  (1)
+
+Question    Acceptable Answers                        Extra Information        Mark
+Number
+10(b)(ii)   lower/less/smaller / weaker / not as      dna ‘slower’ or ‘slows
+            strong                                    down’
+
+                                                                                  (1)
+
+Question    Acceptable Answers                        Extra Information        Mark
+Number
+10(c)(i)    variable resistor/rheostat                dna just ‘resistor’
+                                                                                  (1)
+
+Question    Acceptable Answers                        Extra Information        Mark
+Number
+10(c)(ii)   ammeter Y    0.8 (A)                                                      1
+
+            ammeter Z    1.2 (A)                                                      1
+
+                                                                                  (2)
+
+Question    Acceptable Answers                        Extra Information        Mark
+Number
+10(d)(i)    parallel
+                                                                                  (1)
+
+Question    Acceptable Answers                        Extra Information        Mark
+Number
+10(d)(ii)   any one of
+               • lights can be switched on/off
+                   independently
+               • if a light fails the others will
+                   remain on
+               • lights may not fade as extra light   dna same brightness
+                   switched on
+
+                                                                                  (1)
+Question    Acceptable Answers                      Extra Information          Mark
+Number
+11(a)(i)    any one of                                 •   (left to right)
+               • (left to right) decreasing                increasing
+                   wavelength                              frequency
+               • right to left, increasing             •   right to left,
+                   wavelength                              decreasing
+                                                           frequency
+                                                                                  (1)
+Question    Acceptable Answers                      Extra Information          Mark
+Number
+11(a)(ii)   (same) speed (in a vacuum/in space/in   speed of 300 million m/s
+            air)
+                                                    allow … same velocity
+            can travel through vacuum
+
+            can all be
+            reflected/refracted/polarised/
+            diffracted/interfere
+
+            can all transmit energy
+
+                                                                                  (1)
+Question    Acceptable Answers                      Extra Information          Mark
+Number
+11(b)       microwaves … internal heating …         all correct         (3)
+
+            infra-red ……. skin burns                any two correct (2)
+
+            ultraviolet …… damage to surface        any one correct     (1)
+
+            gamma ……… mutations and …
+
+
+
+
+                                                                                  (3)
+Question    Acceptable Answers                      Extra Information          Mark
+Number
+11(c)       (satellite)/(tele) communications       transmit data
+
+            heating if qualified
+                                                    dna signals in fibre
+            mobile phone network / GPS /radar       optics
+                                                                                  (1)
+Question     Acceptable Answers                        Extra Information         Mark
+Number
+12(a)(i)     electron
+                                                                                    (1)
+Question     Acceptable Answers                        Extra Information         Mark
+Number
+12(a)(ii)    not regular/irregular/not constant        Allow emit different
+             /erratic/not steady /unpredictable / no   number of nuclei every
+             set pattern                               time
+                                                                                    (1)
+Question     Acceptable Answers                        Extra Information         Mark
+Number
+12(a)(iii)   Geiger Muller/GM tube/counter / cloud     allow Geiger
+             chamber / gamma camera / spark            counter/detector
+             counter
+                                                                                    (1)
+Question     Acceptable Answers                        Extra Information         Mark
+Number
+12(b)        time from two appropriate activities                                       1
+             shown clearly on the graph
+
+             200 (million years)                       or ± 10 (million years           1
+
+                                                                                    (2)
+
+
+uestion      Acceptable Answers                        Extra Information         Mark
+Number
+13(a)(i)     chemical
+                                                                                    (1)
+Question     Acceptable Answers                        Extra Information         Mark
+Number
+13(a)(ii)    kinetic
+                                                                                    (1)
+Question     Acceptable Answers                        Extra Information         Mark
+Number
+13(b)(i)     125 (2) watts/W / J/s (1)                 allow (1) for clear
+                                                       indication that
+             7500 W (2)                                4 minutes = 240 seconds
+
+             7500 (1)
+
+                                                                                    (1)
+Question     Acceptable Answers                        Extra Information         Mark
+Number
+13(b)(ii)    efficiency                                Allow ‘directly
+              = useful (energy) (output) (× 100%)      proportional’
+                 total (energy) (output)
+                                                       Allow ‘power’
+                                                                                    (3)
+Question    Acceptable Answers                Extra Information                     Mark
+Number
+14(a)(i)    0.1 (s) or 1/10 (s)               allow (1) for clear indication that
+                                              the time interval is for five
+                                              spaces
+                                                                                       (2)
+
+Question    Acceptable Answers                Extra Information                     Mark
+Number
+14(a)(ii)   730 mm/s                          allow ecf from part ai
+
+                                              allow (1) for clear indication
+                                              that
+                                              (average) speed
+                                              = distance ÷ time (taken)
+                                                                                       (2)
+
+Question    Acceptable Answers                Extra Information                     Mark
+Number
+14(b)       centre of X at the start of the   judge by eye
+            downwards arrow
+                                                                                       (1)
+
+
+
+
+Question    Acceptable Answers                          Extra Information           Mark
+Number
+15          N                S                          on either diagram
+            S                N
+            N                S
+            S   (1)          N    (1)
+                                                                                       (2)
+Question    Acceptable Answers                   Extra Information             Mark
+Number
+16(a)(i)    either -273 (°C) or minus 273 (°C)   do not credit just ‘273’
+                                                                                  (1)
+
+Question    Acceptable Answers                   Extra Information             Mark
+Number
+16(a)(ii)   293                                  or ecf ai + 20 and addition
+                                                 correct
+
+                                                 credit with (1)
+                                                 either 273 + 20
+                                                 or positive integer from
+                                                 ai+20
+                                                                                  (2)
+
+Question    Acceptable Answers                   Extra Information             Mark
+Number
+16(b)(i)    speed/velocity/kinetic energy/KE /   dna
+            /movement (energy)/momentum          pressure/temperature/
+            /collisions                          volume/energy / vibration
+                                                                                  (1)
+
+Question    Acceptable Answers                   Extra Information             Mark
+Number
+16(b)(ii)   increases/gets bigger                                                     1
+
+            stays the same/does not change                                            1
+
+                                                                                  (2)
+Question    Acceptable Answers                Extra Information                 Mark
+Number
+17(a)(i)    (total) clockwise moment(s) =     allow ‘turning effect’ for
+            (total) anticlockwise moment(s)   ‘moment’
+
+                                              dna sum of clockwise = sum
+                                              of anticlockwise
+
+                                              allow ‘force × distance’ is
+                                              the same on both sides of
+                                              the fulcrum/turning
+                                              point/line
+
+                                              allow moment same on both sides
+
+
+                                              dna ‘turning force’ for
+                                              ‘moment’
+                                                                                   (1)
+
+Question    Acceptable Answers                Extra Information                 Mark
+Number
+17(a)(ii)   18 (kN)                           allow (1) for clear indication
+                                              that weight (of concrete
+                                              block) x 8 = 24 x 6
+
+                                                                                   (2)
+
+Question    Acceptable Answers                Extra Information                 Mark
+Number
+17(b)(i)    weight = mass × g                 or any correctly transposed
+            W = mg                            version
+
+                                                                                   (1)
+
+Question    Acceptable Answers                Extra Information                 Mark
+Number
+17(b)(ii)   either 2 600 (2) kg (1)           allow (1) for clear indication
+                                              that
+            or 2.6 tonnes /t      (3)         mass = weight ÷ 10
+                                              any weight
+            2 400 kg scores (2)
+                                                                                   (3)
+Further copies of this publication are available from
+International Regional Offices at www.edexcel.com/international
+
+For more information on Edexcel qualifications, please visit www.edexcel.com
+Alternatively, you can contact Customer Services at www.edexcel.com/asktheexpert or on + 44 1204 770 696
+
+Edexcel Limited. Registered in England and Wales no.4496750
+Registered Office: One90 High Holborn, London, WC1V 7BH
+

@@ -1,0 +1,442 @@
+Mark Scheme (Results)
+
+Summer 2025
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page
+at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress in
+their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across 70
+countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2025
+Question Paper Log Number P75829A
+Publications Code 4PH1_2PR_2506_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2025
+General Marking Guidance
+
+
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as they
+                mark the last.
+            •   Mark schemes should be applied positively. Candidates must
+                be rewarded for what they have shown they can do rather than
+                penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade boundaries
+                may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be awarded.
+                Examiners should always award full marks if deserved, i.e. if
+                the answer matches the mark scheme. Examiners should also
+                be prepared to award zero marks if the candidate’s response
+                is not worthy of credit according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of the
+                mark scheme to a candidate’s response, the team leader must
+                be consulted.
+            •   Crossed out work should be marked UNLESS the candidate has
+                replaced it with an alternative response.
+ Question
+                                       Answer                                Notes               Marks
+ number
+1 (a) (i)      idea of rubbing / friction;                        condone rubbing between          2
+                                                                  particles
+               (causing) transfer of electrons;                   reject transfer of
+                                                                  protons/positive charge
+
+        (ii)   like / identical / (the) same / similar;           allow equivalent phrases         2
+                                                                  e.g. both have negative
+                                                                  (charges)
+                                                                  ignore unqualified
+                                                                  negative, positive
+               repulsive / repelling / repulsion;                 allow equivalent phrases
+                                                                  ignore opposite
+
+
+  (b)          idea that earthing prevents the metal channels /   allow idea that                  2
+               particles from becoming charged;                   {charge/electrons/current}
+                                                                  can pass {through the
+                                                                  earth wire / to earth /
+                                                                  ground}
+
+                                                                  allow idea that
+                                                                  channel/particles remain
+                                                                  neutral/become
+                                                                  discharged
+
+               prevents a spark from occurring;                   allow idea that risk of
+                                                                  spark is reduced
+                                                                  ignore references to
+                                                                  explosions
+
+
+
+                                                                      Total for Question 1 = 6 marks
+  Question
+                                       Answer                                Notes              Marks
+  number
+2  (a)                                                              ignore references to          2
+                                                                    electrons
+                (nuclei with) same number of protons;               allow same atomic
+                                                                    number
+                                                                    ignore same element
+                different number of neutrons;                       allow different (atomic)
+                                                                    mass, nucleon/mass
+                                                                    number
+
+
+   (b)   (i)    A (92);                                                                           1
+
+                B is incorrect because this is the number of
+                neutrons
+                C is incorrect because this is the number of
+                nucleons
+                D is incorrect because this is the nucleon number
+                and proton number added together
+
+         (ii)   neutron;                                            ignore n                      1
+                                                                    condone spelling
+                                                                    mistakes
+
+
+   (c)   (i)    recognition that 46 minutes is 2 half-lives;        allow attempt to halve        2
+                                                                    twice in calculation
+                correct final evaluation;
+
+                e.g.
+                46 ÷ 23 = 2 OR 60 × ½ × ½                           allow 2 half-lives seen
+                                                                    explicitly in working
+                (mass =) 15 (g)
+
+         (ii)   C(                );                                                              1
+
+                A is incorrect because neither the number of
+                neutrons or protons has changed
+                B is incorrect because a neutron has been added
+                with no change to the number of protons
+                D is incorrect because a proton has been added
+                with no change to the number of neutrons
+
+
+
+                                                                      Total for Question 2 = 7 marks
+ Question
+                                      Answer                                   Notes               Marks
+  number
+3 (a)           any two from:                                       ignore references to cost        2
+                 MP1. idea that it is renewable;                    allow idea that resource
+                                                                    will not run out
+                MP2. does not produce carbon dioxide /              allow does not contribute
+                     greenhouse gases;                              to global warming
+                                                                    ignore toxic/polluting
+                                                                    gases
+                MP3. does not produce sulfur dioxide / oxides of    ignore toxic/polluting
+                     nitrogen / acid rain;                          gases
+                MP4. idea that it is reliable / tides are           allow doesn’t depend on
+                     dependable;                                    sunlight, wind etc.
+                                                                    condone can be used at
+                                                                    any time
+                MP5. does not produce radioactive waste;
+
+
+   (b)          any two from:                                       ignore references to cost        2
+                 MP1. potential impact on wildlife;                 allow idea that it blocks
+                                                                    migration routes, wading
+                                                                    bird habitats etc.
+                MP2. idea that it cannot (always) provide           allow idea that (electrical)
+                     electricity when needed (e.g. at high tide);   output varies
+                MP3. changes shipping routes;
+                MP4. idea that tides may vary (over time);
+                MP5. idea that not suitable in all locations;       allow idea that it doesn’t
+                                                                    work if not near the sea
+
+   (c)   (i)    substitution;                                       allow use of g = 9.8, 9.81       2
+                                                                    (N/kg)
+                                                                    condone substitution of
+                                                                    mass in grams for this mark
+                                                                    only
+                evaluation;
+
+                e.g.
+                energy transferred = 1 × 10 × (8.0)
+                (energy transferred =) 80 (J)                       allow 78, 78.4, 78.5, 78.48
+                                                                    (J)
+
+         (ii)   conversion of kW to W;                                                               3
+                setting up calculation;                             allow ecf from (i) and from
+                                                                    incorrect power conversion
+                evaluation;
+                                                                    answers between 3000 and
+                                                                    3100 (kg) scores 2 marks
+                e.g.
+                240 000 kW = 240 000 000 W
+                240 000 (000) = mass × 10 × 8(.0) (÷ 1)             allow use of ratio e.g. mass
+                                                                    = 240 000 (000) / 80
+                (mass of water =) 3 000 000 (kg)                    allow 3(.0) × 106 (kg)
+                                                                    allow answers between
+                                                                    3 000 000 and 3 100 000 (kg)
+
+                                                                        Total for Question 3 = 9 marks
+ Question
+                                       Answer                                 Notes              Marks
+  number
+4 (a)                                                              all marking points can be        3
+                                                                   awarded from labelled
+                                                                   diagram
+
+                two coils (of wire);                               allow two coils drawn in
+                                                                   diagram even if not
+                                                                   labelled as “coils”
+
+                secondary coil has more turns than primary coil;   allow RA
+                                                                   condone more coils on
+                                                                   secondary
+                                                                   relative numbers of turns
+                                                                   can be inferred from
+                                                                   diagram
+
+                iron core (linking the coils);                     allow “magnetically soft”
+                                                                   for iron
+                                                                   allow both coils wound
+                                                                   round a single iron core
+
+
+   (b)   (i)    input power = output power;                        allow if expressed in            1
+                                                                   terms of voltages and
+                                                                   currents e.g. VpIp = VsIs
+                                                                   allow p/s, 1/2, in/out,
+                                                                   i/o for subscripts
+
+         (ii)   substitution;                                                                       3
+                rearrangement;
+                evaluation;
+
+                e.g.
+                230 × 4.5 = V × 0.21
+                V = 230 × 4.5 / 0.21
+                (V =) 4900 (V)                                     allow 5000, 4930, 4929,
+                                                                   4928.6, 4928.57… (V)
+                                                                   condone 4928, 4928.5 (V)
+
+
+
+                                                                        Total for Question 4 = 7 marks
+ Question
+                                      Answer                                    Notes               Marks
+  number
+5 (a)                                                                 ignore any additional           2
+                                                                      arrows
+                arrow drawn vertically downwards such that its line   judge by eye
+                of action passes through the centre of the ball;      ignore starting position of
+                                                                      arrow
+                arrow labelled “weight”;                              allow force due to
+                                                                      gravity, gravitational
+                                                                      force
+                                                                      ignore gravity
+
+
+   (b)   (i)    initial momentum calculated;                          ignore any minus signs          4
+                final momentum calculated;                            allow if calculated in
+                evaluation of change in momentum;                     kg m/s or g m/s
+                consistent unit;
+                                                                      change in momentum of
+                                                                      0.034(2) scores first two
+                                                                      marks
+                e.g.
+                (initial momentum = 0.057 × 2.5 =) 0.14               allow 0.142, 0.143,
+                                                                      0.1425
+                (final momentum = 0.057 × 1.9 =) 0.11                 allow 0.108, 0.1083
+                (change in momentum = 0.14 + 0.11 =) 0.25             allow 0.251, 0.2508
+                kg m/s                                                allow N s
+                                                                      allow g m/s only if
+                                                                      consistent with values
+
+         (ii)   substitution into given formula;                      allow ecf from (i)              3
+                                                                      ignore units
+                evaluation;
+                direction of force = upwards;                         allow upwards arrow
+                                                                      ignore north
+
+                e.g.
+                (force =) 0.25 / 0.0060
+                (force =) 42 (N)                                      allow 41-42 (N)
+                direction = upwards
+   (c)          any two marks max. from:                              related to variables            6
+                 MP1. independent variable is type of ball;           allow material of ball
+                 MP2. dependent variable is height of bounce;         allow coefficient of
+                                                                      restitution
+                MP3. any named control variable;                      e.g. drop height, surface
+                                                                      used, temperature of
+                                                                      ball, released from rest
+
+                any two marks max. from:                              related to accuracy
+                MP4. ensure distances are measured vertically;        allow ruler/tape measure
+                                                                      perpendicular to ground
+                                                                      can be awarded from
+                                                                      well-drawn diagram
+                MP5. use of set square;
+                MP6. measure at eye level;                            ignore unqualified “avoid
+                                                                      parallax”
+MP7. use of (slow motion) camera to measure   ignore use of light gates
+     height;
+
+any two marks max. from:                      related to reliability
+MP8. repeats taken for each ball;             allow repeat
+                                              investigation
+MP9. identify anomalies;
+MP10. calculate mean values;                  allow average for mean
+
+
+
+
+                                               Total for Question 5 = 15 marks
+ Question
+                                      Answer                                 Notes             Marks
+  number
+6 (a)    (i)    (wave) speed = frequency × wavelength;              allow standard symbols        1
+                                                                    and rearrangements i.e.
+                                                                    λ=v/f
+                                                                    allow v, c and s for
+                                                                    speed
+
+         (ii)   substitution;                                                                     3
+                rearrangement;
+                evaluation in mm to at least 2s.f.;
+
+                e.g.
+                3.0 × 108 = 1.6 × 1011 × λ
+                λ = 3.0 × 108 / 1.6 × 1011
+                λ = (0.0019 (m) =) 1.9 (mm)                         allow 1.88, 1.875 (mm)
+                                                                    condone 1.87 (mm)
+
+
+   (b)          idea that wavelength has increased (over time);     allow wavelength has          2
+                                                                    stretched
+                                                                    ignore wavelength has
+                                                                    expanded
+                                                                    ignore red-shift
+                because Universe is expanding;
+
+
+   (c)          (most galaxies show a) red-shift because they are   condone use of stars,         4
+                moving away (from Earth / each other);              planets, objects for
+                                                                    galaxies for this
+                                                                    marking point only
+
+                further galaxies show a greater red-shift;
+
+                further galaxies are travelling (away from Earth)   allow faster galaxies
+                faster;                                             have greater red-shift
+
+                idea that all matter must have originated from a
+                single point;
+
+
+
+                                                                     Total for Question 6 = 10 marks
+  Question
+                                        Answer                                   Notes              Marks
+  number
+7  (a)           mention of infrared (radiation);                      allow IR for infrared          2
+                 idea that surface is a poor absorber (of infrared);   allow idea that surface is
+                                                                       a (good) reflector
+                                                                       condone surface reflects
+                                                                       heat
+
+
+   (b)           lid traps air;                                        allow steam/gas for air        2
+                                                                       ignore traps heat/energy
+                 which reduces/stops convection (currents);            allow reduces evaporation
+
+
+   (c)   (i)     suitable tangent drawn at point on curve              if extrapolated, line          1
+                 corresponding to a temperature of 40 °C;              should intersect
+                                                                       temperature axis between
+                 e.g.                                                  56 and 64 °C
+
+
+
+
+         (ii)    attempt at gradient calculation;                      allow ecf from (i)             3
+                                                                       allow any clear change in
+                                                                       temperature divided by a
+                                                                       change in time
+                 gradient evaluated correctly;                         allow range of 0.14 – 0.21
+                 minus sign included in answer;                        mark independently
+
+                 e.g.
+                 gradient = (18 – 60) / (250 – 0)
+                 gradient = (−)0.17 (°C/minute)
+                 gradient = − 0.17 (°C/minute)
+
+         (iii)   curve drawn consistently below existing curve;        curve may start at 80°C,       2
+                                                                       but does not have to for
+                                                                       this mark
+                 curve starts at same initial temperature and does     DOP
+                 not decrease below 20°C;
+
+
+
+                                                                        Total for Question 7 = 10 marks
+ Question
+                                       Answer                                      Notes              Marks
+  number
+8 (a)          20 000 (Hz);                                              allow if full range given         1
+                                                                         i.e. 20 - 20 000 (Hz)
+                                                                         allow 20 kHz but
+                                                                         matching unit needed
+
+   (b)         evaluation of time period;                                                                  4
+               use of f = 1/T;                                           allow ecf from incorrect
+                                                                         T for this mark only
+               evaluation of frequency;
+               consistent conclusion comparing calculated frequency      this mark can only be
+               to answer in (a);                                         awarded if a frequency
+                                                                         calculation has been
+                                                                         attempted
+                                                                         allow ecf from (a)
+
+               e.g.
+               T = 4 × 20 × 10−6 = 8 × 10−5 (s)
+               f = 1 / 8 × 10−5
+               f = 12 500 (Hz)
+               this is within human hearing range so can be heard
+
+
+         (c)   A (10 × 10−6 seconds per square, 5 mV per square);                                          1
+
+               B is incorrect because this will cause the amplitude to decrease
+               C is incorrect because this will cause there to be four waves on the screen
+               D is incorrect because this will cause there to be four waves on the screen and the
+               amplitude to decrease
+
+
+
+                                                                          Total for Question 8 = 6 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

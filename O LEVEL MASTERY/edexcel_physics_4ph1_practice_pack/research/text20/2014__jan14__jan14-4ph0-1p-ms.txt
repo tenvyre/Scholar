@@ -1,0 +1,682 @@
+Mark Scheme (Results)
+
+January 2014
+
+
+International GCSE
+Physics (4PH0) Paper 1P
+Science Double Award (4SC0) Paper 1P
+
+Edexcel Level 1/Level 2 Certificates
+Physics (KPH0) Paper 1P
+Science (Double Award) (KSC0) Paper 1P
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit our
+qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively, you can
+get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been involved in
+education for over 150 years, and by working across 70 countries, in 100 languages,
+we have built an international reputation for our commitment to high standards and
+raising achievement through innovation in education. Find out more about how we can
+help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2014
+Publications Code UG037848
+All the material in this publication is copyright
+© Pearson Education Ltd 2014
+General Marking Guidance
+
+
+
+ All candidates must receive the same treatment. Examiners must mark
+  the first candidate in exactly the same way as they mark the last.
+ Mark schemes should be applied positively. Candidates must be rewarded
+  for what they have shown they can do rather than penalised for
+  omissions.
+ Examiners should mark according to the mark scheme not according to
+  their perception of where the grade boundaries may lie.
+ There is no ceiling on achievement. All marks on the mark scheme should
+  be used appropriately.
+ All the marks on the mark scheme are designed to be awarded.
+  Examiners should always award full marks if deserved, i.e. if the answer
+  matches the mark scheme. Examiners should also be prepared to award
+  zero marks if the candidate’s response is not worthy of credit according
+  to the mark scheme.
+ Where some judgement is required, mark schemes will provide the
+  principles by which marks will be awarded and exemplification may be
+  limited.
+ When examiners are in doubt regarding the application of the mark
+  scheme to a candidate’s response, the team leader must be consulted.
+ Crossed out work should be marked UNLESS the candidate has replaced
+  it with an alternative response.
+    Question
+                                        Answer                                             Notes                     Marks
+    number
+
+1    (a)          C (the walls)                                                                                            1
+
+     (b)          D (40%)                                                                                                  1
+
+     (c)   (i)    Any two of –                                                                                             2
+
+                     Fibres are good insulators / bad conductors;
+
+                     Air is a bad conductor / good insulator;       no marks for
+
+                     Because air particles are widely spaced;          ‘air is trapped’ as is given in stem
+
+                     conduction requires solids/does not occur in      conduction/convection mechanism described
+                      gases;
+                                                                         e.g. air can’t convect up through layers
+
+
+           (ii)   stopping /reducing (formation of) convection                                                             2
+                                                                     allow
+                  currents;
+                                                                     air is trapped
+                                                                     fibres prevent movement of air
+                  air in the insulation can’t move/eq;
+
+
+
+                                                                                                                Total 6 marks
+    Question
+                                     Answer                                                 Notes                        Marks
+    number
+
+2    (a)       MP1. Ray reflects correctly (by eye, any ray                                                                  3
+                 straight down the page (allow +/- 10), ignore
+                 horizontal displacement);
+
+               MP2. Normal shown / construction line between
+                 actor and image;                                                             MP3
+                                                                                     MP2
+               MP3. Reflected ray projecting back to image;
+
+                                                                                        MP1
+
+
+
+
+                                                                                           not spread out from 1 point
+                                                                       for MP1
+
+2    (b)       any one from:                                           ignore                                                1
+
+               cannot be formed on a screen/eq ;                       what is seen in a mirror
+               rays do not actually come from there ;                  not real
+               rays {diverge/don’t actually cross} after reflection;   properties of image in mirror, e.g. inverted,
+               image formed by extension (backwards) of light          same distance
+               rays
+(c)   (i)    Any suitable example;                                   Allow                                                 1
+
+             e.g.                                                    seismic (P-) waves,
+              sound,                                                 waves in a (slinky) spring
+             ultrasound,
+             deep water waves
+      (ii)   vibrations/oscillations are parallel or                 allow vibrations up and down for                      3
+             perpendicular;                                          perpendicular
+                                                                           vibrations back and forward for parallel
+             To direction of energy transfer/ direction of travel;   Accept suitably labelled diagrams
+             Correct identification of both types;                   a correct description of either wave = 2 marks
+                                                                      e.g.
+                                                                     Transverse:
+
+
+
+
+                                                                     Longitudinal:
+
+
+
+                                                                     ignore:
+                                                                      examples of either type of waves
+
+                                                                     if no other mark, accept
+                                                                     descriptions of pressure changes or clear
+                                                                     diagram(s) showing compression and
+                                                                     rarefaction for 1 mark only
+
+                                                                                                                 Total 8 marks
+    Question
+                                          Answer                                                 Notes                     Marks
+    number
+
+3     (a)   (i)     power = voltage x current;                              Accept rearrangements and symbols                    1
+
+                                                                            e.g. current = power  voltage, P=IV, I=P/V
+
+                                                                            ignore
+
+                                                                             a triangle mnemonic
+                                                                            an eqn in units
+            (ii)    2.9 (A);                                                Accept 2.92 (A), 2.916 (A)                           1
+
+      (b)   (i)     Any three of :                                          allow:                                               3
+
+                    MP1. if current gets too high/exceeds 13A or a set
+                      value;
+                    MP2. fuse (wire) melts / breaks;                        fuse blows
+                    MP3. breaking circuit / switching off;                  stops current /flow of electrons
+                    MP4. prevents cable over heating;
+
+            (ii)    any one of:                                             allow RA                                             2
+                    MP1. cable can’t be fully extended;
+                    MP2. limits the use of the extension cable;
+                    MP3. can’t exceed 1200 W;
+                    MP4. can’t reach 10.0 (A) / max working value/eq;
+
+                    AND
+                                                                            ignore vague comments re energy or power
+                     (because otherwise) 5 A fuse will blow/ will cut the
+                                                                            being too much or too high
+                    power;
+
+            (iii)   (to prevent) the cable overheating/OWTTE;                                                                    1
+
+                                                                                                                      Total 8 marks
+Question
+                                  Answer                                              Notes                     Marks
+number
+
+4 (a)      Position of poles indicated correctly near end of   Allow                                                2
+           magnet;
+                                                               at the end of the magnet
+           S on L AND N on R ;
+                                                               within ¼ or either end
+
+
+
+
+  (b)      Any suitable method, e.g.                           allow suitably clear diagram(s)                      3
+
+               Place plotting compass at side/end of          reject for one mark ‘charges’
+                magnet;
+
+               Mark position of end of compass;
+                                                               ignore comments about finding the direction of
+               Move end of compass needle to new mark         the field
+                (and repeat);
+
+           OR
+
+           o    Place magnet under paper / plastic;
+                                                               allow:
+           o    Sprinkle iron filings over;                    steel dust for iron filings
+                                                               place for sprinkle
+           o    Tap paper gently (to reveal pattern);
+
+                                                                                                           Total 5 marks
+Question
+                                          Answer                                        Notes                       Marks
+number
+
+5   (a)    (i)    starting height (of the toy car);                                                                     1
+
+           (ii)   a positive correlation between the 2 key           NB response needs to mention both key              1
+                  variables, eg                                      variables
+
+                  The higher the (starting) height, the faster the
+                  (final) speed / speed at bottom;
+
+    (b)           use a ruler or a set square ;                      Allow
+
+                  further detail;                                    suitably labelled diagram drawn in the space
+                                                                     below
+                  e.g.
+
+                  held vertically                                                                                       2
+                                                                     perpendicular to bench
+                  check for zero error
+
+                  thickness of board taken into account
+
+                  avoid parallax errors
+    Question
+                                         Answer                                                   Notes                       Marks
+    number
+
+5    (c)   (i)    any one of the following ideas;                                                                                 2
+                     o speed might have increased / changed on slope       accept slowed down
+                     o car might have accelerated
+                     o other forces could be acting
+                                                                           ignore timing errors
+                  hence
+                  (she has) calculated the average speed;
+           (ii)   any three from:                                          Acceptable approaches, e.g. -                      Max 3
+                                                                           Light gate and data logger computer;
+                  MP1. Suitable equipment / method chosen;                 Placed at end of ramp;
+                                                                           With interrupter of some description on toy car;
+                                                                           OR
+                  MP2. Detail of measuring the distance;                   Attach ticker tape to car;
+                                                                           Find the part of the tape that matches end of
+                                                                           the ramp;
+                  MP3. Detail of measuring the time;                       Work out distance over time for a small
+                                                                           section;
+                                                                           OR
+                                                                           Film with video camera;
+                  MP4. Detail of experimental set-up;
+                                                                           With scale marked in background;
+                                                                           Measure from frame by frame playback;
+                                                                           OR
+                  MP5. Speed at bottom = 2 x total distance  total time   motion sensor(near bottom of ramp);
+                    (assuming constant acceleration from rest) / idea of   facing up the ramp;
+                    doubling;                                              readings taken at the bottom;
+
+                  allow MP5 independent of other marks
+Question
+                                 Answer                                              Notes                          Marks
+number
+
+5   (d)    Any three of                                         Acceptable ideas include-                            Max 3
+                                                                error from starting / stopping stopclock / effect
+           timing variation;                                    of reaction time (IGNORE ‘human error’)
+           distance variation /accuracy of starting position;   car not running straight/ramp not even
+                                                                effect of (rolling) friction
+           friction effect;                                     effect of air resistance/drag
+                                                                friction not constant
+           poor ‘launch’;
+                                                                car pushed at start
+                                                                car hits side of ramp
+
+                                                                ignore different car/changing slope height
+
+                                                                                                             Total 12 marks
+Question
+                                Answer                                          Notes                      Marks
+number
+
+6   (a)    MP1. Substitution into correct equation;                                                              4
+
+           MP2. Rearrangement;
+
+           MP3. Divide by 2;
+
+           MP4. Conversion between km and m;                Accept x 1000 at any point in calculation
+
+           e.g.
+
+           1.5 x 1000 = 1500
+
+           Speed = distance
+                     0.26
+           Distance = 1500 x 0.26 = 390 (m)                 0.39 gets 2 marks
+
+           So distance to fish = 195 m                      390 gets 3 marks
+
+    (b)    Any two of                                                                                            2
+
+           MP1. Reflected from different depths within
+             shoal;
+
+           MP2. So (reflected pulse(s)) travels different
+             distances;
+
+           MP3. Fish move;
+
+           MP4. Reflection from sea bed;
+
+                                                                                                        Total 6 marks
+    Question
+                                       Answer                                    Notes                        Marks
+    number
+
+7    (a)   (i)    Weight = mass x g;                         allow in accepted symbols                            1
+
+                                                             ignore units, triangle eqns
+
+           (ii)   700;                                                                                            1
+
+                  N / newton(s);                             ignore kg m/s2                                       1
+
+     (b)          EXPANATIONS ( not descriptions)                                                                 4
+
+                  Any four from:
+
+                  MP1. Weight / resultant force downwards;   allow suitable labels on graph
+
+                  MP2. so at first (skydiver) accelerates;
+
+                  MP3. but drag increases with speed;
+
+                  MP4. hence resultant force decreases;
+
+                  MP5. so acceleration then decreases;
+
+                  MP6. so forces eventually balanced;        drag = weight
+
+                  MP7. causing terminal velocity;            allow constant speed for terminal velocity but
+                                                             not maximum speed
+Question
+                                 Answer                                               Notes                         Marks
+number
+
+  (c)      Arrow up labelled     drag / air resistance/air       independent marks                                      3
+           friction;
+                                                                 Judged by eye throughout
+           Arrow down labelled         weight;
+                                                                 No requirement for arrows to be attached to
+           arrows approximately equal length;                    centre of mass
+
+  (d)      smooth reduction in velocity;                         any line or curve except along the t = 40 s line       2
+
+           to a new lower terminal/constant positive velocity;   Ignore attempts to show effects of opening the
+                                                                 parachute or reaching the ground
+           e.g. –
+
+
+
+
+                                                                                                             Total 12 marks
+    Question
+                                         Answer                                               Notes                          Marks
+    number
+
+8     (a)           Substitution into correct equation;                  No credit for merely quoting the equation as            2
+                                                                         E = IVt is given on p2.
+                    Calculation;
+
+                    e.g. -                                               62.9 (J)
+                    1.3 x 10.3 x 4.7;
+                    63 (J);
+      (b)   (i)     Work done = force x distance moved (in the           Accept rearrangements and symbols                       1
+                    direction of the force);
+                                                                         e.g. force = work
+                                                                                      distance
+                                                                         W=Fxd
+                                                                         F=W/d
+            (ii)    Substitution into correct equation;                                                                          2
+
+                    Calculation;
+
+                    e.g. -
+                    Work done = 20 x 0.85;
+                    17 (J);
+            (iii)   Value given in 8(b)(ii);                             Allow GP(E)                                             1
+
+      (c)   (i)     Efficiency = useful energy output divided by total   Accept efficiency in terms of work or power and         1
+                    energy input;                                        percentage
+
+                                                                         e.g. Efficiency = (work out / work in) x 100 %
+
+            (ii)    17 divided by 63;                                    Allow ecf answer from b(ii) [or (b)(iii)] divided       2
+                                                                         by answer from (a)
+                    0.27;
+                                                                         Allow 27%
+
+                                                                                                                       Total 9 marks
+    Question
+                                           Answer                                                 Notes                             Marks
+    number
+
+9   (a)   Clip      Any five from:                                                                                                        5
+
+          diagram   Basic plan –                                            allow suitable labelled additions to diagram
+
+                    MP1. Add (known value) masses one at a time;
+
+                    MP2. Measure length of the spring;
+
+                    MP3. Find extension;
+
+                    Results –
+                                                                            Force or load or mass against extension or
+                    MP4. Draw graph with suitable named axes;               length
+
+                    Accuracy –
+
+                    MP5. Detail of spring measurement, e.g. measure
+                      from same part each time/ fiducial marker;
+
+                    MP6. Make sure spring stationary before reading;
+
+                    MP7. repeat readings by taking off masses;
+
+                    MP8. Check value of masses on a balance;
+
+                    MP9. Check ruler vertical or parallel to spring/ hold
+                      ruler in clamp / avoid parallax errors;
+9   (b)             MP1. straight line only;                                                                                              3
+
+                    MP2. axes labelled force/weight and extension;          units not needed, any orientation
+                                                                            allow for 2 marks max:
+                    MP3. DOP line through origin;                           graph of force and length, st line with intercept
+    (c)             returns to original length / shape;                                                                                   2
+                    when (stretching) force is removed;
+                                                                                                                                Total 10 marks
+ Question
+                                              Answer                                              Notes                     Marks
+ number
+
+10   (a)   (i)     B radio waves                                                                                                1
+
+           (ii)    C Microwaves and radio waves travel at the same speed                                                        1
+                   in a vacuum.
+
+           (iii)   any one sensible property;                                  Allow                                            1
+
+                   e.g.                                                        can penetrate the ionosphere,
+                   travels (very) fast                                         can carry more information (than radio)
+                   travel at speed of light                                    higher frequency /shorter wavelength (than
+                   can be coded                                                radio)
+                   can travel in vacuum                                        minimal diffraction
+
+     (b)           Quantities substituted in the correct equation;             No credit for quoting the equation as v =        4
+                                                                               2πr/T is given on page 2.
+                   Rearrangement;
+                                                                               sub and rearrange in either order
+                   Calculation;
+
+                   Conversion from hours/days to s at any point (implicit if
+                   correct ans in km);                                         allow 3600 or 86 400 seen
+
+                   e.g.
+                   3.1 = 2 x π x r
+                         (24 x 3600)
+                   r = 3.1 x 24 x 3600
+                                                                               Allow 42630, 42628
+                           2π
+                                                                               Allow 42622 (from  = 3.142)
+                   r = 42 600 km
+10   (c)   any suitable point;                                                                                 1
+
+            e.g.                                                  Allow idea of geostationary orbit
+           Satellite always appears in same part of sky
+           satellite always about the same point on the Earth
+           no need (for satellite dish) to track
+           because it orbits in the same time the earth rotates
+                                                                                                      Total 8 marks
+ Question
+                                      Answer                                               Notes                              Marks
+ number
+
+11   (a)          Electrical;                                                                                                      2
+                  Chemical / potential;
+     (b)   (i)    Charge = current x time;                         Accept rearrangements and standard symbols                      1
+                                                                   e.g. current = charge
+                                                                                    time
+                                                                   Q=Ixt
+                                                                    I=Q/t
+                                                                   ignore units
+           (ii)   Substitution;                                                                                                    3
+
+                  Calculation;
+
+                  Matching correct unit i.e. coulomb/C;            Allow mC
+
+                  e.g.
+                  Q = 400 x 3.5 x 3600
+                       1000
+                  5000
+                                                                   Allow 5040
+                  C
+                                                                   MAX 2 if
+                                                                   time not converted into s (1.4, 1400, 60, 60 000,seen)
+                                                                   POT error seen
+     (c)          Longer (charging) time needed;                                                                                   2
+
+                  Any one of
+
+                  P=IV;
+
+                  Lower current OR charge (supplied at a) lower
+                  rate;
+
+                  rate of charging lower/ less energy available;
+
+                                                                                                                            Total 8 marks
+ Question
+                                       Answer                                            Notes                   Marks
+ number
+
+12   (a)   (i)    Any two sources:                                                                                   2
+
+                  MP1. radiation from rocks/buildings/radon gas;
+
+                  MP2. cosmic radiation / radiation from the Sun /   Ignore : cosmic microwave (background)
+                    stars;                                           radiation /cmbr
+
+                  MP3. radiation from medical sources;               allow named radioactive isotopes
+
+                  MP4. nuclear waste / accidents;                    accept fire / smoke detector
+
+                  MP5. some foods e.g. coffee, bananas;
+
+           (ii)   Any three of                                       Accept standard abbreviations e.g. cpm          3
+
+                  MP1. Remove the radioactive source;
+
+                  MP2. Measure the (background) count rate;          Allow for 2 marks: measure the count rate
+                                                                     without the source
+                  MP3. Repeat the measurement / measure for a
+                    long time;
+
+                  MP4. Background radiation is 30 (counts per
+                    minute);
+
+                  MP5. Subtract this value from (each) reading(s);
+ Question
+                                            Answer                                    Notes                       Marks
+ number
+
+12   (a)   (iii)   scale; at least half the paper                -1 each plotting error, minimum 0 for plotting       5
+
+                   axes labelled including units;
+
+                   Plotting to nearest sm sq;;                                             Corrected
+                                                                                          count rate in
+                   Best fit line to include at least 5 points;
+                                                                                          counts/minu
+                                                                           Time in min         te
+
+                                                                                0             630
+
+                                                                               20             432
+
+                                                                               40             300
+
+                                                                               60             210
+
+                                                                               80             150
+
+                                                                               100            112
+
+
+
+
+           (iv)    Evidence of correct graph use;                                                                     2
+
+                   Correct value;                                Allowed range is 35-42
+ Question
+                                      Answer                                             Notes                            Marks
+ number
+
+12   (b)          correct statement about a neutron;               ignore : ‘it becomes unstable’                             2
+                  e.g.
+                  neutron changes                                  Accept answers in terms of quarks (down to up) or
+                  neutron number decreases by 1                    anti-neutrinos
+
+                  correct statement about a proton/                allow for 1 mark if no other mark gained:
+                  atomic/number of positive charges in             nucleus becomes another/new element
+                  nucleus;                                         it loses energy
+                  e.g.                                             nucleus recoils
+                  (neutron changes) into a proton
+                  proton number increases by 1
+                  number of positive charges increases by 1        reject: all implication that nucleus becomes ionised
+
+     (c)   (i)    MP1. (they emit) ionising radiation;                                                                        2
+
+                  plus any one of -
+
+                  MP2. Cannot be seen;
+                  MP3. Can damage/harm cells;
+                  MP4. Can cause tumours / cancer;
+           (ii)   Any three suitable, e.g.                         NB reduction of risks when WORKING with sources,           3
+                                                                   not how to keep sources safe etc
+                  MP1. Reduce exposure time;
+                  MP2. Handle with tongs/use robotic
+                    handling/keep at distance /eq;
+                  MP3. Use shielding / work in fume cupboard /eq   refs to gloves, mask etc are considered as
+                  MP4. Wear film badge / monitor;                  shielding
+                                                                   allow keep source in lead container when not in
+                                                                   use
+                                                                                                                       Total 19 marks
+  Question
+                                          Answer                                          Notes                      Marks
+  number
+13 (a)   (i)      substitution / rearrangement;                         (p1V1= p2V2) – no mark as given on page          3
+                                                                        2.
+                  final value for volume;
+                                                                        No credit for merely quoting the equation.
+                  final value for time;
+
+                  e.g.
+                  8 x 200 = V x 1
+                  V = 1600 (litres)
+                  time = 100 (minutes)                                  Allow 99 minutes (i.e. assumption that the
+                                                                        final 16 litres not available)
+           (ii)   Any two suitable points, e.g.                                                                          2
+
+                  MP1. pressure decreases as depth decreases;
+
+                  MP2. reference to p = h    g;
+
+                  MP3. reference to pV equation (if temperature
+                    constant);
+
+                  MP4. additional bubbles join together as they rise;
+
+                  MP5. temperature increases nearer surface;
+13   (b)   (i)    displacement method described;                                                                         2
+
+                  measure water displaced (with measuring cylinder);
+
+                  OR
+
+                  measure radius / diameter / circumference;
+
+                  calculate volume (with equation);
+           (ii)   not a fair test;                                      ignore ‘each pump will have different            2
+                                                                        pressure’
+                  change of temperature / volume;
+                                                                                                                     Total 9 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

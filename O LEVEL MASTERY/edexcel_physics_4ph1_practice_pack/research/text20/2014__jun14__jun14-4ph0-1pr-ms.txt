@@ -1,0 +1,626 @@
+Mark Scheme (Results)
+
+June 2014
+
+
+Pearson Edexcel International GCSE
+Physics (4PH0) Paper 1PR
+
+Pearson Edexcel Science Double
+Award (4SC0) Paper 1PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning
+company. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers. For further
+information, please visit our website at www.edexcel.com.
+
+Our website subject pages hold useful resources, support material and live feeds
+from our subject advisors giving you access to a portal of information. If you
+have any subject specific questions about this specification that require the help
+of a subject specialist, you may find our Ask The Expert email service helpful.
+
+www.edexcel.com/contactus
+
+
+
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We believe
+in every kind of learning, for all kinds of people, wherever they are in the world.
+We’ve been involved in education for over 150 years, and by working across 70
+countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in
+education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+January 2014
+Publications Code UG039754
+All the material in this publication is copyright
+© Pearson Education Ltd 2014
+ Question
+                                    Answer                                       Notes              Marks
+ number
+1 (a) (i)    B;                                                                                             1
+
+      (ii)   A;                                                                                             1
+
+      (iii) Similarity:-                                            Allow                                   1
+            any wave property e.g. transfer energy, reflection,     diffraction
+            refraction, vibration;                                  carry energy
+
+             Difference:-                                           Allow                                   1
+             any one of
+             • longitudinal particles oscillate in {same            •   direction of energy
+                 direction/ parallel to} the direction of travel;       transfer for direction of
+             • transverse {particles oscillates/vibration} at           travel
+                 right angles to the direction of travel;
+                                                                    •   only transverse waves can
+                                                                        be polarised
+                                                                    •   transverse waves cannot
+                                                                        travel through a liquid
+
+                                                                    Ignore
+                                                                    mention of vacuum/ medium
+(b)                                                                                              5
+            circle the mistake in this sentence         the correct word(s) is
+
+       They all travel at 3 × 102 m/s in a vacuum.               108
+                                                                GIVEN
+       Sound waves are electromagnetic.               any of
+                                                     radio, micro(wave), infrared
+                                                     (IR), visible, ultraviolet
+                                                     (UV), X-ray or gamma
+       Infra-red waves are the most harmful to       gamma
+       people.
+       Gamma waves are used for heating up food. micro(waves)/ Infrared (IR)
+       Radio waves have the highest frequency.   Gamma (γ)
+       Gamma waves have a very long wavelength. radio (waves)
+
+      each line for 1 mark;;;;;
+
+
+
+
+                                                                     (Total for Question 1 = 9 marks)
+Question
+                                    Answer                 Notes            Marks
+number
+
+2   a   i     96 000 000;                          allow 96 x106                    1
+              matching unit e.g. Hz;               Allow for 2 marks                1
+                                                  96 MHz
+                                                  96 000 kHz
+
+        ii    Idea that plaque vibrates also;     Allow                             1
+                                                  shakes plaque free
+                                                  breaks plaque up
+
+                                                  Ignore ideas of
+                                                  physical contact, e.g.:
+                                                  hits plaque
+                                                  knocks plaque off
+
+        iii   One of                                                                1
+              to clean out the debris / eq;       allow
+              to cool the tip / eq ;              wash away
+              to reduce damage to the tooth/eq;   ignore unqualified ‘to
+                                                  clean’
+b   i     B reflected ;                                                        1
+
+    ii    wave speed = frequency x wavelength;   Allow                         1
+                                                  rearrangements and
+                                                 standard abbreviations
+                                                 and symbols
+                                                  e.g. frequency =
+                                                 speed /wavelength
+                                                  v = f x λ etc
+
+    iii   rearranged equation ;                  rearrange and sub in      3
+          substitution;                          either order
+          evaluation;
+          e.g.                                   allow a power of ten
+          f= v/λ                                 (POT) error for 2 marks
+          (f =) 1540
+                 0.00044                         allow matching unit
+           3.5 (MHz)                             e.g.
+                                                 3500 kHz
+(c)   Any TWO from                                                                           2
+      MP1 US is longitudinal wave                     Care- avoid giving two
+      OR                                              marks for MP1
+      MP1 UV is transverse wave;
+
+      MP2   US needs a medium;
+      MP3   UV an electromagnetic wave;
+
+      MP4   UV has (much) higher frequency than US/
+      RA;
+                                                      allow equivalent
+      MP5 US has a lower speed than UV;               statement about λ
+      MP6 UV has same speed as light;                 speed of ~300 m/s (in
+                                                      air)
+                                                      speed of 3x108 m/s
+
+                                                      Ignore statements
+                                                      about harmful effects
+
+                                                                (Total for Question 2 = 11 marks)
+ Question
+                                     Answer                     Notes           Marks
+ number
+3 (a) (i)      sub into E = I x V x t;                                                  3
+               evaluation;
+               rounding to 2SF;
+              e.g.
+              (E=) 2.1 x 1.5 x 12
+              37.8 (J)                                 Correct answer without
+              38 (J)                                   working gains 3 marks
+
+      (ii)    GPE = m x g x h ;                         accept:                         1
+                                                       • word equations and
+                                                          rearrangements
+                                                       do not accept:
+                                                       • gravity for g
+                                                       • 10 for g
+                                                       • a ‘units’ only eqn
+
+
+      (iii)    sub into eqn;                            no POT error as eqn             2
+              evaluation;                              has ‘g’
+
+              e.g. (GPE=) 0.13 x10 x 0.63
+              0.82 (J)                                 0.819 (J)
+                                                       allow 0.802 (J) ( g as
+                                                       9.81)
+      (iv) any TWO from:                                                                2
+           MP1 energy ‘lost’ as heat and/or sound;
+           MP2 mass has gained KE;
+           MP3 mass of string has been ignored / eq;   allow eqn
+           MP4 motor not 100% efficient;
+ Question
+                                  Answer                                Notes                 Marks
+ number
+3 (b)                                                                                                  4
+            Any FOUR from:                                    allow credit for points
+                                                              shown labelled diagram
+
+            MP1. Current in coil ;                            current in circuit is not
+                                                              enough
+            MP2. (Creates) magnetic field (around the wires   coil becomes an
+              of the coil);                                   electromagnet
+
+            MP3. Interaction of (this) field with that of
+              (permanent) magnets;                            can be shown on
+                                                              diagram
+            MP4. There is a force on the wire(of coil);       idea of catapult field
+
+            MP5. Reference to left hand rule;                 reference to
+                                                              moment/turning effect
+            MP6. force up on one side and down on other       on the coil
+              side;
+
+
+            MP7.    Idea that commutator reverses current
+            (every half turn);
+
+                                                                         (Total for Question 3 = 12 marks)
+  Question
+                                    Answer                                 Notes              Marks
+  number
+4. (a)    (i)    change of direction of a wave (as it changes     allow definition in terms           1
+                from 1 medium to another);                       of change of speed
+                                                                 condone ‘bending of
+                                                                 light’
+         (ii)
+                MP1. right angle by eye;                         allow                                3
+                                                                 normal labelled with
+                                                                 right angle (90º or
+                MP2. incident angle marked;                      symbol)
+                MP3. incident angle value in range 31º to 34º;
+                                                                 Give 2 marks (MP2 and
+                                                                 MP3) for answer in
+                                                                 range without a marked
+                                                                 incident angle
+iii                                                                               3
+
+
+
+
+      MP1. rr > rb ;
+                                                    red line above blue line
+      MP2. rr < i ;                                 inside prism
+                                                    refraction at first surface
+      MP3. less refraction than for blue light on   (inside grey area)
+        emergence;
+                                                    exit rays diverge
+                                                    downwards
+iv   what happens inside the prism                       allow for MP1        2
+     ONE mark from:-
+     MP1. (blue light will) refract more (at the first   it will go slower;
+       surface);
+     MP2. it will be nearer the normal;
+     MP3. ‘r’ will be smaller;
+
+     what happens on emergence:-
+     ONE mark from:-
+     MP4. it will bend even more;
+     MP5. so larger deviation than previously;
+    Question
+                                      Answer                                   Notes           Marks
+    number
+4     b    i                                                                                           5
+
+
+
+
+                axes labelled with units;
+               scales correct and linear to cover at least half the grid on one of the axes;
+               points;;
+               (-1 for each incorrect point to a maximum of 2)
+               curve of best fit drawn;
+(ii)    point 10, 60 circled;                                                                  1
+        (10,)50;                                       allow 49-52                             1
+                                                                                               1
+(iii)   63 / ans from candidates graph;                ans in range 62-66
+
+(iv)    Any two from                                                                           2
+        • pattern sentence / positive correlation /    as one increases the
+           positive slope;                             other increases
+                                                       allow
+                                                       • refractometer
+        •   gradient changes/nonlinearity discussed;       readings increase
+                                                           faster than % sugar
+                                                           concentration
+                                                       • attempted
+                                                           mathematical
+        •   not through the origin;                        description e.g.
+                                                           exponential or
+                                                           similar
+
+
+                                                                 (Total for Question 4 = 19 marks)
+   Question
+                                   Answer                       Notes           Marks
+    number
+5 (a)         any two from :                                                            2
+              a balance/scales;                        allow newtonmeter
+              metre rule or measuring tape;
+              stopwatch or stop-clock;
+
+(b)           dependent = time (taken for fall);       accept speed (of                 2
+                                                       cupcake cases)
+
+              independent = mass (of cupcake cases);   accept number/weight
+                                                       (of cupcake cases)
+
+(c)            Any ONE of                                                               1
+              • (constant) height;
+
+              •   still air/no (cross) wind;
+              •   from rest/zero force at launch;
+              •   identical (cupcake) cases;
+
+(d)           time in s;                               accept in either order           2
+              mass in g;
+                                                       accept
+                                                       mass in kg
+                                                       weight in N
+                                                       number of cupcake
+                                                       cases in numbers/no
+                                                       units
+(e)   Any one of                                      allow                  1
+      • detail of any sensible and valid procedure;   more accurate timing
+         e.g. repeat readings for time and then       methods;
+         average readings
+      • detail of more suitable conditions
+         e.g. measure over a larger fall
+         work indoors/reduce draughts ;
+Question
+                              Answer                                 Notes                 Marks
+number
+  5(f)     down arrow labelled weight;                      allow                                   2
+                                                           gravitational force/pull
+                                                           ignore ‘gravity’
+
+  (i)      up arrow labelled drag;                         allow
+                                                           air resistance
+                                                           accept friction, upthrust
+                                                           ignore lift
+
+   (ii)    any three from                                  do not credit repeat of                   3
+                                                           the diagram above
+
+           MP1. idea of unbalanced force;                  there is no upward force
+             e.g. at the start, the only force is weight   at the start
+                   part way down, the weight is greater
+             than the drag
+           MP2. (this unbalanced) force causes
+             acceleration;                                 weight equals drag
+           MP3. idea of balanced forces near the bottom;
+             e.g. near the bottom the forces are equal
+           MP4. therefore no acceleration;
+             e.g. it reaches terminal velocity
+
+
+
+                                                                      (Total for Question 5 = 13 marks)
+   Question
+                                          Answer                                   Notes              Marks
+   number
+6 (a)                D   americium-238;                                                                       1
+
+
+                      either order:                                       accept symbols but not              1
+  (b) (i)            uranium -234, uranium-235;                           just the numbers
+
+
+
+             (ii)    either order:                                        accept symbols                      1
+                     plutonium-238, americium-238
+
+
+             (iii)   either order:                                        accept symbols                      1
+                     uranium-235, americium-238
+
+  (c)       (i)      will decay/ emit radioactive particles (or gamma);    allow                              3
+                                                                          named particles
+                                                                          ‘they are radioactive’
+                                                                          ‘they emit radioactivity’
+(ii)   time taken;                                            allow
+                                                             how long it takes
+
+       and either
+       • For half of (radioactive) nuclei / atoms /isotope   Ignore
+          to decay;                                          particles /molecules
+       OR                                                    ‘break down’
+       • For (radio)activity to halve;                       ‘reactivity’
+
+                                                             Reject for ONE mark
+                                                             ideas of
+                                                             • half of a time
+                                                             • half a nucleus/ an
+                                                                atom
+                                                             • complete decay
+Question
+                                  Answer                               Notes                Marks
+number
+
+ (d)   (i)                                                                                            4
+                                      4                234              0
+                 238
+                       Pu                  α     +            X    +           γ
+                 94                   2                92               0
+
+
+              one mark for alpha correct;
+              one mark for gamma correct;
+              one line for balancing the top line;    NB ECF from alpha and or gamma
+              one mark for balancing the bottom line; NB ECF from alpha and or gamma
+
+
+
+
+       (ii)   Uranium;                                                                                 1
+
+
+                                                                                                      2
+ (e)   (i)    proton number / atomic number decreases by 1;
+
+              nucleon number /mass number remains
+              unchanged (as p and n have same mass);
+
+       (ii)   plutonium -238;                                 condone                                  1
+                                                              plutonium without
+                                                              nucleon number
+                                                                        (Total for Question 6 = 15 marks)
+ Question
+                                   Answer                                    Notes            Marks
+ number
+7 (a) (i)    can all be switched separately ;                                                         2
+             others stay alight when 1 bulb blows/eq;
+
+      (ii)   One of -                                               IGNORE live wire/plug             1
+             to prevent overheating in the circuit / appliance/
+             wiring/ lamps;
+             to switch off the circuit;
+             to prevent current exceeding a certain value;
+
+      (iii) (if or when) current exceeds stated value/current                                         3
+            too high;
+            the fuse (over heats and) melts;                        allow “fuse blows”
+                                                                    ignore burns
+             this breaks the circuit/stops the current/ turns the   ignore
+             circuit off;                                           ‘stops the electricity’
+ Question
+                                      Answer                                    Notes                Marks
+ number
+7 (b) (i)       P= I x V ;                                             Allow                                   1
+                                                                       • rearrangements
+                                                                       • standard
+                                                                           abbreviations
+                                                                       • equation in words
+
+
+
+        (ii)     rearrangement;                                        rearrange and sub in                     3
+                sub into equation;                                     either order
+                evaluation;                                            allow a power of ten
+                e.g.                                                   (POT) error for -1
+                I= P/V
+                =250 /230
+                =1.1 (A)                                               1.09 (A)
+        (iii)   value 3 (A);                                           Allow ecf from bii                      2
+                fuse (value should only be) a little bigger than the
+                current;
+
+        (iv) In ANY order                                                                                      2
+             Any two from:-
+             MP1. circuit breakers are resettable/eq;
+             MP2. circuit breakers work instantly/ fuses do not
+                work instantly;
+             MP3. doesn’t require earth wire;
+             MP4. Circuit breakers are more sensitive;
+
+  (c)           D                                                                                               1
+                                                                                 (Total for Question 7 = 15 marks)
+ Question
+                                   Answer                                Notes           Marks
+ number
+8 (a) (i)    symbols for circuit components;                    Acceptable power                 2
+                • cell, battery, ‘box’ labelled power supply,   supply symbols
+                  a.c. symbol, component ends for battery
+                • ammeter or milliammeter
+                • thermistor
+
+
+
+
+                                                                 ignore all other
+                                                                symbols
+             a series circuit;
+
+
+      (ii)   voltmeter in parallel with thermistor;              ecf from ‘thermistor’           1
+                                                                in ai
+(iii) any FIVE from:                                   5
+      MP1. measure current at any known/fixed
+         temperature;
+      MP2. measure voltage at any known/fixed
+         temperature;
+      MP3. measure temperature;
+      MP4. vary temp and take new readings ;
+      MP5. idea of allowing temp to equalise between
+         readings;
+      MP6. either change temp by heating water OR
+         start at 100ºC and allow to cool;
+      MP7. either start from ice OR use ice cubes to
+         take temp down below room temp;
+      MP8. calculate V/I;
+      MP9. repetition/averaging (at any stage);
+      MP10. use of stirrer/digital thermometer;
+ Question
+                                  Answer                                    Notes            Marks
+ number
+8 (b) (i)   no mark for the choice                                                                   1
+            any valid explanation (dependant on choice of line
+            or curve);
+            e.g.
+            A/curve                                                accept
+            it fits more points/all the points are closer to the   theory says it should
+            line / eq;                                             be a curve
+                                                                   the resistance will not
+                                                                   be zero at 100 ºC
+            OR
+            B /straight line
+             it has 4 points above the line, 4 points below the
+            line/eq;
+
+        (ii) One of the following ideas:-                                                            1
+             • the new point could be nearer to one line than      accept
+               the other;                                          this measurement
+             • the lines are furthest apart at 10ºC;               would give more data
+
+
+  (c)       Any one correct ;                                                                        1
+            All three correct;;
+            L metal wire at constant temperature
+            K diode
+            J    filament lamp
+ Question
+                                    Answer                               Notes            Marks
+ number
+9 (a) (i)                                                                                         2
+                 surface                                sensor
+                  colour                               reading
+
+               shiny black                                  87
+
+                dull black                                  61
+
+               dull silver                                  70
+
+               shiny silver                                 47
+
+
+
+              any one correct;
+             all 3 correct;;
+
+
+
+      (ii)    (different surfaces) emit heat at different        allow                            1
+             rates/eq;                                           emit different amounts
+                                                                 of heat / radiation
+ Question
+                                   Answer            Notes         Marks
+ number
+9 (b) (i)    P=ρxgxh        ;                do not accept:                1
+                                            • gravity for g
+                                            • 10 for g
+                                            • d for density
+                                            accept:
+                                            • word equations and
+                                               rearrangements
+                                            • for h allow
+                                               height
+                                               depth
+                                               height difference
+
+
+      (ii)   sub into eqn for P;             no POT error as ‘g’           3
+                                            used
+              evaluation;                    allow 9.8(1) for g
+              unit;
+             e.g.
+             (P=) 1260x10x0.25              1260x9.8x0.25
+             3150                           3090
+             Pa                             allow
+                                            •
+                                                N/m2
+                                            • matching unit e.g.
+                                                3.15 kPa
+(iii)   any THREE from:                                     Allow RA where          3
+        MP1. black absorbs IR/heat;                        appropriate
+        MP2. black heats up more than shiny;
+        MP3. gas particles on black side move faster/get
+          hotter/have more KE/move apart;                  allow gas expands
+        MP4. pressure on left/black side increases;
+                                                           allow force(/area) for
+                                                           pressure
+
+                                                           ignore: ideas of
+                                                           collisions
+
+
+
+
+(iv) difference in liquid height is less;                  height goes down less    2
+                                                           /decrease in h is less
+        more difficult/harder to move ;                     allow: argument in
+                                                           terms force /pressure
+(v)                                                       Allow                                    2
+      MP1 it will give a bigger temperature (range)/eq;   the girl is right
+      AND
+      DOP a suitable comment
+      e.g.                                                amount of water for
+      MP2 a larger difference in water level;             water level
+                                                          amount of air for air
+      MP3 a larger difference in air volume;              volume
+                                                          speed of molecules
+      MP4 a larger difference in (kinetic) energy of      /particles
+      air/gas molecules/particles;
+                                                          water would reach the
+      MP5 idea of upper limit to range;                   bulb
+
+                                                          if the second statement
+                                                          is chosen, no marks
+
+
+
+                                                                     (Total for Question 9 = 14 marks)
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

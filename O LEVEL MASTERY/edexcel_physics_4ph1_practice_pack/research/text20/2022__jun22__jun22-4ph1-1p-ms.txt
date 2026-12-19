@@ -1,0 +1,668 @@
+Mark Scheme (Results)
+
+
+
+
+Summer 2022
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH1) Paper 1P
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page
+at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across
+70 countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2022
+Question Paper Log Number P70951A
+Publications Code 4PH1_1P_2206_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2022
+General Marking Guidance
+
+
+
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as they
+                mark the last.
+            •   Mark schemes should be applied positively. Candidates must
+                be rewarded for what they have shown they can do rather than
+                penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade boundaries
+                may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be awarded.
+                Examiners should always award full marks if deserved, i.e. if
+                the answer matches the mark scheme. Examiners should also
+                be prepared to award zero marks if the candidate’s response
+                is not worthy of credit according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of the
+                mark scheme to a candidate’s response, the team leader must
+                be consulted.
+            •   Crossed out work should be marked UNLESS the candidate has
+                replaced it with an alternative response.
+  Question
+                                        Answer                                     Notes                 Marks
+  number
+1   (a)
+
+
+
+
+          (i)     centre of S marked in the grey region shown;         allow if centre of S marked in      1
+                                                                       a similar position on the
+                                                                       other side of the drawn orbit
+
+          (ii)    closed path drawn with curve;                                                            2
+                  total size approximately twice size of original      curve should extend at least
+                  diagram;                                             as far as the start of the word
+                                                                       “diagram” in sentence below
+                                                                       i.e.
+
+
+
+
+          (iii)   X marked on part of path closest to candidate’s S;   reject if another                   1
+                                                                       contradictory cross drawn
+
+
+    (b)           any three from:                                      comparison needs to be seen         3
+                   MP1. comet’s orbit is more elliptical/oval;         allow planet’s orbit is more
+                                                                       circular
+                   MP2. (orbital) path of comet is longer;             allow distance for path
+                                                                       allow period of orbit of
+                                                                       comet is longer
+                   MP3. idea that speed of comet varies but speed of
+                        planet does not;
+                   MP4. both planet and comet orbit a star;            allow the Sun for star
+                   MP5. idea that orbital radius of comet varies but
+                        orbital radius of planet does not;
+                   MP6. plane of comet’s orbit different to plane of
+                        planet’s orbit;
+                   MP7. star is at centre of planet orbit but not at   allow (star’s) gravitational
+                        centre of comet orbit;                         force is constant for planet
+                                                                       but varies for comet
+
+
+                                                                          Total for Question 1 = 7 marks
+  Question
+                                    Answer                                      Notes                Marks
+  number
+2   (a)      C (number of protons in the nucleus);                                                      1
+
+             A is incorrect because electrons are not found in the nucleus
+             B is incorrect because this is deduced from the mass number
+             D is incorrect because this is the mass number
+
+
+    (b)      D (number of protons and neutrons in the nucleus);                                         1
+
+             A is incorrect because electrons are not found in the nucleus
+             B is incorrect because this is determined from the mass number and is not the mass
+             number itself
+             C is incorrect because this is the atomic number
+
+
+    (c)      D (atoms with the same number of protons but a different number of neutrons;               1
+
+             A is incorrect because isotopes must have the same number of protons
+             B is incorrect because isotopes have a different number of neutrons to each other
+             C is incorrect because isotopes must have the same number of protons
+
+
+    (d)      A (adding an electron);                                                                    1
+
+             B is incorrect because this will change the element and make it positively charged
+             C is incorrect because this will create a positively charged ion
+             D is incorrect because this will change the element
+
+
+    (e)      B (radioactive decay happens at random);                                                   1
+
+             A is incorrect because this is a consequence of radioactive decay
+             C is incorrect because it does not explain the random nature of radioactive decay
+             D is incorrect because this explains why radioactive decay happens in the first place
+
+
+    (f)      A (becquerel (Bq);                                                                         1
+
+             B is incorrect because this is the unit for charge
+             C is incorrect because this is the unit for energy
+             D is incorrect because this is the unit for power
+
+
+
+
+                                                                       Total for Question 2 = 6 marks
+ Question
+                                     Answer                                  Notes                   Marks
+ number
+3 (a)            40 000 {waves / vibrations / oscillations};   allow 40 000 wavelengths /              2
+                                                               wavefronts
+                 in 1 second / unit time;                      allow per second
+
+
+  (b)    (i)     (wave) speed = frequency × wavelength;        allow standard symbols and              1
+                                                               rearrangements e.g. λ = v / f
+                                                               condone s for speed
+                                                               ignore incorrect symbols e.g wl
+                                                               for wavelength, ws for wave
+                                                               speed
+
+         (ii)    substitution;                                                                         3
+                 rearrangement;
+                 evaluation;                                   POT error = -1
+                                                               correct answer with no working
+                                                               gains full marks
+                 e.g.                                          8.6, 8.62, 8.63, 8.625 = 2 marks
+                 345 = 40 (000) × λ
+                 λ = 345/40 (000)
+                 (λ =) 8.6 × 10-3 (m)                          allow 9 × 10-3, 8.62 × 10-3, 8.63 ×
+                                                               10-3, 8.625 × 10-3 (m)
+
+         (iii)   use of speed = distance/time seen or          allow any rearrangement or in           4
+                 implied;                                      correct symbols
+                                                               allow d, s, x for distance
+                                                               allow v for speed
+                                                               condone s for speed
+                 factor of 2 seen;
+                 substitution;
+                 evaluation;
+                                                               0.007, 0.0068… scores 3 marks
+                                                               (no factor of 2 used)
+                 e.g.
+                 speed = distance/time
+                 distance should be doubled
+                 345 = 4.70 ÷ time
+                 (time =) 0.0136 (s)                           allow 0.01, 0.014,
+                                                               0.01362… (s)
+
+
+   (c)           idea that the person can see/know what        e.g. marks the position that            1
+                 (distance) they are measuring/eq;             (distance) is being measured to
+(d)   any three from:                                allow points shown on a labelled      3
+                                                     diagram
+                                                     allow higher level ideas i.e. light
+                                                     can be polarised but sound can’t
+                                                     allow reverse argument (RA) for
+                                                     all marking points
+
+      MP1. sound is longitudinal light is            can be given from diagram
+           transverse;                               showing longitudinal and
+                                                     transverse waves
+      MP2. sound vibrations are in the direction     allow oscillations, displacements
+           of travel, light vibrations are           for vibrations
+           perpendicular to the direction of         allow direction of energy
+           travel;                                   transfer for direction of travel
+      MP3. light is electromagnetic, sound is not;   allow sound is mechanical, light
+                                                     is not
+      MP4. light can travel through a                allow sound needs a medium but
+           vacuum/space, sound cannot;               light does not
+      MP5. light travels (much) faster (in air)      allow quoted speeds for
+           than sound;                               comparison
+      MP6. light slows down in denser medium
+           but sound speeds up;
+
+
+
+                                                              Total for Question 3 = 14 marks
+  Question
+                                    Answer                                   Notes                 Marks
+  number
+4   (a)      suitable linear scale chosen (>50% of grid used);   ignore orientation of axes          3
+                                                                 do not accept multiples of 3
+                                                                 for scale
+             axes labelled with quantities and unit;             condone missing “planets”
+                                                                 label if individual planets are
+                                                                 written with bars
+             all bar plotting correct to nearest half square;    reject if non-linear scale used
+
+                                                                 bars do not need to be
+                                                                 separated from each other or
+                                                                 in the same order as the
+                                                                 table
+
+                                                                 condone stick graphs
+
+
+
+
+    (b)      any one from:                                       ignore different orbital radius     1
+             different masses;                                   ignore weight
+             different sizes;                                    allow different volume, radii,
+                                                                 diameter
+                                                                 ignore different (surface)
+                                                                 area
+             different densities;
+(c)   as orbital radius increases, the orbital speed   condone idea that they are          1
+      decreases;                                       inversely proportional
+                                                       ignore negative correlation
+
+
+(d)                                                                                        3
+      substitution into               ;
+      rearrangement;
+      evaluation;                                      -1 for POT error
+                                                       allow 1s.f. answer if
+                                                       supported by working
+
+      e.g.
+      47.4 = 2 × π × 57.9 × 106 / T
+      T = 2 × π × 57.9 × 106 / 47.4
+      (T =) 7.68 × 106 (s)                             allow 7.7 × 106, 7.67 × 106,
+                                                       7 675 030.154 (s)
+
+
+
+                                                          Total for Question 4 = 8 marks
+ Question
+                                        Answer                                       Notes                Marks
+  number
+5 (a)           any suitable natural source;                             reject if contradicted by a        1
+                                                                         list
+                e.g. (the) Sun, cosmic rays, rocks, (named) food,        allow named radioactive
+                radon etc.                                               isotopes e.g. carbon-14,
+                                                                         uranium-235, uranium-238
+                                                                         ignore “space”, cosmic
+                                                                         microwave background
+                                                                         radiation (CMBR)
+
+
+   (b)   (i)    any two described differences from:                      allow RA throughout                2
+                MP1. alpha has more mass;                                allow alpha is heavier
+                MP2. alpha has more charge;
+                MP3. alpha is positive and beta is negative;             allow oppositely charged
+                MP4. alpha has shorter range (in air);
+                MP5. alpha is slower;
+                MP6. alpha is less penetrating;                          allow alpha stopped by
+                                                                         air/paper and beta stopped
+                                                                         by aluminium/thin metal
+                MP7. alpha is more ionising;
+                MP8. alpha is a helium nucleus but beta is an            allow alpha is 2 protons and 2
+                     electron;                                           neutrons but beta is an
+                                                                         electron
+
+         (ii)   evidence of trying to balance nuclear equation;          e.g. 232 – 220 = 12                3
+                correct number of alphas;                                also gains first mark
+                correct number of betas;                                 also gains first mark
+
+                e.g.
+                90 = 86 + 2α                                             this balances atomic number
+                                                                         despite mass number not
+                                                                         balancing (if no beta was
+                                                                         present)
+                number of alpha = 3
+                number of beta = 2
+
+
+   (c)          any three from:                                                                             3
+                MP1. (alpha) can cause cell mutation / cancer;
+                MP2. idea that alpha is only dangerous when inside
+                      body;
+                MP3. alpha is blocked by skin / few cm of air;
+                MP4. thorium can only cause irradiation (since it        allow both (thorium and
+                      remains in work surface);                          radon) can cause irradiation
+                MP5. radon / gas can cause (both) contamination
+                      (and irradiation) (since it can go inside body /
+                      food);
+                MP6. radon / gas can be inhaled / enter body;
+                MP7. thorium cannot enter body;
+
+
+
+
+                                                                           Total for Question 5 = 9 marks
+  Question
+                                   Answer                                    Notes               Marks
+  number
+6   (a)      (quantity that has both) magnitude and direction;   allow size, value, number or        1
+                                                                 amount for magnitude
+                                                                 ignore scale for magnitude
+
+
+    (b)                                                          ignore starting points and          4
+                                                                 lengths of arrows
+                                                                 3 marks max. if more than
+                                                                 two arrows drawn
+             vertically downward arrow drawn;                    judge by eye
+             labelled weight;                                    dependent on previous mark
+                                                                 being awarded (DOP)
+                                                                 allow gravitational force,
+                                                                 force of gravity
+                                                                 ignore gravity, gravitational
+                                                                 field strength, gfs
+             arrow drawn in opposite direction to velocity;
+             labelled air resistance / drag / air friction;      DOP but allow if arrow
+                                                                 pointing to the left
+                                                                 condone wind resistance
+
+
+
+                                                                    Total for Question 6 = 5 marks
+ Question
+                                           Answer                                  Notes             Marks
+  number
+7 (a)            (current is the) rate of flow of charge;                 allow amount of charge       1
+                                                                          passing per unit
+                                                                          time/second
+                                                                          ignore rate of flow of
+                                                                          electrons
+
+
+   (b)   (i)     idea that LED shows that current is present / fuse is    allow idea that it shows     1
+                 still working;                                           when the fuse has
+                                                                          blown
+
+         (ii)    correct symbol for ammeter placed in series with fuse;                                1
+
+
+   (c)   (i)     0.1 (A);                                                                              1
+
+         (ii)    0.6 (A);                                                                              1
+
+         (iii)   lamp 3;                                                  allow ECF from (c)(i) if     3
+                 any two from:                                            I1 given as greater than
+                                                                          0.3(A) leading to lamp
+                                                                          2 being brightest
+                     •      (because) power = current × voltage;          allow P = V2 / R
+                     •      voltage is the same for all lamps;
+                     •      current is greatest;                          allow resistance is
+                                                                          lowest
+
+
+
+
+                                                                          Total for Question 7 = 8 marks
+  Question
+                                          Answer                                    Notes                     Marks
+  number
+8   (a)              idea that energy can’t be created or           both created and destroyed / eq             1
+                     destroyed;                                     need to be seen
+                                                                    ignore lost, removed for destroyed
+
+
+    (b)      (i)                    useful (energy) output          ignore ×100(%)                              1
+                     efficiency =                          ;
+                                     total (energy) output          allow rearrangements
+                                                                    allow total (energy) input for total
+                                                                    (energy) output
+
+             (ii)    substitution;                                                                              4
+                     rearrangement;
+                     evaluation of useful energy output;            allow 24.75 (J)
+                     subtraction from total to find wasted energy   allow 140.25 (J)
+                     output;
+                                                                    allow alternative method of
+                                                                    determining 85% of energy wasted,
+                                                                    leading to correct final answer
+                     e.g.                                           e.g.
+                     0.15 = Euseful / 165                           % wasted = 100 - 15 = 85
+                     Euseful = 0.15 × 165                           0.85 = Ewasted / 165
+                     (Euseful =) 25 (J)                             (Ewasted =) 0.85 × 165
+                     (Ewasted =) 165 – 25 = 140 (J)                 (Ewasted =) 140 (J)
+
+             (iii)   diagram to show standard single input with     arrows can be in any orientation            3
+                     two output arrows;                             e.g. both useful and wasted arrows
+                                                                    drawn horizontally
+                     input and output arrows labelled correctly;    allow
+                                                                    elastic, input, total for initial arrow
+                                                                    kinetic, useful (output) for
+                                                                    narrower output thermal/heat,
+                                                                    wasted (output) for wider output
+                                                                    but apply ECF from (b)(ii)
+                     scale approximately correct;                   allow ECF from (b)(ii)
+                                                                    judge by eye – wasted arrow should
+                                                                    be at least 4× wider than useful
+                                                                    arrow and they should sum to
+                                                                    approximately the width of the
+                                                                    input
+
+                     e.g.
+(c)   (i)    45 (J);                                                                  1
+
+      (ii)   substitution into                                                        3
+             work done = force × distance;
+             rearrangement;
+             evaluation;
+
+             e.g.
+             45 = force × 7.5
+             force = 45 / 7.5
+             (force =) 6.0 (N)               allow 6 (N)
+
+
+
+
+                                                    Total for Question 8 = 13 marks
+  Question
+                                            Answer                                   Notes                 Marks
+  number
+9   (a)    (i)     pressure (difference) = height × density × g;          allow standard symbols and         1
+                                                                          rearrangements e.g.
+                                                                          h = p / (ρ × g)
+                                                                          condone d for density
+
+           (ii)    substitution;                                          allow g = 9.81, 9.8                3
+                   rearrangement;
+                   evaluation in cm;                                      -1 for POT error but check
+                                                                          carefully due to value of g
+                                                                          0.23 (cm) gains 2 marks
+                   e.g.
+                   2300 = h × 1000 × 10
+                   h = 2300 / (1000 × 10)
+                   (h =) 23 (cm)                                          allow 23.46…, 23.44… (cm)
+
+
+     (b)   (i)     line drawn of similar curved path and aiming towards   reject if curve drawn              1
+                   ground to the left of path from hole B;                upwards at any point
+
+           (ii)    any two from:                                          allow “near top of                 2
+                                                                          bottle”/eq for A
+                    MP1. pressure is lower at A;                          allow RA
+                    MP2. force acting on water at A is less;              allow RA
+                    MP3. water leaves the bottle at a lower speed/KE at   allow RA
+                         A;
+                    OR
+                   any two from:
+                    MP1. initial velocity of water is horizontal;         allow water leaves bottle
+                                                                          horizontally
+                    MP2. (force of) gravity acts on the water;
+                    MP3. water accelerates downwards;
+
+           (iii)   any three from:                                        ignore holes at same height        3
+                                                                          above ground
+                    MP1. idea that path from C is identical /             allow path is the same (as
+                         symmetrical to path from B;                      B)
+                    MP2. (because) pressure is the same;                  allow force acting on water
+                                                                          is the same
+                    MP3. (initial) speed of water is the same;            allow (initial) KE of water is
+                                                                          the same
+                    MP4. idea that pressure acts (equally) in all
+                         directions;
+
+           (iv)    any one from:                                                                             1
+                   MP1. idea that it allows air to enter the bottle (as
+                         water level falls);
+                   MP2. idea that it maintains equal pressure between
+                         air inside and air outside the bottle;
+                   MP3. idea that no water would come out of the
+                         holes otherwise;
+
+
+                                                                          Total for Question 9 = 11 marks
+  Question
+                                            Answer                                  Notes              Marks
+  number
+10 (a)                                                                    allow alternative method       3
+                                                                          involving changing GPE
+                                                                          lost = KE gained e.g.
+                   substitution into v2 = u2 + 2as;                       sub into mgh = ½mv2
+                   rearrangement;
+                   evaluation;
+                                                                          allow use of 9.8, 9.81 for
+                                                                          g
+                   e.g.
+                   v2 = 0 + (2 × 10 × 18)
+                   v = √360
+                   (v =) 19 (m/s)                                         allow 18.8, 18.78…,
+                                                                          18.79…,18.97… (m/s)
+
+
+    (b)      (i)   kinetic energy = ½ × mass × speed2;                    allow rearrangements           1
+                                                                          and standard symbols
+                                                                          e.g. KE = ½ × m × v2
+
+          (ii)     substitution;                                          allow ECF from (a)             2
+                   evaluation;                                            allow alternative method
+                                                                          involving changing GPE
+                                                                          lost = KE gain
+                                                                          allow 370 000-372 000
+                                                                          from g = 9.8, 9.81
+                   e.g.
+                   (KE =) 0.5 × 2100 × 192
+                   (KE =) 380 000 (J)                                     allow 400 000, 378 000,
+                                                                          379 000
+                                                                          1 mark only for not
+                                                                          converting tonnes to kg
+                                                                          e.g. KE = 380 (J), 378 (J)
+
+
+    (c)                                                                   allow answers in terms of      4
+                                                                          types of energy rather
+                                                                          than stores and transfers
+                   idea that energy is transferred from a gravitational   allow GPE to KE
+                   (store) to a kinetic (store);
+
+                   idea that energy is transferred to a thermal (store)   allow heat for thermal
+                   of {car / shaft / surroundings};
+
+                   idea that energy is transferred mechanically;          allow energy transferred
+                                                                          due to a named force
+                                                                          e.g. gravity, friction
+
+                   idea that energy is transferred by radiation / by      allow energy transferred
+                   heating;                                               as sound
+
+
+
+                                                                          Total for Question 10 = 10 marks
+  Question
+                                       Answer                                       Notes                 Marks
+  number
+11 (a)            any two from:                                                                             6
+                  MP1. height is independent variable;
+                  MP2. at least five different heights tested;
+                  MP3. range is dependent variable;
+
+                  with any two from:
+                  MP4. one control variable named;                    e.g. launch speed/launch force,
+                  MP5. second control variable named;                 angle of launch, same ball
+                  MP6. idea of repeating process at each height to    allow repeating process at each
+                        find mean;                                    height to identify anomalies
+
+                  AND:
+                  MP7. ruler used to measure height / range;          allow tape measure
+                                                                      condone metre stick
+                  MP8. suitable method to see where ball lands;       e.g. record video (and playback
+                                                                      in slow motion) cover ball in
+                                                                      paint, material on floor to show
+                                                                      landing point etc.
+
+
+    (b)   (i)     smooth curve within one small square of data        ignore extrapolation of curve         1
+                  points;                                             beyond the points
+                                                                      take care the curve is not dot to
+                                                                      dot straight lines
+
+          (ii)    height reading consistent with curve of best fit;   allow 0.15-0.25 (m)                   1
+                                                                      allow ECF from (b)(i)
+
+          (iii)   idea that (both) variables are continuous;          allow results/data are                1
+                                                                      continuous
+
+          (iv)    pair of readings taken from graph;                  allow data points or readings         4
+                                                                      taken from candidate’s curve
+                  substitution into given formula;                    allow ECF from (b)(i) and (b)(ii)
+                  rearrangement;
+                  evaluation to at least 1 decimal place;
+                                                                      3 marks max. for reverse
+                                                                      argument e.g. using speed of 3
+                                                                      m/s to calculate height or range
+                  e.g.
+                  range = 1.92m when height = 2.0m
+                                            2.0
+                  1.92 = launch speed × �
+                                            5
+                  launch speed = 1.92 / √0.4
+                  (launch speed =) 3.0 (m/s)                          allow range 2.9-3.1 (m/s) unless
+                                                                      ECF from (b)(i)
+
+
+
+                                                                         Total for Question 11 = 13 marks
+  Question
+                                       Answer                                     Notes                Marks
+  number
+12 (a)           2.8 (mA);                                            allow -2.8 (mA)                    1
+
+
+    (b)   (i)    same value as (a) but opposite polarity              allow ecf from (a)                 1
+                 e.g. -2.8 (mA);
+
+          (ii)   reading larger than value given in (a);              ignore polarity                    1
+
+
+    (c)          any one from:                                                                           1
+                  MP1. longer needle;                                 allow idea of moving scale
+                                                                      further up the needle
+                  MP2. more turns in coil;                            ignore bigger coil, more coils
+                  MP3. stronger magnet;                               ignore bigger magnet
+                  MP4. weaker return spring;
+
+
+    (d)   (i)    A (accuracy);                                                                           1
+
+                 B is incorrect because no repeats are being taken
+                 C is incorrect because no repeats are being taken
+                 D is incorrect because the scale of the ammeter is
+                 the same
+
+          (ii)   idea of subtracting/adding the difference/error      allow subtract/add a quoted        1
+                 from the measurement;                                value of current even if value
+                                                                      is incorrect
+
+
+
+                                                                       Total for Question 12 = 6 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

@@ -1,0 +1,705 @@
+               IGCSE Physics 4420 2H
+               Mark Scheme (Results)
+               Summer 2008
+
+
+                IGCSE
+
+
+
+
+             IGCSE Physics 4420 2H
+
+
+
+
+Edexcel Limited. Registered in England and Wales No. 4496750
+Registered Office: One90 High Holborn, London WC1V 7BH
+IGCSE PHYSICS 4420-2H MARK SCHEME
+
+ Question    Correct Answer                             Acceptable Answers      Mark
+Number
+1 (a)(i)     0.8 (seconds)                               4/5 second             1
+                                                        8/10 second
+                                                                                    (1)
+
+
+Question     Correct Answer                             Acceptable Answers      Mark
+Number
+1 (a)(ii)    3.2 (seconds)                              3 1/5                   1
+                                                        allow ecf from (i)
+                                                        4.0 – previous answer       (1)
+
+
+Question     Correct Answer                             Acceptable Answers      Mark
+Number
+1 (a)(iii)   one line
+
+             horizontal line beyond 0.8                                                1
+
+             less steep slope down (to the x axis)                                     1
+             dop
+
+                                                        two separate lines or
+                                                        one of these lines
+
+                                                        labelled 1 mark for
+                                                        each correct                (2)
+
+
+Question     Correct Answer        Acceptable Answers       Reject              Mark
+Number
+1 (b)(i)     air (resistance)      drag                     wind (resistance)   1
+             mass of car           weight                   temperature
+             speed (of the car)    (force of) gravity
+             brakes                size
+             tyre pressure         shape
+             area of tyre          velocity (of car)
+             streamlining
+                                                                                    (1)
+
+
+Question     Correct Answer                             Reject                  Mark
+Number
+1 (b)(ii)    intentionally straight vertical arrow      arrow from middle of    1
+             pointing downwards                         car
+             from, above, below or through point X                                  (1)
+
+
+                                                                       (Total 6 marks)
+Question      Correct Answer                      Acceptable            Reject       Mark
+Number                                            Answers
+2 (a)(i)      infra red                           i.r.                  microwaves 1
+                                                  IR                    ultraviolet
+              allow phonetic spelling
+                                                                                          (1)
+
+Question      Correct Answer                       Acceptable            Reject      Mark
+Number                                             Answers
+2 (a)(ii)     gamma (rays/radiation)               γ                     X-rays      1
+                                                   gama
+                                                                                          (1)
+
+
+Question      Correct Answer                 Acceptable Answers         Reject       Mark
+Number
+2 (b)(i)      same speed (in a vacuum)      travel through a            transverse   1
+              same velocity (in a vacuum) vacuum or empty
+                                            space
+              or (travel at) speed of light                                               (1)
+              (travel at)velocity of light
+
+
+
+Question      Correct Answer            Acceptable Answers         Reject            Mark
+Number
+2 (b)(ii)     water (waves)/waves       waves on (slinky) spring   P waves           1
+              on water/tidal            shaken/moved up and        analogue wave
+              waves/sea                 down or side to side       waves on a
+              waves/ocean waves         waves on a rope            CRO
+                                        moved up and down or
+                                        side to side
+
+                                        S waves ignore
+                                        ‘seismic’
+
+
+                                        mexican wave                                      (1)
+
+
+
+Question     Correct Answer    Acceptable                      Reject                 Mark
+Number                         Answers
+2 (b)(iii)   90˚               normal/ perpendicul                                    1
+                               right angles
+
+             energy             information or           crest/vibration/direction/ 1
+             independent       data                      pattern
+             marks             wavefront/front                                            (2)
+
+
+                                                                            (Total 6 marks)
+Question    Correct Answer                    Acceptable          Reject       Mark
+Number                                        answers
+3 (a)(i)    voltage = current × resistance    V = IR              V=CxR        1
+            or current = voltage/resistance   I=V/R                                (1)
+            or resistance = voltage/current   R=V/I
+
+
+3 (a)(ii)   4.5 nwn                                                            1
+
+            volts or V or J/C or JC-1 or                                       1
+            AΩ                                                                     (2)
+
+
+Question    Correct Answer                       Acceptable Answers            Mark
+Number
+3 (b)       decrease                                                           1
+
+            increase                                                           1
+                                                                                   (2)
+
+
+                                                 Increase
+                                                 decrease
+                                                       scores 1
+
+                                                 decrease
+                                                 decrease
+                                                       scores 1
+
+                                                 increase
+                                                 increase
+                                                       scores 1
+
+                                                                      (Total 5 marks)
+Question     Correct Answer                       Reject                         Mark
+Number
+4 (a)(i)     (semiconductor)diode                 LED                            1
+                                                  light emitting diode               (1)
+
+
+Question     Correct Answer                    Acceptable         Reject         Mark
+Number                                         Answers
+4 (a)(ii)    50 50                             both required                     1
+                                                                                     (1)
+
+Question     Correct Answer               Acceptable         Reject              Mark
+Number                                    Answers
+4 (a)(iii)   one cell is connected the    two cells cancel   battery             1
+             wrong way                    one another/not
+                                          all facing the
+                                          same way
+
+             some of the voltage is                          voltage used up     1
+             across/used up by            reference to       by/voltage
+             diode/component Y/           resistance of      across
+             ammeter(s)/(connecting)      these              voltmeter/lamp
+             wire /switch                 components
+                                          /cells / whole     voltmeter does
+                                          circuit            not have infinite
+                                                             resistance
+
+                                                             ignore
+                                                             reference to
+                                                             current and
+                                                             energy
+                                                                                     (2)
+
+
+Question     Correct Answer                 Acceptable Answers                   Mark
+Number
+4 (b)        any three points
+
+             current increases              voltage increases                    1
+
+             increases temperature          increases heat /                     1
+                                            molecular movement
+             increases resistance                                                1
+
+             line or slope becomes less
+             steep                          non-ohmic / I not proportional
+                                            to V/
+                                            decrease rate of increase                (3)
+                                            /current levels off
+
+
+                                                                       (Total 7 marks)
+Question     Correct Answer               Acceptable           Reject              Mark
+Number                                    Answers
+5 (a)(i)     not moving (or vibrating)    no kinetic energy    a response          1
+             none                         no momentum          which suggests
+             zero                                              any kind of
+                                                               movement
+                                                                                       (1)
+
+
+Question     Correct Answer                       Acceptable Answers               Mark
+Number
+5 (a)(ii)    -273 (˚C)                             minus 273                       1
+                                                  -273.15                              (1)
+
+
+
+Question     Correct Answer                      Acceptable      Reject            Mark
+Number                                           Answers
+5 (a)(iii)   373 (K)                             373.15(K)        373˚C            1
+                                                                                       (1)
+
+
+Question     Correct Answer                                   Reject               Mark
+Number
+5 (b)
+             particles knock /jostle /collide                 diffusion            1
+
+             smaller/invisible /air/water particles                                1
+
+             cause a change of direction dop only as 3rd                           1
+             mark
+
+
+
+                                                                                       (3)
+
+                                                                          (Total 6 marks)
+Question      Correct Answer              Acceptable Answers                       Mark
+Number
+6 (a)(i)      electrons     electrons     both required                            1
+
+                                                                                       (1)
+
+Question     Correct Answer             Acceptable Answers        Reject           Mark
+Number
+6 (a)(ii)    points in either order
+
+             polythene is an            poor / bad (electrical)   poor             1
+             (electrical) insulator     conductor                 conductor of
+                                                                  heat
+             (so) slow to discharge     ‘charge (or                                1
+             /retains charge            electrons)leak away
+                                        /move slowly (to
+                                        earth)’
+
+                                                                                       (2)
+
+6 (a)(iii)   copper is an                                         copper is a      1
+             (electrical) conductor                               good
+             (so charge is earthed)                               conductor of
+                                                                  heat
+                                                                                       (1)
+
+
+Question      Correct Answer                                      Reject           Mark
+Number
+6 (b)         spark/sparking                                      flame            1
+
+                                                                                       (1)
+
+                                                                           (Total 5 marks)
+Question   Correct Answer                 Acceptable Answers               Mark
+Number
+7 (a)      clear indication on the                                         1
+           graph that a suitable
+           interval has been chosen
+                                          i.e. an interval between a       1
+           1 ½ (hours)                    value and half that value
+
+
+                                          87 93 or 96 ecf                  1
+           90 (minutes)                   conversion of previous answer
+                                          to minutes
+                                                                               (3)
+
+Question   Correct Answer                                         Reject   Mark
+Number
+7 (b)      any two points
+
+           (isotope) ingested / swallowed/eaten /taken in                  1
+           /injected
+
+           (gamma) radiation emitted                              X-rays   1
+                                                                  alpha
+                                                                  beta
+
+           trace / track / detect (radiation) / follow progress            1
+
+
+                                                                               (2)
+
+                                                                   (Total 5 marks)
+Question    Correct Answer                           Acceptable Answers           Mark
+Number
+8 (a)       induced                                                               1
+
+            magnetic field                           flux (linkage)               1
+
+            responses only in this order
+                                                                                       (2)
+
+Question    Correct Answer                     Acceptable Answers                 Mark
+Number
+8 (b)       (number of ) primary turns           primary coils
+            ________________________                                              1
+            (number of) secondary turns         secondary coils
+
+                                               = IS / IP
+                                                                                       (1)
+
+Question    Correct Answer                                                         Mark
+Number
+8 (c)(i)    Just before the transmission line                                      1
+
+                                                                                       (1)
+
+Question    Correct Answer                                                         Mark
+Number
+8 (c)(ii)   Just after the transmission line                                       1
+
+
+
+                                                                                       (1)
+
+                                                                          (Total 5 marks)
+Question       Correct Answer                  Acceptable Answers          Reject     Mark
+Number
+9 (a)(i)       gradient                        slope                       area       1
+
+                                                                                          (1)
+
+Question       Correct Answer                  Acceptable Answers      Reject         Mark
+Number
+9 (a)(ii)      6.0 ÷ 0.25                                                             1
+
+               = 24                             Nwn                                   1
+
+               m/s2       or   m/s/s or        N/kg or Nkg-1                          1
+               ms-2                                                                       (3)
+
+               ignore minus signs
+
+
+9 (a)(iii)     F=m×a                                                                  1
+
+                = 70 × 24                      ecf from (a)(ii)        70 x 10        1
+                                                                       700 x 24
+                = 1680 (N)                     nwn                     score 0/3      1
+                                                                                          (3)
+
+
+Question     Correct Answer               Acceptable Answers      Reject              Mark
+Number
+9 (b)        any three points
+
+             same change in velocity      comes to a stop         damage to joints    1
+
+             (in) more time               over a longer           effect of area of   1
+                                          distance                contact
+             less acceleration or                                 and pressure        1
+             deceleration ora             24 ms-2 is too high
+                                          allow ‘slower           impact reduced
+             less force ora               deceleration’                               1
+
+                                                                                          (3)
+
+                                                                            (Total 10 marks)
+Question     Correct Answer                   Acceptable Answers                       Mark
+Number
+10 (a)       recall n = sin i ÷ sin r                                                         1
+
+             sin i = 1.5 × sin 40º            sin-1(1.5 sin 40º)                              1
+
+             i = 74.6(º) or 75(º)             73.7(º) or 74(º) nwn                            1
+                                              (rounding sin 40º to 0.64)
+
+                                              i= 40˚ r = 25.3˚ scores 1st mark
+                                              only                                         (3)
+
+
+
+Question     Correct Answer             Acceptable Answers         Reject              Mark
+Number
+10 (b)(i)    intentional straight                                  bending away        1
+             line from point of                                    from normal
+             incidence above                                                               (1)
+             existing refracted
+             ray
+
+
+10 (b)(ii)   n less                     less dense/slows           bends away from     1
+                                        down less/less bent        normal
+
+
+             r is more                  turns less to normal       greater refracted   1
+                                        refracts less              ‘ray’
+
+
+                                        Calculation of                                     (2)
+                                        r = 47.9˚scores both
+                                        marks
+
+
+
+Question     Correct Answer                         Acceptable       Reject            Mark
+Number                                              Answers
+10 (c)       external normal correctly drawn                         arrow(s) on       1
+                                                                     normal
+             i correctly marked between             ecf                                1
+             incident ray and drawn normal
+
+             independent marks                                                             (2)
+
+                                                                              (Total 8 marks)
+Question      Correct Answer                      Acceptable         Reject                Mark
+Number                                            Answers
+11 (a)        fracture energy = initial gpe -                        division or           1
+              final gpe                                              product of
+                                                  I=E+F              phrases
+              i.e. E = I – F in words             F=I–E                                        (1)
+                                                  in words
+
+
+Question      Correct Answer                    Acceptable Answers                         Mark
+Number
+11 (b)(i)     60 × 10 × 0.5                     60 x 9.81 x 0.5 = 294.3(j)                 1
+                                                60 x 9.8 x 0.5 = 294(j)
+              = 300 (J) nwn                                                                1
+                                                                                               (2)
+
+11 (b)(ii)    300 / same as (i)                 ecf                                        1
+                                                                                               (1)
+
+11 (b)(iii)   ½mv2 = answer from (i) or (ii)    ecf                                        1
+                                                                                           1
+              = 3.16 (m/s)                                                                     (2)
+
+
+11 (b)(iv)    friction / air resistance /drag   energy lost to a stated form e.g           1
+                                                heat and/or sound                              (1)
+              not all gpe changed to ke
+
+
+11 (b)(v)     300 – 70                          allow ecf from b(i)                        1
+                                                no ecf from (a)                            1
+              = 230 ( J ) or 0.230 kJ                                                          (2)
+
+
+Question      Correct Answer                          Acceptable Answers               Mark
+Number
+11 (c)(i)     metal                                   metal spring                     1
+              any metal
+                                                      metal wire
+              ignore ‘spring’                                                                  (1)
+
+
+Question      Correct Answer                           Reject                          Mark
+Number
+11 (c)(ii)    linear region correctly marked                                           1
+                                                                                               (1)
+
+11 (c)(iii)   dop                                                                      1
+              proportionality between force(or         elastic behaviour
+              mass or load or weight) and                                                      (1)
+              extension OWTTE
+                                                                              (Total 12 marks)
+Question      Correct Answer                   Reject                                  Mark
+Number
+12 (a)        (Fleming’s) left hand (rule)     (Fleming’s)right hand                       (1)
+                                               left hand grip rule
+                                               left hand corkscrew rule
+
+Question      Correct Answer                                                           Mark
+Number
+12 (b)(i)     I out of page                                                            1
+              correct direction anywhere in circuit                                       (1)
+Question      Correct Answer                                                           Mark
+Number
+12 (b)(ii)    M downwards allow B as a label                                           1
+                                                                                          (1)
+Question      Correct Answer                                                           Mark
+Number
+12 (b)(iii)   F to the right                                                           1
+              must ecf from b(i)&(ii)                                                      (1)
+
+Question      Correct Answer              Acceptable              Reject               Mark
+Number                                    Answers
+12 (c)        stronger magnet             magnets closer          bigger magnets       1
+                                                                  electromagnet
+
+              more current                larger voltage/         bigger battery       1
+                                          more batteries
+                                                                                           (2)
+
+Question      Correct Answer                 Acceptable Answers                        Mark
+Number
+12 (d)(i)     current/voltage varies         diagram with at least 1½ cycles           1
+                                             about axis scores 3
+
+              about axis                     ‘current changes direction’ scores        1
+                                             1
+              pattern repeated dop
+                                             single cycle sine wave seen               1
+                                             anywhere e.g. on a.c. supply
+              maximum of 2 marks if no       scores 1
+              diagram                                                                      (3)
+
+Question      Correct Answer                 Acceptable Answers            Reject      Mark
+Number
+12 (d)(ii)    (moves)backwards and           (moves)right and left         changes            1
+              forwards (quickly)             side to side (quickly)        direction
+              vibrate (not up and down)
+
+              at (a frequency of) 50 Hz      at high frequency                                1
+                                             appears stationary
+
+              independent marks                                                            (2)
+
+                                                                            (Total 11 marks)
+Question     Correct Answer                                                      Mark
+Number
+13 (a)(i)    n    1                                                              1
+                  0                                                              1
+                                                                                     (2)
+
+Question     Correct Answer                                                      Mark
+Number
+13 (a)(ii)   Be   9                                                              1
+                  4                                                              1
+                                                                                     (2)
+
+Question     Correct Answer                        Acceptable Answers            Mark
+Number
+13 (b)(i)    He                                    Helium                        1
+                                                   2 protons & 2 neutrons            (1)
+
+Question     Correct Answer                Acceptable Answers                    Mark
+Number
+13 (b)(ii)   electron                      symbol e- or β-                       1
+             ignore β+                                                               (1)
+
+
+Question     Correct Answer                 Acceptable Answers                   Mark
+Number
+13 (c)(i)    same no of protons             same atomic number or Z              1
+             ignore ‘electrons’
+
+             different no of neutrons or    different mass number or A           1
+             N dop                          different nucleon number
+
+             exception : ‘same element
+             with different number of
+             neutrons’
+             scores 1                                                                (2)
+
+
+Question     Correct Answer                 Acceptable Answers                   Mark
+Number
+13 (c)(ii)   U-238 → Th-234                                                             1
+
+             Th-234 → Pa-234                                                            1
+
+             Pa –234 → U-234                                                           1
+                                                                                     (3)
+             bald answer (2)                final product has atomic number
+                                            92 score 1 if no other mark scored
+
+
+                                                                     (Total 11 marks)
+Question     Correct Answer                                  Reject               Mark
+Number
+14 (a)       daughter                                                             1
+
+             two/ three/more/ a few/several / some           fast / ≥ 4 / 1       1
+
+             chain                                                                1
+
+             speed/velocity/kinetic energy/momentum                               1
+
+                                                                                      (4)
+
+
+Question     Correct Answer                Acceptable Answers                     Mark
+Number
+14 (b)(i)    slow down                     absorbs (kinetic) energy of            1
+             neutrons/particles (not       neutrons/particles
+             nuclei)
+                                           reaction is more efficient OWTTE       1
+             enable fission to occur       increase rate of collision
+                                                                                      (2)
+
+
+Question     Correct Answer                     Acceptable         Reject         Mark
+Number                                          Answers
+14 (b)(ii)   absorb neutrons                    stop neutrons                     1
+
+             stop / reduce / control the rate                                     1
+             of fission or reaction
+
+                                                                                      (2)
+
+                                                                         (Total 8 marks)
+Question     Correct Answer                                                     Mark
+Number
+15 (a)(i)    p = 100 × 450 / 300                                                1
+
+             = 150(kPa) nwn                                                     1
+                                                                                    (2)
+             any unit must be correct
+
+
+Question     Correct Answer         Acceptable Answers                          Mark
+Number
+15 (a)(ii)   same mass              same amount of gas                          1
+                                    no gas lost
+
+             same volume            same size (container)                       1
+
+                                    ‘same density’ scores 1 mark if no other
+                                    mark scored
+                                                                                    (2)
+
+
+Question     Correct Answer         Acceptable Answers            Reject        Mark
+Number
+15 (b)(i)    increased              faster                        ‘decreased’ 1
+                                                                  scores 0/2
+             average speed dop      average (kinetic) energy                  1
+                                    average velocity
+                                    speed of most of the
+                                    molecules
+                                    sum of speeds                                   (2)
+                                    total of speeds
+
+
+
+Question     Correct Answer                                                     Mark
+Number
+15 (b)(ii)   ( Kelvin ) temperature is proportional to the (average or total)   1
+             kinetic energy of its molecules.
+
+                                                                                    (1)
+
+                                                                       (Total 7 marks)
+Question      Correct Answer                        Reject                      Mark
+Number
+16 (a)        energy charge                         Joules coulomb              1
+
+
+
+                                                                                    (1)
+
+Question      Correct Answer            Acceptable Answers       Reject         Mark
+Number
+16 (b)(i)     Q = I × t / 0.60 × 2                                              1
+
+              = 1.2 (C) nwn                                                     1
+                                                                                    (2)
+
+16 (b)(ii)    1.5 × 1.2                 allow ecf                               1
+
+              = 1.8 (J) nwn                                                     1
+                                                                                    (2)
+
+16 (b)(iii)   no heat/energy lost in    cell has no internal     no heat loss   1
+              wires or internal         resistance/ all cell’s
+              resistance or cell        voltage across           100%
+                                        resistor/wires have      efficient
+                                        no resistance
+                                                                                    (1)
+
+
+Question      Correct Answer           Acceptable Answers            Reject     Mark
+Number
+16 (c)        double cell voltage      3V                                       1
+                                       add another cell
+
+
+              quarter resistance       0.625 Ω                                  1
+              value                    4 × resistance wire area
+                                       2 x diameter or radius
+                                       ¼ × resistance wire length
+                                                                                    (2)
+
+                                                                       (Total 8 marks)
+
+                                                             PAPER TOTAL 120 MARKS
+

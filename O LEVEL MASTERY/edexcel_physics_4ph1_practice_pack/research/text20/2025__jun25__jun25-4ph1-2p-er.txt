@@ -1,0 +1,793 @@
+Examiners’ Report
+June 2025
+Int GCSE Physics 4PH1 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+https://www.edexcel.com or https://www.btec.co.uk.
+
+Alternatively, you can get in touch with us using the details on our contact us page.
+
+
+
+
+Giving you insight to inform next steps
+
+ResultsPlus is Pearson’s free online service giving instant and detailed analysis of your students'
+exam results.
+
+  • See students' scores for every exam question.
+
+  • Understand how your students' performance compares with class and national averages.
+
+  • Identify potential topics, skills and types of question where students may need to develop
+    their learning further.
+
+For more information on ResultsPlus, or to log in, visit https://www.edexcel.com/resultsplus. Your
+exams officer will be able to set up your ResultsPlus account in minutes via Edexcel Online.
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: https://www.pearson.com/uk.
+
+June 2025
+
+Publications Code 4PH1_2P_2506_ER
+
+All the material in this publication is copyright
+
+© Pearson Education Ltd 2025
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                         1
+Introduction
+As in examinations for previous sessions, most candidates handled the calculations well.
+Candidates who gave the best practical descriptions usually appeared to be writing from first-
+hand experience. Responses to the longer questions showed that the less able candidates tended
+to struggle when assembling a logical description or when asked to offer more than one idea.
+There were a wide range of responses and it was good to see that many candidates could give full
+and accurate answers.
+
+
+
+
+2                                                                        Int GCSE Physics 4PH1 2P
+Question 1(a)
+A relatively straightforward first item. Many candidates appreciated the need to call the
+apparatus by the correct name, as in all previous series. A large proportion made reference to
+"repeating and averaging" however that does not answer the question here - this is about how to
+use a balance.
+
+
+
+
+  Perfectly and concisely expressed.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                     3
+    The candidate has mentioned using the correct apparatus (not a scale) yet has mentioned
+    taking an average, rather than mentioning about the procedure of making a single mass
+    reading. This response scored one mark.
+
+
+
+
+4                                                                      Int GCSE Physics 4PH1 2P
+Question 1(b)
+Q01(b)(i): almost all candidates read at least one of the measuring cylinder values correctly, with
+the majority then going on to calculate the volume of the dice appropriately.
+
+Q01(b)(ii): as the formula was included in the question, almost all candidates substituted in the
+mass and their volume from part Q01(b)(i) in the correct places. They then followed this up by
+correctly evaluating the density. Successful candidates also left the mass and volume in the
+original units and hence assigned the right unit to the answer line. Less successful candidates
+attempted at least one conversion and almost invariably made a mistake.
+
+NB - the singular word 'dice' was chosen for clarity.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                         5
+6   Int GCSE Physics 4PH1 2P
+  This response scores one mark for part Q01(b)(i), as the reading of 30 cm3 is clear.
+
+  In part Q01(b)(ii), the candidate has performed two unit conversions, both of which were
+  unnecessary. The conversion to kg from g is correct but the conversion to m3 is not. This
+  meant that their evaluation of the number does not correctly match the unit, hence two
+  marks awarded.
+
+
+
+
+  Unless you are expressly asked to do so, it is wise to leave measurements in their original
+  units. Also, even though the density of water is not on the specification as a piece of data, it
+  is useful to remember that it is 1000 kg/m3 or 1 g/cm3.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                             7
+8   Int GCSE Physics 4PH1 2P
+  This candidate has performed all of the steps carefully and correctly.
+
+
+
+
+  Putting the units as well as the numbers into a formula can help determine the correct unit
+  of the calculated value. This candidate has done that, ie 9.2 g divided by 7 cm3, to give the
+  unit of density as g/cm3.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                          9
+Question 2(b)
+Q02(b) proved straightforward for the majority of candidates. A small number of candidates
+selected more than two options, limiting them to a maximum of one mark.
+
+
+
+
+     Two correct options plus one incorrect option means a score of one mark only.
+
+
+
+
+10                                                                         Int GCSE Physics 4PH1 2P
+  The correct answer.
+
+
+
+
+Int GCSE Physics 4PH1 2P   11
+Question 2(c)(i)
+The only acceptable answer for Q02(c)(i) was 'time' or its abbreviation 't'. 'Time period' or 'time
+base' are not the correct variable here. 'T' is the letter given to the period of a wave or vibrating
+motion and so was also unacceptable.
+
+
+
+
+12                                                                           Int GCSE Physics 4PH1 2P
+Question 2(c)(ii)
+Q02(c)(ii) was comparatively straightforward compared to similar questions in the past, as the
+only two requirements were that the wave form had a lower amplitude and a longer period.
+
+Almost all candidates could draw the waveform with a lower amplitude. Some candidates drew a
+waveform with the same period or with a shorter period and so could not score the second mark.
+
+
+
+
+  Notice that the candidate has appeared to draw a second curve. This has happened because
+  rubbed out work can still be picked up by the scanning process. Avoid using erasable pen if
+  you can.
+
+  The candidate’s intention is clear. The amplitude of their response is less than that of the
+  original waveform.
+
+  The period is shorter than the original so cannot be correct.
+
+  This response scored one mark.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                         13
+     Here both the amplitude of the wave is correct (ie lower than the original) and the period is
+     clearly much longer than that of the original. This means that the frequency is higher than
+     the original and so is correct.
+
+
+
+
+14                                                                           Int GCSE Physics 4PH1 2P
+Question 3(a)
+Long answer items on the energy topic are challenging. The language used to describe energy
+stores and energy transfers is concise in the specification - there are eight energy stores and only
+four energy transfers.
+
+This is slightly different to the description more prevalent in centres. The mark scheme has to
+reflect acceptable answers using either scheme. This is shown in the three marking points in the
+'notes' column of the mark scheme as an alternative description. It was not possible to take
+marking points from both schemes.
+
+Centres might consider using the 'newer' version of thinking about energy as it deals with specific
+points in a given context and is more representative of processes that are actually taking place.
+
+Overall there was some confusion about which energy store was being depleted in the Sun, or in
+the alternate description, the role played by the panel itself. Candidates broadly understood that
+the end result was a chemical store in the battery.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                         15
+     This candidate scored marking points 1, 2 and 5 in the first sentence. The second sentence is
+     superfluous.
+
+
+
+
+16                                                                           Int GCSE Physics 4PH1 2P
+  This candidate scored three marks in a different way, by firstly saying that the energy is
+  transferred by radiation (marking point 2). After this, they focused on the battery. They
+  referred to the chemical store of the battery (marking point 5) which happens electrically
+  (marking point 4).
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                       17
+     The picture is more confused here, although the candidate has gained one mark by referring
+     to the chemical store of the battery.
+
+
+
+
+18                                                                         Int GCSE Physics 4PH1 2P
+Question 3(b)
+There were four ideas that candidates could use that were creditworthy. As in previous series,
+'greenhouse gas' has been deemed insufficient.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                   19
+Question 3(c)
+While a small number of candidates suggested that conduction or emission was the thermal
+transfer mechanism at play here, most referred correctly to black being a good absorber.
+
+The most likely way for a candidate to drop the second mark was to be unclear about what was
+being absorbed.
+
+
+
+
+     There is no mention of black being a good absorber. Although there is mention of light rays,
+     the context is completely incorrect (ie insulation) so no marks.
+
+
+
+
+     This candidate has scored both marks on the first line.
+
+
+
+
+20                                                                          Int GCSE Physics 4PH1 2P
+Question 3(d)
+A straightforward calculation using a formula from the insert. The most likely slip that candidates
+made was to incorrectly rearrange the formula although some incorrectly substituted.
+
+
+
+
+  A very clear response, completed in standard form, that scored three marks.
+
+
+
+
+  Use of standard form can help candidates avoid Powers of Ten (PoT) errors - it removes the
+  need to add multiple zeros.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                        21
+     Another clear example: not using standard form is absolutely fine as well.
+
+
+
+
+22                                                                           Int GCSE Physics 4PH1 2P
+  By rearranging the equation correctly, this candidate has scored a mark. The substitution
+  and therefore the subsequent evaluation is incorrect though.
+
+
+
+
+  Here the substitution is correct however the rearrangement and subsequent evaluation has
+  gone wrong. This answer scored one mark.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                      23
+Question 4(a)
+Q04(a)(i): this item is a 'show that' question, which requires the candidate to show their working
+and how they arrive at a number that is consistent with the number quoted in the question yet is
+to at least one more significant figure than that number. Most candidates used the correct
+formula, substituted correctly and then showed their final number in full. A small percentage of
+candidates did not show their value.
+
+Q04(a)(ii): although most candidates correctly quoted the Principle of Moments, others confused
+this with the conservation of momentum or conservation of energy.
+
+Q04(a)(iii): if a candidate got parts Q04(a)(i) and Q04(a)(ii) correct then they almost always got full
+marks for this part. Those that did not usually mis-substituted or mis-rearranged the equation.
+
+
+
+
+24                                                                            Int GCSE Physics 4PH1 2P
+Int GCSE Physics 4PH1 2P   25
+     This candidate has laid everything out clearly.
+
+     Q04(a)(i) - They have been clear about the conversion from cm to m, then substituted and
+     evaluated the moment correctly to more than the number of significant figures of the
+     approximate value.
+
+     Q04(a)(ii) - The statement of the principle of moments is correct, including the idea of total
+     moment in either direction.
+
+     Q04(a)(iii) - Using the calculated value for part Q04(a)(i), the magnitude of force F has been
+     calculated correctly.
+
+     This response scored seven marks in total.
+
+
+
+
+26                                                                            Int GCSE Physics 4PH1 2P
+Int GCSE Physics 4PH1 2P   27
+     Q04(a)(i) - This candidate has not converted the distance into metres from centimetres. This
+     would have been acceptable, had they quoted the unit for the moment as N cm.
+
+     Q04(a)(ii) - The statement is incorrect.
+
+     Q04(a)(iii) - The distance is in centimetres here as well, although the candidate has
+     apparently taken this into account with their answer on the line being correct.
+
+     This response scored five marks in total.
+
+
+
+
+28                                                                          Int GCSE Physics 4PH1 2P
+Question 4(b)
+There were plenty of ways of making the gate easier to operate. Most candidates suggested
+extending the length of the handle or moving the spring closer to the pivot point.
+
+A considerable fraction of candidates suggested the idea of making the spring exert less force,
+although attempts to do that were variably successful.
+
+
+
+
+  Both of these ideas are creditworthy. The candidate has been slightly unsure how to
+  articulate their idea of the force applied by the spring however the meaning is clear.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                    29
+     This response shows the same ideas from the previous example yet in a different way. Both
+     ideas acceptable.
+
+
+
+
+     The first idea again clearly acceptable.
+
+     The second idea is also correct. A shorter distance between the spring and the pivot will
+     decrease the moment of the spring force. This requires a lower applied force at the handle
+     to achieve the same moment as that of the spring force.
+
+
+
+
+30                                                                         Int GCSE Physics 4PH1 2P
+Question 5(a)
+Any named conductor was sufficient for this item. Virtually all candidates either stated 'metal' or
+named a specific conductor.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                        31
+Question 5(b)
+A large proportion of candidates successfully identified the transfer of negative charges as the
+reason why the ball became positively charged. Most of those also mentioned that those negative
+charges were in fact electrons.
+
+As ever, reference to the movement of positive charges negates anything else in the response,
+scoring zero.
+
+
+
+
+     Even though the candidate has effectively repeated themselves, they have got the right
+     concept here. This response scored two marks.
+
+
+
+
+     The idea of a transfer of negative charge is certainly here, except the candidate has referred
+
+
+
+
+32                                                                            Int GCSE Physics 4PH1 2P
+  to ions instead of electrons. This means that the second mark cannot be awarded.
+
+
+
+
+  The idea of the movement of positive charge to make the ball positively charged is wrong
+  and so as dictated by the mark scheme, no marks at all can be awarded, regardless of any
+  other creditworthy content.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                     33
+Question 5(c)(i)
+There are two concepts here. The first is that the ball moves towards the rod. This implies that the
+rod must be negatively charged because opposite charges attract. Successful candidates often
+ran these two ideas together by stating 'opposite charges attract'. A small number of candidates
+mis-named charges by calling them 'poles' or some did not mention the idea of 'oppositeness'.
+
+'Unlike' charges was not sufficient as it does not necessarily convey the idea of a difference of
+sign of charge.
+
+
+
+
+34                                                                          Int GCSE Physics 4PH1 2P
+  The response certainly includes the idea of the rod and ball attracting, however there is no
+  statement of the 'oppositeness' of the two charges. One mark was awarded.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                         35
+     This response includes the short yet doubly creditworthy 'opposite charges attract' in line
+     two. There is no contradictory material so both marks were awarded.
+
+
+
+
+36                                                                          Int GCSE Physics 4PH1 2P
+Question 5(c)(ii)
+Any value greater than 5.0 cm or less than 7.2 cm was acceptable.
+
+Values over 7.2 cm were not acceptable as in equilibrium, the force between the rod and the ball
+will be smaller, causing a smaller deflection.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                     37
+Question 5(d)
+There were three acceptable trains of thought for this item. Most successful candidates
+suggested that the dimensions of the rod needed to be the same, although has a very large
+number of ways of expressing that. Slightly fewer suggested either of the other two. Again there
+were lots of ways of expressing 'the same distance between rod and ball' and 'keep the charge on
+the ball the same'. Trivial ideas such as 'same ruler', 'same string' and so on were not acceptable.
+
+
+
+
+     The first idea is certainly creditworthy. The second idea is not - the initial position of the ball
+     makes no difference.
+
+
+
+
+38                                                                                Int GCSE Physics 4PH1 2P
+  This candidate successfully described how to achieve the same charge on the ball each time,
+  scoring the second marking point on the mark scheme. Changing the ball would
+  fundamentally change the experiment and so was deemed not acceptable.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                        39
+     The candidate’s second idea here is creditworthy, scoring the first marking point on the
+     mark scheme. Keeping the same cloth was also deemed integral to the experiment and so
+     was not applicable.
+
+
+
+
+40                                                                       Int GCSE Physics 4PH1 2P
+Question 5(e)(i)
+A large proportion of candidates successfully described the material as a categoric variable, or
+one of the acceptable alternatives given in the mark scheme.
+
+Some candidates hold the misconception that the only difference between a bar chart and a
+scatter or line graph is the 'ease of representation of data' and that the two are totally
+interchangeable.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                     41
+Question 5(e)(ii)
+The data in the question allowed candidates to express all sorts of interesting comparisons, many
+of which were very successful. They had clearly followed the rest of the question so that they
+understood what a push to the left or a pull to the right on the ball would signify in terms of the
+charge on the rod.
+
+There were a small number of candidates that got the analysis backwards, ie swapping positive
+for negative.
+
+
+
+
+     An excellent response that scored three marks in the first sentence. The other two
+     sentences would have scored marking point seven and marking point six respectively.
+
+
+
+
+42                                                                         Int GCSE Physics 4PH1 2P
+  Unfortunately this candidate has misunderstood the experiment, ignoring the direction of
+  the ball’s deflection relative to the 5cm mark. This response scored zero marks.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                     43
+Question 6(b)(i)
+Most candidates suggested one of the three correct alternatives on the mark scheme. A small
+number suggested a vague reference to simply 'improving accuracy or reliability' which was not
+creditworthy.
+
+
+
+
+44                                                                     Int GCSE Physics 4PH1 2P
+Question 6(b)(ii)
+Many candidates were familiar with this type of question. Most candidates selected two points on
+the graph, calculated the 'constant' for both points and then drew a valid conclusion from the
+similarity of those two constants.
+
+Responses that included no reference to the data or no calculations of a constant scored zero.
+
+
+
+
+  This candidate has done exactly as intended. They have calculated the constant for at least
+  two points on the curve. Incidentally they have converted the distance into metres, possibly
+  by habit. This has meant that their constants are more manageable numbers. This was not
+  necessary and might have been risky.
+
+  Finally, they have provided a reason for their conclusion that the student is incorrect.
+
+  This response scored three marks.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                         45
+     This response has no reference to the data at all, so cannot score any marks, regardless of
+     the candidate’s conclusion.
+
+
+
+
+     Use words such as 'exponential' with extreme caution. In this context it is incorrect (the only
+     obvious exponential is an activity-time graph in the radioactivity topic and even then, that
+     language is not on the specification). This candidate has tried to use mathematical language
+     without actually answering the question.
+
+
+
+
+46                                                                             Int GCSE Physics 4PH1 2P
+Question 7(a)
+Q07(a)(i): nearly all candidates selected the correct formula from the formula booklet.
+
+Q07(a)(ii): a very small number of candidates used a different formula for this item, ie they
+assume that the transformer was 100% efficient and used the power formula. A large proportion
+though used the formula required for part Q07(a)(i) and either substituted correctly or
+rearranged the formula correctly. The majority of candidates, therefore, scored all three marks.
+Successful candidates often look through the whole question before deciding how to approach
+each item.
+
+Q07(a)(iii): the final item in this part consisted of multiple steps. Firstly, the data from the table
+should be used to find the input or primary power. Then, with the output current and the output
+voltage, the candidate should find the output power. This alone was sufficient for three marks if
+done correctly.
+
+Finally, using the given equation and assuming that they had values for the input and output
+power, most candidates went on to find an appropriate efficiency expressed as a percentage.
+Some forgot to do the multiplication by 100 state.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                           47
+48   Int GCSE Physics 4PH1 2P
+  A clear and fully correct response.
+
+
+
+
+Int GCSE Physics 4PH1 2P                49
+50   Int GCSE Physics 4PH1 2P
+  Q07(a)(i) - The formula is totally correct.
+
+  Q07(a)(ii) - This candidate has chosen to ignore the formula they have just written and use a
+  different erroneous approach. Zero marks.
+
+  Q07(a)(iii) - The working here is not consistent with use of power = current × voltage so none
+  of the first three marks are achievable. The candidate has gone on to use the given formula
+  correctly, using their values of input and power and so have scored the last two marks.
+
+
+
+
+  Again, by using word to signpost their answer, candidates can pick up some marks even if
+  they have made a mistake.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                           51
+Question 7(b)
+A very large proportion of candidates had clearly rehearsed this discussion well. Almost all
+mentioned step up and step down transformers in the correct context, followed with clear
+arguments about increasing the voltage and decreasing the current during transmission over
+long distances. To get all five marks though, however, some made reference to heating, 'less
+energy lost' or lower voltage for safety was required.
+
+
+
+
+52                                                                    Int GCSE Physics 4PH1 2P
+Int GCSE Physics 4PH1 2P   53
+     A wonderfully clear example worthy of full marks.
+
+     Marks have been awarded for using the step-up and step-down transformers in the correct
+     place in the system. These marks are obvious on the fully annotated diagram, scoring
+     marking points 1 and 6.
+
+     In the body of text, as the step-up transformer’s position in the system has been made clear,
+     the ideas of increasing the voltage and decreasing the current before injection into the grid
+     can be given marking points 2 and 3.
+
+     Lines 3-4 scores marking points 4 and 5 for the mention of less energy wasted as heat. The
+     reference to 'electricity' is not a correct idea but not contradictory here.
+
+     Lines 8-9 contains the idea of the voltage being decreased for safety after transmission.
+
+     So this response included all seven marking points, so the reference to friction in line 5 was
+     ignored.
+
+
+
+
+54                                                                            Int GCSE Physics 4PH1 2P
+Question 8(a)
+The two acceptable pieces of evidence are the Cosmic Microwave Background Radiation (CMBR)
+or the red-shift of galaxies. We condoned a missing word from CMBR or a missing letter in this
+series.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                   55
+Question 8(b)
+Another multiple-step calculation. Some candidates scored a maximum of one mark because
+they had used the wrong wavelength in the denominator for the given formula but had quoted
+their answer to five significant figures as directed.
+
+Successful candidates made their working very clear, ie they got as far as 2.0834 x 10-10 m for the
+change in wavelength and stated what that was. They went on to add this to the original
+wavelength to arrive at the correct answer. A small number of candidates subtracted the
+wavelength, forgetting that this object is moving away from the Earth.
+
+
+
+
+     This candidate has confused the change in wavelength with what the question is asking for,
+     ie the wavelength of the red-shifted light. The change in wavelength is correct for two marks
+     and has been presented as the candidate’s answer. It has not been rounded to five
+     significant figures so cannot be awarded the fourth marking point.
+
+
+
+
+56                                                                           Int GCSE Physics 4PH1 2P
+  The candidate has spread their work out carefully here arriving at the correct answer
+  towards the bottom of the response.
+
+  The answer line contains the correct answer rounded to five significant figures as instructed
+  - therefore full marks have been awarded.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                          57
+Question 8(c)
+Many candidates successfully made the link between Centaurus A being further away so that it
+would be moving faster. They then went on to stating the effect on the wavelength, ie it would
+have a greater red-shift and therefore be longer overall.
+
+Some candidates got the logic backwards and a few made no link to the previous parts of the
+question at all.
+
+
+
+
+     The question tells the candidates that Centaurus A is much further away from the Earth
+     than NGC 300. It was not necessary to name Centaurus A in the response although many
+     candidates did. The idea of a longer wavelength is present in the first sentence. The idea of
+     greater red-shift for further galaxies is in the second sentence.
+
+     This response scored two marks.
+
+
+
+
+58                                                                           Int GCSE Physics 4PH1 2P
+  Although the idea of a longer wavelength is here, the candidate has not mentioned that the
+  further galaxy has experienced greater red-shift so the first mark was not awarded.
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                                       59
+Paper Summary
+Based on their performance on this paper, candidates should:
+
+ • Take care when drawing diagrams to add correct labels for all apparatus and draw accurately.
+
+ • Ensure that they have either seen or performed the practicals named in the specification
+   where possible. This might include either building or simulating circuits in which the number
+   of components changes and noting the effect on the currents and voltages in or across those
+   components.
+
+ • Take note of the number of marks given for each question and use this as a guide as to the
+   amount of detail expected in the answer.
+
+ • Take note of the command word and any additional instructions used in each question to
+   determine how the examiner expects the question to be answered, for instance whether to
+   give a description or an explanation. This includes using particular ideas (such as forces or
+   energy) in your answer.
+
+ • Structure multi-step calculations as simply as possible, with words, ideally, to facilitate
+   checking at each stage.
+
+ • Recall the units given in the specification and use them appropriately.
+
+ • Practise structuring and sequencing longer extended writing questions.
+
+ • Show all working so that some credit can still be given for answers that are only partly correct.
+
+ • Be ready to comment on data and suggest improvements to experimental methods.
+
+ • Allow time at the end of the examination to check answers carefully and correct basic slips in
+   wording or calculation.
+
+
+
+
+60                                                                           Int GCSE Physics 4PH1 2P
+Grade boundaries
+Grade boundaries for this, and all other papers, can be found on the website on this link:
+https://qualifications.pearson.com/en/support/support-topics/results-certification/grade-
+boundaries.html
+
+
+
+
+Int GCSE Physics 4PH1 2P                                                               61
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London WC2R 0RL.
+

@@ -1,0 +1,603 @@
+Mark Scheme (Results)
+
+January 2017
+
+Pearson Edexcel International GCSE in
+Physics (4PH0) Paper 1P
+Science Double Award (4SC0) Paper 1P
+
+Pearson Edexcel Certificate in
+Physics (KPH0) Paper 1P
+Science (Double Award) (KSC0) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit our
+qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively, you can
+get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all kinds of
+people, wherever they are in the world. We’ve been involved in education for over 150 years,
+and by working across 70 countries, in 100 languages, we have built an international
+reputation for our commitment to high standards and raising achievement through innovation
+in education. Find out more about how we can help you and your students at:
+www.pearson.com/uk
+
+
+
+
+January 2017
+Publications Code 4PH0_1P_1701_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2017
+    General Marking Guidance
+
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark
+    the last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than
+    penalised for omissions.
+   Examiners should mark according to the mark scheme not
+    according to their perception of where the grade boundaries may
+    lie.
+   There is no ceiling on achievement. All marks on the mark
+    scheme should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide
+    the principles by which marks will be awarded and exemplification
+    may be limited.
+   When examiners are in doubt regarding the application of the
+    mark scheme to a candidate’s response, the team leader must be
+    consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+Question                                                                        Marks
+                               Answer                        Notes
+ number
+1 (a)      1 mark for each correct tick;;;                                        3
+
+                   Radiation             Ionising         Non-ionising
+
+                     alpha               given
+
+                     beta                    
+
+                    gamma                    
+
+                   ultrasound                                  
+
+
+   (b)     any two sensible ideas                   ignore                        2
+           e.g.                                     idea of ingestion
+
+                                                    condone
+              keep time exposure short;            short half-life for short
+                                                    time exposure
+              store source in lead container;
+
+                                                    allow
+              keep distance exposure as long as    tongs or barrier for
+               possible;                            distance
+
+              wear protective clothing (1 MAX);    e.g.
+                                                    goggles, lab coat,
+                                                    gloves, mask, etc
+Question                                                                        Marks
+                           Answer                             Notes
+number
+
+2 (a)      MP1. set squares used correctly to mark    allow labelled                3
+             diameter of marble;                      diagram
+
+
+           MP2. Set squares measured against ruler;
+
+                                                      =mp1 +2
+           MP3. EITHER
+             repeat and find average (mean);
+             OR
+             measure 2 or more marbles (in a line);
+
+                                                      =mp1 +2
+
+
+
+
+                                                                   =mp2
+
+
+
+                                                                       =0
+
+
+
+                                                                            =
+                                                      mp1 +2
+
+  (b)      Any 5 from                                 Allow                         5
+
+           MP1. mass measured;
+
+           MP2. suitable device for measuring mass;
+
+           MP3. suitable container named e.g.         labelled/annotated
+           measuring cylinder, displacement can;      diagram
+
+           MP4. displacement method described (can    uses diameter to
+                be shown on diagram);                 calculate the volume
+
+
+           MP5. volume determined e.g.=volume         states V= 4/3 π r3
+                after-volume before or volume
+                displaced;
+MP6. repeats and averages OR more than
+     2 marbles used;
+
+MP7. uses density= mass/volume;          allow recognisable
+                                         symbols
+
+
+                                                     Total 8 marks
+Question
+                                Answer                               Notes            Marks
+ number
+3 (a)  i     3.1 ONLY circled in the table;                                               1
+
+       ii    (average) speed = distance (moved)/time           accept words or            1
+             (taken);                                          standard symbols
+
+       iii   discards anomalous result;                                                   4
+             calculates mean time for B;
+             substitution;
+             evaluation;
+             e.g.
+             average time = 4.7                gets 1 marks    allow 4.67
+             average time = 5.5                gets 2 marks    Allow 5.45
+             speed = 20/ 5.5                  gets 3 marks     allow 20/5.45
+              =3.7                             gets 4 marks    Allow 3.67
+
+                                                               answers which
+                                                               round to 4.3 get 3
+                                                               marks
+
+       iv    explanation including the following ideas                                    2
+             EITHER
+             bar chart;                                        condone histogram
+             because woodpeckers are discrete / eq;            DOP
+             OR
+             mass is a continuous variable;
+             therefore scatter-gram / eq;                      DOP
+                                                               allow line graph
+
+   b         discussion to include any 3 ideas from:           no mark for                3
+                                                               unqualified ‘yes’ or
+                                                               ‘no’
+             MP1. there is no (discernible) pattern;           results don’t go in
+                                                               order/eq
+             MP2. supporting data quoted;                      allow calculated
+                                                               speeds (cm/s)
+                                                               A= 1.8
+                                                               B= 3.7 (4.3)
+                                                               C = 2.3
+             MP3. discussion of why prediction is wrong/ C     A heaviest,slowest;
+               should be fastest;                              B middle, fastest;
+                                                               C lightest, middle
+             MP4. three data sets is insufficient to decide;
+
+             MP5. need for further data to extend range of
+               results;                                        ignore discussion of
+                                                               anomalies
+
+
+
+                                                                    Total 11 marks
+ Question                                                                       Marks
+                              Answer                           Notes
+ number
+4 (a)         (however expressed) driving force>        there is a resultant        1
+             resistive force;                           force
+                                                        forces are not
+                                                        balanced
+
+  (b)   i    a= change in velocity;                      in words or                1
+                      time                              accepted symbols
+
+   b    ii    substitution;                                                         2
+             evaluation;
+
+              e.g.
+             a= 24-15
+                   6
+             a= 9/6 = 1.5 (m/s2)
+  (c)        any two from:                                                          2
+             MP1. braking force increases;              the overall resistive
+                                                        force /backwards
+             MP2. the driving / forward force becomes   force increases
+               zero/decreases;
+             MP3. air resistance decreases (as speed
+               decreases);
+             MP4. resultant force is now in opposite
+               direction;
+
+                                                        allow
+                                                        resultant force
+                                                        increases for 1
+                                                        mark
+
+                                                                     Total 6 marks
+Question
+                                  Answer                            Notes         Marks
+ number
+5 (a)         any four in any order                                                  4
+              voltmeter;
+              ammeter;
+              power supply;                                    accept battery
+              variable resistor/connecting wires/switch;
+                                                               accept variable
+                                                               power supply for
+                                                               2 marks
+
+  (b)     i   any 1 of the following:                                                 1
+              MP1. resistance changes with temperature;
+              MP2. temperature affects current;
+              MP3. the wire will get hot because of the
+                 current;
+
+         ii   any suitable method;                                                    2
+              further detail;
+              e.g.                                             allow water bath
+              use a switch
+              only on for short time
+              allow wire to cool between readings
+              use only low current
+
+        (c)   4 correct lines score 3 marks;;;                                        3
+              2 or 3 correct lines score 2 marks;;
+              1 correct line scores 1 mark;
+
+
+
+
+              -1 if multiple lines drawn to or from the same
+              box
+
+
+                                                                    Total 10 marks
+ Question
+                               Answer        Notes        Marks
+ number
+6 (a)       a microphone;                                     2
+
+            a loudspeaker;
+
+   b    i   v= f x ;                   in words or           1
+                                        accepted
+                                        symbols any
+                                        rearranged form
+       ii   changing kHz into Hz;       seen anywhere         3
+            substitution;
+            evaluation;
+            e.g.
+            12 000 = 12 000 000
+            v = 25 x 12 000 000
+            300 000 000 (m/s)           3.0 x 108 (m/s)
+                                        POT error loses
+                                        the conversion
+                                        mark
+
+
+                                              Total 6 marks
+  Question
+                                   Answer                            Notes           Marks
+   number
+7 (a)             any three of the following:                                            3
+
+                  MP1. current increases during first         allow ‘at first’ for
+                    0.04s/ to maximum of 0.4A;                first 0.04s
+                  MP2. current increase is linear
+                    /proportionate to time;
+                  MP3. (then) current drops for next 0.44s    allow 0.5s
+                    / by 0.48s;
+                  MP4. current decrease is nonlinear;
+
+                  MP5. (final)current constant value is 0.2   allow 0.5s
+                    A/ from 0.48s onwards;
+
+   b         i    0.2 A;                                                                 1
+
+             ii   V= I R;                                     accept words or            1
+                                                              standard symbols
+       iii        substitution;                               accept ecf from            4
+                  rearrangement;                              bi
+                  evaluation;
+                  unit;                                       independent mark
+                  e.g.
+                  12 =0.2R
+                  R= 12/0.2
+                  =60
+                  
+
+             iv   P= IV;                                      accept words or            1
+                                                              standard symbols
+             v    substitution;                               accept ecf from            2
+                  evaluation;                                 bi
+                  e.g.
+                  P= 0.2 12
+                  2.4 (W)
+
+   c              filament heats up very rapidly (at the      allow wire for             2
+                  start);                                     filament
+                  causing it to melt/ break;
+
+
+
+
+                                                                     Total 14 marks
+ Question
+                             Answer                           Notes          Marks
+ number
+8 (a)   i   B     a 1 kg mass would weigh more on                                 1
+            Earth than on Uranus;
+
+       ii   C    4 N/kg;                                                          1
+
+
+
+   b    i   conversion into s;                       factor of 60 seen            4
+            substitution into correct equation (no
+            mark for equation);
+            rearrangement;
+            evaluation;
+            e.g.
+            1350 = 2 π r
+                    182060
+            r =1350 182060
+                  2π
+            = 23 500 000 (m)                         23 462 621(m)
+                                                     POT error loses one
+                                                     mark
+                                                     391 000 gains 3 marks
+
+       ii   A                                                                     1
+
+
+
+
+                                                                  Total 8 marks
+ Question
+                              Answer                             Notes            Marks
+ number
+9 (a)        gravitational potential (energy);         GPE                            1
+
+   b         any three of:                             allow                          3
+             MP1. turbine spins;                       turbines rotates
+             MP2. (causes) coils of wire spin;         magnets spin
+
+             MP3. between the poles of (large)         inside coils of wire
+               magnets;
+             MP4. current or voltage is induced;
+             MP5. in or across the coils of wire;
+
+
+   c         any one of:                               allow                          1
+             MP1. to keep voltage or current (value)   frequency of voltage
+                constant;                              depends on the speed
+             MP2. voltage (or current) produced        of rotation
+                depends on the speed of rotation (of
+                coil);
+
+
+   d    i    efficiency = useful energy output                                        1
+                           total energy input
+
+       ii    substitution;                             allow alternative              4
+             rearrangement;                            method by calc 64% of
+             evaluation of useful energy;              1050 kJ
+             subtraction from input energy;
+             e.g.
+             36 = output energy             gains 1
+             100        1050
+             OP energy = 36 1050           gains 2
+                            100
+             =378 (kJ)                      gains 3
+             wasted energy = 1050-378 = 672 (kJ)
+                                            gains 4
+                                                       POT error (often as 36
+                                                       not seen as % or
+                                                       fraction) loses 1st mark
+
+       iii   any two suitable energy forms:                                           2
+             e.g.
+             thermal energy (of the water);            condone ‘heat’
+             frictional heating (along the pipe/in     not just ‘friction’
+             bearings);
+             noise/sound;
+
+
+
+                                                                     Total 12 marks
+ Question
+                                  Answer                     Notes          Marks
+  number
+10 (a)   i     substitution;                           equation is given        3
+               rearrangement;
+               evaluation;
+               e.g.
+               80  1.01105 = 10  p2
+               p2 = 80  1.01105                      accept
+                      10                               8 or 8.1 105
+               = 8.08 105 (Pa)                        (Pa)
+                                                       808 000 (Pa)
+                                                       POT error loses 1
+                                                       mark
+                                                       allow 2 marks max
+                                                       for using V2 as 70
+                                                       (115 400)
+
+                                                                                1
+         ii    the temperature is constant;
+
+         iii   any two from:                                                    2
+
+               MP1. friction /rubbing;
+
+               MP2. between rubber disc and walls OR
+                 air molecules and valve;              allow for 1 mark
+                                                       unqualified
+               MP3. work is done on the gas;           statement that
+                                                       temperature
+                                                       increases pressure
+                                                       as increases
+
+
+    b    i     work done = force X distance moved;                              1
+
+         ii    conversion of mass to N;                                         3
+               substitution;
+               evaluation;
+
+               e.g.                                    allow GPE
+               1.25 kg is 12.5N                        calculation
+               F= 12.5  8.70
+               =109 (J)                                accept
+                                                       108.75 (J)
+                                                       110 (J)
+
+                                                       10.875 or 11 J
+                                                       gets 1 mark
+                                                       maximum
+other POT error
+only loses
+conversion mark
+
+
+
+         Total 10 marks
+ Question
+                               Answer                            Notes       Marks
+  number
+11 (a)   i    normal drawn at G ;                          by eye                 1
+
+         ii   value for G ; (45)                           tolerance ±2          2
+              value for D; (45)
+
+    b         ray has been reflected;                                             3
+              totally internally;
+              because angle of incidence > critical        allow 42 or 43
+              angle;
+
+    c         correct refraction at G downwards;                                  3
+              TIR on bottom surface;
+              emergent ray parallel to and below DE;
+
+
+
+
+                                                  =3
+
+
+
+
+                                                  = MP1
+                                                    only
+
+
+                                                                     Total 10 marks
+ Question
+                             Answer                            Notes           Marks
+  number
+12 (a)      5 correct lines score 4 marks;;;;                                      4
+            4 or 3 correct lines score 3 marks;;;
+            2 correct lines score 2 marks;;
+            1 correct line scores 1 mark;
+
+
+
+
+    b       C neutrons;                                                            1
+
+    c       any four from:                               only accept precise
+                                                         terminology
+            MP1. neutron absorbed by;                    allow                     4
+                                                         hits/collides/eq
+            MP2. uranium(-235) nucleus;
+
+
+            MP3. causing it to split;
+
+            MP4. into 2 daughter products /nuclei        allow named
+              / isotopes;                                products
+
+            MP5. releasing further neutrons /energy;
+
+    d       any three comparisons from (however                                    3
+            expressed):
+
+            MP1. decay is random but fission is not;
+
+            MP2. fission induced by input particle but
+              decay occurs without an input particle;
+
+            MP3. fission produces 2 daughter nuclei
+              but decay produces only 1;
+
+            MP4. α or β are emitted from decay but
+              not from fission;
+MP5. decay rate can’t be altered but rate
+  of fission can;
+
+MP6. Number of fissionable isotopes
+  much less than radioactive isotopes;
+
+
+
+
+                                            Total 12 marks
+ Question
+                             Answer                             Notes          Marks
+  number
+13 (a)       any two from:                                                         2
+             same starting temperature;
+             same volume of water;
+             same time interval;
+
+    b   i    B;                                                                    2
+             because dark surfaces are good emitters;
+
+        ii   C;                                                                    2
+             it has the greatest surface area (exposed   allow widest
+             to the air);                                opening/eq
+
+    c        MP1. It loses the least amount of           MP2, 3, 4 must            4
+               (thermal) energy;                         include a method
+             MP2. cotton wool reduces conduction;        of thermal energy
+                                                         transfer
+             MP3. the white/light surface (of the
+               cotton wool) is a poor emitter (of
+               radiation);
+
+             MP4. the lid reduces convection;            allow lid reduces
+                                                         evaporation for
+                                                         MP4
+
+                                                         allow cotton wool
+                                                         is an insulator for
+                                                         MP2
+
+
+                                                                  Total 10 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

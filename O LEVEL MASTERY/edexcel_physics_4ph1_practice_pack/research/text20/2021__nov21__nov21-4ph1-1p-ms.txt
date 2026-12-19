@@ -1,0 +1,535 @@
+Mark Scheme (Results)
+
+
+November 2021
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH1) Paper 1P and
+
+Sciences (Double Award) (4SD0) Paper 1P
+Edexcel and BTEC Qualifications
+
+
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+November 2021
+Question Paper Log Number P67160RA
+Publications Code 4PH1_1P_2111_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2021
+General Marking Guidance
+
+
+
+               All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+               Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+               Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+               There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+               All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+               Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+               When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+               Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+ Question
+                                  Answer                                   Notes               Marks
+ number
+1 (a)       one mark for each correct row;;;;                                                      4
+
+
+
+
+                                                                      
+
+                                                                                   
+
+                                                
+
+                                                             
+            reject mark for row if more than one tick seen
+
+
+  (b)       area (under the line) / eq;                                                            1
+
+
+
+
+                                                                  Total for Question 1 = 5 marks
+  Question
+                                           Answer                                    Notes                 Marks
+  number
+2   (a)           the rate of flow of charge/electrons;                  allow amount of charge per          1
+                                                                         second, amount of charge per
+                                                                         unit time
+
+
+    (b)           electron(s);                                           ignore words written in             1
+                                                                         addition to electron(s)
+
+
+    (c)   (i)     power = current  voltage;                             allow standard symbols and          1
+                                                                         rearrangements
+                                                                         e.g. I = P / V
+
+          (ii)    substitution;                                                                              3
+                  rearrangement;
+                  evaluation;                                            -1 for POT error
+
+                  e.g.
+                  1400 = current  230
+                  (current =) 1400 / 230
+                  (current =) 6.1 (A)                                    allow 6, 6.09, 6.086…
+
+          (iii)   any two from:                                                                              2
+                   MP1. idea that wire has resistance;                   ignore friction
+                   MP2. electrons collide with lattice ions;             allow sensible alternatives
+                                                                         for lattice ions e.g. atoms in
+                                                                         the wire etc.
+                   MP3. idea of transferring energy (from electrons to   ignore generic references to
+                        wire/eq);                                        “heat”
+                   MP4. increasing vibrations of lattice ions;           allow sensible alternatives
+                                                                         for lattice ions e.g. atoms in
+                                                                         the wire etc.
+
+
+
+                                                                          Total for Question 2 = 8 marks
+  Question
+                                    Answer                                      Notes                 Marks
+  number
+3   (a)      magnet moves through / near coil of wire;              allow idea that magnet              3
+                                                                    enters / leaves coil
+             field lines of magnet are cut by coil;                 ignore references to the coil
+                                                                    having its own field
+             idea that voltage is induced across the coil;          ignore references to current
+
+
+    (b)      any two from:                                                                              2
+              MP1. shaking torch harder / faster;                   allow moving coil/magnet
+                                                                    faster
+             MP2.    increasing the number of turns on the coil;    ignore “larger coil”
+             MP3.    using a less resistive metal for the coil of
+                     wire;
+
+
+
+                                                                     Total for Question 3 = 5 marks
+ Question
+                                        Answer                                    Notes                Marks
+  number
+4 (a)            becquerel(s) / Bq;                                  allow recognisable spellings          1
+                                                                     allow if written in table
+
+   (b)   (i)     vertical axis labelled “activity” AND horizontal    ignore unit on vertical axis          1
+                 axis labelled “time in years”;
+         (ii)    smooth curve of best fit drawn;                     curve should pass within 1            1
+                                                                     small square of each data point
+                                                                     condone curve starting at
+                                                                     second point
+
+         (iii)   evidence of working on graph or in working space;   e.g. lines shown on graph or          2
+                                                                     evidence of halving 8000 etc.
+                 half-life = 5.6 (years);                            allow range of 5.4-5.8
+
+         (iv)    3 half-lives;                                                                             2
+                 (3  5.6 =) 16.8 (years);                           allow 16.2-17.4 (years)
+                                                                     allow ecf from (iii)
+
+
+   (c)           both have same number of protons;                                                         2
+                 cobalt-60 has one more neutron;                     allow RA
+                                                                     ignore references to
+                                                                     atomic/mass numbers
+
+   (d)           nucleus loses a neutron;                            “neutron becomes a proton”            2
+                 nucleus gains a proton;                             scores both marks
+                                                                     condone plurals e.g. neutrons,
+                                                                     protons
+
+   (e)           any four from:                                                                            4
+                 Hazards (max. 2 marks)
+                  MP1. radiation from them can cause cancer /
+                        cell damage / damage to organisms /
+                        people;
+                  MP2. radiation is highly penetrating;
+                  MP3. risk of theft / eq;
+                  MP4. remain radioactive for some time;
+                  MP5. risk of contamination of land/water;
+
+                 Precautions (max. 2 marks)
+                  MP6. need for shielding;                           e.g. lead, concrete etc.
+                  MP7. use of machines to remove from reactor;
+                  MP8. need for security (to prevent public
+                        access/protect from hijacking/eq);
+                  MP9. need to be suitably protected against         e.g. from earthquakes,
+                        damage;                                      overheating etc.
+                  MP10. special facilities required, not landfill;   e.g. stored
+                                                                     underground/underwater,
+                                                                     measures to avoid leakage
+                 MP11. relatively short half-life means that very
+                       long-term storage is not necessary;
+
+
+
+                                                                         Total for Question 4 = 15 marks
+ Question
+                                          Answer                                    Notes              Marks
+  number
+5 (a)            A (accuracy of the measurement);                                                           1
+
+                 B is incorrect because removing a zero error does not allow the measurement to be
+                 made to more decimal places
+                 C is incorrect because removing a zero error does not allow the repeatability to be
+                 assessed
+                 D is incorrect because removing a zero error does nothing to improve the control of
+                 other variables that may affect the measurement of mass
+
+
+   (b)           C (reliability of the measurement);                                                        1
+
+                 A is incorrect because repeating a measurement does not make the measurement
+                 closer to the true value
+                 B is incorrect because repeating a measurement does not allow the measurement to
+                 be made to more decimal places
+                 D is incorrect because repeating a measurement does nothing to improve the
+                 control of other variables that may affect the measurement of mass
+
+
+   (c)   (i)     19.34 reading circled;                                                                     1
+
+         (ii)    anomalous reading excluded from calculation;           allow ecf from (i)                  3
+                 mean mass evaluated;                                   allow ecf if anomalous
+                                                                        reading included
+                 final answer expressed to 2 decimal places;            allow ecf if anomalous
+                                                                        reading included
+
+                 e.g.
+                 (mean =) [18.96 + 19.01 + 19.05 + 18.98 + 19.04] ÷ 5
+                 (mean =) 19.008
+                 (mean mass =) 19.01 (g)
+                                                                        if anomalous reading
+                                                                        included, allow final 2
+                                                                        marking points only
+                                                                        19.06 = 2 marks
+                                                                        19.063… = 1 mark
+
+         (iii)   volume;                                                                                    1
+
+
+
+
+                                                                           Total for Question 5 = 7 marks
+  Question
+                                          Answer                                        Notes              Marks
+  number
+6   (a)           any two from:                                                                               2
+                    MP1. ruler;
+                    MP2. protractor;
+                    MP3. named suitable light source;                     e.g. ray box, light box, laser
+                                                                          ignore torch
+                   MP4. optical pin(s);
+
+
+    (b)   (i)     ray drawn bending in the correct direction;                                                 2
+                  ray drawn parallel to ray before it enters the block;   judge by eye
+
+          (ii)    normal drawn perpendicular to block’s surface           judge by eye                        1
+                  where light ray enters;                                 normal must be drawn in
+                                                                          both air and block
+
+          (iii)   angle of incidence = 44 (degrees);                      allow 43-45                         2
+                  angle of refraction = 26 (degrees);                     allow 25-27
+
+          (iv)    refractive index = sin (angle of incidence) ;           allow standard symbols and          1
+                                     sin (angle of refraction)            rearrangements
+                                                                          e.g. n = sin(i) ÷ sin (r)
+
+          (v)     substitution;                                           allow ecf from (iii)                2
+                  evaluation;
+
+                  e.g.
+                  (n =) sin44 / sin26
+                  (n =) 1.6                                               allow range 1.5-1.7
+
+
+    (c)           idea that multiple angles (of incidence) measured;                                          3
+                  graph of sin(i) against sin(r) plotted;                 can be gained from diagram
+                                                                          ignore orientation of axes
+                  gradient of graph = refractive index;                   can be gained from diagram
+                                                                          reject if inconsistent with
+                                                                          graph. However, accept if
+                                                                          sin(r) on y-axis then gradient
+                                                                          = 1/n
+
+
+
+                                                                            Total for Question 6 = 13 marks
+    Question
+                                     Answer                                      Notes               Marks
+    number
+7              any five from:                                                                            5
+                MP1. current in coil produces magnetic field;         allow coil is magnetised /
+                                                                      becomes an electromagnet
+               MP2.   direction of this magnetic field is
+                      (continuously) changing;
+               MP3.   field of coil interacts with field of magnet;
+               MP4.   producing a force on coil/wire;
+               MP5.   direction of the force changes;
+               MP6.   cone/coil/wire vibrates;                        allow cone moves in and out
+                                                                      / backwards and forwards
+               MP7.   air particles (next to the cone) are made to
+                      vibrate;
+
+
+
+                                                                        Total for Question 7 = 5 marks
+ Question
+                                       Answer                                      Notes               Marks
+ number
+8 (a)           Callisto drawn with a circular orbit around Jupiter;   judge circular shape by eye          2
+                Jupiter positioned at the centre of the orbit;
+
+
+  (b)           conversion of time from hours to seconds;              allow use of 1 440 000 seen          4
+                                                                       anywhere
+                substitution into orbital speed formula;               allow ecf from incorrect time
+                                                                       conversion
+                evaluation;
+                final answer given to 3s.f.;                           mark independently
+
+                e.g.
+                time = (400  60  60 =) 1 440 000 (s)
+                (orbital speed =) 2  π  1 880 000 / 1 440 000
+                (orbital speed =) 8.203… (km/s)
+                (orbital speed =) 8.20 (km/s)
+
+
+   (c)   (i)    any one from:                                          allow RA                             1
+                 MP1. Callisto has a larger radius;                    allow Callisto is larger
+                                                                       ignore references to orbital
+                                                                       radius/distance from Sun
+                 MP2. Callisto has a lower density;
+                 MP3. Callisto has a smaller core;
+
+         (ii)   use of weight = mass  g;                              seen anywhere in working             3
+                setting up ratio OR evaluation of mass of object;
+                evaluation of weight on Callisto;
+                                                                       answer of 78-79 gets 2 marks
+
+                e.g.
+                W=mg
+                Wc / gc = Wm / gm OR m = 37 (kg)
+                (Wc =) 44 (N)                                          allow 44.3, 44.25
+
+
+
+
+                                                                          Total for Question 8 = 10 marks
+  Question
+                                          Answer                                      Notes               Marks
+  number
+9  (a)     (i)     pressure = force / area;                               allow standard symbols and         1
+                                                                          rearrangements e.g. p = F / A
+
+           (ii)    substitution;                                                                             3
+                   rearrangement;
+                   evaluation;                                            -1 for POT error
+
+                   e.g.
+                   1.03  106 = force / 1.13
+                   (force =) 1.03  106  1.13
+                   (force =) 1.16  106 (N)                               allow 1.2  106, 1163900 etc.
+
+           (iii)   any two from:                                                                             2
+                    MP1. idea that gas particles move randomly;           allow move in all directions
+                    MP2. idea that gas particles collide with all walls
+                         of container;
+                    MP3. idea that force per unit area is the same on
+                         all sides of cylinder;
+
+
+    (b)    (i)     idea of extrapolating line backwards;                  allow if seen on graph             2
+                   absolute zero is the temperature when the pressure     allow temperature when line
+                   is zero;                                               cuts x-axis/temperature axis
+                                                                          (may be indicated on graph)
+
+           (ii)    −273 (°C);                                             allow −273.15                      1
+
+           (iii)   straight line with positive gradient drawn;            judge by eye                       2
+                   line passes through the origin;
+
+
+
+
+                                                                           Total for Question 9 = 11 marks
+  Question
+                                       Answer                                     Notes                Marks
+  number
+10 (a)           determine stretched/original length;                 set unstretched length to           3
+                                                                      zero (on) ruler
+                 with a ruler / tape measure;
+                 extension = stretched length – original              reading on ruler is extension
+                 length/12(cm);
+
+
+    (b)   (i)    line is not straight / line is curved;               allow gradient is not constant      2
+                 (therefore) weight/force and extension are not
+                 proportional to each other;
+
+          (ii)   evidence of using a reasonable method of             e.g. counting squares,              4
+                 estimating an area;                                  splitting into rectangles,
+                                                                      approximating to a triangle
+                                                                      etc.
+                 evaluation of the area of one shape;                 medium square = 0.03125 (J)
+                                                                      large square = 0.125 (J)
+                 correct evaluation of area without factoring cm to   allow 85-100
+                 m;
+                 correct final evaluation;                            allow 0.85-1.00 (J)
+
+                 e.g.
+                 counting squares approach used
+
+
+
+
+                 1 medium square = (1.25  2.5 =) 3.125
+                 total area = 29 squares 3.125 = 91
+                 increase in energy = (91/100 =) 0.91 (J)
+
+
+
+
+                                                                        Total for Question 10 = 9 marks
+  Question
+                                          Answer                                       Notes                Marks
+  number
+11 (a)    (i)      12 (V);                                                                                    1
+
+           (ii)    voltage = current  resistance;                         allow standard symbols and         1
+                                                                           rearrangements e.g. R = V / I
+
+           (iii)   substitution;                                           allow ecf from (i)                 3
+                   rearrangement;
+                   evaluation;                                             -1 for POT error
+                                                                           0.631… scores 2 marks
+                                                                           if 35mA used as the current
+                                                                           (giving 342.8…) then award 2
+                                                                           marks max.
+                   e.g.
+                   12 = 0.019  R
+                   (R =) 12 / 0.019
+                   (R =) 630 (Ω)                                           allow 632, 631.6, 631.57…
+
+
+    (b)    (i)     idea that current is conserved at a junction in a       e.g. current before and after      1
+                   circuit;                                                junction must be the same,
+                                                                           16 + 19 = 35 etc.
+                                                                           ignore “current is shared”
+
+           (ii)    use of voltage = current  resistance;                  must be more than just             4
+                                                                           quoting the formula for the
+                                                                           mark
+                   calculation of total resistance of path (750 Ω);        calculation of voltage across
+                                                                           250 Ω resistor (4.0 V)
+                   idea that resistances of two resistors in series adds   evaluation of voltage across R
+                   up to total resistance;                                 (8.0 V)
+                   evaluation of resistance of Y;                          evaluation of resistance of R
+                                                                           (using V=IR)
+
+                   e.g.
+                   12 = 0.016  RT
+                   RT = 750 (Ω)
+                   750 = 250 + RY
+                   RY = 500 (Ω)
+                                                                           if mA not converted to A and
+                                                                           0.75 seen then award 2 marks
+                                                                           max.
+
+     (c)           current decreases;                                                                         2
+                   with any one from:                                      DOP
+                        (total) resistance of circuit has increased;
+                        idea that there are now less paths for the
+                           current in the circuit;
+
+
+
+                                                                           Total for Question 11 = 12 marks
+  Question
+                                    Answer                                  Notes              Marks
+  number
+12 (a)       D (by radiation);                                                                     1
+
+             A is incorrect because conduction cannot take
+             place through the vacuum of space
+             B is incorrect because convection cannot take
+             place through the vacuum of space
+             C is incorrect because evaporation cannot take
+             place through the vacuum of space
+
+
+    (b)      air (inside external pipe) is heated;                                                 3
+             air expands;                                       allow particles move further
+                                                                apart
+             air decreases in density (and therefore rises);    reject particles become less
+                                                                dense
+
+
+    (c)      idea that air entering tube is hotter than the     allow RA e.g. ground is            3
+             ground;                                            cooler than air
+             energy is transferred from air (to
+             ground/surroundings);
+             by conduction;
+
+
+    (d)      black / other dark colour;                                                            3
+             (because) dark colours are better/good absorbers   allow infrared / IR for
+             of radiation;                                      radiation
+                                                                ignore heat
+             air inside pipe becomes hotter / convection
+             increases;
+
+
+
+                                                                Total for Question 12 = 10 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

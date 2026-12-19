@@ -1,0 +1,748 @@
+Mark Scheme (Results)
+Summer 2010
+
+
+IGCSE
+
+
+
+
+IGCSE Physics (4420) Paper 2H
+
+
+
+
+ Edexcel Limited. Registered in England and Wales No. 4496750
+ Registered Office: One90 High Holborn, London WC1V 7BH
+Edexcel is one of the leading examining and awarding bodies in the UK and throughout the
+world. We provide a wide range of qualifications including academic, vocational, occupational
+and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support they need
+to help them deliver their education and training programmes to learners.
+For further information, please call our GCE line on 0844 576 0025, our GCSE team on 0844 576
+0027, or visit our website at www.edexcel.com.
+
+
+
+
+If you have any subject specific questions about the content of this Mark
+Scheme that require the help of a subject specialist, you may find our Ask
+The Expert email service helpful.
+
+Ask The Expert can be accessed online at the following link:
+
+http://www.edexcel.com/Aboutus/contact-us/
+
+
+
+Alternately, you can speak directly to a subject specialist at Edexcel on our
+dedicated Science telephone line: 0844 576 0037
+
+
+(If you are calling from outside the UK please dial + 44 1204 770 696 and
+state that you would like to speak to the Science subject specialist).
+
+
+
+
+Summer 2010
+Publications Code UG024301
+All the material in this publication is copyright
+
+© Edexcel Ltd 2010
+IGCSE PHYSICS 4420/2H – SUMMER 2010
+
+aps         accept phonetic spelling
+
+ecf         error carried forward
+
+dna         do not allow
+
+dop         dependent on previous
+
+nwn         no working necessary
+
+owtte       or words to that effect
+
+Question    Acceptable Answers               Extra Information                  Mark
+Number
+1(a)        (semiconductor) diode            accept light emitting diode/LED
+                                                    (half-wave) rectifier
+                                                                                (1)
+
+Question    Acceptable Answers               Extra Information                  Mark
+Number
+1(b)        can change the resistance of a   or the converse
+            variable (resistor)
+
+            variable (resistor) can change   or the converse
+            current/voltage
+                                             must refer to I, V or R
+
+                                             ignore reference to symbol
+                                                                                (1)
+
+
+
+Question    Acceptable Answers                      Extra Information           Mark
+Number
+1(c)(i)     (6 volt) battery (of cells)             dna     power supply
+                                                                                (1)
+
+Question    Acceptable Answers                      Extra Information           Mark
+Number
+1(c)(ii)    6 (V)
+                                                                                (1)
+
+Question    Acceptable Answers                      Extra Information           Mark
+Number
+1(c)(iii)   2.2 (V)                                 ecf candidate’s cii – 3.8
+                                                                                (1)
+
+Question    Acceptable Answers                      Extra Information           Mark
+Number
+1(d)        40 (mA)…….40 (mA).                      both required
+                                                                                (1)
+Question    Acceptable Answers                         Extra Information         Mark
+Number
+2(a)(i)     1.6 (s)
+                                                                                 (1)
+
+
+Question    Acceptable Answers                         Extra Information         Mark
+Number
+2(a)(ii)    4.4 (s)
+                                                                                 (1)
+
+
+Question    Acceptable Answers                         Extra Information         Mark
+Number
+2(b)(i)     increase(d)/longer /more                   dna    slower/slowed it
+                                                              down
+                                                                                 (1)
+
+
+Question    Acceptable Answers                         Extra Information         Mark
+Number
+2(b)(ii)    no effect/no change/stays the same/
+            no difference/none/nothing
+                                                                                 (1)
+
+
+
+Question    Acceptable Answers                 Extra Information                 Mark
+Number
+2(c)        wet/slippery/icy/greasy/ loose     dna poor condition of the tyres
+            surface/muddy /snow/rain           or brakes
+            /smooth /gravel /oil
+                                                                                 (1)
+
+Question    Acceptable Answers                         Extra Information         Mark
+Number
+2(d)(i)     Single straight arrow pointing             judge by eye
+            downwards and on a vertical line           ignore labels
+            through C
+                                                                                 (1)
+
+Question    Acceptable Answers                         Extra Information         Mark
+Number
+2(d) (ii)   friction (between lorry and air)/air       dna wind resistance
+            resistance/drag
+                                                                                 (1)
+Question   Acceptable Answers                     Extra Information          Mark
+Number
+3(a)(i)    Twice amplitude/double amplitude/2×    dna just ‘amplitude’
+           amplitude/ amplitude x 2
+
+                                                                             (1)
+
+
+
+Question   Acceptable Answers                     Extra Information          Mark
+Number
+3(a)(ii)   wavelength                             Accept phonetic spelling
+                                                  dna just ‘λ’
+                                                                             (1)
+
+Question   Acceptable Answers                     Extra Information          Mark
+Number
+3(b)       (f =) 30 ÷ 60 or (T =) 60 ÷ 30                                    1
+           or T = 2 (s)
+
+           = 0.5 (Hz)                             allow ½ (Hz)               1
+                                                                             (2)
+
+
+
+Question   Acceptable Answers                     Extra Information          Mark
+Number
+3(c)(i)    transverse (waves)                     accept phonetic spelling
+                                                                             (1)
+
+Question   Acceptable Answers                 Extra Information              Mark
+Number
+3(c)(ii)   Any one from                       allow (simple) harmonic
+              • oscillates                          motion/s.h.m.
+              • vibrates
+              • up and down                   ignore any horizontal motion
+              • vertical
+              • perpendicular to wave
+                 direction or water surface
+                                                                             (1)
+Question    Acceptable Answers          Extra Information          Mark
+Number
+4(a)(i)     chemical                    accept phonetic spelling
+            chemical energy
+            chemical potential
+            chemical potential energy
+                                                                   (1)
+
+
+
+Question    Acceptable Answers          Extra Information          Mark
+Number
+4(a)(ii)    kinetic                     dna ‘movement’
+            KE                          (energy)
+                                        ignore ‘heat’ ‘sound’
+                                                                   (1)
+
+
+
+Question    Acceptable Answers          Extra Information          Mark
+Number
+4(a)(iii)   electrical                  Allow ‘electricity’
+            electric
+                                                                   (1)
+
+
+Question    Acceptable Answers          Extra Information          Mark
+Number
+4(b)        gravitational potential                                1
+            gravitational
+            potential
+            GPE
+
+            Kinetic                     accept ‘movement’          1
+            KE
+
+            Heat                        accept if a correct pair   1
+            thermal                     are given e.g. heat and
+            sound                       sound
+            acoustic                    dna    noise
+                                                                   (3)
+Question   Acceptable Answers   Extra Information                     Mark
+Number
+5(a)       14                   number at the top left-hand side of
+                                the symbol
+                                                                      (1)
+
+
+
+Question   Acceptable Answers   Extra Information                     Mark
+Number
+5(b)       …protons ….nucleus   both required in the correct order
+                                accept phonetic spelling
+
+                                dna ‘neutron’
+                                                                      (1)
+
+
+
+Question   Acceptable Answers              Extra Information          Mark
+Number
+5(c)       isotopes                        Ignore ‘radioactive’
+                                                                      (1)
+
+
+Question   Acceptable Answers              Extra Information          Mark
+Number
+5(d)(i)    alpha/α                         either order
+           beta/β
+                                                                      (1)
+
+
+
+Question   Acceptable Answers              Extra Information          Mark
+Number
+5(d)(ii)   random                          accept erratic/irregular
+           spontaneous                     /not regular/not steady
+                                           /not constant
+                                           /not predictable
+
+                                                                      (1)
+Question   Acceptable Answers                          Extra Information           Mark
+Number
+6(a)       Electromagnet                               accept Electric magnet
+
+                                                                                   (1)
+
+
+Question   Acceptable Answers                          Extra Information           Mark
+Number
+6(b)       any two, (1) each, from:                    dna any response
+             • to prevent a short/shorting/short       related to heat
+                circuit                                insulation or safety
+             • iron is a conductor
+             • (so that) current/electricity goes
+                through wire/coil/each turn
+             • to prevent current/electricity going
+                through nail
+                                                                                   (2)
+
+
+Question   Acceptable Answers                          Extra Information           Mark
+Number
+6(c)(i)    it will pick up magnetic materials          allow any example of a
+                                                       magnetic material
+                                                       e.g. (iron) filings/allow
+                                                       paperclips
+
+           or show field pattern using iron filings
+
+           or it will repel (one pole/end of) a        ignore ‘attract to
+           magnet/compass needle                       magnet’
+                                                                                   (1)
+
+Question   Acceptable Answers                          Extra Information           Mark
+Number
+6(c)(ii)   idea that when circuit switched off/nail    not ‘will lose its
+           removed from coil, nail quickly loses its   magnetism over a period
+           magnetism                                   of time’
+                                                                                   (1)
+Question   Acceptable Answers        Extra Information         Mark
+Number
+7(a)       (negative) electrons      dna ‘negative charges’    1
+
+           (dry) cloth ….. balloon   both required             1
+                                     correct order essential
+           friction                                            1
+                                                               (3)
+
+
+Question   Acceptable Answers        Extra Information         Mark
+Number
+7(b)       positive /+                                         1
+
+           opposite/unlike           Accept ‘different’        1
+                                                               (2)
+Question   Acceptable Answers         Extra Information            Mark
+Number
+8(a)       ice
+                                                                   (1)
+
+
+
+Question   Acceptable Answers         Extra Information            Mark
+Number
+8(b)(i)    melting/melt(s)            accept ‘change of state’
+                                                                   (1)
+
+
+Question   Acceptable Answers         Extra Information            Mark
+Number
+8(b)(ii)   evaporation/evaporating    accept phonetic spelling
+                                      dna ‘boiling’
+                                                                   (1)
+
+
+Question   Acceptable Answers         Extra Information            Mark
+Number
+8(c)       close packed               do not accept                1
+                                      ‘close packed regular’
+
+           random/irregular/erratic   accept                       1
+                                      ‘in different directions’
+                                      /‘at different speeds’
+                                      /‘at different velocities’
+                                                                   (2)
+Question    Acceptable Answers                          Extra Information           Mark
+Number
+9(a)        B (2nd definition)                          if more than two            1
+                                                        crosses, -1 for each
+            C (3rd definition)                          additional cross            1
+                                                                                    (2)
+
+
+Question    Acceptable Answers                          Extra Information           Mark
+Number
+9(b)(i)     electron (flow)
+                                                                                    (1)
+
+Question    Acceptable Answers                          Extra Information           Mark
+Number
+9(b)(ii)    electrons travel from –/towards +
+            /electrons are negative(ly charged) dop
+                                                                                    (1)
+
+
+Question    Acceptable Answers                          Extra Information           Mark
+Number
+9(b)(iii)   ammeter in series                           allow extra ammeters if     1
+                                                        in series but not in
+                                                        middle of battery
+
+            voltmeter in parallel with resistor or                                  1
+            battery
+                                                                                    (2)
+
+
+Question    Acceptable Answers                          Extra Information           Mark
+Number
+9(c)(i)     Q=Ixt                                       0.75 x 2 = 1.5 (C) scores   1
+            = 0.75 x 120 = 90 (C)                       1st mark only               1
+                                                                                    (2)
+Question    Acceptable Answers              Extra Information                       Mark
+Number
+9(c)(ii)    (E = IVt =) 0.75 x 3.0 x 120    do not penalise use of t = 2 here if    1
+            = 270 (J)                       already penalised in c(i), in which     1
+                                            case an answer of 4.5 (J) scores 2
+
+            or
+            (E = QV =) 90 × 3               ecf their value of Q from c(i)
+            = 270 (J)                       e.g. 1.5 x 3 = 4.5 (J) scores 2
+                                                                                    (2)
+Question    Acceptable Answers                            Extra Information           Mark
+Number
+10(a)       normal(s)
+                                                                                      (1)
+
+
+Question    Acceptable Answers                            Extra Information           Mark
+Number
+10(b)       n = 1 ÷ sin c / sin c = 1 ÷ n
+            / c = sin–1(1 ÷ n) / n sin c = 1
+                                                                                      (1)
+
+
+Question    Acceptable Answers                            Extra Information           Mark
+Number
+10(c)(i)    35°< critical angle / critical angle > 35°                                1
+            refraction/speeds up/enters less dense                                    1
+            medium/lower n
+                                                                                      (2)
+
+Question    Acceptable Answers                            Extra Information           Mark
+Number
+10(c)(ii)   60° > critical angle / critical angle < 60°                               1
+            total internal reflection/TIR                                             1
+                                                                                      (2)
+
+
+Question    Acceptable Answers                            Extra Information           Mark
+Number
+10(d)       idea that the critical angle is not known
+            / is not one of the angles on diagram
+                                                                                      (1)
+
+
+Question    Acceptable Answers                            Extra Information           Mark
+Number
+10(e)(i)    n = sin i ÷ sin r                             allow n = sin r ÷ sin i
+
+                                                          may be scored in either
+                                                          e(i) or e(ii) but don’t
+                                                          award if contradiction
+                                                                                      (1)
+
+Question    Acceptable Answers                            Extra Information           Mark
+Number
+10(e)(ii)   (n =) sin 50° ÷ sin 35°                       allow sin 35° ÷ sin 50°     1
+            = 1.3 [1.33556]                                       = 0.75 [0.74875]    1
+                                                          but if then using this to
+                                                          get 48.5° scores 0
+                                                                                      (2)
+Question     Acceptable Answers                    Extra Information           Mark
+Number
+11(a)        240 x 10 x 2.5                        5880 (J) using 9.8          1
+             = 6000 (J)                            5886 (J) using 9.81         1
+                                                                               (2)
+
+Question     Acceptable Answers                    Extra Information           Mark
+Number
+11(b)(i)     240 × 10 × 1.25 = 3000 (J)            2940 (J) / 2943 (J)
+
+             or ½ × 6000 = 3000 (J)                ecf answer from (a)
+                                                                               (1)
+
+Question     Acceptable Answers                    Extra Information           Mark
+Number
+11(b)(ii)    240 × 10 × 1.25 = 3000 (J)            2940 (J) / 2943 (J)
+
+             or 6000 – 3000 = 3000 (J)             ecf answers from (a) and
+                                                   b(i)
+                                                                               (1)
+
+Question     Acceptable Answers                    Extra Information           Mark
+Number
+11(b)(iii)   (KE =) ½mv2 stated or used                                        1
+
+             3000 = ½ × 240 × v2                   ecf from b(ii)              1
+                                                   1.58 m/s if (b)(ii) = 300
+
+             v = 5 (m/s)                           ecf from b(ii)              1
+
+             [4.9 (m/s) if 9.8 or 9.81 used]
+
+             or v2 = u2 + 2as stated or used   1
+             or ½mv2 = mgh stated
+
+             then v2 = 2 × 10 × 1.25           1
+
+             v = 5 (m/s)                       1
+                                                                               (3)
+Question   Acceptable Answers                           Extra Information         Mark
+Number
+12(a)      changing magnetic field/magnetic field                                 1
+           lines cut
+
+           e.m.f./voltage induced                       allow ‘current induced’   1
+                                                                                  (2)
+
+
+Question   Acceptable Answers                           Extra Information         Mark
+Number
+12(b)      (induced)current is direct/in one                                      1
+           direction
+
+           diode only allows current in one direction                             1
+           /only one of the diodes is facing the
+           correct way (to conduct this current)
+           /diodes facing opposite directions
+                                                                                  (2)
+
+
+Question   Acceptable Answers                           Extra Information         Mark
+Number
+12(c)      show current in other direction when         ignore references to
+           magnet moves up                              alternating current
+                                                                                  (1)
+
+
+Question   Acceptable Answers                           Extra Information         Mark
+Number
+12(d)      less voltage/current (induced)                                         1
+
+           plus any two, (1) each, from:
+            • air resistance/drag                       dna    ‘magnet gets       1
+            • movement of magnet slower                        weaker’            1
+            • idea of less rate of change of
+                magnetic field
+            • magnet further from solenoid
+                                                                                  (3)
+
+
+Question   Acceptable Answers                           Extra Information         Mark
+Number
+12(e)      any two, (1) each, from:                     allow any other
+            • stronger/more powerful magnet             sensible suggestions      1
+            • heavier magnet                            e.g. mechanical device    1
+            • weaker spring                             to move magnet
+            • more turns/coils (on solenoid)
+            • magnet closer/longer spring               dna ‘bigger magnet’
+            • CRO/datalogger/centre zero                /‘add another magnet’
+                galvanometer (instead of LEDs)          /’thicker wires’
+                                                                                  (2)
+Question     Acceptable Answers                   Extra Information          Mark
+Number
+13(a)        W = mg                                                          1
+             = 300 x 10 = 3000 (N)                2940 (N), 2943 (N)         1
+                                                                             (2)
+
+Question     Acceptable Answers                   Extra Information          Mark
+Number
+13(b)(i)     arrow vertically downwards by eye    arrow starting from ball
+                                                  (allow from an edge)
+             and
+             labelled 3000 (N) / weight/ W / mg   ecf value from (a)
+                                                                             (1)
+
+Question     Acceptable Answers                   Extra Information          Mark
+Number
+13(b)(ii)    arrow vertically upwards by eye      within width of ball
+
+                                                  ignore any label
+                                                                             (1)
+
+Question     Acceptable Answers                   Extra Information          Mark
+Number
+13(b)(iii)   air resistance/drag/air friction/    dna ‘friction’
+             upthrust
+                                                                             (1)
+
+
+
+Question     Acceptable Answers                   Extra Information          Mark
+Number
+13(c)        upward force/air resistance/drag                                1
+             increased
+
+             idea of upward force = downward                                 1
+             force/no net force/forces
+             balance/forces in equilibrium
+
+             no acceleration                                                 1
+                                                                             (3)
+Question    Acceptable Answers                     Extra Information         Mark
+Number
+14(a)       top right : control rod                                          1
+
+            bottom left : fuel rod / control rod                             1
+
+            bottom right : moderator / coolant                               1
+
+                                                                             (3)
+
+
+
+Question    Acceptable Answers                     Extra Information         Mark
+Number
+14(b)       boron/cadmium                          4 correct scores 2        1
+                                                   2 or 3 correct scores 1   1
+            uranium
+
+            graphite/(heavy) water/carbon
+
+            concrete/steel/lead
+                                                                             (2)
+
+
+Question    Acceptable Answers                     Extra Information         Mark
+Number
+14(c)(i)    fuel rod                               uranium
+                                                                             (1)
+
+
+Question    Acceptable Answers                     Extra Information         Mark
+Number
+14(c)(ii)   any four, (1) each, from:
+             • neutron strikes/fired at/absorbed   marks can be awarded      1
+                 by nucleus/atom                   from a clearly labelled   1
+             • nucleus splits/breaks apart         diagram                   1
+                 /daughter nuclei formed                                     1
+             • neutrons released
+             • chain reaction
+             • energy (not heat) released
+                                                                             (4)
+Question     Acceptable Answers                         Extra Information          Mark
+Number
+15(a)        nucleus roughly at centre                  ignore size                1
+
+             electron(s) on circumference or clearly                               1
+             shown on other orbits around nucleus
+                                                                                   (2)
+
+
+Question     Acceptable Answers                         Extra Information          Mark
+Number
+15(b)(i)     idea that most of atom is (empty) space    ignore all reference to
+             /path is too far from nucleus                     electrons
+             /nucleus is very small                     ignore ‘not hit nucleus’
+                                                               without a reason
+                                                                                   (1)
+
+
+Question     Acceptable Answers                         Extra Information          Mark
+Number
+15(b)(ii)    path shown deviating/rebounding            initial path must be
+                                                        aimed nearer to centre
+                                                        than that given in Fig.3
+
+                                                        must deviate/rebound
+                                                        between front edge and
+                                                        centre by eye
+                                                                                   (1)
+
+Question     Acceptable Answers                         Extra Information          Mark
+Number
+15(b)(iii)   positively charged/same (sign of) charge   ignore solid/dense
+             (as alpha)/massive (compared to alpha)            /repulsion
+                                                               /reference to
+                                                               protons
+                                                                                   (1)
+Question   Acceptable Answers                       Extra Information         Mark
+Number
+16(a)      1.0 (N)
+                                                                              (1)
+
+
+
+Question   Acceptable Answers                       Extra Information         Mark
+Number
+16(b)      1.5 (N)                                                            1
+
+           right/arrow drawn to right i.e. →/east                             1
+                                                                              (2)
+
+
+Question   Acceptable Answers                       Extra Information         Mark
+Number
+16(c)      has size/magnitude/amount                mark independently        1
+
+           but no direction                         has only size/magnitude   1
+                                                    scores both marks
+
+                                                                              (2)
+
+
+Question   Acceptable Answers                       Extra Information         Mark
+Number
+16(d)      vector
+                                                                              (1)
+Question     Acceptable Answers                        Extra Information           Mark
+Number
+17(a)        200 (K)
+                                                                                   (1)
+
+Question     Acceptable Answers                        Extra Information           Mark
+Number
+17(b)(i)     100 ÷ 200 = p ÷ 150                       ecf their ‘200’ from (a)    1
+
+             p = 75 (kPa)                                                          1
+                                                                                   (2)
+
+Question     Acceptable Answers                        Extra Information           Mark
+Number
+17(b)(ii)    any two, (1) each, from:                  dna ‘same gas’
+              • constant volume/size of container                                  1
+              • constant mass/amount of                                            1
+                  gas/number of particles / no leaks
+              • constant density
+              • gas has not changed state
+                                                                                   (2)
+
+Question     Acceptable Answers                        Extra Information           Mark
+Number
+17(c)(i)     0/absolute zero marked on graph at        may use arrow to show
+             zero of temperature axis                  position but must be
+                                                       clear that it is the zero
+                                                       of the temperature scale
+                                                                                   (1)
+
+
+Question     Acceptable Answers                        Extra Information           Mark
+Number
+17(c)(ii)    idea that it is not a straight line       gradient/slope changes
+                                                       gradient/slope not
+                                                       constant
+                                                       graph curves
+                                                                                   (1)
+
+Question     Acceptable Answers                        Extra Information           Mark
+Number
+17(c)(iii)   kinetic energy                            allow ‘square of speed’     1
+                                                             ‘speed squared’
+             average dop                                                           1
+                                                       ignore references to
+                                                       pressure and volume
+                                                                                   (2)
+
+                                                               PAPER TOTAL: 120 MARKS
+Further copies of this publication are available from
+International Regional Offices at www.edexcel.com/international
+
+For more information on Edexcel qualifications, please visit www.edexcel.com
+Alternatively, you can contact Customer Services at www.edexcel.com/asktheexpert or on + 44 1204 770 696
+
+Edexcel Limited. Registered in England and Wales no.4496750
+Registered Office: One90 High Holborn, London, WC1V 7BH
+

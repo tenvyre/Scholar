@@ -1,0 +1,766 @@
+Mark Scheme (Results)
+
+Summer 2013
+
+
+
+
+International GCSE
+Physics (4PH0) Paper 1P
+Science Double Award (4SC0)
+Paper 1P
+
+Edexcel Level 1/Level 2 Certificate
+Physics (KPH0) Paper 1P
+Science (Double Award) (KSC0)
+Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning company.
+We provide a wide range of qualifications including academic, vocational, occupational and
+specific programmes for employers. For further information visit our qualifications websites
+at www.edexcel.com or www.btec.co.uk for our BTEC qualifications.
+Alternatively, you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+If you have any subject specific questions about this specification that require the help of a
+subject specialist, you can speak directly to the subject team at Pearson.
+Their contact details can be found on this link: www.edexcel.com/teachingservices.
+
+
+You can also use our online Ask the Expert service at www.edexcel.com/ask. You will need
+an Edexcel username and password to access this service.
+
+
+
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We believe in every
+kind of learning, for all kinds of people, wherever they are in the world. We’ve been
+involved in education for over 150 years, and by working across 70 countries, in 100
+languages, we have built an international reputation for our commitment to high standards
+and raising achievement through innovation in education. Find out more about how we can
+help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2013
+Publications Code UG037251
+All the material in this publication is copyright
+© Pearson Education Ltd 2013
+ Question
+                                       Answer           Notes           Marks
+ number
+1 (a) (i)      B - 1 joule per second (1 J/s)                             1
+
+                                                                          1
+        (ii)   C - 1 newton per square metre (1 N/m2)
+
+  (b)   (i)    A - the direction of a magnetic field                      1
+
+        (ii)   A - has uniform strength                                   1
+
+                                                                Total    4
+ Question
+                                            Answer                                             Notes                Marks
+ number
+2 (a)                                                                               All three must be correct         1
+                                                                                    for the mark
+                   longest                              shortest
+                  wavelength                           wavelength                   Allow IR for infrared
+                     infrared       visible (light)     ultraviolet                 Allow visible (without light)
+                                                                                    Allow UV for ultraviolet
+
+  (b)         Any two of:                                                           Allow T-rays                      2
+
+              Radio (waves);
+              Microwave(s);
+              x-rays;
+              Gamma (rays);                                                          γ - rays or γ
+  (c)   (i)   Any two of                                                            Must be specific, ignore          2
+                                                                                    vague answers such as
+              1. killing bacteria e.g. in water purification OR in hand driers in   ‘used in a hospital’, ’for
+                 toilets OR sterilisation of equipment;                             CSI’
+
+              2. medical uses e.g. setting dental fillings OR detection of          Allow other sensible
+                 bacteria OR treatment of (named) skin diseases;                    suggestions for each MP
+
+              3. security markings e.g. for checking banknotes;
+
+
+              4. fluorescent lamp e.g. tanning machines, black-light, detecting
+                 blood /other body fluids;
+
+              5. data reading e.g. blu-ray devices
+Question
+                        Answer                                   Notes                         Marks
+number
+2   (ii)   Any two of                           Must be specific, do not allow vague
+                                                answers such as
+           1. cell damage e.g. (skin) cancer,   ‘causes burns’
+              cell mutation;                    ‘danger to skin’
+                                                                                                 2
+           2. Sunburn/skin aging;               ‘burns skin’
+           3. eye damage e.g. cataracts,
+              blindness;
+
+                                                                                       Total    7
+Question
+                                      Answer                                            Notes               Marks
+ number
+3 (a) (i)                                                                                                     3
+            1. at least one arrow showing direction from N to S (right to   Reject contradictory arrows
+               left);
+                                                                            For MP2,3 ignore
+            2. one horizontal line between shaded faces;                    any lines outside the
+                                                                            rectangle between the
+            3. minimum of 3 horizontal lines evenly spaced (by eye);        shaded faces
+
+            e.g.                                                            allow
+                                                                            field lines that almost touch
+                                                                            the faces
+
+
+
+
+      (ii) 1. a method to show shape;                                                                         3
+           e.g.                                                             Ignore
+           use compass(es)                                                  Position of card /Cling film
+           Use of iron filings/ powder                                      Ignore
+           2. Use of (plotting) compass to show direction;                  pour/place/ drop /spill
+           3. a further method detail;
+           e.g.
+           mark card /move compass/multiple compasses
+           idea of another line or lines added
+           sprinkle (iron filings evenly on card)
+           tap card (to distribute iron filings)
+Question
+                             Answer                               Notes             Marks
+number
+  (b)      any two of                                    allow                        2
+           1. (Fleming’s) Left Hand (Motor) rule OR      LHM rule/LH rule/motor
+              (current generates) magnetic field         rule/ motor effect
+              around the rod;
+           2. Idea that there is a force (on rod);
+           3. (translational) movement of rod;
+           4. Correct direction given, i.e. out of the   Ignore
+              paper;                                     upwards
+                                                         rod is magnetic
+                                                                            Total    8
+Question
+                                  Answer                                      Notes                 Marks
+ number
+4 (a)      Student is right / wrong = no mark
+           Any two of                                              Ignore idea of anomaly             2
+                                                                  accept
+           1. Balance might not be levelled;
+           2. zero error;                                         tare, reset error
+           3. mass could be worn;                                 rusty
+           4. mass could be mislabelled;                          inaccurate marking
+           5. value could be within acceptable accuracy of the    it rounds to 500 g
+              mass
+              (e.g. ± 2g);
+           6. battery of scales is running down/eq;
+
+
+  (b)      Any two of                                                                                 3
+
+           MP1 - Measure/find volume;                              For MP2
+           MP2 - Using a displacement method;                     Ignore calculation of volume
+           MP3 - A sensible experimental precaution               geometry
+           e.g. tied to thread OR awareness of meniscus OR
+           repeat readings OR average;
+
+           PLUS
+
+           Any one of
+           MP4 - Formula to use (density = mass ÷ volume);
+           MP5 - A correct density unit mentioned (e.g. kg/m3);
+
+                                                                                            Total    5
+Question
+                             Answer                                 Notes                Marks
+ number
+5          Any 5 of                                     Allow                              5
+
+           1. determine / measure distance;             idea of published track length
+
+           2. determine / measure time;                 use of split times
+
+           3. Appropriate measuring instrument for
+              distance OR time;
+                                                        e.g. 1 lap or circuit
+           4. Use a suitable distance /count laps (of
+              known length);
+
+           5. repeat experiment/calculate average;
+
+           6. Speed = distance / time OR finding the    Ignore ‘human error’
+              gradient ;
+
+           7. Suitable experimental precaution, e.g.
+              reaction time considered, consistent
+              height on track, time from a
+              predetermined consistent point;
+
+
+
+
+                                                                                 Total    5
+Question
+                                          Answer                                              Notes               Marks
+ number
+6 (a)         D – the Sun                                                                                           1
+
+  (b)   (i)   Substitution;                                                                                         2
+              Calculation;
+                speed = 2 x π x 250 000 000                                        If answer given to more than
+                                 690                                               2SF, then allow range of
+                        = 2 300 000 (km/day) (correct to 2SF)                      2 275 000 Æ 2 280 000
+
+                                                                                   max 1 for POT error in bald
+                                                                                   answer
+        (ii) Any two of                                                             Accept                          2
+             1. Idea of different speeds;                                          appropriate labelled
+             2. idea of different orbits /radii;                                   diagrams
+             3. Idea of variable relative motion, e.g. both on the same side of    Allow for one mark:
+                the Sun and then on opposite sides of the Sun;                     elliptical if no other mark
+             4. Appropriate calculation e.g. difference or sum of radii, attempt   scored
+                to calculate speed of Earth;                                       e,g,
+                                                                                   orbit of Mars is more
+              e.g. Diagram showing understanding of MP2 and MP3                    elliptical than Earth’s
+
+
+
+
+              Earth Sun Mars             Mars Earth Sun                            ignore
+                                                                                   Mars labelled inside Earth’s
+                                                                                   orbit
+ Question
+                                     Answer                                        Notes                 Marks
+ number
+6 (c) (i)   Working;;                                                ‘show that’ question, working        3
+            e.g.                                                     must be shown for full marks
+
+              300 000 = 170 000 000      1 working mark (sub ONLY)    REVERSE CALCS: maximum
+                           t                                         mark =2
+                                                                     (correct calc plus a comparison
+                   t = 170 000 000       both working marks (sub     statement e.g. 283 333 ≡ 300
+            AND rearrange)                                           000
+                          300 000                                        180 000 000 ≡ 170 000 000)
+            Calculation;
+            e.g.                                                     Allow (without the subject of the
+                     = 570 (566.7) (s)   1 mark   (ans to > 1 SF)    equation) for 2 marks, 170 000
+                                                                     000
+                                                                                                300
+                                                                     000
+Question
+                                           Answer                                            Notes                  Marks
+number
+6   (c)   (ii)   Any two of                                                    Allow                                  2
+                 1. IDEA of HOW THE LOW SPEED AFFECTS DRIVING;                 idea that rover could travel up to
+                    low speed reduces stopping distance                        48 m between commands
+                    low speed helps to avoid obstacle                          RA
+
+                 2. IDEA of THE EFFECT OF LOW SPEED ON COLLISION;
+                    momentum /low speed / low (kinetic) energy reduces
+                    damage if in collision
+
+                 3. IDEA of WHAT THE TIME DELAY DOES;
+                    time delay affecting reaction time / stopping distance /
+                    steering
+
+                 4. IDEA of WHAT THE TIME (DELAY) IS;
+                    it takes a long time to get the signal
+                    (the communication delay is) ≈ 1200 (s)
+                      (we see images which are) 600s delayed
+                      light and radio waves travel at the same speed in a      ignore
+                 vacuum                                                        better photos/detail of the planet
+                                                                               /eq
+
+                                                                                                            Total    10
+ Question
+                                Answer                                            Notes                          Marks
+  number
+7 (a)                                                     the line through the rectangle must be correct           1
+
+
+
+
+              Symbol can be in any orientation, e.g.
+                                                                                               =0
+
+                                                          Ignore the size
+                                                          Ignore the rest of the circuit
+
+
+
+
+                                                          e.g.                       =0 as the line through is
+                                                          incorrect
+
+                                                          Allow without the connection leads
+
+
+
+                                                                             =1
+
+(b)    (i)    Voltage = current x resistance;              Allow V = IR                                            1
+                                                           Allow rearrangements
+       (ii)                                               ignore a bald ‘triangle’
+              Convert milliamps to amps OR kilo-ohms to
+              ohms;
+              Substitution into correct equation &         ‘show that’ question, working must be shown for         3
+              rearrangement;                              full mark
+              Calculation to greater than 1SF;
+
+              2.6 mA = 0.0026 A
+                                                          Allow 5080, 5076 (truncation)
+               (R) =    13.2                              5.080 with working is worth 2 marks
+                       0.0026                             5.08 with no working is worth 1 mark
+
+                   = 5077 (Ω)
+Question
+                                         Answer                                               Notes                Marks
+number
+7 (c)       Any five of                                                          Accept                              5
+           ABOUT A                                                              • (MP1) for A, when the
+           1. Resistance of A decreases with temperature;                          temperature is low, the
+                                                                                   resistance is high, ORA
+           2. For A, {largest slope / rate of change} is at lower temperature
+              ORA
+               {smallest slope /rate of change} is at higher temperature;
+
+           3. A is a thermistor (ntc);
+           ABOUT B
+           4. Resistance of B increases with temperature;
+                                                                                •  (MP4) for B, when the
+           5. For B, {largest slope / rate of change} is at higher                 temperature is low, the
+              temperature(s)                                                       resistance is low, ORA
+              ORA                                                               Allow
+              {smallest slope /rate of change} is at lower temperature;         component B is a ptc thermistor
+                                                                                ORA
+           6. For B, resistance is constant below 50 °C;
+                                                                                Up to 60 °C
+           ABOUT BOTH
+           7. More results for B/ fewer results for A;
+                                                                                Ignore:
+           8. stated both relationships are non-linear;                         inversely proportional
+                                                                                positive/negative correlation
+           9. Range of (temperature/resistance) values for both is similar;
+
+           10.data comparison e.g. both have the same resistance at 80 °C;      Do not take implication of MP8
+                                                                                when MP 1,2,4,5 is given
+                                                                                                           Total    10
+ Question
+                                         Answer                  Notes             Marks
+ number
+8 (a) (i)     work done = force x distance moved ;    Accept W = F x d               1
+                                                      Allow rearrangements
+                                                      do not accept eqn in units
+      (ii)    Substitution into correct equation;     only
+              Calculation;
+              170 x 110                                                              2
+              19 000 (J)
+                                                      Accept 18 700 (J)
+      (iii)   exactly same as their answer to (ii);
+                                                                                     1
+ Question
+                                            Answer                                    Notes                Marks
+ number
+8 (b) (i)      KE = ½mv2                                                   Accept word equation              1
+
+        (ii)   addition of masses before OR addition of energies after;
+               Substitution into correct equation;                                                           3
+               Calculation;                                                Accept for 1 mark - either
+                                                                           436 000 or 251 000
+               1650 + 950 = 2600      (OR 436 425 + 251 275 = 687 700)
+               ½ x 2600 x 232                                              accept for 2 marks - both
+               688 000                                                     436 000 and 251 000
+                                                                           Accept for 3 marks- 687 700
+
+  (c)          Any three of                                                allow                             3
+
+               1. idea that mass and acceleration are inversely related;   F = m x a mentioned
+
+               2. Idea that (total) mass is less;                          weight for mass
+
+               3. Idea of less (air) resistance / friction;                drag
+
+               4. Idea of less work done/less energy used;                 doesn’t have to use energy to
+                                                                           pull the caravan
+
+               5. Idea of amount work related to amount of (chemical)
+                  energy from fuel;
+
+                                                                                                   Total 11
+ Question
+                               Answer                                       Notes                        Marks
+ number
+9 (a)                                                  ignore                                              2
+                                                       vague statements e.g. the ruler is too big
+                Any two of                             allow
+                1. ruler has a mm scale ;
+                2. idea of inappropriate precision;    scale is too big
+                3. paper is (very) thin;               paper is thinner than 1 mm
+
+
+                                                                                                           1
+
+   (b)   (i)    C 0.1 mm
+
+
+
+                                                       allow                                               2
+                                                       • misreading or inaccurate reading of the ruler
+         (ii)   Any two of                             • damaged ruler
+                1. parallax error;                     • top sheet not flat
+                2. gap left between ruler and paper;   ignore
+                3. ruler not perpendicular;            air gaps between sheets
+                4. zero error;                         folded paper
+                                                       miscounting sheets
+                                                       different sizes of paper
+                                                       incorrect recording of measurements
+                                                       need for more precise instrument
+                                                       human error
+ Question
+                         Answer                                          Notes                               Marks
+ number
+(c) (i)     An explanation including any 2 of   ignore idea that the forces are acting at different points     2
+                                                on the plane
+
+                                                allow
+            1. acceleration needs an            Newton I or Newton II
+            unbalanced force;                   unbalanced forces cause acceleration /deceleration /
+                                                change of velocity
+
+                                                flying straight or not changing speed /direction
+            2. (constant velocity means) the
+            aeroplane is not accelerating;
+
+                                                ‘no resultant force’
+            3. idea of absence of               statement that there is a suitable pair of named
+            unbalanced/overall force;           balanced forces
+
+
+
+    (ii)    weight arrow vertically down;       allow labelled arrows anywhere on the diagram
+            lift arrow upwards;
+            drag arrow to the left;             vertical to 45deg to the right                                 3
+                                                inside the angle of the plane wings
+
+
+    (iii)   lost as (/dissipated to) heat,      allow lost to the surroundings/air
+            sound etc                           absorbed by surroundings/air
+                                                ignore kinetic energy                                          1
+                                                ‘other types of energy’
+                                                                                                    Total     11
+  Question
+                                          Answer                              Notes              Marks
+  number
+10 (a)   (i)     42 (m/s)                                           Allow range 42 - 43            1
+
+
+         (ii)    Attempt to calculate slope;                        Allow value from (i)           3
+                 Answer;                                            e.g. 43 m/s Æ 2.9 m/s2
+                 Unit;                                                  42.5 →2.83 m/s2
+                                                                        45 → 3 m/s2
+
+                 42 ÷ 15                                            not 42/120
+                                                                     allow 42/20
+                 2.8
+
+                 m/s2
+
+         (iii)   Attempt to calculate an area under graph line;     Allow value from (i)           3
+                 Appropriate further working (e.g. adding areas);    e.g. 43 m/s Æ 4300 m
+                 Answer;
+                                                                    first 2 MP may be gained
+                 (½ x 15 x 42) + (80 x 42) + (½ x 25 x 42)          using the trapezium
+                                                                    method, i.e.
+                 315 + 3360 + 525                                   42 x (120+80)/2
+
+                 4200 (m)
+                                                                    Bald correct answer scores
+                                                                    3
+Question
+                                    Answer                                       Notes              Marks
+number
+  (b)      Any three from                                               ignore time = 500/40          3
+
+           1. Stopping distance affected by speed or mass;
+                                                                        Allow a momentum
+           2. For faster plane, stopping distance greater/ runway too   argument for MP1, 2, 3
+              short ;
+
+           3. for heavier plane stopping distance greater/ runway too
+              short;
+
+           4. Attempt to calculate stopping distance from graph;
+
+           5. Data shows most/all of runway already used;
+
+                                                                                            Total    10
+ Question
+                                   Answer                                           Notes               Marks
+  number
+11 (a)         Idea of (correct) change of speed OR wavelength;     Allow for 1 mark                      2
+               (Refractive) index / (optical) density of glass >   speed slower in glass
+               that of air (ORA);                                  OR
+                                                                    wavelength shorter in glass (ORA)
+
+                                                                    allow RI, n for refractive index
+   (b)   (i)   sin c = 1/n ;                                       Allow                                  1
+                                                                   rearrangements (n = 1/sin c)
+                                                                   in words (incl critical angle)
+ Question
+                                      Answer                                            Notes                       Marks
+  number
+11                                                                   (0.68199836)
+        (ii)     (n=) 1/sin 43                                       (1.466279)                                       1
+                 OR                                                  Refractive index must be shown to > 2 sig
+                 sin 43° = 0.682 ;                                   fig
+                 n = 1.47 (≈ 1.5) ;                                  Allow truncated values
+                                                                     Reverse calculation can score 1 mark
+                                                                     Reverse calculation with comparison can
+                                                                     score both marks                                 2
+                                                                     Bald answer can score 1 mark
+
+         (iii)   Any three of                                        allow
+
+                 1. larger RI means smaller c ;                      c is smaller in diamond
+
+                 2. TIR when i>c;
+
+                 3. for diamond larger range of angles for TIR ;     TIR happens at angles smaller than in
+                                                                     opal/43°
+                 4. Some appropriate calculation, e.g. for diamond
+                    c = 25°;                                         (1/2.4 = 0.417 Æ c=24.6°)
+
+                 5. 43° to 90° for TIR in opal;
+
+                                                                     Accept for 2 marks
+                                                                      25° to 90° for TIR in diamond; (MP2,4)
+
+                                                                     Ignore
+                                                                     more of the rays going TIR (repeat of stem)
+                                                                     diamond has a higher RI than opal               3
+                                                                                                            Total    8
+  Question
+                                         Answer                                           Notes              Marks
+  number
+12 (a)   (i)                                           Neutron                                                 2
+                       Isotope     Proton number
+                                                       number
+                     Uranium-234         92              142
+                     Uranium-235         92              143
+                     Uranium-238         92             146
+
+                 92 as shown;
+                 146 as show;
+                                                                           Reject for the relevant mark
+                                                                          ‘half the time’
+          (ii)   Time taken;                                              particles                            2
+                                                                          molecules
+                 and either of                                            ‘break down’
+                 • For half of (radioactive) nuclei / atoms /isotope to   ‘reactivity’
+                    decay;                                                nucleus
+                 For (radio)activity to halve;                            halve in mass
+                                                                          to completely/fully decay
+
+                                                                          Allow
+          (iii) any one from:                                             how long it takes
+                                                                                                               1
+                 •    Other isotopes have decayed more quickly;           Allow
+                 •    It has the longest half-life;                       • reverse arguments
+                                                                          • comparative e.g. longer rather
+                                                                              than longest
+                                                                          Ignore
+                                                                          • number of neutrons
+                                                                          purity /concentration
+ Question
+                                        Answer                                                  Notes                   Marks
+ number
+12 (b)          any three from                                                                                            3
+                1. Neutrons;
+                2. (product) nuclei/a named nucleus;                      Allow two correct named nuclei as MP2 & MP3
+                3. Appropriate qualification of either term above(DOP);
+                4. gamma (radiation)/thermal energy                       Ignore
+                                                                          extra as a qualifier for neutrons
+                e.g. of MP3                                               helium
+                neutrons - 2, 3, fast, high energy                        alpha
+                nuclei – daughter, lighter,                               beta
+                e.g. for MP2                                              atoms
+                allowed nuclei include : krypton, barium, xenon,          daughter atoms/cells
+
+
+   (c)    (i)   Any one of                                                allow                                           1
+                to slow down neutrons/eq;                                  reduce the (kinetic) energy of neutrons
+                to increase rate of fission;
+                to increase absorption of neutrons by uranium/fuel;
+
+                Any two of                                                allow
+         (ii)   1. rate of reaction increases;                            rate of fission increases                       2
+                2. fewer neutrons absorbed by control rod OR more         control rods absorb neutrons
+                   neutrons collide with uranium;
+                3. temperature increases;                                 more heat released (need for comparative)
+                                                                          ignore risk of explosion
+ Question
+                                      Answer                                                 Notes                          Marks
+ number
+12
+    (d)     Any five of the following ideas                                                                                   5
+
+                    facts about radioactivity
+            1. idea of harmful nature of radiation / danger to life;   Ignore
+                                                                        repeat of the stem, i.e. radioactive material has
+            2. high (activity) levels;                                 been spread into the surrounding area
+                                                                       can’t be seen
+            3. long half-life / half-lives;
+                                                                        allow
+                      consequences                                      MP1 toxic, can kill, causes mutation, ionises
+            4. difficulties for (emergency) workers to access the      cells
+               area, e.g. short safe working times / need for
+               protective clothing;
+
+            5. (requirement for) special handling equipment OR
+               difficulty in removing material;
+                                                                       MP5 a lot of (contaminated) material to deal
+            6. idea of extensive time OR distance                      with
+               (exclusion/hazardous) zone;
+
+                   environmental effects local and distant             MP6 still radioactive after a long time
+                                                                       takes a long time to go away
+            7. idea of radioactive material mixing with the local
+               environment e.g. soil, plants, water, air;
+
+            idea of further /more distant spreading of material e.g.
+            by fire, wind, water;
+                                                                                                                   Total     16
+ Question
+                                        Answer                          Notes              Marks
+  number
+13   (a) (i)
+          (        A – dista
+                           ance A                                                            1
+
+           (
+           (ii)    D – force
+                           eD                                                                1
+
+     (b)   (
+           (i)      Force (C)) in N;                           Allow: Reading fromm          1
+                   or                                          newtonn-meter in N
+                    Force in newtons;
+
+           (
+           (ii)    Plotting ;;;                                To nearrest ½ square,         3
+                   Line of best fit;                           penalise errors up to
+                                                   0     5.1
+                                                         5     two ma arks
+                                                               Suited to candidate’s s
+                                                   20    4
+                                                         4.0
+                                                               plotting
+                                                                      g (allow a smoooth
+                                                   40    2
+                                                         2.9   curve)
+                                                   60    2
+                                                         2.0    no douuble lines
+                                                   80    1
+                                                         1.1   judge LoBF
+                                                                      L     by balancce
+                                                   100   0
+                                                         0.2   of pointts about the line
+
+
+
+
+           (iii)   Reading from graph to
+                                       o ± 1 cm;                To nea
+                                                                     arest ½ small           1
+                                                               square
+                   e.g. 46
+ Question
+                               Answer             Notes               Marks
+ number
+
+13   (c)    weight of ruler;            Accept other valid reasons
+                                        allow                           1
+                                        force for weight
+                                        ignore
+                                        ‘it’s got a force acting’
+                                        ‘because of gravity’
+
+
+
+
+                                                              Total    8
+ Question
+                                        Answer                       Notes              Marks
+  number
+14 (a) (i)    pressure difference = height x density x g   Accept P = hρg                 1
+                                                                   P= hdg
+
+       (ii)   Substitution into correct equation;          correct answer with no         2
+              Calculation;                                 working scores 2 marks
+
+              0.91 x 1000 x 10                             Accept:
+              9100 Pa                                      • 9.1 kPa
+                                                           • 8918 Pa (from g = 9.8
+                                                              m/s2)
+                                                           • 8927 Pa (from g = 9.81
+                                                              m/s2)
+                                                           • h in cm / 910 000 Pa for
+                                                              a max of 1
+ Question
+                                         Answer                                 Notes               Marks
+  number
+14 (b) (i)                                                             allow
+                                                                      some wobbles on the B side      1
+                                                                       area shaded
+
+
+
+
+              the water level is the same on both sides
+
+
+
+       (ii)   Any three of the following ideas                        Allow force or weight           3
+                                                                      instead of pressure for
+              1. pressure difference (relating to flow);              either MP1 OR MP2 but not
+                                                                      both
+              2. pressure equality (relating to flow ending);
+
+              3. reference to relevant pressure equation ;
+              e.g. pressure causes force on water,                    MP3 allow
+                   pressure = force / area                            ‘pressure pushes water’
+                   pressure = hρg;                                    ‘height difference pushes
+                                                                      water’
+              4. (more) gravitational potential energy (in A) /ORA;
+              (fluid) pressure acts in all directions;
+
+                                                                                            Total    7
+                                                                                 Total for paper    120
+Further copies of this publication are available from
+Edexcel Publications, Adamsway, Mansfield, Notts, NG18 4FN
+
+
+Telephone 01623 467467
+Fax 01623 450481
+Email publication.orders@edexcel.com
+Order Code UG037251 Summer 2013
+
+
+
+For more information on Edexcel qualifications, please visit our website
+www.edexcel.com
+
+
+
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

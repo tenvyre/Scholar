@@ -1,0 +1,492 @@
+Mark Scheme (Results)
+
+January 2013
+
+
+
+International GCSE
+Physics (4PH0) Paper 1P
+Science Double Award (4SC0) Paper 1P
+
+Edexcel Level 1/Level 2 Certificate
+Physics (KPH0) Paper 1P
+Science (Double Award) (KSC0) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications come from Pearson, the world’s leading learning
+company. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit our
+qualifications websites at www.edexcel.com or www.btec.co.uk for our BTEC
+qualifications.
+Alternatively, you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+If you have any subject specific questions about this specification that require the help
+of a subject specialist, you can speak directly to the subject team at Pearson.
+Their contact details can be found on this link: www.edexcel.com/teachingservices.
+
+
+You can also use our online Ask the Expert service at www.edexcel.com/ask. You will
+need an Edexcel username and password to access this service.
+
+
+
+
+Pearson: helping people progress, everywhere
+Our aim is to help everyone progress in their lives through education. We believe in
+every kind of learning, for all kinds of people, wherever they are in the world. We’ve
+been involved in education for over 150 years, and by working across 70 countries, in
+100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more
+about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+January 2013
+Publications Code UG034793
+All the material in this publication is copyright
+© Pearson Education Ltd 2013
+ Question
+                                   Answer                                            Notes                         Marks
+ number
+1 (a) (i)      C - 14                                                                                                1
+
+
+        (ii)   B-8                                                                                                   1
+
+
+        (iii) A - 6                                                                                                  1
+
+  (b)          A - An electron                                                                                       1
+
+  (c)          A - 1.5 g                                                                                             1
+
+  (d)          Atoms/nuclei with same number of protons / same                                                       1
+               atomic number / same element;                     ALLOW ‘different mass’ for second mark if it’s
+                                                                 clear they are comparing atoms within the
+               Different numbers of neutrons / different mass    same element rather than different elements         1
+               number / different atomic mass;
+                                                                 IGNORE references to electrons if possible, but
+                                                                 if candidates makes an incorrect reference to
+                                                                 electrons then list principle applies for that
+                                                                 mark (e.g ’same number of protons but
+                                                                 different number of neutrons and electrons’ =
+                                                                 1)
+
+
+
+                                                                                                           Total    7
+ Question
+                                   Answer                                                Notes                          Marks
+ number
+2 (a) (i)     Equal to                                                                                                    1
+       (ii)   Any TWO of -                                          Judged by eye to be i = r rays should diverge         2
+              Rays continued and reflected correctly from           after reflection
+              mirror;                                               Judged by eye
+                                                                    ACCEPT (for the second mark) projection back
+              Projected back behind mirror (to reasonably the       to image even if reflected rays not drawn in
+              right place)                                          front of the mirror
+              Line perpendicular to the mirror joining object and
+              image positions (roughly equal distances in front     Rays do not need to have arrows
+              and behind);                                          Dotted lines no required behind mirror
+                                                                    Image does not have to be labelled
+                                                                    Accept dotted lines in front of mirror if meaning
+                                                                    is clear
+                                                                    Use of ruler not essential, but candidates will
+                                                                    find it difficult to draw a convincing diagram
+                                                                    freehand
+
+
+
+       (iii) 'rays do not actually meet at the image’                                                                     1
+ Question                           Answer                                              Notes                      Marks
+ Number
+2 (b) (i)     Added to diagram -
+              Reflection inside fibre;                              Continuous path shown inside fibre               1
+              At least three (with reasonable angles);
+                                                                                                                     1
+
+      (ii)     Must be more (optically) dense to less (optically)   IGNORE angle of incidence = critical angle       1
+              dense change;                                         DO NOT ALLOW angle of incidence greater than
+              Angle of incidence > critical angle;                  420                                              1
+      (iii)    Any ONE sensible point – e.g.                                                                         1
+                                                                    IGNORE references to cost
+              Less prone to noise;
+                                                                    IGNORE references to speed
+              less prone to heating;
+              send more information (per second);
+              more data (per second);
+
+                                                                                                           Total     9
+ Question
+                                  Answer                                         Notes                    Marks
+  number
+3 (a)          CIRCUIT DIAGRAM –
+               Correct symbols for ammeter, voltmeter and       ALLOW three separate cells in series        1
+               battery;
+               Ammeter in series with cells;                    ALLOW anything reasonable for the wire      1
+                                                                (e.g. straight line, variable resistor,
+                                                                resistor)
+               Voltmeter in parallel with wire / as shown in                                                1
+               photograph;
+
+  (b)   (i)    (independent variable) – length (of wire)        BOTH NEEDED                                 1
+               (dependent variable) - resistance
+
+        (ii)   ANY FIVE APPROPRIATE, e.g.                       IGNORE references to calculating            5
+               Connect the circuit / connect (crocodile) clip   resistance, plotting graphs –
+               to wire;
+               Read ammeter;
+               Read voltmeter;
+               For known /particular / quoted value length;
+               measure length with a ruler;
+               Repeat readings / average (in different places
+               along the wire);
+               Take readings for different lengths;
+               Check meters for zero errors;
+               Disconnect/switch off between readings;
+               To avoid heating the wire;
+ Question                        Answer                          Notes                   Marks
+  Number
+3 (c)   (i)    Voltage = current x resistance;   ALLOW standard symbols, V = I X R         1
+                                                 ALLOW correct rearrangements
+                                                 DO NOT ALLOW equation given as unit
+                                                 symbols
+        (ii)   6.4;                              ALLOW correct answer if it follows an     1
+                                                 equation given in unit symbols
+                                                 IGNORE s.f. BUT must be correctly
+                                                 rounded from 6.4285...
+ Question                             Answer                                     Notes                    Marks
+ Number
+3 (d)   (i)   Sample graph –                                                                                5
+                                                                           20        1.3
+                        7                                                  40        2.5
+                        6                                                  60        3.8
+                        5                                                  80        5.0
+                                                                           100       (6.4)
+               resistanc 4
+               e of wire 3
+                                                                            Points to plot
+                 in Ω
+                         2
+                        1
+                        0
+                             0   20     40    60    80   100
+                                  length of wire in cm
+
+                                                               IF AXES REVERSED, LOSE THE AXES
+              scale; at least half the paper                   MARK
+              axes labelled including units;                   Ignore (100 cm, 6.4)
+              Plotting;                                        ALLOW as length increases resistance
+              Plotting;                                        increases
+              Best fit line;                                   ALLOW conclusions in terms of resistance
+                                                               per metre etc
+  Question                           Answer                                      Notes                         Marks
+  Number
+3  (d)   (ii)     MARK (ii) and (iii) together, credit points   IGNORE ‘as length increases current              1
+                  wherever seen                                 decreases’ / conclusions relating to
+                  (directly) proportional;                      current
+
+
+        MARK
+         tog
+        With
+
+
+
+
+                                                                ALLOW constant gradient                          1
+                                                                ALLOW positive correlation
+          (iii)   any TWO of
+                  Straight line;
+                  Through (0,0);
+                  line slopes upwards;
+                  quoting appropriate values from the graph;                                                     1
+                                                                                                       Total    19
+ Question
+                                      Answer                                               Notes                        Marks
+ number
+4 (a)           (speed = 2πr/T is given)                                alternatives -                                    3
+                use of equation;                                       88 days, 2112 hours, 126720 minutes,
+                final value;                                           7603200 seconds
+                matching unit;
+                e.g:
+                Speed = (2 x π x 58 000 000) / (88 x 24 x 60 x         47930 m/s, 172439596 m/hr, 172548.596
+                60)                                                    km/hr,
+                Speed = (2 x π x 58 000 000) / (88 x 24 x 60 x         4138560 km/day
+                60) = 47.9
+                km/s
+  (b)   (i)     Gravitational;                                         ALLOW ‘gravity’                                    1
+
+        (ii)    Ellipse added to diagram with Sun nearer one           DO NOT ALLOW symmetrical ellipse with Sun at       1
+                focus of the ellipse;                                  the centre
+                                                                       ALLOW incomplete ellipse (i.e. path around the
+                                                                       Sun shown with orbit extending beyond the
+        (iii)    Point closest Sun labelled X / ecf from the ellipse   diagram space)                                     1
+                drawn                                                  Should ideally extend from outside Mercury
+                                                                       orbit to inside Mercury orbit
+                                                                       ALLOW a tolerance on the position of X in line
+        (iv) Close / closest / closer to Sun;                          with the drawing skill                             1
+             Gravitational force strongest;                                                                               1
+                                                                       ALLOW ‘(force of) gravity greater’
+
+                                                                       ALLOW Answer based on gpe/ke
+
+                                                                                                               Total     8
+Question
+                                        Answer                                        Notes                       Marks
+ number
+5 (a)         Kalpana (no mark)                                  If Christine is chosen, score = 0 for part (a)
+              ANY TWO –                                                                                             2
+              Density compares masses to volumes / reference
+              to equation;
+              So as mass increases, volume increases;
+              In proportion;
+
+  (b)   (i)   A / clearly identified;                            ALLOW ‘the one measuring in ml’ (identifies A      1
+                                                                 in picture)
+              smallest scale divisions / measures to 0.2 (ml);                                                      1
+                                                                 MUST have chosen A
+                                                                 DO NOT ALLOW ‘it measures in ml’
+
+
+
+        (ii) any ONE suitable, e.g.
+             incorrect scale / calibration;                      DO NOT ALLOW ‘hard to measure’                     1
+             misreading scale / parallax /not at eye level;
+             meniscus makes it difficult to read;
+             might not be level / flat;
+             reading may be between divisions;
+Question                            Answer                                         Notes                        Marks
+ Number
+5 (c) (i)     density = mass / volume;                          ALLOW standard symbols (ALLOW d for               1
+                                                                density)
+        (ii) substitution into correct equation:                                                                  1
+             evaluation:                                                                                          1
+             unit:                                              VALUE MUST be 2 s.f. to be given evaluation       1
+             e.g.                                               mark
+             54/23                                              2300 if unit is
+             2.3                                                kg/m3
+             g/cm3
+
+  (d)   (i)   compare with / look it up in;                                                                       1
+              a book / data table / internet;                                                                     1
+
+        (ii) any ONE suitable, e.g.                                                                               1
+             (many) rock types with similar / same values;
+
+              uncertainty in value / inaccurate measurements;
+              data tables incomplete;                           IGNORE human error
+                                                                ALLOW ‘rock may not be pure’
+
+                                                                                                        Total    12
+Question
+                                     Answer                                                Notes                      Marks
+ number
+6 (a)         (nuclear) fission;                                     DO NOT ALLOW fusion                                1
+
+  (b)         Nucleus splits;                                                                                           3
+              Releasing neutrons;                                    PENALISE ONCE if ‘atom’ used for ‘nucleus’
+              Which (hit / are absorbed by) different (uranium)
+              nuclei;
+
+                                                                     DO NOT ALLOW ‘movement’ for kinetic
+  (c)         Kinetic (energy of particles)                                                                             1
+                                                                                                                        1
+              Of (fission) products / (daughter) nuclei / neutrons
+
+  (d)   (i)   Slow down neutrons;                                    DO NOT ALLOW ‘movement’ for kinetic                1
+
+        (ii) Kinetic/heat/thermal;                                   ALLOW ‘electric’ for ‘electrical’                  4
+             Kinetic;
+             Kinetic/electrical;
+             Electrical;
+                                                                                                              Total    11
+Question
+                                Answer                                             Notes             Marks
+ number
+7 (a)      (Current / Electron/particle movement) in a single                                          1
+           direction;
+  (b) (i) ANY SUITABLE, e.g.                                                                           1
+           Travel quickly / at the speed of light;
+           Can code information;
+           Can travel long distances / through buildings /
+           walls / objects;
+           Not harmful/dangerous;
+           can diffract / reflect;
+      (ii) (microwaves)                                         ALLOW correct alternatives             4
+           use - communication / cooking ;
+           harmful effect - heating ;
+
+           (ultraviolet)
+           use - fluorescent lamps / kill bacteria / harden
+           fillings ;
+           harmful effect - skin cancer / eye damage /
+           sunburn;
+  (c)      ANY FIVE RELEVANT POINTS, e.g.                       DO NOT ALLOW ‘coil spins’              5
+           current in coil;
+           changing current/alternating current;
+           produces magnetic field;
+           (constantly) changing (field);
+           which interacts with field of permanent magnet /
+           reference to Fleming’s LHR;
+           force on coil /coil moves;
+           vibration in (coil / cone / air);
+           making longitudinal wave;
+                                                                                             Total    11
+Question
+                                  Answer                                           Notes                        Marks
+ number
+8 (a) (i)    Gradient of graph / attempt;                                                                         1
+             Answer;                                                                                              1
+             Unit;                                                                                                1
+             e.g.
+             2 / 1.26
+             1.6                                                ALLOW value truncated or correctly rounded
+             m/s2                                               from 1.587301587... (no sf penalty)
+        (ii) Area under graph / attempt;                                                                          1
+             Answer;                                                                                              1
+             e.g.
+             ½ x 1.26 x 2
+             1.26 (m)
+
+  (b)       Moon has less mass (than Earth) / Moon has lower    IGNORE ‘Moon is smaller’                          1
+            density (than Earth) / ORA for either;
+
+  (c)       ANY FOUR of                                                                                           4
+            Feather is lighter / has less mass / weighs less;   IGNORE surface area
+            reaches terminal velocity / drag = weight;
+            earlier / sooner / before hammer;
+            (because) smaller (drag) force needed;
+            (so) average velocity of feather is lower / falls
+            slower;
+                                                                                                        Total    10
+ Question
+                                     Answer                                     Notes                        Marks
+ number
+9 (a) (i)    Current – 2(.0) (A);                                                                              1
+             Voltage – 12(.0) (V);                                                                             1
+                                                            ecf from a i
+      (ii)   Using E = V x I x t (formula given on sheet)
+             Time conversion;                                                                                  1
+             Substitution;                                                                                     1
+             Answer;                                        If time conversion not done / incorrect then       1
+             e.g.                                           ALLOW
+             20 minutes = 20 x 60 seconds = 1200 seconds    E = V x I x 20 with subs of V and I for 1 mark
+             E = 12 x 2 x 1200
+             28 800 (J)                                     ALTERNATIVE APPROACH (using power)
+                                                            Calculate power of heater = V x I;
+                                                            Calculate 30000 ÷ (20 x 60);
+                                                            to show comparability;
+ Question                            Answer                                            Notes                       Marks
+ number
+9 (b) (i)       Efficiency = useful energy output / total energy                                                     1
+                input;
+
+        (ii)    Substitution into correct equation;                ALLOW values calculated using their answer to     1
+                Calculation;                                       (a) (ii) e.g. 22 000 / 28 800 = 0.76              1
+                e.g.
+                22 000 / 30 000                                    ALLOW percentages
+                = 0.73
+
+        (iii)   Calculation of useful energy doesn’t allow for                                                       1
+                energy lost;
+                                                                                                                     1
+        (iv) Insulate the block (to reduce energy loss);
+  (c)    (i)  Energy raising temperature of the heater / Time                                                        1
+             for energy to transfer between heater and
+             thermometer;
+        (ii) Heat transfers through block by conduction;                                                             1
+             input (energy) greater than output (energy);                                                            1
+
+        (iii)   ANY TWO of                                                                                           2
+                Energy lost to surroundings;
+                by radiation;
+                at higher rate;
+                most of the heat supplied is lost / energy input
+                and output nearly equal;
+
+                                                                                                           Total    15
+ Question
+                                     Answer                                                  Notes                        Marks
+ number
+10 (a)         ANY THREE of                                            Answers need to refer to particles / molecules
+               particles in constant motion / particles have kinetic   rather than ‘the gas is...’                          3
+               energy;
+               in random directions;                                   ALLOW ‘Hitting the walls’ / ‘bouncing off the
+               colliding with walls;                                   walls’
+               causing a force on the walls;                           ALLOW ‘push’ / ‘pushing’
+               Pressure = force /area;
+
+
+   (b)   (i)   (pressure would) increase;                                                                                   1
+         (ii) (higher temp) increases (average) speed / kinetic        IGNORE references to ‘heating the particles’         1
+              energy of particles;                                     ALLOW ‘hit harder’                                   1
+              So collide with walls more often / at higher speed;
+
+   (c)         Use of p1V1 = p2V2 (equation given) /substitution;                                                           2
+                                                                       2000 alone scores 2
+               2000 (cm3);
+
+
+
+
+                                                                                                                  Total    8
+ Question
+                                      Answer                                           Notes                        Marks
+  number
+11 (a) (i)       gravitational potential energy = mass x         ALLOW standard symbols (m x g x h)                   1
+                 gravitational field strength x height;          DO NOT ALLOW ‘gravity’ for g
+
+         (ii)    substitution into correct equation;                                                                  1
+                 calculation;                                    answer given to at least 3 sf                        1
+                 e.g.
+                 g.p.e. = 2000 x 10 x 128
+                 2.56 (MJ)                                       Allow J if correct (2560 000)
+
+   (b)   (i)     2.56 (MJ);                                      Value from (a) (ii) / 2.6 MJ                         1
+
+         (ii)    They are equal / k.e. = work done;                                                                   1
+
+         (iii)   work done = force x distance;                   ALLOW standard symbols                               1
+
+         (iv) Substitution into correctly rearranged equation;   Allow ecf for value of energy stated in (a) (ii)     1
+              Calculation;                                       or (b) (i)                                           1
+              e.g.
+              d = W / F = 2 560 000 / 32 000
+              80 (m)
+ Question                           Answer                                             Notes                 Marks
+  Number
+11 (c)      Any TWO from                                               ANSWERS SHOULD REFER TO THE             2
+                                                                       SITUATIONS GIVEN
+            (Windy) –
+            (extra) drag / air resistance / friction;
+            more energy wasted (overcoming friction);
+
+            (Wet) –
+            less friction / no friction / slippier / less traction /
+            less grip;
+            less energy transferred to car (at launch);
+
+                                                                                                     Total    10
+Further copies of this publication are available from
+Edexcel Publications, Adamsway, Mansfield, Notts, NG18 4FN
+
+
+Telephone 01623 467467
+Fax 01623 450481
+Email publication.orders@edexcel.com
+Order Code UG034793 January 2013
+
+
+
+For more information on Edexcel qualifications, please visit our website
+www.edexcel.com
+
+
+
+Pearson Education Limited. Registered company number 872828
+with its registered office at Edinburgh Gate, Harlow, Essex CM20 2JE
+

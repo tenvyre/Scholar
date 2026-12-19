@@ -1,0 +1,625 @@
+Mark Scheme (Results)
+
+
+January 2018
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH0) Paper 1P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest
+awarding body. We provide a wide range of qualifications including
+academic, vocational, occupational and specific programmes for employers.
+For further information visit our qualifications websites at www.edexcel.com
+or www.btec.co.uk. Alternatively, you can get in touch with us using the
+details on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+Pearson aspires to be the world’s leading learning company. Our aim is to help
+everyone progress in their lives through education. We believe in every kind of
+learning, for all kinds of people, wherever they are in the world. We’ve been
+involved in education for over 150 years, and by working across 70 countries, in
+100 languages, we have built an international reputation for our commitment to
+high standards and raising achievement through innovation in education. Find out
+more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+  January 2018
+  Publications Code 4PH0_1P_1801_MS
+  All the material in this publication is copyright
+  © Pearson Education Ltd 2018
+General Marking Guidance
+   All candidates must receive the same treatment. Examiners must
+    mark the first candidate in exactly the same way as they mark the
+    last.
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than
+    penalised for omissions.
+   Examiners should mark according to the mark scheme not
+    according to their perception of where the grade boundaries may
+    lie.
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the
+    answer matches the mark scheme. Examiners should also be
+    prepared to award zero marks if the candidate’s response is not
+    worthy of credit according to the mark scheme.
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may
+    be limited.
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be
+    consulted.
+   Crossed out work should be marked UNLESS the candidate has
+    replaced it with an alternative response.
+    Question
+                                         Answer                                      Notes              Marks
+    number
+1    a           light;                                                     must be in this order          2
+                 (to) electrical;                                           only
+
+    b     (i)    charge = current x time;                                   allow rearrangements           1
+                                                                            and standard symbols
+                                                                            e.g. Q=Ixt
+                                                                            reject use of c/C for
+                                                                            current and charge
+
+          (ii)   substitution;                                                                             2
+
+                 evaluation;
+
+                 e.g.
+                 (charge =) 2.3 x 15
+                 (charge =) 35 (C)                                          allow 34.5
+
+    c            idea that solar panels will still produce electricity if   allow idea that they           1
+                 one breaks / does not receive light;                       still work if one breaks
+                                                                            / does not receive light
+
+                                                                            ignore ideas relating to
+                                                                            independent switching
+
+
+                                                                               Total for question 1 = 6 marks
+ Question
+                                Answer                                   Notes                  Marks
+ number
+2 a                                                        ignore horizontal arrows               2
+
+               downward arrow labelled ‘weight’ /          allow gravitational force, force
+               ‘air resistance’;                           due to gravity, W, mg, AR
+                                                           ignore spelling
+                                                           ignore ‘gravity’ ‘G’
+               downward arrow is shorter than lift arrow   judge length of arrow starting
+               (by eye);                                   from the bottom of the bee
+                                                           ignore horizontal position of
+                                                           arrow
+
+
+
+
+                       assume arrow
+                         starts here
+
+
+
+   b   (i)     B;                                                                                 1
+
+
+       (ii)    A;                                                                                 1
+
+
+       (iii)   (average) speed = distance (moved)          allow rearrangements and               1
+                                   time (taken);           standard symbols e.g.
+                                                           v=s/t
+                                                           s=d/t
+
+       (iv)    substitution;                               allow distances used in range          2
+                                                           19.5-20.0 (m)
+               evaluation;                                 allow answers in range 0.55 – 0.57
+                                                           (m/s)
+               e.g.                                        answer of 0.54 (using speed=19)
+                                                           gains 1 mark only
+               (speed =) 19.5/35
+               (speed =) 0.56 (m/s)                        0.5571429
+                                                           allow 0.6 if supported by working
+c   (i)    any one of:                                   ignore unqualified ultraviolet            1
+                                                         lamps, security markers etc.
+           fluorescence;                                 allow tanning bed, fluorescent
+                                                         tubes, detecting security
+                                                         markings/false bank notes
+           production of vitamin D;
+           calcifying fillings/eq;                       allow setting fillings
+           killing bacteria;
+           treating skin conditions/(skin) cancer;
+
+    (ii)   any one similarity from:                                                                2
+
+           MP1.    both EM waves / part of EM
+                   spectrum;
+           MP2.    both travel at the same speed /       allow 3x108 m/s
+                   speed of light (in free space);
+           MP3.    both transverse waves;
+           MP4.    both can travel through a vacuum;
+
+           any one difference from:                      ignore references to energy and
+                                                         penetrating power, ultraviolet
+                                                         can’t be seen by humans
+           MP5.    visible light has lower frequency /
+                   ORA;
+           MP6.    visible light has higher
+                   wavelength / ORA;
+
+
+                                                                 Total for question 2 = 10 marks
+    Question
+                                     Answer                                     Notes              Marks
+    number
+3              any three from:                                                                         3
+                MP1. reaction time of driver (including comment        allow ‘thinking
+                     on drink / drugs / driver paying attention /      distance’
+                     driver distracted / driver tired);
+
+               MP2. condition of car’s brakes / force applied to       allow ‘braking distance’
+                    brakes;                                            in the absence of MP2,
+                                                                       MP3 and MP4
+               MP3. condition of car’s tyres;
+               MP4. condition of road surface (including ice /
+                    water / mud / friction ideas);
+               MP5. visibility factor (e.g. fog / dirty windscreen);
+               MP6. speed of car;
+               MP7. mass of car;
+               MP8. kinetic energy of car;
+               MP9. momentum of car;
+
+
+                                                                        Total for question = 3 marks
+    Question
+                               Answer                                 Notes                    Marks
+    number
+4                                                       MP2 MP3 MP5 can be awarded if              5
+                                                        seen on diagram
+               MP1.   find volume (of bolt);
+
+               MP2.   using displacement method;
+
+               MP3.   further detail of displacement    e.g.
+                      method;                            ensure bolt is fully submerged
+                                                         measure volume of water before
+                                                          and after then find difference
+                                                         (if using Archimedes can) ensure
+                                                          all displaced water is collected
+
+               MP4.   correct use of density equation   allow use of standard symbols
+                      to find mass;
+               MP5.   further example of good           e.g.
+                      practical technique;               take repeats and average
+                                                         use of appropriately sized
+                                                          measuring cylinder
+                                                         make sure no water splashes out
+                                                         read volume of water from
+                                                          bottom of meniscus
+                                                         read at eye level to reduce
+                                                          parallax error
+
+
+
+                                                                  Total for question 4 = 5 marks
+ Question
+                                    Answer                                  Notes              Marks
+ number
+5 a         attempt to use 25%;                                   allow 25% or 0.25 seen           3
+                                                                  anywhere
+            scaling up to 1 week;                                 allow x7 seen anywhere
+            evaluation;
+
+            e.g.
+            1.2 x 107 x 0.25 (= 3.0 x 106)
+            (energy =) 3.0 x 106 x 7
+            (energy =) 2.1 x 107 (J)                              final answer of 3.0 x 106
+                                                                  or 8.4 x 107 gains 2
+                                                                  marks
+
+   b        any one from:                                                                          1
+
+             MP1.   idea of double/triple glazing;
+             MP2.   draw curtains;
+             MP3.   close windows;
+             MP4.   use of reflective film applied to windows;
+
+   c        any four from:                                        ignore references to             4
+                                                                  heat being trapped
+             MP1.   air is a good insulator / poor conductor;
+             MP2.   conduction is reduced;
+             MP3.   fibreglass is a good insulator / poor
+                    conductor;
+             MP4.   (trapped) air cannot move around;             ignore unqualified ‘air
+                                                                  is trapped’ as it is given
+                                                                  in question
+             MP5.   convection (current) cannot form / is
+                    reduced;
+
+   d        correct general shape i.e. one input and                                               3
+            two outputs;
+            reasonable correct proportions (by eye);
+            correctly labelled;                                   allow ‘input, waste,
+                                                                  useful’ or ‘chemical,
+                                                                  thermal, thermal’
+
+
+                                                                 Total for question 5 = 11 marks
+ Question
+                                         Answer                                    Notes                Marks
+ number
+6 a           X drawn at the base of the weight arrow within area                                            1
+              shown by the dashed box;
+
+
+
+
+   b   (i)    pressure = force ÷ area;                                   allow rearrangements and            1
+                                                                         standard symbols e.g.
+                                                                         p=F/A
+
+       (ii)   weight on each foot OR total area found;                   allow 92.5 or 20.8 seen             4
+                                                                         anywhere in working
+              substitution;
+              evaluation;
+              matching unit;                                             allow any valid unit of
+                                                                         pressure if no valid
+                                                                         working seen
+              e.g.
+              force on each foot = 92.5 (N) OR total area = 20.8 (cm2)
+              (pressure =) 92.5 / 5.2 OR 370 / 20.8
+              (pressure =) 18                                            17.788…, 17.8
+              N/cm2                                                      allow
+                                                                         104 Pa or 104 N/m2
+
+                                                                         ignored factor of 4 gives
+                                                                         71 N/cm2 gains 3 marks
+
+                                                                         used 5.22 for area gives
+                                                                         3.4 N/cm2 gains 3 marks
+
+                                                                         used 5.22 for area and
+                                                                         ignored factor of 4 gives
+                                                                         13.7 N/cm2 gains 2 marks
+
+
+   c           MP1. (cups) increase (surface) area;                      ignore ‘force is more               3
+                                                                         spread out’ / eq
+               MP2. force (on floor) remains the same;
+               MP3. (since p=F/A) pressure (on floor) is decreased;
+
+
+                                                                            Total for question 6 = 9 marks
+ Question
+                                        Answer                               Notes               Marks
+ number
+7 a     (i)    moment = force x (perpendicular) distance;                                            1
+
+        (ii)   correct distance used;                               apply ecf if wrong               4
+                                                                    distance chosen
+               substitution;
+               rearrangement;
+               evaluation;                                          -1 for POT error
+
+               e.g.
+               distance = 40 (cm)
+               4.8 = force x 0.4
+               (force =) 4.8/0.4
+               (force =) 12 (N)
+                                                                    0.12, 16, 9.6 gain 3
+                                                                    marks
+                                                                    0.16, 0.096 gain 2
+                                                                    marks
+
+    b          use a longer spanner / apply force a greater         allow applying force at          2
+               distance from the {bolt / pivot} / apply a larger    right angles to the
+               force;                                               spanner
+
+               idea that force / distance needs to be 2x greater;   e.g. 12N applied at
+                                                                    80cm or 24N applied at
+                                                                    40cm
+
+
+                                                                    Total for question 7 = 7 marks
+ Question
+                                     Answer                                    Notes               Marks
+ number
+8 a         any four from:                                            rays drawn do not need           4
+                                                                      arrows
+             MP1.      original ray reflected from mirror with i=r;   judge reflection angle
+                                                                      by eye
+             MP2.      reflected ray projected back behind the        line does not need to be
+                       mirror along the same line;                    dashed
+             MP3.      second ray drawn from the object to the
+                       mirror;
+             MP4.      second ray reflected correctly and             line does not need to be
+                       projected back behind the mirror (such that    dashed
+                       it intersects the original ray projection);
+             MP5.      image labelled where the rays intersect;       allow this mark even if
+                                                                      the intersection is in
+                                                                      front of the mirror
+
+
+
+
+   b        virtual;                                                  allow lateral inversion /        1
+                                                                      imaginary / object’
+
+
+                                                                      Total for question 8 = 5 marks
+  Question
+                                       Answer                                     Notes                  Marks
+  number
+9   a    (i)    straight line extrapolated in line with existing line    judge by eye                      2
+                such that it crosses the temperature axis;
+                temperature given in the range -260 to -300;
+
+         (ii)   (speed) increases / eq;                                                                    1
+
+
+    b    (i)    temperature;                                                                               2
+                mass / amount / type (of gas);                           allow ‘number of moles’
+                                                                         allow moisture level /
+                                                                         humidity (of gas)
+
+         (ii)                                                            allow all marking points          3
+                                                                         if seen from clear
+                                                                         sketch graph with
+                                                                         labelled axes
+                MP1. low volume gives high pressure / ORA;
+                MP2. decreasing volume increases the pressure /
+                     ORA;
+                MP3. relationship is non-linear / inversely
+                     proportional / idea that rate of change varies;
+                                                                         N.B. ‘pressure is
+                                                                         inversely proportional
+                                                                         to volume’ gains all 3
+                                                                         marks
+
+                                                                         Note that the following
+                                                                         sketch graph would also
+                                                  = 2 marks              gain all 3 marks
+
+
+
+
+                                                  = 3 marks
+
+
+                                                                        Total for question 9 = 8 marks
+   Question
+                                          Answer                                    Notes              Marks
+   number
+10 a             any two from:                                                                           2
+                  MP1. comets orbit the Sun but moons orbit
+                       planets;
+                  MP2. moons have (approximately) circular orbits          allow ‘comet orbits are
+                       but comets have elliptical orbits;                  more elliptical’
+                  MP3. a comet has variable speed but a moon’s
+                       speed is (approximately) constant;
+
+    b     (i)    gravitational potential energy = mass x g x height;       allow rearrangements          1
+                                                                           and standard symbols
+                                                                           e.g. GPE = mgh
+                                                                           reject ‘gravity’ for g
+
+          (ii)   substitution;                                                                           3
+                 rearrangement;
+                 evaluation to more than 1 significant figure;             award 2 marks max. if
+                                                                           mass not converted to
+                                                                           kg giving 0.00183
+                 e.g.
+                 2.2 = 0.75 x 1.6 x height
+                 (height =) 2.2 / (0.75 x 1.6)
+                 (height =) 1.83333…
+
+         (iii)   2.2 (J);                                                                                1
+
+         (iv)    any three from:                                                                         3
+                  MP1. gravitational field strength is greater on the      allow use of g = 10 in
+                         Earth;                                            calculation
+                                                                           condone ‘gravity is
+                                                                           more on Earth’ ORA
+                  MP2.      (therefore) hammer has a greater weight on     allow ‘downward force
+                            Earth;                                         greater’
+                                                                           condone ‘hammer is
+                                                                           heavier’
+                  MP3.      (therefore) astronaut has to apply a greater
+                            force (to lift the hammer);
+                  MP4.      hammer gains more GPE on Earth;
+                                                                           GPE on Earth is 15J
+                                                                           gains MP1 and MP4
+
+    c            substitution;                                             allow method of finding       4
+                 rearrangement;                                            total distance travelled
+                 evaluation of time period;                                and dividing by distance
+                 evaluation of number of orbits;                           of one orbit (2πr)
+
+                 e.g.
+                 7.66 = 2π x 6780
+                            T
+                 (T =) 2π x 6780
+                         7.66
+                 (T =) 5560 (s)                                            5561
+                 (number of orbits = (24x60x60) / 5560 =) 15.5             allow 15, 16
+
+
+                                                                           Total for question 10 = 14 marks
+  Question
+                                        Answer                               Notes              Marks
+  number
+11 a                                                                all marks may be given        3
+                                                                    from a clearly labelled
+                                                                    diagram
+                MP1.   method to show shape;
+                        e.g.
+                        use compass(es)
+                        use of iron filings/powder
+
+                MP2.   use of plotting compass to show direction;
+
+                MP3.   a further method detail;
+                         e.g.
+                         mark card/move compass/multiple
+                         compasses
+                         idea of another line or lines added
+                         sprinkle (iron filings)
+                         tap card (to distribute iron filings)
+
+    b           (lines are) parallel;                               ignore references to          2
+                                                                    lines being straight
+                (lines are) evenly spaced;
+
+    c    (i)    idea that wire cuts magnetic field lines;                                         2
+                voltage is induced;
+
+         (ii)   any two from:                                       ignore references to          2
+                                                                    using a different wire
+                 MP1. move wire faster;
+                 MP2. coil wire into loops;                         condone ‘more coils /
+                                                                    turns’
+                 MP3. use stronger magnets / magnetic field;        allow move magnets
+                                                                    closer together
+
+
+                                                                       Total for question 11 = 9 marks
+  Question
+                                   Answer                            Notes               Marks
+   number
+12           any three from:                                                               3
+              MP1. pollen grain changes direction;           allow random motion
+              MP2. (due to) collisions;
+              MP3. by {smaller / tiny / water / invisible}
+                     particles;
+              MP4. (this is) Brownian motion;
+
+
+                                                                Total for question 12 = 3 marks
+  Question
+                                          Answer                           Notes              Marks
+  number
+13 a            Geiger(-Muller) tube/detector;                    ‘Geiger counter’ on its       2
+                                                                  own gets 1 mark only
+                clock / counter / stopwatch;
+
+    b    (i)    source 1 line correct;                                                          4
+                source 2 line correct;
+                source 3 line correct;;                           one mark for each
+                                                                  correct tick for source 3
+                                                                  -1 if all three types
+                                                                  ticked
+
+
+                                     Alpha         Beta   Gamma
+
+                    Source 1                              
+                    Source 2                              
+                    Source 3                             
+
+         (ii)   (due to) background radiation;                                                  1
+
+
+    c    (i)    time taken;                                       allow                         2
+                                                                  how long it takes
+                                                                  reject ‘half the time’
+                and either of
+                 for (radio)activity to halve;                   allow count rate for
+                                                                  activity
+                   for half of (radioactive) nuclei / atoms /    reject:
+                    isotope to decay;                               particles
+                                                                    molecules
+                                                                    substance
+                                                                    ‘break down’
+                                                                    ‘reactivity’
+                                                                    a nucleus / an atom
+                                                                    halve in mass
+                                                                    to completely/fully
+                                                                      decay
+
+         (ii)   count after one half-life found;                                                3
+                idea of it taking 3 half-lives;
+                correct evaluation of time;                       award full marks for
+                                                                  answer of 17.78… days
+
+                e.g.
+                after 1 half-life, count = 390
+                after 3 half-lives, count = 97.5
+                (time = 3 x 6 =) 18 (days)
+
+
+                                                                    Total for question 13 = 12 marks
+   Question
+                                            Answer                                  Notes              Marks
+   number
+14   a               C;                                                                                  1
+
+     b        (i)    (independent) temperature;                          must be this way round          2
+                     (dependent) resistance;
+
+              (ii)   label on both axes with units;                      ignore orientation              4
+                     scale on both axes;                                 sensible linear scale using
+                                                                         ≥50% of the grid
+                     plotting;;                                          tolerance is +/- 0.5 square
+                                                                         -1 for each error
+
+
+
+
+          (iii)      suitable curve passing no more than 1 square from                                   1
+                     any point;
+
+              (iv)   value in the range 420 – 480 (Ω)                    allow ecf from line drawn       1
+                                                                         in (iii) ± 1/2 sq
+
+              (v)    any three from:                                                                     3
+                      MP1. idea of thermometer reading being the         e.g.
+                             actual temperature of the thermistor;        position thermometer
+                                                                            closer to the thermistor
+                                                                          position thermometer at
+                                                                            the same height as the
+                                                                            thermistor
+                                                                          placing thermistor at the
+                                                                            bottom (of the beaker)
+                                                                          stirring the water
+                      MP2.   measure a greater range of temperatures;    allow ‘measure for higher
+                                                                         temperatures’ etc.
+                      MP3.   take readings to fill in the gap in the     allow ‘measure more
+                             temperature range;                          temperatures’ in the
+                                                                         absence of MP2 and MP3
+                      MP4.   idea of measuring temperature/resistance    allow
+                             to greater precision;                       use a temperature sensor
+                                                                         and data logger
+                                                                         more sensitive / digital
+                                                                         thermometer
+                      MP5.   take repeats AND average;
+c   (i)     voltage = current x resistance;                allow rearrangements and           1
+                                                           standard symbols
+                                                           e.g. V = I x R
+                                                           reject c/C for current
+    (ii)    substitution AND rearrangement;                allow ecf from (i)                 2
+            evaluation to 2 or more significant figures;
+
+            e.g.
+            (current =) 6.10 / 1060
+            (current =) 0.00575 (A)                        allow 5.75 mA
+                                                           0.0058 (A)
+
+    (iii)   resistance decreases;                                                             3
+            voltage stays the same;
+            (I=V/R therefore) current increases;
+
+                                                           Total for question 14 = 18 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

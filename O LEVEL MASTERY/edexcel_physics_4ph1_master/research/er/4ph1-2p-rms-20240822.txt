@@ -1,0 +1,539 @@
+Mark Scheme (Results)
+
+
+Summer 2024
+
+Pearson Edexcel International GCSE
+In Physics (4PH1) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We provide
+a wide range of qualifications including academic, vocational, occupational and specific programmes
+for employers. For further information visit our qualifications websites at www.edexcel.com or
+www.btec.co.uk. Alternatively, you can get in touch with us using the details on our contact us page
+at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people, wherever
+they are in the world. We’ve been involved in education for over 150 years, and by working across
+70 countries, in 100 languages, we have built an international reputation for our commitment to high
+standards and raising achievement through innovation in education. Find out more about how we
+can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2024
+Question Paper Log Number P75828A
+Publications Code 4PH1_2P_2406_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2024
+General Marking Guidance
+
+
+
+               All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as they
+                mark the last.
+               Mark schemes should be applied positively. Candidates must
+                be rewarded for what they have shown they can do rather than
+                penalised for omissions.
+               Examiners should mark according to the mark scheme not
+                according to their perception of where the grade boundaries
+                may lie.
+               There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+               All the marks on the mark scheme are designed to be awarded.
+                Examiners should always award full marks if deserved, i.e. if
+                the answer matches the mark scheme. Examiners should also
+                be prepared to award zero marks if the candidate’s response
+                is not worthy of credit according to the mark scheme.
+               Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+               When examiners are in doubt regarding the application of the
+                mark scheme to a candidate’s response, the team leader must
+                be consulted.
+               Crossed out work should be marked UNLESS the candidate has
+                replaced it with an alternative response.
+  Question
+                                    Answer                               Notes              Marks
+  number
+1  (a)       one mark for each correct line;                    reject mark if more           3
+                                                                than one line drawn
+                                                                from region
+
+
+
+
+   (b)       (a measure of) brightness;                         allow power,                  2
+                                                                luminosity, intensity
+
+                                                                ignore description of
+                                                                scale for idea of
+                                                                magnitude
+
+             (of a star) at a {standard / fixed / same / set}   allow correct distance
+             distance;                                          e.g. 10 parsecs/32(.6)
+                                                                light years
+
+                                                                ignore incorrect
+                                                                distance
+
+
+
+
+                                                                  Total for Question 1 = 5 marks
+ Question
+                                         Answer                             Notes               Marks
+  number
+2 (a)           substitution into moment = force × distance;       accept dimensionally              3
+                                                                   correct substitution
+
+                evaluation;                                        -1 for POT error
+                matching unit;                                     condone case error
+
+                e.g.
+                moment = 28 × 0.15                                 allow 28 × 15
+                (moment =) 4.2 N m                                 allow 420 N cm
+
+
+
+
+   (b)                                                             allow pivot for nut               2
+                apply a larger force / eq;
+
+                apply force further from nut / eq;                 allow use a longer
+                                                                   wrench
+                                                                   condone bigger wrench
+
+
+   (c)   (i)    circumference of circle calculated;                                                  2
+
+                divided by 4 to find distance;                     answer evaluated as a
+                                                                   decimal only
+                                                                   ecf candidate’s
+                                                                   circumference
+
+                e.g.                                               22/7 for π gives 94.3
+                (circumference = 2πr = 2 × π × 15) = 94(.2) (cm)
+                (distance = 94 / 4 =) 24 (cm)                      allow anything that
+                                                                   would round to 24 (cm)
+                                                                   condone 23.5 (cm)
+
+
+         (ii)   conversion of cm to m;                             allow ecf from (i)                3
+                                                                   seen explicitly or
+                                                                   implied by working
+                substitution;
+
+                evaluation;                                        answer evaluated as a
+                                                                   decimal only
+                                                                   -1 for POT error
+                e.g.
+                work done = force × distance
+                work done = 28 × 0.24
+                (work done =) 6.7 (J)                              allow any answer that
+                                                                   rounds to 6.6 (J)
+                                                                   or 6.7 (J)
+
+                                                                   using 0.94 for the
+                                                                   distance gives an
+                                                                   answer that rounds to
+                                                                   26 (J) ecf 3 marks
+                                                                   Total for Question 2 = 10 marks
+ Question
+                                  Answer                                  Notes              Marks
+  number
+3 (a)       any six from:                                        allow marks from               6
+                                                                 suitable diagram
+            MP1. idea of equal volume of water in each bottle;
+
+            MP2. place both bottles an equal distance from the
+                 heater;
+
+            MP3. idea of same heater output for both bottles;    condone have ‘heater
+                                                                 setting’ the same for
+                                                                 both bottles
+
+            MP4. same starting temperature of water in both      allow ‘measure initial
+                 bottles;                                        temp of water’
+
+            MP5. measure temperature of water in both            allow measure time in
+                 bottles after a given time;                     for a given temperature
+                                                                 change
+
+            MP6. repeat investigation (more than once);          i.e. the candidate has
+                                                                 shown they understand
+                                                                 that both bottles have
+                                                                 been measured more
+                                                                 than once
+
+            MP7. calculate a mean;                               condone average
+
+            MP8. safety guidance to avoid the hazard of          e.g. take care to avoid
+                 burn/scald/electrocution;                       burns from heater,
+                                                                 clean up water spillages
+                                                                 etc.
+
+
+   (b)                                                           reject whole response if       2
+                                                                 both lines show a
+                                                                 decrease
+
+            two lines drawn showing an increase in               ignore starting
+            temperature over time;                               temperature
+                                                                 ignore flat sections
+
+            line identified by candidate as black is always      lines must be labelled
+            above the line identified by candidate as silver;    for this mark
+                                                                 allow “silver” line
+                                                                 reaching same
+                                                                 temperature as “black”
+                                                                 line at a later time
+
+
+
+
+                                                                    Total for Question 3 = 8 marks
+ Question
+                                    Answer                             Notes         Marks
+  number
+4 (a)   (i)      A (friction);                                                         1
+
+                 B is incorrect because gravity is not the
+                 force
+                 C is incorrect because magnetic is not the
+                 force
+                 D is incorrect because tension is not the
+                 force
+
+         (ii)    A (the rod gains electrons);                                          1
+
+                 B is incorrect because this would produce a
+                 positive charge
+                 C is incorrect because protons are not
+                 transferred
+                 D is incorrect because protons are not
+                 transferred
+
+
+   (b)   (i)     reading at −80 circled                                                1
+
+         (ii)    repeat or check that test or that result /    condone idea of         1
+                                                               “repeat the whole
+                                                               experiment”
+                 ignore the result /
+                 idea of not including (that result) in the
+                 mean;
+
+         (iii)   mean calculated including anomaly giving                              2
+                 an answer that rounds to -67 = 1 mark max;
+
+                 mean calculated correctly ignoring anomaly    allow ecf from (i)
+                 i.e. -60 = 2 marks;;
+                                                               (-59+-61/2 =) -89.5
+                                                               scores 1
+
+                                                               (+)60 scores 1
+
+                                                               (+)67 scores 0
+(iv)                                                reject response with      3
+                                                    references to
+                                                    magnets
+
+       MP1 : suitable apparatus that would          e.g. suspended
+       demonstrate rod is charged                   second rod, hair,
+                                                    water stream, bits of
+                                                    paper, electroscope,
+                                                    coulombmeter
+
+       MP2: indication that a charged rod will      e.g. (charged) rods
+       apply a force on the ‘other object’          attract, (charged)
+                                                    rods repel, water
+                                                    stream bends, hair
+                                                    attracts,
+                                                    electroscope foil
+                                                    deflects
+       MP3: evidence that both attraction and
+       repulsive forces will happen with opposite   e.g. like charged
+       and like charges                             rods will move away
+                                                    from each other but
+                                                    unlike charged rods
+                                                    will move together,
+                                                    condone gold leaf
+                                                    deflects one way
+                                                    with positive object
+                                                    then other way with
+                                                    negative object,
+                                                    coloumbmeter shows
+                                                    positive with one
+                                                    test and negative
+                                                    with another
+
+                                                       Total for Question 4 = 9 marks
+ Question
+                                       Answer                                  Notes               Marks
+  number
+5 (a)           frequency;                                            ignore unit for                1
+                                                                      frequency
+
+                                                                      reject response with
+                                                                      more than one
+                                                                      quantity/property
+
+   (b)          C chosen;                                             condone E chosen               2
+                                                                      condone ‘C and E’
+                                                                      condone ‘C or E’
+
+                (because) humans can hear up to 20 kHz /              accept additional
+                20 000Hz;                                             reasonable qualification
+                                                                      e.g. idea of upper
+                                                                      range decreasing with
+                                                                      age or hearing loss
+
+
+   (c)   (i)                                                          accept use of standard         3
+                                                                      form throughout
+
+                substitution into f = 1/T;                            working required
+
+                rearrangement;                                        working required
+
+                evaluation in seconds and appropriate conversion to   -1 for POT error
+                ms;
+                e.g.                                                  accept reverse
+                500 = 1/T                                             argument
+                                                                      i.e
+                                                                      converted to 0.002;
+                                                                      substituted i.e. f =
+                                                                      1/0.002;
+                                                                      evaluated to get 500
+                                                                      Hz;
+                T = 1/500
+                T = 0.002 s = 2(.0) (ms)
+                                                                      ignore amplitude
+         (ii)   one or more complete wave(s) drawn with               e.g. all half-cycles the       2
+                consistent period by eye;                             same number of
+                                                                      squares horizontally
+
+
+                each cycle is 4 squares;                              mark independently
+
+
+
+
+                                                                  Total for Question 5 = 8 marks
+Question number                             Answer                                    Notes             Marks
+6   (a)                                                                       all ideas may be               3
+                                                                              shown on diagram
+
+                   solenoid / coil (of wire);                                 e.g. labelled wire
+                                                                              wrapped multiple
+                                                                              times around a box
+                                                                              shape on diagram
+
+                   (direct/d.c.)current in the wire/coil/solenoid;            condone idea of
+                                                                              connection to a
+                                                                              voltage source e.g.
+                                                                              battery, powerpack,
+                                                                              cell etc
+                                                                              ignore alternating
+                                                                              current / a.c.
+
+                   (soft) iron core;                                          ignore steel
+                                                                              accept ‘magnetically
+                                                                              soft material’
+                                                                              reject indication of a
+                                                                              complete (iron) loop
+                                                                              reject explicit
+                                                                              reference to bar
+                                                                              magnet
+
+
+
+
+    (b)    (i)     idea of upwards/ towards top of page;                      may be shown on                1
+                                                                              diagram
+                                                                              ignore ‘north’
+           (ii)    any TWO from:                                                                             2
+                   force (always) at right angles (to velocity);              may be shown on the
+                   causes the proton’s direction to change;                   diagram
+                   (because) proton motion is equivalent to a current;
+                   (this causes) the direction of the force on the proton
+                   to change;
+                   idea of magnitude of force is constant;
+
+
+           (iii)   (velocity changes because) the direction changes;          ignore idea of speed           1
+                                                                              or magnitude of
+                                                                              velocity changes
+
+
+
+
+                                                                            Total for Question 6 = 7 marks
+ Question
+                                     Answer                                Notes              Marks
+  number
+7 (a)           idea that source will not run out / can be        ignore ‘recycled’ or ‘re-     1
+                replaced;                                         used’
+
+                                                                  condone ‘infinite’
+                                                                  accept ‘replenished’
+   (b)          any four from:                                    condone ‘turns into’,         4
+                                                                  ‘becomes’ etc for
+                                                                  ‘transfers’
+
+                MP1. water has (high) {gravitational potential    energy starts as
+                     energy/GPE (store)} ;                        gravitational (potential
+                                                                  energy)
+
+                MP2. water loses GPE / gains {kinetic             transfers from GPE to
+                     energy/KE};                                  KE scores MP1 and MP2
+
+                MP3. transfers mechanically (to water or to       allow at any correct
+                     turbine or to generator);                    stage i.e. for water,
+                                                                  turbine or generator
+                                                                  allow KE of water to KE
+                                                                  of turbine
+                                                                  allow KE of turbine to
+                                                                  KE of generator
+
+
+                MP4. energy is transferred electrically (from     transfers from KE (of
+                     power station);                              water or generator) to
+                                                                  electrical (energy)
+
+                MP5. energy is wasted by heating/radiation e.g.   allow transfer of heat
+                     IR, sound;                                   (energy) to
+                                                                  surroundings/eq
+                                                                  allow transfer of sound
+                                                                  (energy)
+
+
+
+   (c)   (i)    any one from:                                     ignore cost factors           1
+                                                                  ignore visual pollution
+
+                  ●   idea that energy can be supplied more       e.g. allow does not
+                      reliably by HEP;                            depend on the weather
+                  ●   idea that HEP produces less
+                      (environmental) noise;
+                  ●   idea that HEP can respond (quickly) to
+                      demand;
+
+         (ii)   any one from:                                     ignore cost factors           1
+                  ● large area of land needs to be flooded;       ignore visual pollution
+
+                  ●   location dependent / mountainous area;
+                  ●   damage to habitats / eq;
+(iii)   any THREE from:                                                                  3
+        MP1 idea that wind farm cannot store energy;
+
+
+        MP2 idea of wind powering the pump when            do not credit simple
+        (energy) demand is low;                            reference to wind farm
+                                                           powering pump
+                                                           (repeats question)
+
+        MP3 idea that (therefore) upper lake acts as an    allow idea that upper
+        energy store (for wind farm output);               lake acts like a battery
+
+
+
+
+        MP4 (so that) energy released from upper lake or   (so that) energy can be
+        to the HEP when demand is high                     released from the upper
+                                                           lake when it’s not
+                                                           windy
+
+        MP5 idea that more electricity/energy is           condone less energy or
+        transferred usefully;                              less electricity wasted
+                                                           condone less energy or
+                                                           less electricity lost
+
+
+
+
+                                                             Total for Question 7 = 10 marks
+    Question
+                                              Answer                Notes             Marks
+    number
+8    (a)               288 (K);                            allow 288.15 (K)             1
+                                                           allow 288.16 (K)
+
+
+     (b)       (i)     (energy of molecules) increases;                                 2
+
+                       kinetic energy increases;           scores both marks
+                                                           allow KE for kinetic
+                                                           energy
+
+
+               (ii)    substitution into E = V × I × t;    independent mark i.e.        3
+                                                           allow ×60 seen
+                                                           anywhere
+
+
+                       conversion of minutes to seconds;   allow in either order
+
+                       evaluation;
+
+                       e.g.
+                       time = 45 × 60 = 2700 (s)
+                       energy = 230 × 1.5 × 2700
+                       energy = 9.3 × 105 (J)              allow 931 500 (J)
+                                                           however rounded
+
+                                                           15 525 (J) scores 2
+                                                           marks however rounded
+
+                                                           258.75 (J) scores 2
+                                                           however rounded
+
+               (iii)   substitution into Q = m × c × ∆T;   allow ecf from (ii)          3
+
+                       rearrangement;                      allow in either order
+                       evaluation;
+
+                       e.g.
+                       9.3 × 105 = mass × 4200 × (60-15)
+                       mass = 9.3 × 105 / 4200 × 45
+                       (mass =) 4.9 (kg)
+                                                           answer that rounds to
+                                                           0.082 (kg) scores 3 ecf
+                                                           from 15 525 divided by
+                                                           (4200 x 45)
+
+                                                           answer that rounds to
+                                                           0.0014 (kg) scores 3 ecf
+                                                           from 258.75 divided by
+                                                           (4200 x 45)
+(c)   (i)    particles are arranged randomly;                     condone moving                    2
+                                                                  randomly
+                                                                  condone irregular for
+                                                                  random
+
+             idea that particles are spread out or are widely     idea of ‘large gaps’
+             spaced;
+
+      (ii)   boiling happens at a specific or fixed temperature   needs comparison                  2
+             or 100 oC but evaporation happens at any             condone idea of a lower
+             temperature;                                         temperature (compared
+                                                                  to boiling point)
+
+             boiling happens throughout a liquid but              ignore reference to
+             evaporation only happens at the surface /eq ;        bubbles
+
+
+
+                                                                  Total for Question 8 = 13 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

@@ -1,0 +1,971 @@
+Mark Scheme Summer 2007
+
+
+
+IGCSE
+
+
+
+
+IGCSE Physics (4420)
+
+
+
+
+ Edexcel Limited. Registered in England and Wales No. 4496750
+ Registered Office: One90 High Holborn, London WC1V 7BH
+Edexcel is one of the leading examining and awarding bodies in the UK and
+throughout the world. We provide a wide range of qualifications including academic,
+vocational, occupational and specific programmes for employers.
+Through a network of UK and overseas offices, Edexcel’s centres receive the support
+they need to help them deliver their education and training programmes to learners.
+For further information please call our Customer Services on + 44 1204 770 696, or
+visit our website at www.edexcel-international.org.
+
+
+
+
+Summer 2007
+All the material in this publication is copyright
+© Edexcel Ltd 2007
+
+
+
+
+                                            2
+                Contents
+
+
+
+1.   Paper 1F              4
+
+2.   Paper 2H              10
+
+3.   Paper 3               20
+
+
+
+
+                 3
+ PHYSICS 4420, MARK SCHEME
+
+Abbreviations used in mark schemes:
+OWTTE - or words to that effect
+dop    - depending on previous
+ecf    - error carried forward
+ora    - or reverse argument
+sfs    - start from scratch
+UP     - unit penalty
+
+Paper 1F
+
+Question 1
+Qu      Answer(s)                                  Extra Information                  Mark(s)
+part
+a (i)   A                                                                                 1
+a (ii)  B                                                                                 1
+b(i)    frequency                                                                         1
+b(ii)   period                                                                            1
+c(i)    any two of:                                                                       2
+            • gamma                                Allow ‘electromagnetic’ for 1
+            • X-rays                               mark but do not award
+            • ultra violet                         another mark for a part of the
+            • (visible) light                      electromagnetic spectrum
+            • infra red
+            • microwaves
+            • radio waves                          or words to that effect, but
+                                                   not just ‘slinky spring’
+            • rope/slinky spring waggled side to
+               side
+            •
+c(ii)   longitudinal (waves)                       allow sound waves                      1
+                                                   or slinky spring pushed and
+                                                   pulled
+                                                                                          7 marks
+
+
+
+
+Question 2
+Qu       Answer(s)                                 Extra Information                Mark(s)
+part
+a (i)    case/plug is damaged/broken/has piece     fuse/earth exposed                 1
+         missing
+a (ii)   could touch inside/live wire/fuse                                            1
+         get (an electric) shock                                                      1
+a(iii)   fuse                                                                         1
+a(iv)    any two of:                                                                  2
+             • get hotter                          accept ‘get hot’
+             • melt
+             • fail to conduct/breaks/switches     accept ‘switch off’
+                 off                               ignore effects on glass
+
+
+
+
+                                        4
+b(i)      insulator/non-conductor                                                        1
+
+          will not get a shock (if you touch it )        ora                             1
+
+          any two of
+(b)(ii)   has an earth wire /connection/it is                                            2
+          earthed
+
+          if there is a fault, electricity will go to
+          earth/metal will not be live
+
+          will not get a shock if touch it
+
+
+                                                         but not if already
+                                                         credited in (b)(i)
+
+                                                                                      10 marks
+
+
+
+Question 3
+Qu        Answer(s)                                 Extra Information
+part
+A         all points correct                        to the nearest mm in any             3
+                                                    direction
+                                                    and not ‘blobs’ (more than 1
+                                                    mm across)
+                                                    deduct (1) for each wrong point
+                                                    to a minimum of zero
+
+(b)(i)    answer in range 67 to 68 inclusive        or correct from candidate’s          1
+                                                    graph
+          answer in range 2.3 to 2.4
+(b)(ii)   inclusive                                 or correct from candidate’s          1
+                                                    graph
+                                                    allow 2 hr 18 m – 2 hr 24 m
+
+
+c         (average) speed = distance                or correctly transposed version      1
+          (moved) ÷ time (taken)                    allow use of letters
+                                                    e.g. a = d/t
+
+                                                                                      6 marks
+
+
+
+
+                                              5
+Question 4
+Qu      Answer(s)                                  Extra Information                     Mark(s)
+part
+a       insulation                                                                         1
+        conduction                                                                         1
+b       … cold … down                              both correct for the mark               1
+
+           … warm .. up                            may be reversed with the pair           1
+                                                   above
+                                                   allow ‘hot’ for ‘warm’
+
+           … cold … warm no ecf                    order must be correct but allow         1
+                                                   ‘hot’ for ‘warm’
+
+           convection                                                                      1
+
+                                                                                      6 marks
+
+
+Question 5
+Qu     Answer(s)                                 Extra Information
+part
+a      density = mass ÷ volume                   or any correctly transposed               1
+                                                 version
+                                                 do not accept ‘weight’ for ‘mass’
+                                                 allow use of letters
+b(i)       (volume) = length x thickness x       or any correctly transposed               1
+           width                                 version
+                                                 accept ‘breadth’ for ‘width’
+                                                 allow use of letters
+b(ii)      millimetres/mm                                                                  1
+c          none/no change                        accept ‘the same’                         1
+d          2.7 (g/cm3)                           accept ‘the same’                         1
+                                                                                        5 marks
+
+
+
+
+Question 6
+Qu       Answer(s)                                 Extra Information
+part
+a        Z                                         all three correct                       2
+         X                                         allow (1) for one or two correct
+         A
+b(i)     proton(s)                                                                         1
+
+            nucleus                                                                        1
+
+(b)(ii)     neutron(s)                                                                     1
+
+(b)(iii)    proton(s) (1)                                                                  2
+
+
+
+
+                                             6
+               neutron(s) (1)
+
+    (b)(iv)    … electron(s) … proton(s)         either order                              1
+
+    b(v)       alpha/α                                                                     1
+               beta/β                            order of α and β may be                   1
+                                                 reversed
+               gamma/γ                                                                     1
+
+                                                                                      11 marks
+
+
+Question 7
+a negatively                                 accept ‘negative’                    1
+   electrons                                                                      1
+   … comb … hair                             both in correct order                1
+b any two of
+   •                            plastic/co                                        1
+           mb is an insulator/non-           do not credit ‘positive charges
+           conductor                         cannot move through the comb’        1
+   •                            charges
+           cannot pass through the
+           comb/cannot leak away/be
+           discharged/go to earth
+   •                            charge
+           cannot pass through (dry) air
+                                                                               (5 marks)
+
+
+Question 8
+a(i)  attract                                                                      1
+a(ii) curved line from one end to the        do not credit if lines cross          1
+      opposite end                  (1)                                            1
+      arrow from N to S (1)                  do not credit if arrows
+                                             contradict
+b      steel   (1)    iron   (1)             order must be correct                 2
+                                                                               (5 marks)
+
+
+
+
+                                             7
+Question 9
+
+Qu part                   Answer(s)                     Extra Information             Mark(s)
+a(i)           C                                                                        1
+
+a(ii)          sloping downwards                 slowing down                            1
+
+a(iii)         constant                          less than acceleration /                1
+                                                 decreases slowly / takes a
+                                                 longer time than the
+                                                 acceleration / (area) A is less
+                                                 than (area) C / (train) travels
+                                                 a greater distance while
+                                                 decelerating than when
+                                                 accelerating
+
+b(i)           area (under graph)                A+B+C                                   1
+
+b(ii)          horizontal non zero line                                                  1
+               below line on graph               dop                                     1
+               for the correct time              independent                             1
+                                                                                      7 marks
+
+
+Question 10
+  Qu part              Answer(s)                      Extra Information         Mark(s)
+a(i)        resistor/resistance/rheostat                                          1
+            power supply/battery/cell                                             1
+
+a(ii)        = 0.4 × 20                                                              1
+             = 8 (C)                                                                 1
+
+b            lamp in parallel                                                        1
+             switch in series with second       dop                                  1
+             lamp
+                                                                                6 marks
+
+
+Question 11
+  Qu part           Answer(s)                      Extra Information               Mark(s)
+a           angle of incidence equals                     (angle) i = (angle)        1
+            angle of reflection                           r
+
+                                                          <i = <r
+
+
+
+
+b(i)         correct ray striking                                                    1
+             window
+             any ray reflected off at
+
+
+
+
+                                            8
+        correct angle             independent                        1
+
+b(ii)   cover outside of window   open/close/tilt window/fit         1
+                                  shutters (outside)
+
+c(i)    infra-red                 i.r    ignore heat / radiation     1
+
+c(ii)   ultraviolet               u.v                                1
+
+d       (same) speed / velocity   transverse                          1
+                                                                   7 marks
+
+
+
+
+                                  9
+Paper 2H
+
+Question 1
+
+Qu                    Answer(s)               Extra Information           Mark(s)
+part
+a(i)      C                                                                 1
+
+a(ii)     sloping downwards             slowing down                        1
+
+a(iii)    constant                      less than acceleration /            1
+                                        decreases slowly / takes a
+                                        longer time than the
+                                        acceleration / (area) A is less
+                                        than (area) C / (train) travels
+                                        a greater distance while
+                                        decelerating than when
+                                        accelerating
+
+b(i)      area (under graph)            A+B+C                               1
+
+b(ii)     horizontal non zero line                                           1
+          below line on graph           dop                                  1
+          for the correct time          independent                          1
+                                                                          7 marks
+
+
+Question 2
+  Qu              Answer(s)                   Extra Information           Mark(s)
+ part
+a(i)   resistor/resistance/rheostat                                         1
+       power supply/battery/cell                                            1
+
+a(ii)    = 0.4 × 20                                                         1
+         = 8 (C)                                                            1
+
+b        lamp in parallel                                                   1
+         switch in series with second   dop                                 1
+         lamp
+                                                                          6 marks
+
+
+
+
+                                        10
+Question 3
+  Qu           Answer(s)                  Extra Information              Mark(s)
+ part
+a      angle of incidence equals                   (angle) i = (angle)     1
+       angle of reflection                         r
+
+                                                   <i = <r
+
+
+
+
+b(i)    correct ray striking                                               1
+        window
+        any ray reflected off at
+        correct angle              independent                             1
+
+b(ii)   cover outside of window    open/close/tilt window/fit              1
+                                   shutters (outside)
+
+c(i)    infra-red                  i.r    ignore heat / radiation          1
+
+c(ii)   ultraviolet                u.v                                     1
+
+d       (same) speed / velocity    transverse                               1
+                                                                         7 marks
+
+
+
+Question 4
+  Qu            Answer(s)                 Extra Information              Mark(s)
+ part
+a      50 000J of chemical                                                 1
+       30 000 J of                                                         1
+       heat / thermal energy        ignore sound / chemical                1
+
+b       = 700 × 2 (000)                                                    1
+        convert km to m                       1400 (J) scores 2            1
+        = 1 400 000 (J)                                                    1
+
+                                                                         6 marks
+
+
+
+
+                                         11
+Question 5
+  Qu             Answer(s)                   Extra Information     Mark(s)
+ part
+a      magnetic field / flux (in                                      1
+       coil) changes                 dop                              1
+       voltage / current induced /                                    1
+       electromagnetic induction /
+       emi
+
+
+b       pedal faster                 more wire on coils               1
+                                     use stronger magnet
+                                     reduce gap(s)
+                                                                   4 marks
+
+Question 6
+  Qu             Answer(s)                   Extra Information     Mark(s)
+ part
+a      diffraction                   accept phonetic spelling         1
+
+b(i)    correct shape                                                 1
+        same wavelength                                               1
+        two more wavefronts                                           1
+
+b(ii)   increase wavelength          or decrease frequency            1
+        decrease size of gap         ignore speed                     1
+                                     do not credit ‘make equal’
+
+c(i)    outside audible range        frequency too high               1
+                                     or it/25 000 (Hz) is
+                                     ultrasound
+                                     or range of (human) hearing
+                                     is 20 to 20 000 (Hz)
+                                     ignore reference to gap
+
+c(ii)   v=fλ                         recall in any form               1
+        λ = 340 / 25 000             manipulation and                 1
+          = 0.0136 (m)               substitution                     1
+                                     or 0.014 (m)
+                                                                   10 marks
+
+
+
+
+                                        12
+Question 7
+  Qu             Answer(s)                  Extra Information             Mark(s)
+ part
+a(i)   left : analogue                                                          1
+       right : digital
+
+a(ii)   analogue – continuous       allow continual / has any                   1
+                                    value / values /                            1
+                                    has many values
+        digital – on and off        1 or 0 / only two values or
+                                    allow two reasons for
+                                    either analogue or digital
+
+b       one advantage               clearer/less prone to                       1
+                                    interference
+                                    can be reproduced /
+                                    repaired / restored
+                                    do not credit just ‘can be
+                                    amplified’ ‘zero
+                                    interference’
+
+
+
+c       telecommunications          allow any feasible response                 1
+                                    e.g. CD players
+
+                                                                         5 marks
+
+
+Question 8
+a      for equilibrium/balance (1)                                                    2
+       (total) clockwise moment = (total)      allow ‘turning effect’ for
+       anticlockwise moment (1)                moment
+b      40 (newtons) (2)                        allow ‘load x 0.12 = 8 x 0.60’         2
+                                               for (1)
+
+                                                                                    4 marks
+
+
+Question 9
+a      (a cathode ray) oscilloscope/ CRO                                              1
+b      (the) frequency (of vibration/the       (number of) cycles per second          1
+       wave)
+c      amplitude (of vibration/the wave)       accept ‘its energy’ / intensity        1
+                                               not ‘volume’
+
+                                                                                    3 marks
+
+
+
+
+                                        13
+Question 10
+a      293 (K)       allow 293 °(K)            not -293 (K) nor 293 °C (K)         1
+
+b      910 (kPa)                               or 850 ÷ 293 = pressure ÷ 313       3
+                                               (1)
+                                               or correctly transposed version
+                                               (1)
+                                               or 908.xxx
+                                               (2)
+                                               or error carried forward from
+                                               part (a)
+                                               no credit for working in °C
+
+                                                                                 4 marks
+
+
+Question 11
+a      any two of                              these are examples other            2
+       • renewable/no fuel required            appropriate points may also be
+       • no (chemical/air) pollution           credited
+       • lake (behind dam) may be used
+              for fishing/recreational
+              purposes
+       • lake may be used as a source of
+              water
+       • can be stored
+
+b      any two of                              these are examples other            2
+       • valley flooded                        appropriate points may also be
+       • villages/farmland/habitats            credited
+                                    destro
+                                    yed        credit ‘can result in flooding’
+       • not suitable if low (annual)
+                                    rainfall
+       • not suitable for lowland location
+       • may be a long way from demand
+       • may not operate in time of
+                                    drough
+                                    t
+       • eyesore
+
+                                                                                 4 marks
+
+
+
+
+                                         14
+Question 12
+Qu     Answer(s)                                  Extra Information                  Mark(s)
+part
+a (i)  F (is larger) because the lorry is         or B is smaller because……             1
+       accelerating                               not just ‘F’’
+
+a (ii)    (unbalanced) force = mass x             or any correctly transposed           1
+          acceleration / F = ma                   version
+a (iii)   1.2          (2)                        or = 15 000 ÷ 12 500 (1)              2
+          m/s2 or ms-2 or N/Kg                                                          1
+b         direction changes                       allow any specific direction          1
+                                                  change e.g. goes round a bend
+          only two of:                            e.g. goes uphill
+          • (because) acceleration is (rate
+              of) change of velocity                                                    2
+          • (and) velocity is speed in a
+              particular direction
+          • acceleration / velocity is a
+              vector / not a scalar
+c(i)      (driver) has consumed                   accept ‘… has been drinking’          1
+          alcohol/taken drugs/is                  do not credit factors which may
+          tired/inexperienced/elderly             only affect the time before the
+                                                  driver reacts e.g. poor
+                                                  weather/ visibility /eyesight/
+                                                  hearing/ lack of concentration
+                                                  accept ‘high speed’ but not
+                                                  just ‘speed’
+c(ii)     poor brakes/ slippery road/ worn        must be qualified, do not credit      1
+          tyres                                   just ‘brakes’ for example
+                                                  accept ‘high speed’ but not
+                                                  just ‘speed’
+                                                  note ‘high speed’ may be
+                                                  credited for d(i) and again for
+                                                  d(ii)
+
+                                                  do not credit any unqualified
+                                                  response e.g. just ‘friction’
+
+                                                                                     10 marks
+
+
+
+
+                                             15
+Question 13
+Qu     Answer(s)                             Extra Information                 Mark(s)
+part
+a(i)   direct current                                                            1
+a(ii)  loudspeaker / speaker                 do not accept a vague response      1
+                                             such as ‘in a radio’
+b      (magnetic) field           (1)                                            5
+       north … south              (1)        allow north (pole)…south (pole)
+       (electric) current          (1)       or + and -
+       positive … negative       (1)
+       motion/movement/force (1)
+c      increase the strength/intensity of    accept ‘use a more powerful         2
+       the magnetic field       (1)          magnet’
+       increase the current (1)              accept ‘increase the
+                                             voltage/p.d.’
+                                             do not credit references to
+                                             ‘resistance’ or ‘number of
+                                             coils/turns’
+
+                                                                               9 marks
+
+
+
+
+                                        16
+Question 14
+Qu      Answer(s)                                   Extra Information               Mark(s)
+part
+a(i)    normal                                      do not accept ‘perpendicular’      1
+                                                    or ‘vertical’
+a(ii)    (angle) e / E                                                                 1
+a(iii)   (angle of) refraction                      accept phonetic spelling but       1
+                                                    not anything which could be
+                                                    taken for refelction
+
+a(iv)    refractive index = sine of angle of              sin i                        1
+         incidence ÷ sine of angle of               n=
+                                                          sin r
+         refraction
+a(v)     continues in the same direction /          allow ‘it’s a straight line’       1
+         does not bend
+a(vi)    any one of                                                                    1
+         •       ray is on the normal
+         •       angle of incidence = 0°
+         •       angle of refraction = 0°
+         •       at 90° / right angles to the
+                 boundary / perpendicular
+b(i)     refraction towards normal                                                     3
+         (1)
+         then refraction away from normal
+         at the opposite face
+         (1)
+         emergent ray appears to be parallel
+         to incident ray
+         (1)
+
+b(ii)    ray continues in a straight line to                                           2
+         back force
+         (1)
+         reflects down and straight out at          dop
+         right angles
+         (1)
+                                                                                    11 marks
+
+
+
+
+                                               17
+Question 15
+Qu     Answer(s)                                   Extra Information                 Mark(s)
+part
+a      gravitational/potential (1)                 correct order essential              2
+       kinetic/movement       (1)                  ignore energy
+b(i)   (some) energy transferred as                or some energy transferred as        1
+       thermal energy/heat                         internal kinetic energy
+                                                   or friction (between/with …. )
+                                                   or energy changes not 100%
+                                                   efficient
+b(ii)     higher the waterfall then the higher     allow (‘temperature increase is      1
+          the temperature increase                 directly) proportional (to the
+                                                   height’ of the waterfall)
+(c) (i)   axes labelled speed and kinetic                                               6
+          energy / ke
+          (1)
+          with linear scales             (1)
+          both axes labelled with units    (1)
+          either all points correct                to the nearest mm in any
+          (2)                                      direction
+          or four points correct                   and not ‘blobs’ (more than 1
+          (1)                                      mm across)
+                                                   not dot-to-dot or tram-lined or
+                                                   thicker than 1 mm
+          smooth curve of best fit                 ignore 0 to 3 m/s
+          to candidate’s points
+          (1)
+c(ii)     answer in range 3.7 to 4.0 inclusive     or correct from candidate’s          1
+                                                   graph
+
+                                                                                     11 marks
+
+
+Question 16
+a      fast                                        both required with no additions      1
+       random                                      allow any clear and
+                                                   unambiguous
+                                                   method of indication
+b         hit/collide with it/the inside / walls   or words to that effect              1
+          creates/exerts a force                                                        1
+
+          on the surface/area (not walls)          or pressure = force ÷ area           1
+                                                   or P = F/A
+c(i)      270 (2)                                  accept 150 x 90 = pressure x 50      2
+                                                   for (1)
+c(ii)     mass remains constant / the same         or no gas escapes                    2
+          (1)                                      either order
+          temperature remains constant / the
+          same (1)
+c(iii)    kilopascal(s)                            accept phonetic spellings            1
+
+
+                                                                                     9 marks
+
+
+
+
+                                             18
+Question 17
+a      230 and 90 for thorium (1)               any change to thorium symbol          2
+                                                cancels this mark
+         4 and 2      for helium (1)            any change to helium symbol
+                                                cancels this mark
+                                                any change to uranium deduct
+                                                (1) from positive total
+b(i)     to allow/give/produce a (narrow)       ‘so that they go straight to the      1
+         beam /in one direction (of alpha       gold (foil)’
+         particles/radiation)                   not ‘all go straight…..
+b(ii)    most of the (gold) atom is empty       do not credit just ‘there is          1
+         space                                  space in the gold’
+b(iii)   repelled by the centre/nucleus (of     or affected by electrostatic          2
+         an atom) (1)                           force
+         (as) both have positive / +ve / same       (1) between the nucleus and
+         charge (1)                             the
+                                                    (alpha) particles (1)
+b(iv)    centre/nucleus very small/tiny         not just ‘… small’                    1
+b(v)     (these were) further away from the                                           2
+         centre/nucleus                         either order
+         (1)                                    or more (kinetic) energy
+         (these were) moving faster      (1)
+b(vi)    (tiny) spark/flash (of                 do not credit ‘there was a            1
+         light)/scintillation                   colour change’
+                                                ignore references to
+                                                sound/noise
+
+                                                                                   10 marks
+
+
+
+
+                                          19
+Paper 3
+
+Question 1
+  Qu              Answer(s)                               Extra Information          Mark
+ part
+(a)     x = 11-12 mm                                                                  1
+
+(b)(i)     two diagonals (part of)                  or from centres of opposite       1
+                                                    sides
+                                                                                      1
+           where they cross indicated dop           G does not have to be labelled
+
+           vertical lines (by eye)                                                    1
+(b)(ii)    through pin                                                                1
+           through candidate’s G or dot
+
+
+
+(b)(iii)   x = 22-23 mm                                                               1
+
+(b)(iv)    anticlockwise                            down/down(ward)s/falls/falls      1
+                                                    to the right/rotates to the
+                                                    right
+                                                    do not accept moving/goes to
+           G left of vertical through pin           the right                         1
+
+                                                    do not credit answer to (b)(v)
+                                                    here
+
+(b)(v)     G vertically/ below pin                  As in Diag 2                      1
+                                                    pin above G
+
+(c)        not regular/not symmetrical/not ignore: no corners or straight             1
+           uniform/asymmetric/uneven/not lines or edges or the sides are
+           equal/irregular/non uniform     not equal
+
+(d)           1. clamp pin                                                            1
+              2. pin through card                   1.use pin                         1
+              3. plumb line on pin                  2. balance card max 2             1
+              4. plumb line to draw                                                   1
+                 vertical line                      clamp card max 2
+              5. repeat through another
+                 part of card
+              6. point where lines cross                           max 4
+
+(e)        to be able to swing freely (about        repeat for more holes/third       1
+           pinhole)                                 hole
+           sharp pencil                             not repeat and take average
+           no draughts                              credit where seen
+           card of uniform thickness                or balance on pin
+
+                                                                                      15
+                                                                                     marks
+
+
+
+
+                                               20
+Question 2
+  Qu         Answer(s)                     Extra Information                  Mark(s)
+ part
+(a)     40 scores 3             37 38 39 40 41 42 43                               1
+       37-43 scores 1           1  1  2  3  2  1  1                                1
+       39-41 scores 2                                                              1
+       values below 37
+       score 0
+       values above 43
+       score 0
+(b)(i) 95 / 2 x their area     factor of 2 errors in F or A lose 1st mark          1
+                               only
+         = 1.2    ecf/ecf                                                          1
+
+         sig fig 2 or 3 only                                                       1
+
+(b)(ii   explain sig.fig.      must refer to sig fig in F or A or raw data         1
+)                              independent of (b)(i)
+
+
+         Pressure for one shoe
+          A/cm2      35    36  37     38    39    40     41     42    43     44        45
+          P/N/cm 2.7 2.6 2.5          2.    2.4   2.3    2.3    2.2   2.2    2.1       2.1
+          2
+                      1     4   7      5     4     8      2      6     1      6         1
+
+                                                                               7 marks
+
+
+
+
+                                           21
+Question 3
+ Qu                 Answer(s)                     Extra Information      Mark(s)
+part
+ (a)   Series circuit showing ;
+                        Fuse                                               1
+                                          t see
+
+       power supply – any symbol                                           1
+       ammeter                                 Any 3                       1
+       means of changing current                                           1
+       switch                                                              1
+                                                                           1
+                                                                         MAX 4
+
+       Values
+                                                                           1
+       Suitable values of voltage and
+       resistance to give appropriate
+       current                                 range at least 1A – 4 A
+                                               ’10 A’ means 0 – 10A        1
+       1-10A ammeter
+                                                                         MAX 1
+       Method
+
+
+           1. Switch on circuit                                            1
+           2. Adjust current (to a             adjust voltage or           1
+                                               resistance – must
+                certain value)                                             1
+                                               mention current
+           3. Record current                                               1
+           4. Start stopwatch                  measure time scores 1       1
+           5. Stop stopwatch when fuse                                     1
+                blows                                                      1
+           6. Repeat for same current
+           7. Repeat for other currents        circuit switched on,      MAX 4
+                                               current varied until
+                                               fuse blows
+                                               score 1. 3. 4. only
+ (b)   ammeter : 3.5 A                                                     1
+
+       stopwatch : 28.02 s                                                 1
+                                                                         11 marks
+
+
+
+
+                                          22
+ Question 4
+
+Qu part                      Answer(s)                         Extra Information
+                                                                                         1
+      (a)     (lead) container/surrounding of source
+
+                               (lead)
+
+      (b)                        24
+
+
+      (c)                   78 – 24 = 54
+
+                                                                                         2
+ (d)(i)               Correct plotting ± 1mm                  blobs > 2mm -1 once
+                            Curve                                                        1
+
+
+                                                                                         1
+ (d)(ii)        procedure for reading off time axis       Allow fraction e.g. 6½
+                           6 - 7 minutes                                                 1
+                                                               Can be up to 8 min
+                                                         for lower values of count
+                                                                    rate
+
+ (e)(i)                       54 - 55
+
+                                                              read off for 55
+ (e)(ii)                   4 .6 – 5.0 min               do not allow greater than 5
+
+                         mention 24                                                      1
+
+                  correct use of 24 and graph                                            1
+                55-24 = 31 leading to 10-12 min           55+24 = 79 1.5 min (2)
+                     regardless of working
+                 count from source decreasing
+      (f)     (quickly)/changing (not increasing)          source decaying/only time
+
+                                                                 for one result          1
+                  not appropriate to average
+                                                         readings will be different
+
+
+(g)                                                                                      1
+                read incorrect scale/wrong reading
+                  not in counts per minute                                               1
+
+                not corrected for background                                             1
+
+                                                          different starting time        1
+              not 5 minutes after start of experiment             max 3
+
+                                                                                       17 ma
+
+
+
+                                            23
+Further copies of this publication are available from
+Edexcel Regional Offices at www.edexcel-international.org/sfc/schools/regional/
+
+For more information on Edexcel qualifications, please visit www.edexcel-international.org/quals
+Alternatively, you can contact Customer Services at www.edexcel.org.uk/ask or on + 44 1204 770 696
+
+Edexcel Limited. Registered in England and Wales no.4496750
+Registered Office: One90 High Holborn, London, WC1V 7BH
+
+
+
+
+                                                  24
+

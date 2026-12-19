@@ -1,0 +1,405 @@
+Mark Scheme (Results)
+
+
+
+
+Summer 2021
+
+
+Pearson Edexcel International GCSE
+
+In Physics (4PH1) Paper 2P
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding body. We
+provide a wide range of qualifications including academic, vocational, occupational and specific
+programmes for employers. For further information visit our qualifications websites at
+www.edexcel.com or www.btec.co.uk. Alternatively, you can get in touch with us using the details
+on our contact us page at www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone progress
+in their lives through education. We believe in every kind of learning, for all kinds of people,
+wherever they are in the world. We’ve been involved in education for over 150 years, and by
+working across 70 countries, in 100 languages, we have built an international reputation for our
+commitment to high standards and raising achievement through innovation in education. Find
+out more about how we can help you and your students at: www.pearson.com/uk
+
+
+
+
+Summer 2021
+Question Paper Log Number 67161
+Publications Code 4PH1_2P_2106_MS
+All the material in this publication is copyright
+© Pearson Education Ltd 2021
+General Marking Guidance
+
+            •   All candidates must receive the same treatment. Examiners
+                must mark the first candidate in exactly the same way as
+                they mark the last.
+            •   Mark schemes should be applied positively. Candidates
+                must be rewarded for what they have shown they can do
+                rather than penalised for omissions.
+            •   Examiners should mark according to the mark scheme not
+                according to their perception of where the grade
+                boundaries may lie.
+            •   There is no ceiling on achievement. All marks on the mark
+                scheme should be used appropriately.
+            •   All the marks on the mark scheme are designed to be
+                awarded. Examiners should always award full marks if
+                deserved,   i.e.   if   the   answer   matches   the   mark
+                scheme. Examiners should also be prepared to award zero
+                marks if the candidate’s response is not worthy of credit
+                according to the mark scheme.
+            •   Where some judgement is required, mark schemes will
+                provide the principles by which marks will be awarded and
+                exemplification may be limited.
+            •   When examiners are in doubt regarding the application of
+                the mark scheme to a candidate’s response, the team leader
+                must be consulted.
+            •   Crossed out work should be marked UNLESS the candidate
+                has replaced it with an alternative response.
+    Question
+                                            Answer                                    Notes              Marks
+    number
+1    (a)     (i)     B – main sequence stars;                                                              1
+
+                     A is not correct as black holes do not appear on the
+                     HR diagram
+                     C is not correct as neutron stars are not part of the
+                     main sequence.
+                     D is not correct as protostars are not part of the
+                     main sequence
+
+
+             (ii)    bottom left area of the HR diagram;                     unlabelled scores 0           1
+
+             (iii)   top right hand area of HR diagram;                      unlabelled scores 0           1
+
+
+
+
+             (iv)    a measure of brightness/luminosity;                     accept power                  2
+                     idea that a star would be at a standard distance (10    ignore lack of or
+                     parsecs/32(.6) light years);                            incorrect value for
+                                                                             distance
+
+
+     (b)     (i)     C – ultraviolet;                                                                      1
+
+                      A is not correct as microwaves cause internal
+                     heating
+                      B is not correct as radio waves do not give skin
+                     burns
+                      D is not correct as visible light cannot harm skin
+                     cells.
+
+             (ii)    A – sunbathing;                                                                       1
+
+                      B, C and D are not correct as all reduce the
+                     absorption of UV by skin.
+
+
+
+
+                                                                               Total for Question 1: 7 marks
+  Question
+                                    Answer                                   Notes                Marks
+  number
+2   (a)      300 (metres);                                                                          1
+
+
+
+    (b)      0.554;                                                                                 2
+             any answer given to 2 sf;                              mark independently
+             correct answer = 0.55 (s)
+
+             e.g. (0.50+0.62+0.52+0.58+0.55)/5 = 0.554 (s)
+             = 0.55 (s) to 2 s.f.
+
+    (c)      difference in distance is 180 m;                                                       4
+             recall of equation: speed = distance / time taken;     allow use of standard
+                                                                    symbols e.g. v = d/t
+                                                                    condone s for v, s for d
+             substitution;                                          ECF incorrect distance
+                                                                    and ECF incorrect time
+                                                                    from (b)
+             correct evaluation;
+             correct answer = 330 (m/s)                             answer is 327.2727…
+                                                                    (m/s)
+
+             e.g.
+             speed = (300 – 120)/0.55
+             speed = 180/0.55
+             speed = 327.2727... (m/s)
+                                                                    answer is 324.90...
+                                                                    (m/s) if 0.554(s) is
+                                                                    used
+
+
+
+
+    (d)      human reaction time;                                                                   1
+                                                                    accept alternative valid
+                                                                    variables
+                                                                    e.g. wind speed,
+                                                                    temperature, humidity,
+                                                                    air pressure
+
+                                                                  Total for Question 2: 8 marks
+ Question
+                                 Answer                                 Notes               Marks
+ number
+3 (a)       insulator;                                          Allow ‘non/not                  1
+                                                               conductive’
+
+  (b)       any reference to electron transfer;                                                 2
+            loss (of electrons);
+                                                               idea of ‘loss of
+                                                               electrons (from tube)’
+                                                               scores 2.
+
+                                                               reject any reference to
+                                                               movement of positive
+                                                               charges
+
+
+   (c)      electrons move through wire;                                                        3
+            as they are attracted by or to the metal mast;     allow idea of ‘opposite
+                                                               charges attracting’
+            idea that this makes metal mast neutral (again);
+                                                               allow idea of ‘to
+                                                               earth/earthing the
+                                                               mast’ if no other mark
+                                                               scored
+
+   (d)      recall of equation energy = charge × voltage;      allow use of standard            3
+                                                               symbols e.g. E = Q × V
+                                                               reject C,c for charge
+            substitution or re-arrangement;
+            evaluation;
+            correct answer = 860 (V)                           -1 for PoT error
+
+            e.g.
+            energy = charge × voltage
+            voltage = energy/charge = 3.7/0.0043
+            voltage = 860.465… (V)
+            voltage = 860 (V)
+   (e)      spark/discharge;                                                                    2
+            damage/harm/injury/electrocution (of engineer);
+
+
+                                                               Total for Question 3: 11 marks
+ Question
+                                     Answer                                  Notes                  Marks
+ number
+4 (a) (i)       recall of equation: speed = frequency ×           allow use of standard               3
+                wavelength;                                       symbols e.g. v = f × λ
+                                                                  condone s for speed
+                                                                  reject w for wavelength
+                substitution or re-arrangement;
+                correct evaluation;
+                correct answer = 0.013 (m)                        answer to 3sf is 0.0132 (m)
+
+                e.g. speed = frequency × wavelength
+                wavelength = speed ÷ frequency
+                wavelength = 330 ÷ 25000
+                wavelength = 0.0132… (m)
+
+        (ii)    amplitude corresponds to 2 squares;                                                   2
+                2 squares gives 10 V for amplitude;               ecf incorrect number of
+                                                                  squares for amplitude
+                                                                  e.g. 4 squares giving 20V
+                                                                  scores 1 mark
+  (b)   (i)     field lines outside of coil appear to loop from   allow field lines                   3
+                end to end;                                       approximately uniform
+                                                                  through solenoid
+
+                arrow directions self-consistent;                 condone incorrect poles
+                no overlapping field lines;
+
+
+        (ii)    any THREE from:                                                                       3
+                  MP1. idea of force on coil from magnet;         allow idea of interaction
+                                                                  between fields of bar
+                                                                  magnet and coil
+                 MP2. idea of alternating force on card;
+                 MP3. card vibrates;
+                 MP4. idea that card forces air to vibrate;
+                 MP5. longitudinal wave formed;                   allow idea of series of
+                                                                  compressions and
+                                                                  rarefactions
+
+        (iii)   idea that 25 kHz is outside the range of human                                        2
+                hearing;
+                upper limit of human hearing is 20 kHz;           ignore reference to 20Hz
+                                                                  or lower limit
+
+        (iv)    increase current (amplitude)/                                                         1
+                increase strength of (bar) magnet/                allow increase density of
+                increase number of turns on coil;                 turns on coil
+                                                                  condone change card for a
+                                                                  different material
+                                                                  allow change size or shape
+                                                                  of card
+                                                                  allow moving magnet
+                                                                  closer to the coil
+
+                                                                  allow higher order answers
+                                                                  in terms of resonance
+                                                                   Total for Question 4: 14 marks
+    Question
+                                              Answer                                   Notes            Marks
+    number
+5    (a)               Any FIVE from:                                                                     5
+                        MP1. measure current and voltage to work out           accept ‘known power’
+                             power;
+                        MP2. use ammeter and voltmeter;                        accept ‘power meter’
+                                                                               or ‘joulemeter’
+                                                                               accept idea of ‘known
+                                                                               voltage’
+                        MP3. measure temperature increase AND time             accept measure initial
+                             taken;                                            and final temperature
+                                                                               for temp increase
+                                                                               accept idea of waiting
+                                                                               for highest
+                                                                               temperature after
+                                                                               power switched off
+                                                                               accept ‘use a
+                                                                               stopwatch’ for time
+                                                                               taken
+                        MP4. find total energy (E = Pt or E = VIt);
+                        MP5. measure mass of substance;
+                        MP6. use a balance;
+                        MP7. rearrange to give c = E / m Δθ;
+                        MP8. plot a temperature-time graph;
+                        MP9. use gradient (so c = P/(m × gradient));
+
+
+     (b)       (i)     34 (oC);                                                                           1
+
+               (ii)    any TWO from:                                                                      2
+                         MP1. bonds between particles are weakened or          allow particles get
+                       broken;                                                 (slightly) further
+                                                                               apart /EQ
+                         MP2. particles go from regular to irregularly
+                       packed/EQ;
+                         MP3. particles go from vibrating (about a fixed
+                       position) to sliding past each other / EQ;
+                                                                               ignore references to
+                                                                               KE
+
+
+
+
+               (iii)   reference to different temperature changes in the       accept recognition         2
+                       same time;                                              that the states are
+                                                                               different
+                       different specific heat capacities/EQ;                  condone incorrect
+                                                                               SHC comparisons
+                                                                               between phases
+
+
+
+
+                                                                       Total for Question 5: 10 marks
+ Question
+                                         Answer                            Notes                  Marks
+ number
+6 (a)
+               creation of a (large) nucleus from small nuclei;   condone “fusing of two            3
+                                                                  nuclei”
+               resulting in a loss of mass;
+               and the release of energy;                         accept reference to
+                                                                  E=mc2
+                                                                  condone “converted to
+                                                                  energy”
+
+
+
+
+  (b)   (i)    electrical working;                                condone ‘electrically’            1
+
+
+
+        (ii)   substitution in VinIin = VoutIout;                                                   3
+
+               re-arrangement;
+               evaluation;
+               correct answer = 1.8 (kA)                          -1 POT error
+
+               e.g. input power = output power
+               VinIin = VoutIout
+               28 × 21 = 330 × Iout
+               Iout = (28 × 21) ÷ 330
+               Iout =1.7818…
+
+
+
+
+                                                                  Total for Question 6: 7 marks
+ Question
+                                  Answer                                       Notes                Marks
+ number
+7 (a)       correct substitution KE = ½ (mass) × (speed)2;         allow use of standard              3
+                                                                   symbols e.g. KE = ½ m v2
+                                                                   allow mass = 17 at this
+                                                                   point
+            re-arrangement to give v;
+            evaluation to show 5.8(4…) (m/s);
+
+            e.g. KE = ½ m v2
+            0.29 = 0.5 × 0.017 × v2
+            v2 = 0.29 ÷ (0.5 × 0.017) = 34.1176471..
+            v = √34.1176471 = 5.8(4…) (m/s)
+
+
+   (b)      idea of conservation of momentum;                      however expressed                  4
+            idea that momentum before release was zero;            allow idea that momenta of
+                                                                   two blocks is equal in
+                                                                   magnitude
+            evidence of re-arrangement;
+            evaluation of large block speed giving 1.3 m/s;        allow 1.4 if vsmall = 6 m/s
+                                                                   ignore mass unit provided
+                                                                   both masses consistent
+            e.g. momentum of small block = 17 × 6 = 102 g m/s
+            therefore momentum of large block = 102 g m/s
+            momentum = mass × velocity = 75 v
+            so v = 102/75 = 1.36 m/s
+                                                                   v=1.31 if vsmall = 5.8 m/s
+                                                                   v=1.32 if vsmall = 5.84 m/s
+   (c)      substitution into given equation;                                                         3
+
+            idea of initial momentum = 0;                          allow use of init velocity = 0
+            evaluation;
+            correct answer = 0.93 (N)
+
+
+            e.g. force = change in momentum ÷ time taken
+            force = ((0.017 × 6) – 0) ÷ 0.11
+            force = 0.102 ÷ 0.11
+            force = 0.9272… (N)
+
+   (d)      substitution and re-arrangement of given equation;                                        3
+            conversion of 17.6 cm to 0.176 m;
+            evaluation;
+            correct answer = 0.18(41…) (s)                         accept 0.2 (s)
+                                                                   accept use of v=5.84…(m/s)
+                                                                   -1 POT error
+            e.g. orbital speed=(2π × orbital radius)÷time period
+            6 = (2π × 0.176)÷T
+            T = (2π × 0.176) ÷ 6
+            T = 0.1843… (s)
+                                                                   0.092.. (s) for using 17.6 cm
+                                                                   as a diameter scores 2
+                                                                   marks
+
+                                                                   Total for Question 7: 13 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

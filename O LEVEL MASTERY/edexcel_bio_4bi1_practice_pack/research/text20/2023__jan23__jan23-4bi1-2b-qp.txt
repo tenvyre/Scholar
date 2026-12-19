@@ -1,0 +1,1095 @@
+                                      Please check the examination details below before entering your candidate information
+                                Candidate surname                                            Other names
+
+
+                               Centre Number                  Candidate Number
+
+
+
+
+                               Pearson Edexcel International GCSE (9‑1)
+                                Time 1 hour 15 minutes
+                                                                              Paper
+                                                                              reference            4BI1/2B
+                                Biology
+                                                                                                                               
+
+
+
+                                UNIT: 4BI1
+                                PAPER: 2B
+
+                               You must have:                                                                         Total Marks
+                               Calculator, ruler
+
+
+                      Instructions
+                      • Use   black ink or ball‑point pen.
+                      • Fill in theis boxes
+                        If pencil     used for diagrams/sketches/graphs it must be dark (HB or B).
+                      • centre number andat candidate
+                                               the top of this page with your name,
+                                                          number.
+                      • Answer    all questions.
+                      • – there may
+                        Answer    the questions in the spaces provided
+                                       be more space than you need.
+                      • Show all the steps in any calculations and state the units.
+                      Information
+                      • The  total mark for this paper is 70.
+                      • – usemarks
+                        The         for each question are shown in brackets
+                              this as a guide as to how much time to spend on each question.
+
+                      Advice
+                      • Read  each question carefully before you start to answer it.
+                      • Try to answer every question.
+                      • your answers if you have time at the end.
+                        Check
+
+
+
+
+                                                                                                                              Turn over
+
+
+
+                                                *P72473A0120*
+P72473A
+©2023 Pearson Education Ltd.
+
+J:1/1/1/1/
+                                           Answer ALL questions
+
+ Some questions must be answered with a cross in a box . If you change your mind about an
+    answer, put a line through the box and then mark your new answer with a cross .
+
+1 Read the passage below. Use the information in the passage and your own
+  knowledge to answer the questions that follow.
+
+                                          Treating Kidney Disease
+
+		       Chronic kidney disease affects approximately 12% of the world’s population and
+         many people are unable to obtain treatment. One method of treating chronic
+         kidney disease is by dialysis. The diagram shows how kidney dialysis is done.
+
+                                                                              fresh fluid
+                                                                              intake
+
+
+
+
+                                 pump
+
+                                 artery
+
+                                            bubble
+                                             trap                                 dialysis
+                                          fluid                                   fluid
+                   vein                   removed
+                                                                coiled dialysis
+                                                                    tubing
+
+
+
+		       During dialysis, blood is taken from an artery in the arm and is pumped through
+     5   a dialyser. In the dialyser, the blood passes through a long, coiled dialysis tube
+         made of a thin partially permeable membrane. The tube is surrounded by dialysis
+         fluid. The dialysis fluid contains glucose and ions at concentrations normally
+         found in blood plasma, but does not contain urea. The urea passes from the
+         blood into the dialysis fluid. The temperature in the dialyser is kept at 40 °C. After
+  10     passing through the dialyser, the blood is returned to a vein in the arm. Kidney
+         dialysis can take up to three hours and must be done three times a week.
+
+		       Scientists have now designed a new bioartificial kidney. This artificial kidney is a
+         combination of engineering and living cells. This artificial kidney has a haemofilter
+         made from artificial membranes that filter the blood. The substances filtered
+  15     out of the blood then pass through a device called a bioreactor. This bioreactor
+         absorbs useful substances back into the blood. The bioreactor is made of living
+         nephron cells that are grown from stem cells. These cells are separated from the
+         patient’s blood by a silicon membrane to prevent the immune system rejecting
+         them. Bioartificial kidneys are the same size as a human kidney and will be fitted
+  20     inside the body to replace a kidney. The bioartificial kidney can react to changes
+         in the body in the same way as a normal kidney.
+
+ 2
+                                *P72473A0220*                                                     
+             (a) In 2021, the world’s population was 7 900 000 000.
+		                         Calculate the number of people in the world who have chronic kidney disease
+                           (Lines 1 and 2).
+		                         Give your answer in standard form.
+                                                                                                                                                                                                                                                                                                                                                    (2)
+
+
+
+
+                                                                                                                                                                                                                            number of people = ......................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+             (b) Urea is an excretory product that is released by the kidneys.
+		                         Give the name of an excretory product that is released by the lungs.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+             (c) Explain two ways that the dialyser is designed to increase the rate of removal of
+                 urea from the blood (Lines 5 to 11).
+                                                                                                                                                                                                                                                                                                                                                    (4)
+
+1 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+2 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                    3
+                                                                                                          *P72473A0320*                                                                                                                                                                                                                           Turn over
+             (d) (i) The haemofilter in the bioartificial kidney filters the blood (Lines 13 and 14).
+			                                      Where does ultrafiltration occur in a nephron?
+                                                                                                                                                                                                                                                                                                                                                    (1)
+                                                                 A Bowman’s capsule
+
+                                                                 B collecting duct
+
+                                                                 C distal convoluted tubule
+
+                                                                 D loop of Henle
+
+
+		                         (ii) The cells in the bioreactor absorb glucose from the filtrate in a way that is
+                                similar to the cells in a nephron (Lines 14 to 17).
+			                                      Describe how the nephron absorbs glucose back into the blood from
+                                         the filtrate.
+                                                                                                                                                                                                                                                                                                                                                    (2)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+		                         (iii) The bioartificial kidney is connected to blood vessels and to the tube that
+                                 transports urine to the bladder in the same way as the human kidney.
+			                                      Which row of the table is correct?
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+                                                                                       Blood vessel bringing blood                                                                                                     Tube transporting
+                                                                                         into bioartificial kidney                                                                                                      urine to bladder
+                                                                 A                                                        renal artery                                                                                                          ureter
+                                                                 B                                                        renal artery                                                                                                        urethra
+                                                                 C                                                           renal vein                                                                                                         ureter
+                                                                 D                                                           renal vein                                                                                                       urethra
+
+
+
+
+       4
+                                                                                                              *P72473A0420*                                                                                                                                                                                                                                         
+             (e) Explain how the pituitary gland and the nephron cells in the bioreactor will
+                 respond in a patient who is dehydrated (Lines 20 and 21).
+                                                                                                                                                                                                                                                                                                                                                    (3)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                            (Total for Question 1 = 14 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                    5
+                                                                                                          *P72473A0520*                                                                                                                                                                                                                           Turn over
+2 (a) The diagram shows a human eye.
+
+                                                                                                        A
+
+
+
+                                                                                                                                                                                                                                                                                                                X
+
+                                                                                                                                                                                                                                                                                                                                      B
+
+
+                                                                                                                                                                                                                                                                                                                                       C
+
+                                                                                                                                                                                                                                                                                                                 D
+
+
+
+
+		                         (i) Which labelled structure is the cornea?
+                                                                                                                                                                                                                                                                                                                                                    (1)
+                                                                 A
+
+                                                                 B
+
+                                                                 C
+
+                                                                 D
+
+
+
+		                         (ii) Explain the changes in structure X as a person moves from a room where the
+                                light is dim to a room where the light is bright.
+                                                                                                                                                                                                                                                                                                                                                    (2)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+       6
+                                                                                                              *P72473A0620*                                                                                                                                                                                                                                         
+             (b) A student investigates if using one eye or using two eyes is better for judging the
+                 distance of objects.
+		                         The student uses the plastic block shown in the diagram. The block has a grid
+                           where six different coloured pins can be placed as shown in the diagram.
+
+
+
+                                                                                      plastic block
+
+
+
+
+                                                                                                                                                                                                                                            O         NT
+                                                                                                                                                                                                                                         FR
+
+
+
+
+		                         This is the student’s method.
+                           •             place one pin into the lines of each column and row so that each pin is a
+                                         different distance from the front of the grid
+                           •             ask a volunteer to close one eye
+                           •             hold the grid in front of the volunteer so they can see the coloured pins but
+                                         not the grid
+                           •             ask the volunteer to call out the colour of the pins in order of distance, from
+                                         nearest to furthest
+                           •             record the number of pins that the volunteer identifies correctly
+                           •             repeat eight more times, each time moving the pins to different positions in
+                                         the grid
+		                         The student does the experiment again with both eyes open.
+
+		                         (i) Give the independent variable for the student’s investigation.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+		                         (ii) Give one variable that the student should control.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                    7
+                                                                                                          *P72473A0720*                                                                                                                                                                                                                           Turn over
+		   (iii) Table 1 shows the student’s results.
+			     Complete Table 2 by determining the mode and the median for the data
+        shown in Table 1.
+                                                                               (2)
+
+
+                                        Number of correctly identified pins
+                      Trial number
+                                          Using one eye     Using both eyes
+
+                             1                     1               6
+
+                             2                     1               6
+
+                             3                     3               4
+
+                             4                     0               6
+
+                             5                     2               6
+
+                             6                     2               6
+
+                             7                     3               3
+
+                             8                     3               4
+
+                             9                     0               6
+
+                                                  Table 1
+
+
+                                         Number of correctly identified pins
+
+                                          Using one eye     Using both eyes
+
+                      Mode
+
+                      Median
+
+                                                  Table 2
+
+
+
+
+8
+                            *P72473A0820*                                            
+		                         (iv) The field of view is the area that an animal can see with their eyes.
+                                The diagram shows the field of view for a cat.
+
+
+
+                                                                                                                                                                              seen by
+                                                                                                                                                                             both eyes
+
+
+                                                                                                                         seen only                                                                                           seen only
+                                                                                                                         by left eye                                                                                        by right eye
+
+
+
+
+			                                      Explain why predators, such as cats, have two forward facing eyes.
+			                                      Use the information in the diagram and Table 2 to support your answer.
+                                                                                                                                                                                                                                                                                                                                                    (3)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                            (Total for Question 2 = 10 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                    9
+                                                                                                          *P72473A0920*                                                                                                                                                                                                                           Turn over
+3 Hair colour in cattle is controlled by one gene with two alleles. The allele for white
+  hair, C W, is codominant with the allele for red hair, C R.
+             Heterozygous cattle are a pale red colour called roan.
+             (a) State what is meant by the term gene.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+             (b) (i) Complete the table by giving the genotypes of red cattle, white cattle, and
+                     roan cattle.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+
+                                                                                                                     Cattle hair colour                                                                            Genotype
+
+                                                                                                                                                  red
+
+                                                                                                                                             white
+
+                                                                                                                                               roan
+
+
+		                         (ii) Two roan‑coloured cattle are mated.
+			                                      Determine the probability that the calf produced is a male calf with
+                                         roan‑coloured hair.
+			                                      Include a genetic diagram in your answer.
+                                                                                                                                                                                                                                                                                                                                                    (4)
+
+
+
+
+                                                                                                                                                                                                                                                       probability = ......................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+     10
+                                                                                                        *P72473A01020*                                                                                                                                                                                                                                              
+             (c) (i) In a group of cattle, there are cattle with white-, red-, and roan- coloured hair.
+                     Height of cattle is also a genetically controlled characteristic. In the same
+                     group, there is a greater variation of heights compared with hair colour.
+			                                      Explain why there is a greater variation in height of the cattle than there is in
+                                         hair colour.
+                                                                                                                                                                                                                                                                                                                                                    (2)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+		                         (ii) Describe how a farmer could use selective breeding to increase the height
+                                of cattle.
+                                                                                                                                                                                                                                                                                                                                                    (2)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                            (Total for Question 3 = 10 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                  11
+                                                                                                    *P72473A01120*                                                                                                                                                                                                                                Turn over
+4 Scientists have genetically modified soya plants so that the soya beans they produce
+  contain less saturated fat.
+             The scientists produced one transgenic soya plant. Micropropagation was then used
+             to make multiple copies of this transgenic soya plant.
+
+             (a) Explain why micropropagation was used to produce copies of the transgenic
+                 soya plant.
+                                                                                                                                                                                                                                                                                                                                                    (2)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+             (b) A student uses this equipment to compare the energy content of transgenic soya
+                 beans with the energy content of non‑transgenic soya beans.
+
+                                                                                                             thermometer
+                                                                                                                    boiling tube
+
+
+
+
+                                                                                                         burning soya bean
+
+                                                                                                                                               mounted needle
+
+		                         (i) Describe how the student could use the equipment to make a valid
+                               comparison of the energy content of the two types of soya bean.
+                                                                                                                                                                                                                                                                                                                                                    (4)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+     12
+                                                                                                        *P72473A01220*                                                                                                                                                                                                                                              
+		                         (ii) Give one safety precaution that the student should take when using
+                                the apparatus.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+		                         (iii) The diagram shows a different type of apparatus that can be used for
+                                 the investigation.
+
+                                                                                                                                                                                                                                                                               thermometer
+                                                                                      stirrer
+
+                                                                 oxygen gas                                                                                                                                                                                                                 insulated
+                                                                       inlet                                                                                                                                                                                                                outer
+                                                                                                                                                                                                                                                                                            container
+
+
+
+
+                                                                                       water                                                                                                                                                                                              steel container
+                                                                                                                                                                                                                                                                                            sample dish
+
+                                                  ignition coil to
+                                                 light soya bean
+
+
+			                                      Explain two reasons why this apparatus will give a more accurate energy value
+                                         than the apparatus used by the student.
+                                                                                                                                                                                                                                                                                                                                                    (4)
+
+1 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+2 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                            (Total for Question 4 = 11 marks)
+
+
+                                                                                                                                                                                                                                                                                                                                                                                  13
+                                                                                                    *P72473A01320*                                                                                                                                                                                                                                Turn over
+5 (a) The graph shows the change in area of rainforest on the Earth from 1990 to 2015.
+
+              41 400
+
+              41 200
+
+              41 000
+
+              40 080
+  Area of
+ rainforest
+              40 060
+   in km2
+              40 040
+
+              40 020
+
+              40 000
+
+              39 800
+                    1990       1995         2000              2005               2010               2015
+                                                     Year
+
+		     (i) Determine the mean rate of decrease of rainforest area, in km2 per year, from
+           1990 to 2015.
+                                                                                                                          (2)
+
+
+
+
+                                         mean rate of decrease = ............................................................. . km2 per year
+
+
+
+
+ 14
+                           *P72473A01420*                                                                                        
+		                         (ii) Loss of rainforests causes an increase in atmospheric carbon dioxide gas.
+			                                      Explain the negative effects of an increase in atmospheric carbon dioxide gas.
+                                                                                                                                                                                                                                                                                                                                                    (3)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                  15
+                                                                                                    *P72473A01520*                                                                                                                                                                                                                                Turn over
+             (b) Scientists investigated the effect of deforestation on a river. The river flows
+                 through a forest, part of which has been deforested.
+		                         The graphs show the changes in nitrate concentration and the biodiversity of
+                           animals in the river as it flows through the forest.
+
+                                                                                                                        Area of deforestation
+
+
+
+
+   Nitrate
+concentration
+ in arbitrary
+     units
+
+
+
+
+                                                                                                                                                                               Distance along river
+
+                                                                                                                        Area of deforestation
+
+
+
+
+    Biodiversity
+     of animals
+
+
+
+
+                                                                                                                                                                               Distance along river
+
+
+		                         (i) Describe the role of microorganisms in the conversion of organic waste into
+                               nitrate ions in the river.
+                                                                                                                                                                                                                                                                                                                                                    (3)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+     16
+                                                                                                        *P72473A01620*                                                                                                                                                                                                                                              
+		                         (ii) The number of different animal species living in the river was recorded as a
+                                measure of the biodiversity of animals.
+			                                      Give a reason why this may not be a complete measure of biodiversity.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+		                         (iii) Explain the change in the biodiversity of animals along the river.
+			                                      Use information from the graphs in your answer.
+                                                                                                                                                                                                                                                                                                                                                    (4)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                            (Total for Question 5 = 13 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                  17
+                                                                                                    *P72473A01720*                                                                                                                                                                                                                                Turn over
+6 Rabies is a dangerous disease caused by a virus.
+
+      (a) The rabies virus is a pathogen.
+		       Which other groups of microorganisms include pathogens?
+                                                                                              (1)
+                 A bacteria and fungi only
+
+                 B bacteria, fungi, and protoctists
+
+                 C bacteria and protoctists only
+
+                 D fungi and protoctists only
+
+
+      (b) Rabies is transmitted to humans when they are bitten by an infected animal.
+          Domestic dogs are dogs kept by people as pets or as working animals. Dogs and
+          some wild animals are known to transfer rabies to humans.
+		       In the 1940s, a rabies vaccine for animals was introduced in the United States and
+         most domestic dogs were vaccinated.
+		       The graph shows the number of cases of human rabies and domestic dog rabies
+         in the United States from 1938 to 2018.
+
+Number of domestic                                                                          Number of
+dog cases                                                                                 human cases
+ 12 000          Mass vaccination of dogs                             Domestic animals            60
+                       against rabies started (1947)                  Humans
+ 10 000                                                                                               50
+
+  8 000                                                                                               40
+
+  6 000                                                                                               30
+
+  4 000                                                                                               20
+
+  2 000                                                                                               10
+
+         0                                                                                  0
+         1938 1943 1948 1953 1958 1963 1968 1973 1978 1983 1988 1993 1998 2003 2008 2013 2018
+                                                       Year
+
+
+
+
+ 18
+                              *P72473A01820*                                                        
+		                         (i) The immune system of dogs works in a similar way to the immune system
+                               of humans.
+			                                      Explain how the rabies vaccine prevents dogs from developing rabies.
+                                                                                                                                                                                                                                                                                                                                                    (3)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+		                         (ii) Discuss the effects of the use of the rabies vaccine to immunise domestic
+                                dogs on the number of cases of rabies in humans.
+			                                      Use information from the graph to support your answer.
+                                                                                                                                                                                                                                                                                                                                                    (4)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                  19
+                                                                                                    *P72473A01920*                                                                                                                                                                                                                                Turn over
+		                         (iii) A new RNA vaccine is being developed to treat rabies.
+			                                      RNA that codes for parts of the rabies virus protein coat are injected into the
+                                         body. Cells then take up the RNA and produce the viral proteins.
+			                                      Describe how the cells use the RNA to produce the viral proteins.
+                                                                                                                                                                                                                                                                                                                                                    (4)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                            (Total for Question 6 = 12 marks)
+
+                                                                                                                                                                                                                                 TOTAL FOR PAPER = 70 MARKS
+
+
+
+
+     20
+                                                                                                        *P72473A02020*                                                                                                                                                                                                                                              
+

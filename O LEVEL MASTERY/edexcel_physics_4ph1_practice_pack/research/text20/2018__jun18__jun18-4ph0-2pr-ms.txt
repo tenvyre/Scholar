@@ -1,0 +1,400 @@
+Mark Scheme (Final)
+
+
+Summer 2018
+
+Pearson Edexcel International GCSE
+In Physics (4PH0) Paper 2PR
+Edexcel and BTEC Qualifications
+
+Edexcel and BTEC qualifications are awarded by Pearson, the UK’s largest awarding
+body. We provide a wide range of qualifications including academic, vocational,
+occupational and specific programmes for employers. For further information visit
+our qualifications websites at www.edexcel.com or www.btec.co.uk. Alternatively,
+you can get in touch with us using the details on our contact us page at
+www.edexcel.com/contactus.
+
+
+
+
+Pearson: helping people progress, everywhere
+
+Pearson aspires to be the world’s leading learning company. Our aim is to help everyone
+progress in their lives through education. We believe in every kind of learning, for all
+kinds of people, wherever they are in the world. We’ve been involved in education for
+over 150 years, and by working across 70 countries, in 100 languages, we have built an
+international reputation for our commitment to high standards and raising achievement
+through innovation in education. Find out more about how we can help you and your
+students at: www.pearson.com/uk
+
+
+
+
+  Summer 2018
+  Publications Code 4PH0_2PR_1806_MS
+  All the material in this publication is copyright
+  © Pearson Education Ltd 2018
+General Marking Guidance
+   All candidates must receive the same treatment. Examiners must mark
+    the first candidate in exactly the same way as they mark the last.
+
+   Mark schemes should be applied positively. Candidates must be
+    rewarded for what they have shown they can do rather than penalised
+    for omissions.
+
+   Examiners should mark according to the mark scheme not according to
+    their perception of where the grade boundaries may lie.
+
+   There is no ceiling on achievement. All marks on the mark scheme
+    should be used appropriately.
+
+   All the marks on the mark scheme are designed to be awarded.
+    Examiners should always award full marks if deserved, i.e. if the answer
+    matches the mark scheme. Examiners should also be prepared to
+    award zero marks if the candidate’s response is not worthy of credit
+    according to the mark scheme.
+
+   Where some judgement is required, mark schemes will provide the
+    principles by which marks will be awarded and exemplification may be
+    limited.
+
+   When examiners are in doubt regarding the application of the mark
+    scheme to a candidate’s response, the team leader must be consulted.
+
+   Crossed out work should be marked UNLESS the candidate has replaced
+    it with an alternative response.
+Question
+                         Answer       Notes            Marks
+ number
+1          friction;                                      4
+           negatively;
+           repel;
+           electrons;
+
+
+                                  Total for Question 1 = 4 marks
+Question
+                         Answer                             Notes                Marks
+number
+2 (a)      work (done) = force  distance        allow rearrangements and          1
+           (moved);                              standard symbols
+                                                 e.g. W = F  d
+
+
+   (b)     dimensionally correct substitution;   allow force multiplied by any     3
+                                                 distance
+           correct evaluation;                   unit conversion error or POT
+                                                 error loses the evaluation
+                                                 mark
+                                                 e.g. 4 262 500, 4262.5
+           unit;                                 mark independently
+
+           e.g.
+           (W =) 275 000  (0.163-0.008)         allow 275  15.5
+           (W =) 42 600                          allow 43 000, 42 630, 42 625
+
+           joules / J                            allow kJ
+
+                                                 42.6(25) kJ scores 3 marks
+
+
+
+                                                       Total for Question 2 = 4 marks
+Question
+                       Answer                               Notes                 Marks
+ number
+3 (a)      one mark for each correct line;;                                         2
+           -1 for each additional line
+
+
+
+
+  (b)      any four from:                                                           4
+           MP1. a nucleus absorbs a           allow
+                neutron;                      neutron {hits/strikes/collides
+                                              with} nucleus
+                                              ignore
+                                              references to speed of neutron
+                                              neutron is shot at nucleus
+           MP2. unstable nucleus              allow unstable isotope, unstable
+               formed/eq;                     atom metastable isotope
+                                              ignore unbalanced
+           MP3. nucleus splits;               must be clear that it is the
+                                              nucleus that is splitting
+           MP4. (two or more) neutrons
+                released;
+           MP5. (two) daughter nuclei         allow three daughter nuclei
+                formed;                       ignore cells, atoms, isotopes for
+                                              nuclei
+           MP6. energy released;              allow idea of gamma radiation
+                                              emitted
+
+
+
+                                                       Total for Question 3 = 6 marks
+Question
+                              Answer                            Notes               Marks
+ number
+4 (a) (i)     any two from:                                                           2
+              MP1. pin/steel is a magnetic
+                   material;
+              MP2. Y/pin(s) has become a              allow
+                   (temporary/induced) magnet;        pin(s) have become
+                                                      magnetised
+              MP3. (hence) attraction between
+                  pins;
+
+      (ii)    any two from:                           allow ends for poles            2
+                                                      throughout
+
+                                                      ignore references to
+                                                      magnetic properties of
+                                                      steel / iron
+              MP1. the stronger the magnetic field,   allow
+                  the more pins stick to it;          (more) pins stick to both
+                                                      poles
+              MP2. the strength of the magnet is
+                  greater at the poles;
+              MP3. N and S pole equally strong;
+                                                      if no other MP seen,
+                                                      allow ‘pins show the
+                                                      magnetic field (of the
+                                                      magnet)’ for 1 mark
+
+      (iii)   more iron pins {attached /              ignore comments about           1
+              attracted};                             ease of demagnetisation or
+                                                      pins falling off the magnet
+Question
+                              Answer                             Notes                Marks
+ number
+(b)   (i)     current;                                                                  2
+              (because) the student selects the       allow ‘it is the variable the
+              values / OWTTE;                         student changes’
+                                                      do not credit a repeat of
+                                                      the stem
+
+      (ii)    any two from:                           ignore references to
+                                                      thickness/material of wire
+              MP1. (same) number of turns;            allow coils for turns
+              MP2. (same) core;
+              MP3. (same) temperature;
+              MP4. (same) number of turns per unit    allow tightness of coils
+                  length;
+
+      (iii)   any six from:                           shown in text or on               6
+                                                      diagram
+              MP1. continuous circuit with
+                  electromagnet/coil shown clearly;
+
+              MP2. power-pack OR cell/battery and
+                  variable resistor;
+
+              MP3. use of ammeter;
+              MP4. viable method of detecting         allow iron/steel pins,
+                  strength of field;                  paperclips, iron filings,
+                                                      newton-meter
+              MP5. vary the current;
+              MP6. measure/record the results;        needs to be a quantitative
+                                                      statement e.g. ‘see how
+                                                      many pins are picked up’
+              MP7. repeat and average;
+
+
+
+
+                                                       Total for Question 4 = 13 marks
+ Question
+                                Answer                            Notes              Marks
+ number
+5 (a) (i)       amplitude decreases (with distance);                                   3
+                wavelength is constant;
+                speed is constant;
+
+        (ii)    A (there was a time delay for signals travelling to the probe          1
+                from Earth);
+
+                B is incorrect because although the statement is correct it does
+                  not explain why the probe is difficult to steer
+                C is incorrect because although the statement is correct it does
+                  not explain why the probe is difficult to steer
+                D is incorrect because it contains incorrect Physics
+
+        (iii)   C;                                                                     1
+
+                A is incorrect because all radio signals travel at the same speed
+                B is incorrect because all radio signals travel at the same speed
+                D is incorrect because it is easier to remove noise from a digital
+                  signal
+
+        (iv) B;                                                                        1
+
+                A is incorrect because the signal shows varying amplitude with
+                   more than two values
+                C is incorrect because the signal shows varying amplitude with
+                   more than two values
+                D is incorrect because the signal shows varying amplitude with
+                   more than two values
+
+
+  (b)           substitution;                                                          2
+                evaluation;
+
+                e.g.
+                (power =) 36.4  0.275
+                (power =) 10.0 (kW)                     allow 10.01, 10
+Question
+                         Answer                    Notes             Marks
+number
+ (c)       dimensionally correct          no marks for equation as     3
+           substitution;                  given in paper
+
+           rearrangement;                 substitution and
+                                          rearrangement in either
+                                          order
+           evaluation;
+
+           e.g.
+           0.091 = change in momentum
+                        25 x 60
+           (change in momentum =) 0.091
+            60  25
+           (change in momentum =) 140     allow 136.5, 137
+           (kg m/s)
+                                          unit conversion error or
+                                          POT error loses the
+                                          evaluation mark
+                                          e.g. 2275, 2.275,
+                                              136 500,
+                                          1.365  1011 scores 2
+                                          marks
+
+
+
+                                             Total for Question 5 = 11 marks
+Question
+                        Answer                 Notes             Marks
+ number
+6          a sketch graph to show:                                 4
+           a.c. voltage;
+           sinusoidal shape;         should be curved at peaks
+                                     and troughs by eye
+           constant frequency;       by eye
+           constant amplitude;       by eye, tolerance 1 small
+                                     square
+
+
+
+
+                                           Total for Question 6 = 4 marks
+ Question
+                             Answer                             Notes             Marks
+ number
+7 (a)       X marked at the point of suspension;       allow cross in line with     1
+                                                       hook but just above or
+                                                       below bar
+
+
+
+
+  (b)       (at equilibrium, sum of) moment(s)                                      1
+            anticlockwise = (sum of) moment(s)
+            clockwise;
+
+
+  (c)       substitution into principle of moments;    allow cm or m for            3
+                                                       distance units
+            rearrangement;
+            evaluation;                                -1 if POT error
+
+            e.g.
+            14.1  weight of bananas = 84.6  1.25
+            (weight of bananas =) 84.6  1.25
+                                     14.1
+            (weight of bananas =) 7.5 (N)
+
+
+  (d)       finding weight of one banana;              allow ECF                    3
+                                                       answer from (c) ÷ 5
+            conversion from weight to mass in kg;      allow use of g = 9.8,
+                                                       9.81
+            conversion to g from kg;
+
+            e.g.
+            weight of one banana = 7.5 ÷ 5 (= 1.5 N)
+            mass = (1.5 ÷ 10 =) 0.15 kg                allow 0.153…
+            (mass =) 150 (g)                           allow 153
+
+
+  (e)       any two from:                              ignore solutions             2
+                                                       involving adding another
+                                                       basket
+            MP1. use a yard-arm with a longer          allow use a longer yard-
+                 distance for the small weight to      arm / steel bar
+                 move along/eq;
+            MP2. smaller distance from pivot to        hook to basket
+                 basket;
+            MP3. heavier (moveable) weight;            allow larger (moveable)
+                                                       weight
+
+
+                                                       Total for Question 7 = 10 marks
+Question
+                            Answer                               Notes               Marks
+number
+ 8       any six from:                                 ignore                          6
+                                                       references to devices
+                                                       references to advantages
+                                                       unqualified ‘damage’ as it
+                                                       is in the stem of the
+                                                       question
+
+                                                       allow tissue for cells
+                                                       throughout
+          MP1. excessive exposure is caused by
+               high intensity or
+               high amplitude or
+               long period of exposure;
+
+          MP2. radio waves (probably) don’t cause
+               harm to human bodies;
+
+          MP3. microwaves can cause (internal)
+               heating of body (cells);
+
+          MP4. IR can cause surface burns to skin;     not ‘sunburn’
+
+          MP5. visible can cause vision impairment;    allow
+                                                       blindness, damage to
+                                                       fovea/retina
+
+          MP6. UV can cause skin cancer;               allow
+                                                       sunburn
+                                                       ionise cells / DNA
+                                                       damages eyes/cornea,
+                                                       blindness
+                                                       causes cataracts
+                                                       cause skin aging
+
+          MP7. x-rays can {mutate/kill} cells inside   allow
+               the body;                               ionise cells / DNA
+                                                       causes radiation
+                                                       poisoning
+                                                       causes cancer
+
+          MP8. gamma can {mutate/kill} cells inside    allow
+               the body;                               ionise cells / DNA
+                                                       causes radiation
+                                                       poisoning
+                                                       causes cancer
+
+                                                       if no specific parts of the
+                                                       EM spectrum are referred
+                                                       to, a max. of 1 mark can
+                                                       be awarded for any/all of
+                                                       the acceptable forms of
+                                                       damage
+
+                                                        Total for Question 8 = 6 marks
+Pearson Education Limited. Registered company number 872828
+with its registered office at 80 Strand, London, WC2R 0RL, United Kingdom
+

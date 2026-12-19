@@ -1,0 +1,1244 @@
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                 thealevelphysicstutor.com
+
+
+
+
+                                                Please check the examination details below before entering your candidate information
+                                          Candidate surname                                            Other names
+
+
+                                         Centre Number                  Candidate Number
+
+
+
+
+                                         Pearson Edexcel International GCSE (9–1)
+                                         Wednesday 19 November 2025
+                                         Morning (Time: 1 hour 15 minutes)               Paper
+                                                                                         reference          4PH1/2P
+                                          Physics                                                                                        
+
+
+                                          UNIT: 4PH1
+                                          PAPER: 2P
+
+                                          You must have:                                                                        Total Marks
+                                          Ruler, calculator, Equation Booklet (enclosed)
+
+
+
+                                Instructions
+                                •• Use   black ink or ball‑point pen.
+                                    If pencil is used for diagrams/sketches/graphs it must be dark (HB or B).
+                                 • Fill in the boxes at the top of this page with your name,
+                                    centre number and candidate number.
+                                 •• Answer   all questions.
+                                    Answer the questions in the spaces provided
+                                    – there may be more space than you need.
+                                  • Show all the steps in any calculations and state the units.
+                                Information
+                                •• The total mark for this paper is 70.
+                                   The marks for each question are shown in brackets
+                                   – use this as a guide as to how much time to spend on each question.
+
+                                Advice
+                                •• Read   each question carefully before you start to answer it.
+                                    Write your answers neatly and in good English.
+                                 •• Try to answer every question.
+                                    Check your answers if you have time at the end.
+
+
+                                                                                                                                        Turn over
+
+
+          P78771RA
+          ©2025 Pearson Education Ltd.
+          M:1/1/1/1/1/1/1/1/1/1/1/
+                                                        *P78771RA0120*
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme              thealevelphysicstutor.com
+
+
+
+
+                                                          FORMULAE
+
+           You may find the following formulae useful.
+
+
+
+
+                                                                                                                                                                                                         DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                 energy transferred = current × voltage × time            E = I×V×t
+
+                                    1                                          1
+                 frequency =                                              f=
+                               time period                                     T
+                            work done                                          W
+                 power =                                                  P=
+                            time taken                                         t
+                            energy transferred                                 E
+                 power =                                                  P=
+                               time taken                                      t
+                                   2π × orbital radius                         2×π×r
+                 orbital speed =                                          v=
+                                      time period                                T
+
+            (final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+           		                                                            v2 = u2 + (2 × a × s)
+
+                 pressure × volume = constant                             p1 × V1 = p2 × V2
+
+                   pressure                                               p1 p2
+                             = constant                                      =
+                 temperature                                              T1   T2
+
+                           change in momentum                                  ( mv − mu )
+                 force =                                                  F=
+                                time taken                                          t
+
+                 change of wavelength velocity of a galaxy                λ − λ0 Δ λ v
+                                     =                                          =    =
+                     wavelength          speed of light                     λ0    λ0   c
+
+            change in thermal energy = mass × specific heat capacity × change in temperature
+           		                                                     ΔQ = m × c × ΔT
+
+           Where necessary, assume the acceleration of free fall, g = 10 m / s2.
+
+
+
+
+             2
+                                           *P78771RA0220*                                              
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                          thealevelphysicstutor.com
+
+
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                         BLANK PAGE
+
+
+
+
+                                                                                                                                                                                                                3
+                                                                                                                                                                                 *P78771RA0320*     Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                  thealevelphysicstutor.com
+
+
+
+
+                                                                       Answer ALL questions. Write your answers in the spaces provided.
+
+                  Some questions must be answered with a cross in a box . If you change your mind about an
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                           DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                     answer, put a line through the box and then mark your new answer with a cross .
+
+           1 The diagram shows the apparatus used to investigate electric charge.
+                        The equipment is viewed from above.
+                                      •             ball 1 and ball 2 have a positive charge
+                                      •             ball 1 is fixed in place
+                                      •             ball 2 is attached to a rod that can rotate about point P
+                                      •             ball 2 does not move
+
+
+
+
+                                                             ball 1
+
+
+                                                                                                                                                                                                                                                                           force from spring
+                                                                                                                                                                                                                                                                                         spring
+                                                                                                                                                                                                               rod
+                                                             ball 2                                                                                                                                                                                                                                                                     P
+
+
+
+                                                                                                                                                                                                         4.2 cm
+                                                                                                              F
+
+                        (a) State, in terms of charged particles, how the balls have become positively charged.
+                                                                                                                                                                                                                                                                                                                                                               (1)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                  4
+                                                                                                                   *P78771RA0420*                                                                                                                                                                                                                                              
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                   thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                 (b) Ball 1 exerts a force, F, of 0.57 N on ball 2.
+
+                                                                                                                                                                              		     (i) State the value of the force exerted on ball 1 from ball 2.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                       (1)
+
+
+
+
+                                                                                                                                                                                                                                                                                    force = .............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+
+                                                                                                                                                                              		     (ii) Calculate the moment on the rod from force F about point P.
+                                                                                                                                                                                                                                                                                                                                                       (2)
+
+
+
+
+                                                                                                                                                                                                                                                                   moment = ....................................... . . . . . . . . . . . . . . . . . . . . . . . N cm
+
+                                                                                                                                                                              		 (iii) State the magnitude of the moment about point P due to the force from
+                                                                                                                                                                                       the spring.
+                                                                                                                                                                                                                                                                                                                                                       (1)
+
+
+                                                                                                                                                                                                                                      magnitude of moment = ....................................... . . . . . . . . . . . . . . . . . . . . . . . N cm
+
+                                                                                                                                                                              		 (iv) Draw an arrow on the diagram to show the direction of the force that the rod
+                                                                                                                                                                                      exerts on the spring.
+                                                                                                                                                                                                                                                                                                                                                       (1)
+                                                                                                                                                                                                                                                             (Total for Question 1 = 6 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                  5
+                                                                                                                                                                                                        *P78771RA0520*                                                                                                                             Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                  thealevelphysicstutor.com
+
+
+
+
+           2 This question is about gravitational field strength.
+                        (a) (i) The table shows gravitational field strengths at the surfaces of four
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                           DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                different planets.
+           			 The planets have the same mass but different diameters.
+
+                                                                                                                                              Diameter                                       Gravitational field
+                                                                                                                                                in km                                         strength in N/kg
+
+                                                                                                                                                    13 000                                                                  9.8
+
+                                                                                                                                                    18 000                                                                  5.1
+
+                                                                                                                                                    21 000                                                                  3.8
+
+                                                                                                                                                    24 000                                                                  2.9
+
+
+           			 Give a reason why a scatter graph is the correct way to display this data, rather
+               than a bar chart.
+                                                                                                                                                                                                                                                                                                                                                               (1)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                  6
+                                                                                                                   *P78771RA0620*                                                                                                                                                                                                                                              
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                              		                        (ii) A student claims that the relationship between the gravitational field strength
+                                                                                                                                                                                                             and the diameter of a planet is given by this formula.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                                                                             gravitational field strength × (diameter)2 = constant
+
+                                                                                                                                                                              			 Using data from the table, evaluate the student’s claim.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (4)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                           (b) The diameter of a planet affects the gravitational field strength at the surface of
+                                                                                                                                                                                               the planet.
+                                                                                                                                                                              		 Which of these is also a factor that affects gravitational field strength?
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+
+                                                                                                                                                                                                                             A absolute magnitude
+
+                                                                                                                                                                                                                             B colour
+
+                                                                                                                                                                                                                             C mass
+
+                                                                                                                                                                                                                             D specific heat capacity
+                                                                                                                                                                                                                                                                                                                                                                                                              (Total for Question 2 = 6 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 7
+                                                                                                                                                                                                                                                                                  *P78771RA0720*                                                                                                                                                                                                                              Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                               thealevelphysicstutor.com
+
+
+
+
+           3 The diagram shows some of the parts of a hydroelectric power station.
+
+
+
+
+                                                                                                                                                                                                                                                                                   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                            DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                              electricity
+                                                            transformer                              spillway
+                                                                            generator
+
+
+
+
+                                                              powerhouse
+                                       dam
+
+
+
+
+                                                                                  turbine
+                                                                                                              water discharge
+                                              water flow
+
+
+
+
+                                                                            (Source: © Radzas2008/Shutterstock)
+
+                 (a) Water enters the turbine with a momentum of 120 000 kg m/s.
+
+           		       (i) State the formula linking momentum, mass and velocity.
+                                                                                                                                                         (1)
+
+
+
+
+           		       (ii) A mass of 14 000 kg of water enters the turbine.
+           			 Calculate the velocity of the water as it enters the turbine.
+                                                                                                                                                         (2)
+
+
+
+
+                                                                                  velocity = .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . m/s
+             8
+                                         *P78771RA0820*                                                                                                              
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                              		 (iii) The 14 000 kg of water leaves the turbine.
+                                                                                                                                                                              			 This water has a momentum of 63 000 kg m/s after it leaves the turbine.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              			 The turbine exerts a force of 6100 N on the water.
+                                                                                                                                                                              			 Calculate the time taken for the water to pass through the turbine.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                       time = ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+
+                                                                                                                                                                                           (b) As the water passes through the turbine, energy is lost from the water’s
+                                                                                                                                                                                               kinetic energy store.
+                                                                                                                                                                              		 Explain what happens to the energy lost from the water’s kinetic energy store.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                            (c) Hydroelectric power is an example of a renewable resource for the generation
+                                                                                                                                                                                                of electricity.
+                                                                                                                                                                              		 Give two examples of non-renewable resources for the generation of electricity.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              1 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+                                                                                                                                                                              2 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                                                                                                                                         (Total for Question 3 = 11 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 9
+                                                                                                                                                                                                                                                                                  *P78771RA0920*                                                                                                                                                                                                                              Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                  thealevelphysicstutor.com
+
+
+
+
+           4 This question is about sound waves.
+
+                        (a) Describe an investigation to measure the frequency of a sound wave with
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                           DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                            an oscilloscope.
+           		 You may draw a diagram to help your answer.
+                                                                                                                                                                                                                                                                                                                                                               (5)
+
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                10
+                                                                                                            *P78771RA01020*                                                                                                                                                                                                                                                    
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                               (b) The diagram shows an oscilloscope screen.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                                                          Oscilloscope settings:
+
+                                                                                                                                                                                                                                                          x direction: 1 square = 0.5 ms
+                                                                                                                                                                                                                                                          y direction: 1 square = 0.5 V
+
+
+
+
+                                                                                                                                                                              		     (i) Estimate the period, in ms, of the wave.
+                                                                                                                                                                                                                                                                                                                    (3)
+
+
+
+
+                                                                                                                                                                                                                                               period = .................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . ms
+
+                                                                                                                                                                              		     (ii) Calculate the frequency of the wave.
+                                                                                                                                                                                                                                                                                                                    (1)
+
+
+
+
+                                                                                                                                                                                                                                       frequency = ................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Hz
+                                                                                                                                                                                                                                    (Total for Question 4 = 9 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                          11
+                                                                                                                                                                                                    *P78771RA01120*                                                                                             Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                  thealevelphysicstutor.com
+
+
+
+
+           5 (a) The diagram shows a cross‑section of a solenoid.
+
+
+
+
+                                                                                                                                                                                                             DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                      DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                             Key
+
+                                                                                              current into paper
+
+                                                                                              current out of paper
+
+
+
+           		      (i) Draw one field line on the diagram to show the direction of the magnetic field.
+                                                                                                         (2)
+           		     (ii) Use the field line to determine which end of the solenoid is the north pole
+                       and label this on the diagram.
+                                                                                                         (1)
+
+
+
+
+            12
+                                     *P78771RA01220*                                                           
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                             thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                           (b) A transformer consists of two solenoids and an iron core.
+                                                                                                                                                                              		 This is the label on the transformer.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                        Number of turns on primary coil: 180
+
+                                                                                                                                                                                                                                                                                                   Number of turns on secondary coil: 345
+
+                                                                                                                                                                                                                                                                                                                                     Output voltage: 230 V
+
+                                                                                                                                                                                                                                                                                                                                   Output power = 320 W
+
+
+                                                                                                                                                                              		                          (i) State the formula linking input (primary) voltage, output (secondary) voltage
+                                                                                                                                                                                                              and the turns ratio.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+
+
+
+
+                                                                                                                                                                              		                        (ii) Calculate the input voltage of this transformer.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                     input voltage = ............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
+
+                                                                                                                                                                              		 (iii) Give the name of this type of transformer.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              		 (iv) When the transformer is in use, there is a current in the primary coil and in the
+                                                                                                                                                                                      secondary coil.
+                                                                                                                                                                              			 State the type of current in the coils of the transformer.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                               (Total for Question 5 = 9 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                13
+                                                                                                                                                                                                                                                                            *P78771RA01320*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                  thealevelphysicstutor.com
+
+
+
+
+           6 Galaxies A, B and C are different distances from the Earth.
+                        Galaxy A is moving away from the Earth with a velocity of 1.7 × 104 km/s.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                           DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                        (a) The reference wavelength for light arriving at the Earth from galaxy A is 506 nm.
+           		 Calculate the observed wavelength for the light arriving from galaxy A.
+           		                         [speed of light = 3.0 × 105 km/s]
+                                                                                                                                                                                                                                                                                                                                                               (3)
+
+
+
+
+                                                                                                                                                                                                                                                wavelength = ................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . nm
+
+                        (b) Galaxy B is twice as far away from the Earth as galaxy A is from the Earth.
+           		                         Galaxy C is four times as far away from the Earth as galaxy A is from the Earth.
+           		                         Explain how the velocities of galaxies B and C are different.
+                                                                                                                                                                                                                                                                                                                                                               (2)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                14
+                                                                                                            *P78771RA01420*                                                                                                                                                                                                                                                    
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                            (c) The universe started with an event called the Big Bang.
+                                                                                                                                                                              		 Explain how evidence from cosmic microwave background radiation shows how
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                 the temperature of the universe has changed since the Big Bang.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                              (Total for Question 6 = 7 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               15
+                                                                                                                                                                                                                                                                           *P78771RA01520*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                  thealevelphysicstutor.com
+
+
+
+
+           7 A student investigates how the temperature of a metal block varies with time as it
+             is heated.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                           DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                        The student measures the temperature of the block at 5-minute intervals for a total
+                        of 30 minutes.
+                        The graph shows the student’s results.
+
+
+
+
+                                                                 450
+
+
+
+
+            Temperature
+               in C
+
+
+
+
+                                                                     45
+                                                                                  0                                        5                                      10                                      15                                       20                                       25                                       30
+
+                                                                                                                                                                                         Time in minutes
+
+                        (a) (i) Give the name of a piece of equipment that the student could use to measure
+                                the time during the investigation.
+                                                                                                                                                                                                                                                                                                                                                               (1)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           		                        (ii) Which of these is the dependent variable in this investigation?
+                                                                                                                                                                                                                                                                                                                                                               (1)
+                                                                            A mass of block
+
+                                                                            B temperature of block
+
+                                                                            C time taken to heat block
+
+                                                                            D volume of block
+
+
+
+
+                16
+                                                                                                            *P78771RA01620*                                                                                                                                                                                                                                                    
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                             thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                           (b) The energy supplied to the block is 440 000 J.
+                                                                                                                                                                              		 Calculate the mass of the metal block when the temperature of the block
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                 increases from 45 °C to its melting point of 450 °C.
+                                                                                                                                                                              		 [for the metal, specific heat capacity = 910 J / kg °C]
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                mass = ................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . kg
+
+                                                                                                                                                                                            (c) The metal block melts and then the liquid metal boils to become a gas.
+                                                                                                                                                                              		 Describe the motion of the particles when the metal is a gas.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                           (d) Suggest two changes to the graph if the student had used a different metal in
+                                                                                                                                                                                               their investigation.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              1 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              2 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                               (Total for Question 7 = 9 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                17
+                                                                                                                                                                                                                                                                            *P78771RA01720*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                  thealevelphysicstutor.com
+
+
+
+
+           8 The photograph shows a nuclear power station.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                           DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                     (Source: © Julius Fekete/Shutterstock)
+
+                        A chain reaction releases energy inside the power station.
+                        (a) Explain how the fission of U-235 can set up a chain reaction.
+                                                                                                                                                                                                                                                                                                                                                               (3)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                        (b) Explain how nuclear fusion is different from radioactive decay.
+                                                                                                                                                                                                                                                                                                                                                               (2)
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+           ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                18
+                                                                                                            *P78771RA01820*                                                                                                                                                                                                                                                    
+                                                         Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                                                                                                                                                                                                                                                                                                                                            thealevelphysicstutor.com
+
+
+
+
+                                                                                                                                                                                            (c) An isotope of hydrogen is used as a fuel for nuclear fusion.
+                                                                                                                                                                              		 The nuclear equation shows how this isotope of hydrogen can be manufactured.
+                                                                                       DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                              		 Complete the equation by giving the missing information.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+
+                                                                                                                                                                                                                                                            1
+                                                                                                                                                                                                                                                                      n + Li →                                          6
+                                                                                                                                                                                                                                                                                                                                                                                                                     H + α                                                4
+                                                                                                                                                                                                                                                                                                                                                                                                 ............
+
+
+                                                                                                                                                                                                                                                                                                                        3                                                                                     1                                                           2
+                                                                                                                                                                                                                                                 ............
+
+
+
+
+                                                                                                                                                                                           (d) Explain why nuclear fusion can only happen at high temperatures and pressures.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                           (e) (i) Which of these is the time taken for the number of undecayed nuclei in a
+                                                                                                                                                                                                   radioactive isotope to halve?
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+
+                                                                                                                                                                                                                                        A activity
+
+                                                                                                                                                                                                                                        B becquerels
+
+                                                                                                                                                                                                                                        C half-life
+
+                                                                                                                                                                                                                                        D proton number
+
+
+
+
+                                                                                                                                                                                                                                                                                  QUESTION 8 CONTINUES ON THE NEXT PAGE.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               19
+                                                                                                                                                                                                                                                                           *P78771RA01920*                                                                                                                                                                                                                                    Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                                                           thealevelphysicstutor.com
+
+
+
+
+           		     (ii) This isotope of hydrogen is radioactive and has a half‑life of 12 years.
+           			 A sample of the isotope has an activity of 72 kBq.
+
+
+
+
+                                                                                                                                                                                        DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+           			 Calculate the activity of the isotope in the sample after 60 years.
+                                                                                                                                                     (3)
+
+
+
+
+                                                                               activity = ..................................... . . . . . . . . . . . . . . . . . . . . . . . . . kBq
+                                                                        (Total for Question 8 = 13 marks)
+
+                                                                          TOTAL FOR PAPER = 70 MARKS
+
+
+
+
+            20
+                                      *P78771RA02020*                                                                                                            
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme              thealevelphysicstutor.com
+
+
+
+
+                                         Pearson Edexcel International GCSE (9–1)
+                                         Wednesday 19 November 2025
+                                         Morning (Time: 1 hour 15 minutes)   Paper
+                                                                             reference     4PH1/2P
+                                         Physics
+                                                                                                   
+
+
+
+                                         UNIT: 4PH1
+                                         PAPER: 2P
+
+                                         Equation Booklet
+                                         Do not return this Booklet with the question paper.
+
+
+
+
+                                                                                                  Turn over
+
+
+          P78771RA
+          ©2025 Pearson Education Ltd.
+
+          M:1/1/1/1/1/1/1/1/1/1/1/
+                                                         *P78771RA*
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme         thealevelphysicstutor.com
+
+
+
+
+           These equations may be required for both International GCSE Physics (4PH1) and
+           International GCSE Combined Science (4SD0) papers.
+
+            1. Forces and Motion
+
+                                 distance moved
+            average speed =
+                                    time taken
+
+            acceleration = change in velocity                  a
+                                                                     v  u 
+                              time taken                                  t
+            (final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+                                                               v2  u 2   2  a  s 
+
+            force = mass × acceleration                        F=m×a
+
+            weight = mass × gravitational field strength       W=m×g
+
+            2. Electricity
+
+            power = current × voltage                          P=I×V
+
+            energy transferred = current × voltage × time      E=I×V×t
+
+            voltage = current × resistance                     V=I×R
+
+            charge = current × time                            Q=I×t
+
+            energy transferred = charge × voltage              E=Q×V
+
+            3. Waves
+
+            wave speed = frequency × wavelength                v=f×λ
+
+                                  1                                   1
+            frequency =                                         f =
+                             time period                              T
+
+                                  sin angle of incidence            sin i
+            refractive index =                                  n=
+                                  sin angle of refraction           sin r
+
+                                               1                              1
+             sin critical angle                              sin c =
+                                       refractive index                       n
+
+
+
+
+             2                                                                                  P78771RA
+                                                                                                  
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme                thealevelphysicstutor.com
+
+
+
+
+            4. Energy resources and energy transfers
+
+                           useful energy output
+            efficiency =                        ×100%
+                            total energy output
+
+            work done = force × distance moved                 W=F×d
+
+            gravitational potential energy = mass × gravitational field strength × height
+                                                               GPE = m × g × h
+
+                                   1                               1
+            kinetic energy =         × mass × speed2           KE   m  v 2
+                                   2                               2
+
+                        work done                                   W
+            power =                                            P=
+                        time taken                                  t
+
+            5. Solids, liquids and gases
+
+                         mass                                       m
+            density =                                          
+                        volume                                      V
+
+                           force                                    F
+            pressure =                                         p=
+                            area                                    A
+            pressure difference = height × density × gravitational field strength
+                                                               p=h×ρ×g
+
+               pressure                                        p1 p2
+                         = constant                              =
+             temperature                                       T1 T2
+
+            pressure × volume = constant                       p 1 × V1 = p 2 × V2
+
+            8. Astrophysics
+
+                               2   orbital radius                2  r
+            orbital speed =                                    v
+                                   time period                        T
+
+           The equations on the following page will only be required for International GCSE Physics.
+
+
+
+
+          P78771RA                                                                                           3
+                                                                                                   Turn over
+Edexcel IGCSE Physics 4PH1 · Paper 2 · November 2025 · Question Paper · Mark Scheme             thealevelphysicstutor.com
+
+
+
+
+           These additional equations may be required in International GCSE Physics papers 2P
+           and 2PR.
+
+            1. Forces and Motion
+
+            momentum = mass × velocity                         p=m×v
+
+
+            force =
+                      change in momentum
+                                                               F
+                                                                     mv  mu 
+                           time taken                                     t
+
+            moment = force × perpendicular distance from the pivot
+
+            5. Solids, liquids and gases
+
+            change in thermal energy = mass × specific heat capacity × change in temperature
+                                                               ΔQ = m × c × ΔT
+
+            6. Magnetism and electromagnetism
+
+            relationship between input and output voltages for a transformer
+                                                               input (primary) voltage   primary turns
+                                                                                       =
+                                                             output (secondary) voltage secondary turns
+
+            input power = output power                         Vp Ip = Vs Is
+                                                               for 100% efficiency
+
+            8. Astrophysics
+
+             change in wavelength velocity of a galaxy           0  v
+                                  =                                     
+             reference wavelength    speed of light              0    0 c
+
+           END OF EQUATION LIST
+
+
+
+
+             4                                                                                      P78771RA
+                                                                                                      
+

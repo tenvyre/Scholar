@@ -1,0 +1,669 @@
+                                                              Surname                                       Initial(s)
+Centre
+No.
+
+                                                              Signature
+Candidate No.
+
+
+
+                                        Paper Reference
+                                                                                                                         Examiner’s use only
+
+                                        4420/3
+                                        London Examinations IGCSE                                                    Team Leader’s use only
+
+
+
+
+                                        Physics
+                                        Paper 3
+                                                                                                                              Question Leave
+                                                                                                                              Number Blank
+
+
+
+                                        Foundation and Higher Tiers                                                              1
+
+                                                                                                                                 2
+                                        Tuesday 1 November 2005 – Afternoon                                                      3
+
+                                        Time: 1 hour 15 minutes                                                                  4
+
+
+                                        Materials required for examination   Items included with question papers
+                                        Ruler                                Nil
+                                        Protractor
+                                        Compasses
+                                        Pencil
+                                        Calculator
+
+
+
+Instructions to Candidates
+In the boxes above, write your centre number and candidate number, your surname, initial(s) and
+signature.
+The paper reference is shown at the top of this page. Check that you have the correct question paper.
+Answer ALL the questions in the spaces provided in this question paper.
+Show all the steps in any calculations and state the units.
+Calculators may be used.
+
+Information for Candidates
+There are 16 pages in this question paper. All blank pages are indicated.
+The total mark for this paper is 50. The marks for parts of questions are shown in round brackets:
+e.g. (2).
+
+Advice to Candidates
+Write your answers neatly and in good English.
+
+
+
+
+                                                                                                                              Total
+This publication may be reproduced only in accordance with
+Edexcel Limited copyright policy.
+©2005 Edexcel Limited.                                                                                                       Turn over
+  Printer’s Log. No.
+
+  N22173A
+W850/U4420/57570 5/4/3/3/600
+                                                             *N22173A0116*
+                                                                                                                                                       Leave
+                                                                                                                                                       blank
+    1.   A newtonmeter is used to measure force.
+         The diagram shows a newtonmeter with a load attached. An enlarged section of part of
+         its scale is also shown.
+
+
+
+
+                                                                                                                 3
+
+                                                                                                                 4
+             newtonmeter
+                                                                                                                 5
+
+                                                                                                                 6
+
+
+
+
+                                                               load
+
+         (a) What is the reading on the newtonmeter?
+
+                                                                                           Reading = .................................. N
+                                                                                                                                      (1)
+
+         (b) A teacher uses the newtonmeter to measure a different load.
+             Without the load attached the reading is 0.3 N. When the load is attached the reading
+             is 6.8 N.
+
+             Calculate the load.
+
+             .......................................................................................................................................
+
+                                                                                           Load = ........................................ N
+                                                                                                                                         (1)
+
+
+
+
+                                          *N22173A0216*
+2
+                                                                                                                                                     Leave
+                                                                                                                                                     blank
+(c) The teacher asks you to measure the force needed to pull open a door using its handle.
+
+                                                             door
+
+
+                     hinge
+                                                                                                             handle
+
+
+
+      Describe how you would use the newtonmeter to measure the force needed.
+
+       .......................................................................................................................................
+
+       .......................................................................................................................................
+
+       .......................................................................................................................................
+
+       .......................................................................................................................................
+
+    .......................................................................................................................................
+                                                                                                                                      (3)
+(d) A hook is attached to the door as shown.
+
+                                                             door
+
+
+                     hinge
+                                               hook
+                                                                                                             handle
+
+
+      A student pulls the door open using the hook.
+      Is the force needed less than, the same as, or more than the force needed using the
+      handle?
+
+       .......................................................................................................................................
+                                                                                                                                         (1)        Q1
+
+                                                                                                                   (Total 6 marks)
+
+
+
+
+                                    *N22173A0316*
+                                                                                                                                                     3
+
+                                                                                                                                                 Turn over
+                                                                                                                      Leave
+                                                                                                                      blank
+    2.   The diagrams show a U-shaped tube containing water. A teacher shows her class how to
+         use it to measure pressure difference.
+
+         Diagram 1 shows the tube with the same pressure applied to both sides.
+         Diagram 2 shows the same tube after the pressure on its left side has been increased.
+
+                           Diagram 1                                                 Diagram 2
+                                                      increased
+                                                      pressure
+
+
+
+
+          fixed
+          mark
+                                                                                            h
+
+
+                                                  water
+
+
+
+
+         (a) Use your ruler to measure the height difference between the liquid levels, h, in mm.
+
+                                                                                h = .......................... mm
+                                                                                                                (1)
+
+         (b) pressure difference = height difference × density × g.
+
+             For Diagram 2, use this equation to calculate the pressure difference in Pa.
+
+             (density of water = 1000 kg/m3 : g = 10 N/kg)
+
+
+
+
+                                              Pressure difference = .......................................... Pa
+                                                                                                              (3)
+
+
+
+
+                                *N22173A0416*
+4
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(c) A student uses the tube to measure pressure difference. He records the position of the
+    level on the right but forgets to measure the position of the level on the left. The
+    diagram shows part of the tube.
+
+
+
+
+        fixed mark
+
+
+
+
+    (i) Describe how the student can still find the value of h.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                    (2)
+
+    (ii) What is the value of h?
+
+
+
+
+                                                                                                h = .......................... mm
+                                                                                                                                (1)            Q2
+
+                                                                                                              (Total 7 marks)
+
+
+
+
+                               *N22173A0516*
+                                                                                                                                                5
+
+                                                                                                                                            Turn over
+       BLANK PAGE
+
+
+
+
+    *N22173A0616*
+6
+                                                                                                              Leave
+                                                                                                              blank
+3.   A circuit is used to see how the resistance of a conducting material varies with its length.
+     The circuit includes a contact B which can be moved along the surface of the conducting
+     material.
+
+     (a)
+
+
+
+
+                                                             B
+
+
+                                          conducting
+                                          material
+
+
+           Complete the circuit diagram using the following components.
+
+
+                                                     A                     V
+                      switch                       ammeter             voltmeter
+
+                                                                                                   (3)
+
+     (b) During an experiment a student takes readings from the voltmeter and the ammeter.
+         Record these meter readings.
+
+
+
+
+                           volts                                               amps
+
+
+
+
+            Voltmeter reading = ...............V                 Ammeter reading = ............... A
+                                                                                                    (2)
+
+
+                    QUESTION 3 CONTINUES ON THE NEXT PAGE
+
+
+
+
+                               *N22173A0716*
+                                                                                                              7
+
+                                                                                                          Turn over
+                                                                                                                       Leave
+                                                                                                                       blank
+    (c) The student takes a series of readings and calculates resistance using the formula
+
+                                      voltage = current × resistance
+
+         The table shows her results.
+
+                                     Length (cm)             Resistance (Ω)
+                                          2.0                          1.3
+                                          4.0                          2.1
+                                          6.0                          2.9
+                                          8.0                          0.27
+                                         10.0                          4.5
+
+
+         On the grid, plot a graph of resistance (y-axis) against length (x-axis).
+
+         • Label the axes.
+         • Complete the scales on the axes.
+         • Plot the points.
+         • Draw the best straight line. (Note that the best straight line does not go through
+           the origin.)
+
+
+                                5±
+
+
+
+
+      .......................
+
+
+
+
+                                0±
+                                ±
+
+
+
+
+                                                                                                            ±
+
+
+
+
+                                 0                                                                          10
+                                          ...............................................................
+
+
+
+                                                                                                                 (5)
+
+
+
+
+                                     *N22173A0816*
+8
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(d) The student retakes readings from the ammeter and voltmeter for a length of 8.0 cm.
+    Her readings are the same as before. She has made a mistake in her calculation of
+    resistance.
+
+    (i) Read from your graph the ‘expected’ value of resistance for a length of 8.0 cm.
+
+         ................................................................................................................................
+                                                                                                                                    (1)
+
+    (ii) Suggest the mistake she made in her calculation.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                    (1)
+
+(e) The student used crocodile clips as shown in the diagram.
+
+
+                                        connecting wires
+
+                                          crocodile clips                                                        moveable
+                                                                                                                 contact B
+
+
+
+                   conducting material
+
+    (i) Use your ruler to measure the length in mm of the conducting material between
+        the crocodile clips.
+
+                                                                                Length = ................................. mm
+                                                                                                                            (1)
+
+    (ii) The best straight line on the graph in (c) does not go through the origin.
+         Give a reason for this.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                    (2)
+
+
+
+                         QUESTION 3 CONTINUES ON PAGE 11
+
+
+
+
+                               *N22173A0916*
+                                                                                                                                                9
+
+                                                                                                                                            Turn over
+        BLANK PAGE
+
+
+
+
+     *N22173A01016*
+10
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+(f) Another student does the experiment but is not concentrating.
+    His graph is shown below.
+
+
+
+
+                                                                  12.5 cm
+
+
+    Suggest what he has done wrong to get this shape of graph.
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+                                                                                                                                      (2)         Q3
+
+                                                                                                              (Total 17 marks)
+
+
+
+
+                                  TURN OVER FOR QUESTION 4
+
+
+
+
+                              *N22173A01116*
+                                                                                                                                                  11
+
+                                                                                                                                              Turn over
+                                                                                                                        Leave
+                                                                                                                        blank
+     4.   Jack and Emily choose an investigation to do in a physics lesson. They build
+          the apparatus shown below. Jack releases a small ball-bearing down a slope. The
+          ball-bearing then runs up a short ramp and falls into some sand.
+
+A         ball-bearing
+
+
+
+                            slope
+                                                                                     C
+                                              ramp
+
+                                                                                         sand                     D
+                                                       B           P
+
+
+
+
+          The ball-bearing is released from A. After leaving B, the ball-bearing is shown at its
+          maximum height at C and where it lands in the sand at D.
+
+          (a) Take measurements from the diagram and record
+
+              (i) the maximum height, in mm, of the ball-bearing above the surface of the sand
+                  at C
+
+                                                 Maximum height = ..................................... mm
+                                                                                                         (1)
+
+              (ii) the horizontal distance BD in mm
+
+                                                 Distance BD = ............................................ mm
+                                                                                                             (1)
+
+              (iii) the angle P in degrees.
+                                                                                                                    °
+                                                 Angle P = .........................................................
+                                                                                                                 (1)
+
+
+
+
+                                *N22173A01216*
+    12
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+(b) Jack decides to see how the horizontal distance BD varies with the angle P for a range
+    of values of P.
+    Describe how Jack should go about this investigation. State the instruments that Jack
+    should use to take measurements.
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+                                                                                                                                       (7)
+
+
+
+
+                    QUESTION 4 CONTINUES ON THE NEXT PAGE
+
+
+
+
+                               *N22173A01316*
+                                                                                                                                                   13
+
+                                                                                                                                               Turn over
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+     (c) Jack displays his results as a graph.
+
+
+
+                                 80 ±                                                          2                  2
+
+                                                                            2                                                        2
+
+                                 60 ±
+     Distance BD in mm                                   2
+
+                                 40 ±
+
+
+                                 20 ±2
+
+
+                                   0±
+                                    10                                      30        40                          50                 60
+                                  ±
+
+
+                                                     ±
+
+
+                                                                        ±
+
+
+                                                                                          ±
+
+
+                                                                                                             ±
+
+
+                                                                                                                                ±
+                                                         20
+                                                                            Angle P in 
+         (i) What angle, in degrees, gives the greatest distance BD?
+                                                                                                                                        °
+                                                                                                        Angle = ........................
+                                                                                                                                     (2)
+
+         (ii) Suggest a reason why he did not use the following values of P.
+
+                1. Less than 10°
+
+                ................................................................................................................................
+
+                ................................................................................................................................
+                                                                                                                                           (1)
+
+                2. 90°
+
+                ................................................................................................................................
+
+                 ................................................................................................................................
+                                                                                                                                            (1)
+
+     (d) What should Jack keep constant throughout his experiment?
+
+          .......................................................................................................................................
+                                                                                                                                            (1)
+
+
+
+                                    *N22173A01416*
+14
+                                                                                                                                           Leave
+                                                                                                                                           blank
+(e) Emily uses the apparatus. She varies the angle P and measures the maximum height
+    reached by the ball-bearing above the sand.
+    The table shows her results.
+
+        Maximum height (mm)                          1           5         10         17          23          30
+        Angle P (°)                                10          20          30         40          50          60
+
+
+    (i) What simple pattern do these results show?
+
+        ................................................................................................................................
+                                                                                                                                   (1)
+
+    (ii) How could Emily use a ruler to measure the maximum height of the ball-bearing
+         above the sand?
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+                                                                                                                                   (3)
+
+    (iii) Which value in Emily’s table was the most difficult to measure?
+
+        ................................................................................................................................
+                                                                                                                                   (1)     Q4
+
+                                                                                                           (Total 20 marks)
+
+                                                                            TOTAL FOR PAPER: 50 MARKS
+
+                                                         END
+
+
+
+
+                           *N22173A01516*
+                                                                                                                                           15
+        BLANK PAGE
+
+
+
+
+     *N22173A01616*
+16
+
